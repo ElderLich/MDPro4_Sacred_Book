@@ -1,103 +1,65 @@
-# MDPro4 Sacred Book
+---
+title: MDPro4 Sacred Book
+aside: false
+pageClass: book-home
+---
 
 <div class="home-console">
-  <section class="home-console-main">
-    <p class="home-kicker">MDPro4 / YGOPro / Rush Duel scripting</p>
-    <h2>Start with one card. Learn the engine around it.</h2>
-    <p>Follow the guided curve for a first card. When you already know the engine, jump straight to an exact API call or search every local script for a proven pattern.</p>
+  <header class="home-console-main">
+    <h1>MDPro4<br><em>Sacred Book</em></h1>
+    <p>A field guide to writing Yu-Gi-Oh! card effects in Lua for MDPro4 and YGOPro. Follow a card from its printed text to the script that makes it work.</p>
     <div class="home-actions">
-      <a class="home-primary" href="learn/">Start Learning</a>
-      <a class="home-secondary" href="learn/first-custom-card">Write A Card</a>
-      <a class="home-secondary" href="tools/script-explorer">Search Scripts</a>
+      <a class="home-primary" href="learn/first-custom-card">Write your first card <span aria-hidden="true">→</span></a>
       <a class="home-secondary" href="learn/rush-duel">Learn Rush Duel</a>
     </div>
+  </header>
+  <section class="home-console-code" aria-labelledby="sample-card-name">
+    <div class="home-code-top"><h2 id="sample-card-name">Pot of Greed</h2><a href="tools/card-explorer?format=standard&amp;id=55144522">55144522</a></div>
+    <blockquote>“Draw 2 cards.”</blockquote>
+    <dl class="home-code-steps">
+      <dt>At activation</dt>
+      <dd><code>Duel.SetTargetPlayer(tp)<br>Duel.SetTargetParam(<b>2</b>)</code></dd>
+      <dt>At resolution</dt>
+      <dd><code><a href="api/functions/Duel/Draw">Duel.Draw</a>(p,d,REASON_EFFECT)</code></dd>
+    </dl>
+    <a class="home-code-link" href="tools/script-explorer?q=55144522&amp;mode=cards">Read the card script <span aria-hidden="true">→</span></a>
   </section>
-  <section class="home-console-code" aria-label="Example Lua effect block">
-    <div class="home-code-top">
-      <span>first activated effect</span>
-      <span>c55144522.lua</span>
-    </div>
-    <pre><code>local e1=Effect.CreateEffect(c)
-e1:SetCategory(CATEGORY_DRAW)
-e1:SetType(EFFECT_TYPE_ACTIVATE)
-e1:SetProperty(EFFECT_FLAG_PLAYER_TARGET)
-e1:SetCode(EVENT_FREE_CHAIN)
-e1:SetTarget(s.target)
-e1:SetOperation(s.activate)
-c:RegisterEffect(e1)</code></pre>
-  </section>
-</div>
-
-<div class="home-choice-grid" aria-label="Primary documentation entry points">
-  <a class="home-choice home-choice-primary" href="learn/">
-    <small>Guided path</small>
-    <strong>Learn</strong>
-    <span>Read one effect, build in small steps, wire a real card, then debug with structure.</span>
-  </a>
-  <a class="home-choice" href="api/">
-    <small>Exact calls</small>
-    <strong>API</strong>
-    <span>Generated functions and constants from the local MDPro4/YGOPro data.</span>
-  </a>
-  <a class="home-choice" href="examples/">
-    <small>Real cards</small>
-    <strong>Examples</strong>
-    <span>Featured local scripts with detected API calls and source links.</span>
-  </a>
-  <a class="home-choice" href="tools/script-explorer">
-    <small>Find patterns</small>
-    <strong>Script Explorer</strong>
-    <span>Search by card text, type, category, ID, script path, or function use.</span>
-  </a>
-</div>
-
-## Beginner Curve
-
-New to Lua? Take the short [Lua Essentials lesson](learn/lua-essentials) first.
-
-<div class="home-stepper">
-  <a href="learn/script-structure"><b>01</b><span>Read a card file</span></a>
-  <a href="learn/first-scripts"><b>02</b><span>Study local patterns</span></a>
-  <a href="learn/beginner-script-ladder"><b>03</b><span>Build small effects</span></a>
-  <a href="learn/first-custom-card"><b>04</b><span>Write your first card</span></a>
-  <a href="learn/effect-callbacks"><b>05</b><span>Trace activation flow</span></a>
-  <a href="learn/common-script-errors-and-debugging"><b>06</b><span>Debug safely</span></a>
-</div>
-
-Follow the curve from left to right. The first-card lesson hands off to
-[card data and script wiring](learn/card-data-and-script-wiring) before the
-activation-flow and debugging stages.
-
-## Choose Your Branch
-
-<div class="home-branch-grid">
-  <a href="learn/effect-callbacks">Activation flow</a>
-  <a href="learn/chain-timing-and-activation-windows">Chains and timing</a>
-  <a href="learn/filters-and-groups">Filters and Groups</a>
-  <a href="learn/targeting-flow">Target or select cards</a>
-  <a href="learn/moving-cards">Move cards</a>
-  <a href="learn/spell-card-patterns">Script Spells</a>
-  <a href="learn/trap-card-patterns">Script Traps</a>
-  <a href="learn/continuous-effects">Continuous effects</a>
-  <a href="learn/#lesson-library">Summon procedures</a>
-  <a href="learn/archetypes-and-setcodes">Archetypes</a>
-  <a href="learn/client-ui-and-prompt-behavior">Client prompts</a>
-  <a href="learn/count-limits">Count limits</a>
-  <a href="learn/rush-duel">Rush Duel scripting</a>
-  <a href="learn/rush-summon-procedures">Maximum and Rush summons</a>
-  <a href="learn/engine-updates">New engine and script patterns</a>
-  <a href="learn/#checkpoints-for-your-first-card">Check your progress</a>
 </div>
 
 ## Reference
 
-- [Changelog for core, scripts, and card data](changelog)
-- [Function reference](api/functions/)
-- [Constant reference](api/constants)
-- [Featured card examples](examples/)
-- [Script Explorer](tools/script-explorer)
-- [Rush helper reference](rush/api/functions/)
-- [Rush card examples](examples/rush)
+<div class="home-choice-grid">
+  <a class="home-choice" href="tools/card-explorer"><strong>Card Explorer</strong><span>Find card text, stats and archetype names across 11 languages.</span></a>
+  <a class="home-choice" href="tools/script-explorer"><strong>Script Explorer</strong><span>Find Standard or Rush cards that use a function, constant or effect.</span></a>
+  <a class="home-choice" href="api/"><strong>Lua API</strong><span>Check a function’s arguments, return values and examples.</span></a>
+</div>
+
+<a class="home-updates" href="changelog"><strong>Changelog</strong><span>See what changed in the core and how card scripts use it.</span><span aria-hidden="true">→</span></a>
+
+## Learn to write a card {#beginner-curve}
+
+Start with [Lua essentials](learn/lua-essentials) if you’re new to programming.
+The [full learning path](learn/) walks through each step in order.
+
+<div class="home-stepper">
+  <a href="learn/first-scripts"><b>Read a working script</b><span>Follow an effect from activation to resolution.</span></a>
+  <a href="learn/beginner-script-ladder"><b>Build an effect</b><span>Work through draw, targeting and trigger examples.</span></a>
+  <a href="guides/test-a-custom-card"><b>Test it in MDPro4</b><span>Connect the database and Lua file, then try the card in a duel.</span></a>
+</div>
+
+## Explore a scripting topic {#choose-your-branch}
+
+<div class="home-branch-grid">
+  <a href="learn/effect-callbacks">Activation and callbacks</a>
+  <a href="learn/chain-timing-and-activation-windows">Chains and timing</a>
+  <a href="learn/filters-and-groups">Filters and Groups</a>
+  <a href="learn/targeting-flow">Targeting and selection</a>
+  <a href="learn/#lesson-library">Summon procedures</a>
+  <a href="learn/common-script-errors-and-debugging">Debug a card</a>
+</div>
+
+Browse [worked card examples](examples/), [Rush examples](examples/rush), or the
+[lesson library](learn/#lesson-library) for more patterns.
 
 ## Credits & Support
 
