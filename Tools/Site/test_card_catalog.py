@@ -271,8 +271,10 @@ class OfflineLocaleTests(unittest.TestCase):
         for locale in manifest['locales']:
             catalog.validate_locale_snapshot(output, locale)
             counts = {source['id']: source['count'] for source in locale['formats']}
-            expected_standard = {'zh-CN': 15018, 'zh-TW': 14779}.get(locale['id'], 15019)
-            self.assertEqual(counts, {'standard': expected_standard, 'rush': 4076})
+            # Source database counts verified for the snapshot in UPSTREAM_SOURCES.md.
+            expected_standard = 15_019 if locale['id'] == 'zh-TW' else 15_250
+            with self.subTest(locale=locale['id']):
+                self.assertEqual(counts, {'standard': expected_standard, 'rush': 4_264})
 
 
 if __name__ == '__main__':
