@@ -5,12 +5,12 @@ Alias: `RD.IsAttacking`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsAttacking(any effect) -> any
+RushDuel.IsAttacking(effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the turn player's FLAG_ATTACK_ANNOUNCED marker. The bootstrap sets this on attack declaration and gives it a Damage Step reset. The effect argument is unused.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 处于攻击中
 ```
 
-## Parameters
-
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:56`
+[`Rush/Utilities/RDCondition.lua:56`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L56)
 
 ```lua
 function RushDuel.IsAttacking(effect)

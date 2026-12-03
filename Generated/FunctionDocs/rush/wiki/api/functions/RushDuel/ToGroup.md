@@ -14,7 +14,7 @@ Creates a new Group from a Group, Card or Effect (using the Effect handler). Uns
 
 ## Parameters
 
-- `target` `Group|Card|Effect`: Object to convert.
+- `target` `Group|Card|Effect` — Object to convert.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Creates a new Group from a Group, Card or Effect (using the Effect handler). Uns
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:98`
+[`Rush/Utilities/RDFunction.lua:98`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L98)
 
 ```lua
 function RushDuel.ToGroup(target)

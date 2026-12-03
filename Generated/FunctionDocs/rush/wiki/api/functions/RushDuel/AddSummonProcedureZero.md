@@ -5,12 +5,12 @@ Alias: `RD.AddSummonProcedureZero`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.AddSummonProcedureZero(any card, any desc, any condition, any operation) -> any
+RushDuel.AddSummonProcedureZero(card, desc, condition, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Normal Summon procedure that lets a Level 5 or higher monster enter an open Monster Zone without Tributes. Accepts an extra condition and an optional summon operation.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加不用解放的妥协召唤手续
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:19`
+[`Rush/Utilities/RDSummon.lua:19`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L19)
 
 ```lua
 function RushDuel.AddSummonProcedureZero(card, desc, condition, operation)

@@ -5,12 +5,12 @@ Alias: `RD.AdvanceMaterialCheck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AdvanceMaterialCheck(any card, any effect, any getter) -> any
+RushDuel.AdvanceMaterialCheck(card, effect, getter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an EFFECT_MATERIAL_CHECK that counts the selected Tributes using getter. Writes the weighted totals into the labels of the supplied effect so it can use them after the summon.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 计算上级召唤时解放怪兽的合计值
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `getter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:247`
+[`Rush/Utilities/RDSummon.lua:247`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L247)
 
 ```lua
 function RushDuel.AdvanceMaterialCheck(card, effect, getter)

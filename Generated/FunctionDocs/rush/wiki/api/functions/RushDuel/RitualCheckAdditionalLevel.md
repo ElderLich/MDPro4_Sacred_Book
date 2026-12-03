@@ -5,12 +5,12 @@ Alias: `RD.RitualCheckAdditionalLevel`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.RitualCheckAdditionalLevel(any c, any rc) -> any
+RushDuel.RitualCheckAdditionalLevel(c, rc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the smaller available Ritual Level for c when used for rc. Reads both halves of GetRitualLevel's packed value, using the lower half alone when no second value is present.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 使用等级
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `rc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:91`
+[`Rush/Utilities/RDRitual.lua:91`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L91)
 
 ```lua
 function RushDuel.RitualCheckAdditionalLevel(c, rc)

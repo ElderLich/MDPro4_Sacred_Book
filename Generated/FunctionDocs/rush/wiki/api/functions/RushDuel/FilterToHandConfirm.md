@@ -5,12 +5,12 @@ Alias: `RD.FilterToHandConfirm`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FilterToHandConfirm(any card, any player) -> any
+RushDuel.FilterToHandConfirm(card, player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true for a card now controlled by player that previously occupied the Deck, GY, or banishment. The hand-moving helper uses this to decide which cards to reveal to the opponent.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 过滤需要给对方确认的卡
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:273`
+[`Rush/Utilities/RDAction.lua:273`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L273)
 
 ```lua
 function RushDuel.FilterToHandConfirm(card, player)

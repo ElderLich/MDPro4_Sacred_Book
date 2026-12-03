@@ -5,12 +5,12 @@ Alias: `RD.EnableUnionFusion`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EnableUnionFusion(any card, any desc) -> any
+RushDuel.EnableUnionFusion(card, desc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an Extra Deck Fusion Summon procedure that can use face-up cards across your field, including equipped cards, and sends the materials to the bottom of the Deck as its cost.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 可以进行同盟融合术
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:309`
+[`Rush/Utilities/RDFusion.lua:309`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L309)
 
 ```lua
 function RushDuel.EnableUnionFusion(card, desc)

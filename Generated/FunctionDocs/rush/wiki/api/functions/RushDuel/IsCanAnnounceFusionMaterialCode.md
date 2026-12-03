@@ -5,12 +5,12 @@ Alias: `RD.IsCanAnnounceFusionMaterialCode`. Requires the matching Rush Duel Lua
 ## Signature
 
 ```lua
-RushDuel.IsCanAnnounceFusionMaterialCode(any card, any target) -> any
+RushDuel.IsCanAnnounceFusionMaterialCode(card, target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks whether the target Fusion Monster's material table includes a passcode that the announcing card does not already have. Returns false when no such name is available.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可以宣言融合素材的卡名
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:188`
+[`Rush/Utilities/RDCondition.lua:188`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L188)
 
 ```lua
 function RushDuel.IsCanAnnounceFusionMaterialCode(card, target)

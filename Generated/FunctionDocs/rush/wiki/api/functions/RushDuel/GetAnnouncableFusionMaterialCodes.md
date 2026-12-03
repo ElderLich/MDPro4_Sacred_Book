@@ -5,12 +5,12 @@ Alias: `RD.GetAnnouncableFusionMaterialCodes`. Requires the matching Rush Duel L
 ## Signature
 
 ```lua
-RushDuel.GetAnnouncableFusionMaterialCodes(any card, any target) -> any
+RushDuel.GetAnnouncableFusionMaterialCodes(card, target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a list of the named Fusion Material codes recorded on target, excluding names currently matched by card. An empty list means no alternative name is available to announce.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 获取可以宣言的融合素材的卡名
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:645`
+[`Rush/Utilities/RDFusion.lua:645`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L645)
 
 ```lua
 function RushDuel.GetAnnouncableFusionMaterialCodes(card, target)

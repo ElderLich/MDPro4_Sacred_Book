@@ -5,12 +5,12 @@ Alias: `RD.UnionEquip`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.UnionEquip(any tp, any c, any ec) -> any
+RushDuel.UnionEquip(tp, c, ec)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Equips ec to c for player tp. On success, grants ec EFFECT_UNION_STATUS until a standard reset and returns true. Returns false if either card is missing or the equip fails.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted fro
 进行同盟装备
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `ec` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDUnion.lua:84`
+[`Rush/Utilities/RDUnion.lua:84`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L84)
 
 ```lua
 function RushDuel.UnionEquip(tp, c, ec)

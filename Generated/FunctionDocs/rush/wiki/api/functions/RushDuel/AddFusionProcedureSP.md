@@ -5,12 +5,12 @@ Alias: `RD.AddFusionProcedureSP`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AddFusionProcedureSP(any card, any sub, any insf, any matfilter, any matcheck, any min, any max) -> any
+RushDuel.AddFusionProcedureSP(card, sub, insf, matfilter, matcheck, min, max)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Fusion Material effect for min to max cards matching matfilter, with matcheck evaluating the whole Group. Substitution and the material-less condition check default to enabled. Skips effect copying.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 添加融合手续: 指定条件, 不固定数量
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `insf` `any`: Type and behavior are not yet reviewed; see the source.
-- `matfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `matcheck` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:49`
+[`Rush/Utilities/RDFusion.lua:49`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L49)
 
 ```lua
 function RushDuel.AddFusionProcedureSP(card, sub, insf, matfilter, matcheck, min, max)

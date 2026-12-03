@@ -15,8 +15,8 @@ The default is implemented as value or index: both nil and false use the origina
 
 ## Parameters
 
-- `player` `int`: Selecting player, 0 or 1.
-- `...` `table`: Each option is {available, description, value}; value may be omitted.
+- `player` `int` — Selecting player, 0 or 1.
+- `...` `table` — Each option is {available, description, value}; value may be omitted.
 
 ## Returns
 
@@ -24,7 +24,9 @@ The default is implemented as value or index: both nil and false use the origina
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:59`
+[`Rush/Utilities/RDFunction.lua:59`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L59)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.SelectOption(player, ...)
@@ -46,3 +48,5 @@ function RushDuel.SelectOption(player, ...)
     return opvals[select + 1]
 end
 ```
+
+:::

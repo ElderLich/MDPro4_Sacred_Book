@@ -5,12 +5,12 @@ Alias: `RD.CostSendHandToDeckTop`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.CostSendHandToDeckTop(any filter, any min, any max, any confirm, any set_label_before, any set_object_before, any set_label_after, any set_object_after) -> any
+RushDuel.CostSendHandToDeckTop(filter, min, max, confirm, set_label_before, set_object_before, set_label_after, set_object_after)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost for placing selected cards from the player's hand on top of the Deck. The handler is excluded and confirm controls whether the opponent sees the cards first.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 把手卡返回卡组上面
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `confirm` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_after` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_after` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:425`
+[`Rush/Utilities/RDCost.lua:425`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L425)
 
 ```lua
 function RushDuel.CostSendHandToDeckTop(filter, min, max, confirm, set_label_before, set_object_before, set_label_after,

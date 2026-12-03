@@ -5,12 +5,12 @@ Alias: `RD.CannotSpecialSummon`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CannotSpecialSummon(any card, any range) -> any
+RushDuel.CannotSpecialSummon(card, range)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Special Summon prohibition on card. Supply range to limit the prohibition to specific locations. The effect cannot be disabled or copied.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 这张卡不能特殊召唤
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `range` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:74`
+[`Rush/Utilities/RDBase.lua:74`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L74)
 
 ```lua
 function RushDuel.CannotSpecialSummon(card, range)

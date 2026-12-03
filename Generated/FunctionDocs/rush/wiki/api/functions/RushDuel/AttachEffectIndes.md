@@ -5,35 +5,37 @@ Alias: `RD.AttachEffectIndes`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AttachEffectIndes(any e, any card, any value, any desc, any reset, any forced) -> any
+RushDuel.AttachEffectIndes(Effect e, Card card, int|function value, [int desc], [int reset], [bool forced]) -> Effect
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-赋予: 效果破坏抗性
-```
+Registers protection from effect destruction on one card. The source effect's handler player becomes the owner player for the self/opponent masks. The FLAG_ATTACH_EFFECT label lets later grants compare this protection with existing ones.
 
 ## Parameters
 
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
+- `e` `Effect` — Resolving source effect.
+- `card` `Card` — Monster receiving protection.
+- `value` `int|function` — Use 1 for blanket protection, or a callback from RD.ValueEffectIndesType for specific effects.
+- `desc` `int` (optional) — Client hint description identifier. Pass nil to omit the hint.
+- `reset` `int` (optional) — Duration of the applied effect.
+- `forced` `bool` (optional) — Passed to Card.RegisterEffect when attaching the effect.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `Effect`: Registered protection effect.
+
+## Example
+
+```lua
+-- Defender of Dragon Sorcerers (c120120031.lua) protects its selected monster through the End Phase.
+RD.AttachEffectIndes(e,g:GetFirst(),cm.indval,aux.Stringid(m,2),
+    RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
+```
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:79`
+[`Rush/Utilities/RDAttach.lua:79`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L79)
 
 ```lua
 function RushDuel.AttachEffectIndes(e, card, value, desc, reset, forced)

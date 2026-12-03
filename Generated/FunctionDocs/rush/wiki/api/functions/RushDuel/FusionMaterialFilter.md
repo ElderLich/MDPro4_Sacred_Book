@@ -5,12 +5,12 @@ Alias: `RD.FusionMaterialFilter`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FusionMaterialFilter(any c, any filter, any e) -> any
+RushDuel.FusionMaterialFilter(c, filter, e)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns whether a potential material passes the optional filter(c) and, when an effect is supplied, is susceptible to that effect.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合召唤 - 素材过滤
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:396`
+[`Rush/Utilities/RDFusion.lua:396`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L396)
 
 ```lua
 function RushDuel.FusionMaterialFilter(c, filter, e)

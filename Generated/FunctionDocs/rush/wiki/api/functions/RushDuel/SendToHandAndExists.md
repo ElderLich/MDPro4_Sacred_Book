@@ -16,13 +16,13 @@ Returns false if the eligible Group is empty or the core movement count is zero.
 
 ## Parameters
 
-- `target` `Card|Group|Effect`: Cards to move; Effect input means its handler.
-- `effect` `Effect`: Source effect used by Rush protection checks; required.
-- `player` `int`: Player used for protection and confirmation context.
-- `reason` `int`: Reason passed to protection checks; actual movement is always REASON_EFFECT in this snapshot.
-- `filter` `function|nil` (optional): Optional predicate checked against the operated Group.
-- `count` `int` (optional): Required match count when filter is supplied.
-- `expect` `Card|Group|nil` (optional): Exclusion for the operated-Group check.
+- `target` `Card|Group|Effect` — Cards to move; Effect input means its handler.
+- `effect` `Effect` — Source effect used by Rush protection checks; required.
+- `player` `int` — Player used for protection and confirmation context.
+- `reason` `int` — Reason passed to protection checks; actual movement is always REASON_EFFECT in this snapshot.
+- `filter` `function|nil` (optional) — Optional predicate checked against the operated Group.
+- `count` `int` (optional) — Required match count when filter is supplied.
+- `expect` `Card|Group|nil` (optional) — Exclusion for the operated-Group check.
 
 ## Returns
 
@@ -30,7 +30,9 @@ Returns false if the eligible Group is empty or the core movement count is zero.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:277`
+[`Rush/Utilities/RDAction.lua:277`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L277)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.SendToHandAndExists(target, effect, player, reason, filter, count, expect)
@@ -54,3 +56,5 @@ function RushDuel.SendToHandAndExists(target, effect, player, reason, filter, co
     return RushDuel.IsOperatedGroupExists(filter, count, expect)
 end
 ```
+
+:::

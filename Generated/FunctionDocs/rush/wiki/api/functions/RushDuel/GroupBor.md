@@ -5,12 +5,12 @@ Alias: `RD.GroupBor`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GroupBor(any g, any func, ... any) -> any
+RushDuel.GroupBor(g, func, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the bitwise OR of func(card, ...) for every card in g, starting at zero. Use it to combine property masks across a Group.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 对卡片组里的全部卡片作位或运算
 ```
 
-## Parameters
-
-- `g` `any`: Type and behavior are not yet reviewed; see the source.
-- `func` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:79`
+[`Rush/Utilities/RDFunction.lua:79`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L79)
 
 ```lua
 function RushDuel.GroupBor(g, func, ...)

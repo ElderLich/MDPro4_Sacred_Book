@@ -15,17 +15,17 @@ Unlike the general SelectAndDoAction wrapper, this helper passes e,tp,pos,break_
 
 ## Parameters
 
-- `filter` `function`: Candidate predicate; receives card,e,tp,pos,break_effect,target_player. Include per-card summon legality.
-- `tp` `int`: Selecting and summoning player.
-- `s_range` `int`: Source locations on tp side.
-- `o_range` `int`: Source locations on the opponent side.
-- `min` `int`: Minimum selected count.
-- `max` `int`: Maximum count, capped by the destination zone count.
-- `expect` `Card|Group|nil`: Excluded Card(s), or nil.
-- `e` `Effect`: Source effect passed to the filter.
-- `pos` `int`: Required summon position mask.
-- `break_effect` `bool` (optional): Call Duel.BreakEffect immediately before summoning; default false.
-- `target_player` `int` (optional): Destination player; defaults to tp. Does not change which player makes the choice.
+- `filter` `function` — Candidate predicate; receives card,e,tp,pos,break_effect,target_player. Include per-card summon legality.
+- `tp` `int` — Selecting and summoning player.
+- `s_range` `int` — Source locations on tp side.
+- `o_range` `int` — Source locations on the opponent side.
+- `min` `int` — Minimum selected count.
+- `max` `int` — Maximum count, capped by the destination zone count.
+- `expect` `Card|Group|nil` — Excluded Card(s), or nil.
+- `e` `Effect` — Source effect passed to the filter.
+- `pos` `int` — Required summon position mask.
+- `break_effect` `bool` (optional) — Call Duel.BreakEffect immediately before summoning; default false.
+- `target_player` `int` (optional) — Destination player; defaults to tp. Does not change which player makes the choice.
 
 ## Returns
 
@@ -33,7 +33,7 @@ Unlike the general SelectAndDoAction wrapper, this helper passes e,tp,pos,break_
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:123`
+[`Rush/Utilities/RDAction.lua:123`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L123)
 
 ```lua
 function RushDuel.SelectAndSpecialSummon(filter, tp, s_range, o_range, min, max, expect, e, pos, break_effect, target_player)

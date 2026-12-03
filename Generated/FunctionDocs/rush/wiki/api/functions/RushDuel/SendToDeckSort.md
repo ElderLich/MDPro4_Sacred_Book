@@ -5,12 +5,12 @@ Alias: `RD.SendToDeckSort`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SendToDeckSort(any target, any sequence, any reason, any sort_player) -> any
+RushDuel.SendToDeckSort(target, sequence, reason, sort_player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Places cards at the top or bottom with sort_player choosing the order, including Maximum materials at those destinations. For other sequences it calls Duel.SendtoDeck directly. Returns the operated Group followed by the moved count.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 返回卡组并排序
 ```
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `sequence` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
-- `sort_player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:163`
+[`Rush/Utilities/RDFunction.lua:163`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L163)
 
 ```lua
 function RushDuel.SendToDeckSort(target, sequence, reason, sort_player)

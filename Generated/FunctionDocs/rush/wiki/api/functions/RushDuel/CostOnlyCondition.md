@@ -5,12 +5,12 @@ Alias: `RD.CostOnlyCondition`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostOnlyCondition(any condition) -> any
+RushDuel.CostOnlyCondition(condition)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost callback that forwards the full cost arguments, including chk, to condition and returns its result. All payment or side effects come from that supplied function.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 只有条件
 ```
 
-## Parameters
-
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:140`
+[`Rush/Utilities/RDCost.lua:140`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L140)
 
 ```lua
 function RushDuel.CostOnlyCondition(condition)

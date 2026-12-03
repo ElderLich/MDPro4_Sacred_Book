@@ -14,8 +14,8 @@ Draws with REASON_EFFECT using the supplied player/count, or the current chain's
 
 ## Parameters
 
-- `player` `int` (optional): Player; defaults to CHAININFO_TARGET_PLAYER.
-- `count` `int` (optional): Count; defaults to CHAININFO_TARGET_PARAM.
+- `player` `int` (optional) — Player; defaults to CHAININFO_TARGET_PLAYER.
+- `count` `int` (optional) — Count; defaults to CHAININFO_TARGET_PARAM.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Draws with REASON_EFFECT using the supplied player/count, or the current chain's
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:34`
+[`Rush/Utilities/RDTarget.lua:34`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L34)
 
 ```lua
 function RushDuel.Draw(player, count)

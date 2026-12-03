@@ -1,0 +1,9 @@
+{
+  "TargetRecover": "Stores the recipient and LP amount on the current chain link, and declares CATEGORY_RECOVER in the operation information. Call RD.Recover() during resolution to use those values.",
+  "TargetDamage": "Stores the player and damage amount on the current chain link and declares CATEGORY_DAMAGE. RD.Damage() later reads them when its arguments are omitted.",
+  "TargetDiscardDeck": "Stores the player and number of cards to send from the Deck, and declares CATEGORY_DECKDES. RD.DiscardDeck() performs the movement during resolution.",
+  "TargetAnnounceType": "Asks the player to declare Monster, Spell or Trap with Duel.AnnounceType, then stores its result in the current chain link's target parameter for filters such as RD.IsAnnounceType.",
+  "Recover": "Applies LP recovery with REASON_EFFECT and returns Duel.Recover's result. Each omitted argument defaults independently to the target player or amount recorded on the chain link.",
+  "Damage": "Deals damage with REASON_EFFECT and returns Duel.Damage's result. Supply the player and amount explicitly, or let each omitted argument fall back to the current chain link's stored value.",
+  "DiscardDeck": "Sends cards from the top of the selected player's Deck to the GY with REASON_EFFECT and returns the number moved. Omitted player and count use the chain link's target player and parameter."
+}

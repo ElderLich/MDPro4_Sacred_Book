@@ -5,31 +5,17 @@ Alias: `RD.MaximumRedirectCondition`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.MaximumRedirectCondition(any e, any tp, any eg, any ep, any ev, any re, any r, any rp) -> any
+RushDuel.MaximumRedirectCondition(e, tp, eg, ep, ev, re, r, rp)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the linked pre-leave effect's label. A nonzero destination means the battle opponent supplied a destruction redirect.
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `eg` `any`: Type and behavior are not yet reviewed; see the source.
-- `ep` `any`: Type and behavior are not yet reviewed; see the source.
-- `ev` `any`: Type and behavior are not yet reviewed; see the source.
-- `re` `any`: Type and behavior are not yet reviewed; see the source.
-- `r` `any`: Type and behavior are not yet reviewed; see the source.
-- `rp` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:154`
+[`Rush/Utilities/RDMaximum.lua:154`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L154)
 
 ```lua
 function RushDuel.MaximumRedirectCondition(e, tp, eg, ep, ev, re, r, rp)

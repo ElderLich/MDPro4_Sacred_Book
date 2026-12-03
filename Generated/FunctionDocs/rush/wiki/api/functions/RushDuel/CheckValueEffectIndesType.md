@@ -5,12 +5,12 @@ Alias: `RD.CheckValueEffectIndesType`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.CheckValueEffectIndesType(any player, any effects, any value) -> any
+RushDuel.CheckValueEffectIndesType(player, effects, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns whether a proposed destruction protection adds an uncovered effect-type bit for either player. It combines existing non-ignored grants, swapping the masks for grants whose handler and owner players differ. An existing blanket value of 1 blocks a further grant.
 
 ### Upstream source comment
 
@@ -18,19 +18,12 @@ Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted fro
 判断： 是否可以赋予效果破坏抗性
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `effects` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDValue.lua:125`
+[`Rush/Utilities/RDValue.lua:125`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDValue.lua#L125)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CheckValueEffectIndesType(player, effects, value)
@@ -57,3 +50,5 @@ function RushDuel.CheckValueEffectIndesType(player, effects, value)
     return (attachs_s | s_type) ~= attachs_s or (attachs_o | o_type) ~= attachs_o
 end
 ```
+
+:::

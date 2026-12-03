@@ -5,12 +5,12 @@ Alias: `RD.CostSendSelfToExtra`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostSendSelfToExtra() -> any
+RushDuel.CostSendSelfToExtra()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cost callback for a handler eligible to return to the Extra Deck as a cost. Payment passes the handler and any Maximum components to Duel.SendtoDeck with REASON_COST.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 让自己场上表侧表示的这张卡回到额外卡组
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:379`
+[`Rush/Utilities/RDCost.lua:379`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L379)
 
 ```lua
 function RushDuel.CostSendSelfToExtra()

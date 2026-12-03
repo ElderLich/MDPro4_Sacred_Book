@@ -1,0 +1,14 @@
+{
+  "InitMaximum": "Installs field rules for both players that keep monsters in Maximum Mode in face-up Attack Position and prevent them from being Set.",
+  "MaximumMonster": "Returns true when the card has EFFECT_MAXIMUM_MODE and at least one attached material. The global position rules use this predicate.",
+  "MaximumMonsterAtk": "Tests whether the card is a monster in Maximum Mode currently in face-up Attack Position, for effects that prevent position changes.",
+  "MaximumRedirectCheck": "Before a Maximum monster leaves by battle, records its battle opponent's destruction redirect, the other player and the attached pieces for the leave-field operation.",
+  "MaximumRedirectCondition": "Checks the linked pre-leave effect's label. A nonzero destination means the battle opponent supplied a destruction redirect.",
+  "MaximumRedirectOperation": "Handles a bottom-of-Deck battle redirect by gathering the center and attached pieces on top, having the recorded player order them, then moving all three to the bottom. Releases the saved Group afterward.",
+  "MaximumSummonCheck": "Returns true when every selected piece has a different card code. The procedure selects two from a pool containing only its left and right codes.",
+  "MaximumSummonCondition": "Builds the summon condition. Requires one of each side piece in hand and an available Monster Zone after accounting for all monsters the player currently controls leaving.",
+  "MaximumSummonFilter": "Accepts a card whose code matches either required side piece of the Maximum monster.",
+  "MaximumSummonOperation": "Builds the procedure that sends the player's Monster Zone cards to the GY by rule, places the left and right pieces on their respective sides, attaches them to the center as materials and enables Maximum Mode.",
+  "MaximumSummonTarget": "Builds the selection callback. Saves two distinct hand pieces on the effect for the operation and returns success. The player can cancel selection outside a Chain.",
+  "MaximumSummonValue": "Returns SUMMON_TYPE_MAXIMUM and the zone mask 0x4, placing the center piece in the middle Monster Zone."
+}

@@ -5,12 +5,12 @@ Alias: `RD.HintOrConfirm`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.HintOrConfirm(any group, any hint_selection, any confirm, any target_player) -> any
+RushDuel.HintOrConfirm(group, hint_selection, confirm, target_player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Highlights the selected Group when hint_selection is true. Otherwise, when confirm is true, reveals it to target_player.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 显示选择动画, 或者展示卡片组
 ```
 
-## Parameters
-
-- `group` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint_selection` `any`: Type and behavior are not yet reviewed; see the source.
-- `confirm` `any`: Type and behavior are not yet reviewed; see the source.
-- `target_player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:89`
+[`Rush/Utilities/RDFunction.lua:89`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L89)
 
 ```lua
 function RushDuel.HintOrConfirm(group, hint_selection, confirm, target_player)

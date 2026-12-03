@@ -14,7 +14,7 @@ Checks REASON_SUMMON, STATUS_SUMMON_TURN and the Rush FLAG_SUMMON_TURN marker. T
 
 ## Parameters
 
-- `card` `Card`: Card to inspect.
+- `card` `Card` — Card to inspect.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks REASON_SUMMON, STATUS_SUMMON_TURN and the Rush FLAG_SUMMON_TURN marker. T
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:30`
+[`Rush/Utilities/RDCondition.lua:30`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L30)
 
 ```lua
 function RushDuel.IsSummonTurn(card)

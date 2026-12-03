@@ -5,12 +5,12 @@ Alias: `RD.AddFieldToGraveSpecialSummonProcedure`. Requires the matching Rush Du
 ## Signature
 
 ```lua
-RushDuel.AddFieldToGraveSpecialSummonProcedure(any card, any desc, any filter, any location, any count, any value, any position) -> any
+RushDuel.AddFieldToGraveSpecialSummonProcedure(card, desc, filter, location, count, value, position)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Special Summon procedure from the hand that sends exactly count matching cards from your specified location to the GY. The selection must leave room for the incoming monster.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加手卡特殊召唤手续: 把场上的卡送去墓地
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `location` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `position` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:485`
+[`Rush/Utilities/RDSummon.lua:485`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L485)
 
 ```lua
 function RushDuel.AddFieldToGraveSpecialSummonProcedure(card, desc, filter, location, count, value, position)

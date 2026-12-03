@@ -5,12 +5,12 @@ Alias: `RD.AttachOpponentTribute`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.AttachOpponentTribute(any e, any card, any flag, any desc, any reset, any reset_player) -> any
+RushDuel.AttachOpponentTribute(e, card, flag, desc, reset, reset_player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Marks one opposing monster and lets the player's monsters in hand use it as an extra Tribute for a face-up Attack Position Summon or a face-down Set. Returns the extra-Tribute effect and the field effect granting it.
 
 ### Upstream source comment
 
@@ -18,22 +18,12 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 使用对方的怪兽解放
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset_player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:53`
+[`Rush/Utilities/RDAttach.lua:53`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L53)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AttachOpponentTribute(e, card, flag, desc, reset, reset_player)
@@ -58,3 +48,5 @@ function RushDuel.AttachOpponentTribute(e, card, flag, desc, reset, reset_player
     return e1, e2
 end
 ```
+
+:::

@@ -1,0 +1,5 @@
+{
+  "InitRule": "Installs duel-wide Rush rules. It restricts the field zones, draws up to five cards with a minimum draw of one, skips Standby and Main Phase 2, sets Normal Summon and hand limits to 100, tracks used effects, restricts Trap chains and initializes Maximum rules. Call from the Rush bootstrap.",
+  "InitFlag": "Registers global listeners for successful Normal and Special Summons, flips, attacks and draws. These events mark cards and players with the turn or phase flags read by Rush predicates such as RD.IsSpecialSummonMainPhase.",
+  "OverrideFunction": "Replaces Duel.BreakEffect with an empty function for this Rush environment. A call to Duel.BreakEffect inside a card's operation therefore produces no timing break once the Rush bootstrap has run."
+}

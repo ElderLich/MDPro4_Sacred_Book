@@ -16,15 +16,15 @@ On a nonempty selection it forwards every return value from action unchanged. A 
 
 ## Parameters
 
-- `hint` `int`: Selection prompt identifier, such as HINTMSG_TOGRAVE or aux.Stringid(id, n).
-- `filter` `function`: Card predicate. Include the needed operation-legality checks.
-- `tp` `int`: Selecting player; 0 or 1.
-- `s_range` `int`: Locations on tp's side.
-- `o_range` `int`: Locations on the opponent's side.
-- `min` `int`: Minimum selected count.
-- `max` `int`: Maximum selected count.
-- `expect` `Card|Group|nil`: Card(s) excluded from matching; pass nil for no exclusion. The upstream parameter is spelled expect.
-- `action` `function`: Called as action(selected_group) immediately after a nonempty selection.
+- `hint` `int` — Selection prompt identifier, such as HINTMSG_TOGRAVE or aux.Stringid(id, n).
+- `filter` `function` — Card predicate. Include the needed operation-legality checks.
+- `tp` `int` — Selecting player; 0 or 1.
+- `s_range` `int` — Locations on tp's side.
+- `o_range` `int` — Locations on the opponent's side.
+- `min` `int` — Minimum selected count.
+- `max` `int` — Maximum selected count.
+- `expect` `Card|Group|nil` — Card(s) excluded from matching; pass nil for no exclusion. The upstream parameter is spelled expect.
+- `action` `function` — Called as action(selected_group) immediately after a nonempty selection.
 
 ## Returns
 
@@ -43,7 +43,7 @@ end
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:102`
+[`Rush/Utilities/RDAction.lua:102`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L102)
 
 ```lua
 function RushDuel.SelectAndDoAction(hint, filter, tp, s_range, o_range, min, max, expect, action)

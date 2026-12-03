@@ -5,12 +5,12 @@ Alias: `RD.SendToDeckTop`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SendToDeckTop(any target, any effect, any player, any reason) -> any
+RushDuel.SendToDeckTop(target, effect, player, reason)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Filters out cards protected from the incoming effect, includes Maximum components, and lets player order the cards placed on top of the Deck. Returns the number moved.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 返回卡组上面 (排序)
 ```
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:386`
+[`Rush/Utilities/RDAction.lua:386`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L386)
 
 ```lua
 function RushDuel.SendToDeckTop(target, effect, player, reason)

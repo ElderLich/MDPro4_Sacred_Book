@@ -5,24 +5,17 @@ Alias: `RD.EquipFilter`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EquipFilter(any target) -> any
+RushDuel.EquipFilter(target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDEquip.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the equip-limit predicate. It accepts the existing equip target, or a candidate accepted by target(c, e, handlerPlayer, false). The final argument distinguishes this check from activation and selection.
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDEquip.lua:52`
+[`Rush/Utilities/RDEquip.lua:52`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDEquip.lua#L52)
 
 ```lua
 function RushDuel.EquipFilter(target)

@@ -14,8 +14,7 @@ Returns a one-card predicate that invokes filter(c, ...) with the captured extra
 
 ## Parameters
 
-- `filter` `function`: Predicate called with a Card followed by the captured arguments.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
+- `filter` `function` — Predicate called with a Card followed by the captured arguments.
 
 ## Returns
 
@@ -30,7 +29,7 @@ local g = Duel.GetMatchingGroup(machine, tp, LOCATION_MZONE, 0, nil)
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:17`
+[`Rush/Utilities/RDFunction.lua:17`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L17)
 
 ```lua
 function RushDuel.Filter(filter, ...)

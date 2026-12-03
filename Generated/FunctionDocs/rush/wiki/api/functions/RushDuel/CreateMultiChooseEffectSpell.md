@@ -5,12 +5,12 @@ Alias: `RD.CreateMultiChooseEffectSpell`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.CreateMultiChooseEffectSpell(any card, any condition, any cost, any hint1, any target1, any operation1, any hint2, any target2, any operation2) -> any
+RushDuel.CreateMultiChooseEffectSpell(card, condition, cost, hint1, target1, operation1, hint2, target2, operation2)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns two Spell activation effects using EVENT_FREE_CHAIN, a shared condition and cost, and separate descriptions, targets, and operations.
 
 ### Upstream source comment
 
@@ -18,25 +18,12 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 选择效果 (魔法)
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `cost` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint1` `any`: Type and behavior are not yet reviewed; see the source.
-- `target1` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation1` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint2` `any`: Type and behavior are not yet reviewed; see the source.
-- `target2` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation2` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:244`
+[`Rush/Utilities/RDBase.lua:244`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L244)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateMultiChooseEffectSpell(card, condition, cost, hint1, target1, operation1, hint2, target2, operation2)
@@ -61,3 +48,5 @@ function RushDuel.CreateMultiChooseEffectSpell(card, condition, cost, hint1, tar
     return e1, e2
 end
 ```
+
+:::

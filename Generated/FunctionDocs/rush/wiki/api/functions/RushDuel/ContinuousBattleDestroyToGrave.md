@@ -5,12 +5,12 @@ Alias: `RD.ContinuousBattleDestroyToGrave`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.ContinuousBattleDestroyToGrave(any card, any condition, any operation, any register) -> any
+RushDuel.ContinuousBattleDestroyToGrave(card, condition, operation, register)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a continuous battle-destruction effect that calls operation with the destroyed monster as its last argument. Returns the effect and registers it unless register is false.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracte
 永续效果: 战斗破坏怪兽送去墓地时的处理
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-- `register` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDContinuous.lua:85`
+[`Rush/Utilities/RDContinuous.lua:85`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L85)
 
 ```lua
 function RushDuel.ContinuousBattleDestroyToGrave(card, condition, operation, register)

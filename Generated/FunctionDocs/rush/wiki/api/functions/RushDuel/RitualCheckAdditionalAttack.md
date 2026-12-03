@@ -5,12 +5,12 @@ Alias: `RD.RitualCheckAdditionalAttack`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.RitualCheckAdditionalAttack(any c, any rc) -> any
+RushDuel.RitualCheckAdditionalAttack(c, rc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the material's current ATK capped at MAX_PARAMETER for the partial-selection sum.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 使用攻击力
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `rc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:102`
+[`Rush/Utilities/RDRitual.lua:102`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L102)
 
 ```lua
 function RushDuel.RitualCheckAdditionalAttack(c, rc)

@@ -5,12 +5,12 @@ Alias: `RD.IsMainPhase`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsMainPhase() -> any
+RushDuel.IsMainPhase()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true in Main Phase 1 or 2 unless the turn player has FLAG_SKIP_MAIN_PHASE. Rush summon and flip trackers use this when recording the phase.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 玩家的主要阶段
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:21`
+[`Rush/Utilities/RDCondition.lua:21`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L21)
 
 ```lua
 function RushDuel.IsMainPhase()

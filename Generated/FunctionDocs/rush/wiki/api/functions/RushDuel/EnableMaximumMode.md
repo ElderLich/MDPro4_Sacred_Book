@@ -14,8 +14,8 @@ Registers an EFFECT_MAXIMUM_MODE marker with the supplied reset. It does not cre
 
 ## Parameters
 
-- `card` `Card`: Card receiving the marker.
-- `reset` `int`: Reset flags for the marker effect.
+- `card` `Card` — Card receiving the marker.
+- `reset` `int` — Reset flags for the marker effect.
 
 ## Returns
 
@@ -23,7 +23,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:173`
+[`Rush/Utilities/RDMaximum.lua:173`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L173)
 
 ```lua
 function RushDuel.EnableMaximumMode(card, reset)

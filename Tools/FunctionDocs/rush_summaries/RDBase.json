@@ -1,0 +1,17 @@
+{
+  "CannotSpecialSummon": "Registers and returns a Special Summon prohibition on card. Supply range to limit the prohibition to specific locations. The effect cannot be disabled or copied.",
+  "OnlyFusionSummon": "Restricts card to Fusion Summons and marks it so Rush scripts can recognize the restriction. Returns the Summon condition and marker.",
+  "OnlySpecialSummonByEffect": "Registers and returns a Special Summon condition requiring a summoning effect. The filter receives the restriction effect, summoning effect, summoning player, and Summon type.",
+  "SetFaceupSpSummonOnce": "Watches both players for a face-up Special Summon of code. For that summoning player it installs an End Phase restriction whose position check requires the proposed mask to include both face-up positions.",
+  "CreatePlayerTargetGlobalEffect": "Registers and returns a global field effect of the supplied code targeting both players. Supply value when the effect code needs one.",
+  "CreateFieldGlobalEffect": "Registers and returns a global field effect for code with the supplied operation. Set is_continuous for an event listener and pass limit to cap its uses.",
+  "CreateSingleEffect": "Registers and returns a single effect on card, owned by e's handler and labeled FLAG_ATTACH_EFFECT for later lookup. Optional desc shows a client hint. Value and reset are applied when supplied.",
+  "CreateMultiChooseEffect": "Registers and returns two Monster Zone Ignition Effects that share condition and cost. Give each option its own description, target, and operation.",
+  "CreateMultiChooseEffect3": "Registers and returns three Monster Zone Ignition Effects with a common condition and cost. Each option uses its own description, target, and operation.",
+  "CreateMultiChooseEffectSpell": "Registers and returns two Spell activation effects using EVENT_FREE_CHAIN, a shared condition and cost, and separate descriptions, targets, and operations.",
+  "MultiChooseEffectTarget": "Returns the supplied target callback unchanged. With no callback it supplies one that passes the activation check and shows the chosen option's description to the opponent.",
+  "GetAttachEffects": "Returns a Lua array of effects on card with the requested code and the FLAG_ATTACH_EFFECT label set by CreateSingleEffect.",
+  "GetEffectValues": "Returns an array of the values stored on matching effects created through the Rush attachment helper. Function-valued effects are returned as callbacks.",
+  "FlatTable": "Returns one array containing the supplied arguments and all leaves of their nested sequence tables, preserving their order.",
+  "FlatCheck": "Recursively visits the supplied arguments and nested sequence tables and returns true as soon as check accepts a leaf. Returns false if none qualifies."
+}

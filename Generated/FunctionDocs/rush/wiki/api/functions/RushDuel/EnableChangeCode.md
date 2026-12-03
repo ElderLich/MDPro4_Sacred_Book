@@ -5,33 +5,34 @@ Alias: `RD.EnableChangeCode`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EnableChangeCode(any c, any code, any location, any condition) -> any
+RushDuel.EnableChangeCode(Card c, int code, [int location], [function condition]) -> Effect
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-永续改变卡名
-```
+Registers a single-range EFFECT_CHANGE_CODE and adds the referenced passcode to the card's mention list. The chosen name applies while the card occupies the specified range and its optional condition holds.
 
 ## Parameters
 
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `location` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
+- `c` `Card` — Card whose name changes.
+- `code` `int` — Replacement passcode.
+- `location` `int` (optional) — Active locations. Defaults to the Monster Zone for an originally printed monster, otherwise the Spell &amp; Trap Zone.
+- `condition` `function` (optional) — Condition for the single effect.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `Effect`: Registered name-changing effect, suitable for RD.AddContinuousEffect.
+
+## Example
+
+```lua
+-- Proto-Cyber Dragon (c120231026.lua) uses Cyber Dragon's name in the Monster Zone.
+RD.AddContinuousEffect(c,RD.EnableChangeCode(c,list[1]))
+```
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:46`
+[`Rush/Utilities/RDLegend.lua:46`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L46)
 
 ```lua
 function RushDuel.EnableChangeCode(c, code, location, condition)

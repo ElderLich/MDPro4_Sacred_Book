@@ -5,12 +5,12 @@ Alias: `RD.InitMaximum`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.InitMaximum() -> any
+RushDuel.InitMaximum()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Installs field rules for both players that keep monsters in Maximum Mode in face-up Attack Position and prevent them from being Set.
 
 ### Upstream source comment
 
@@ -18,13 +18,12 @@ Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted f
 初始化极大怪兽规则
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:8`
+[`Rush/Utilities/RDMaximum.lua:8`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L8)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.InitMaximum()
@@ -49,3 +48,5 @@ function RushDuel.InitMaximum()
     Duel.RegisterEffect(e4, 0)
 end
 ```
+
+:::

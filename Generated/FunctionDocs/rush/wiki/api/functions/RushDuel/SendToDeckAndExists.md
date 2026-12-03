@@ -5,36 +5,40 @@ Alias: `RD.SendToDeckAndExists`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SendToDeckAndExists(any target, any effect, any player, any reason, any filter, any count, any expect) -> any
+RushDuel.SendToDeckAndExists(Card|Group|Effect target, Effect effect, int player, int reason, [function filter], [int count], [Card|Group|nil expect]) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-操作: 返回卡组
-```
+Returns eligible cards to their owners' Decks with REASON_EFFECT and SEQ_DECKSHUFFLE. It checks Rush return-to-Deck protection, expands Maximum Mode monsters to include their pieces, then optionally tests the operated Group. Include Card.IsLocation in the filter when a follow-up requires a particular destination.
 
 ## Parameters
 
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
+- `target` `Card|Group|Effect` — Cards to move, or an Effect whose handler supplies the card.
+- `effect` `Effect` — Resolving effect checked by Rush return-to-Deck protection.
+- `player` `int` — Acting player supplied to protection callbacks.
+- `reason` `int` — Reason mask for the Rush protection check. The movement itself uses REASON_EFFECT.
+- `filter` `function` (optional) — Predicate on each operated Card.
+- `count` `int` (optional) — Minimum matching operated cards when filter is supplied.
+- `expect` `Card|Group|nil` (optional) — Cards excluded from that check.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: Whether the core returned a positive movement count and the optional filter passed.
+
+## Example
+
+```lua
+-- The Trinity Dragiastar (c120109031.lua) counts named monsters that reached the Main Deck.
+if RD.SendToDeckAndExists(g,e,tp,REASON_EFFECT) then
+    local ct=Duel.GetOperatedGroup():FilterCount(cm.exfilter,nil)
+    -- Its follow-up can destroy up to ct cards.
+end
+```
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:372`
+[`Rush/Utilities/RDAction.lua:372`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L372)
 
 ```lua
 function RushDuel.SendToDeckAndExists(target, effect, player, reason, filter, count, expect)

@@ -5,12 +5,12 @@ Alias: `RD.RitualCheckLocation`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualCheckLocation(any e, any self_leave, any extra) -> any
+RushDuel.RitualCheckLocation(e, self_leave, extra)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the group predicate that checks space after the materials leave. self_leave also counts the handler's departure. It checks Extra Deck summon zones for an Extra Deck monster, ordinary Monster Zones otherwise, and applies any extra(tp, group, monster) predicate.
 
 ### Upstream source comment
 
@@ -18,19 +18,12 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 判断条件: 怪兽区域判断
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
-- `extra` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:321`
+[`Rush/Utilities/RDRitual.lua:321`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L321)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.RitualCheckLocation(e, self_leave, extra)
@@ -52,3 +45,5 @@ function RushDuel.RitualCheckLocation(e, self_leave, extra)
     end
 end
 ```
+
+:::

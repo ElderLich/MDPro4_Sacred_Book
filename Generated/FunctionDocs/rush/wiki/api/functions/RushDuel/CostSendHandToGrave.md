@@ -15,13 +15,13 @@ The callback honors EFFECT_NO_COST_SEND_HAND_TO_GRAVE through RD.NoCostCheck. mi
 
 ## Parameters
 
-- `filter` `function`: Card filter receiving card, effect, player and remaining cost callback arguments.
-- `min` `int|function`: Minimum count or callback computing it.
-- `max` `int|function`: Maximum count or callback computing it.
-- `set_label_before` `function|nil` (optional): Computes the effect label from the selected Group before sending.
-- `set_object_before` `function|nil` (optional): Computes the label object from the selected Group before sending.
-- `set_label_after` `function|nil` (optional): Computes the effect label from the operated Group after a successful send.
-- `set_object_after` `function|nil` (optional): Computes the label object from the operated Group after a successful send.
+- `filter` `function` — Card filter receiving card, effect, player and remaining cost callback arguments.
+- `min` `int|function` — Minimum count or callback computing it.
+- `max` `int|function` — Maximum count or callback computing it.
+- `set_label_before` `function|nil` (optional) — Computes the effect label from the selected Group before sending.
+- `set_object_before` `function|nil` (optional) — Computes the label object from the selected Group before sending.
+- `set_label_after` `function|nil` (optional) — Computes the effect label from the operated Group after a successful send.
+- `set_object_after` `function|nil` (optional) — Computes the label object from the operated Group after a successful send.
 
 ## Returns
 
@@ -35,7 +35,7 @@ e1:SetCost(RD.CostSendHandToGrave(Card.IsAbleToGraveAsCost, 1, 1))
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:299`
+[`Rush/Utilities/RDCost.lua:299`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L299)
 
 ```lua
 function RushDuel.CostSendHandToGrave(filter, min, max, set_label_before, set_object_before, set_label_after,

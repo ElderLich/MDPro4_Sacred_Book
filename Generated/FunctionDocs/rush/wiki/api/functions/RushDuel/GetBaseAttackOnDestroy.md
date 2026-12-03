@@ -5,12 +5,12 @@ Alias: `RD.GetBaseAttackOnDestroy`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.GetBaseAttackOnDestroy(any c) -> any
+RushDuel.GetBaseAttackOnDestroy(c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns Maximum ATK when the card was destroyed in Maximum Mode. Otherwise returns its printed ATK, with a minimum of zero.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 获取被破坏时的基础攻击力
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:189`
+[`Rush/Utilities/RDFunction.lua:189`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L189)
 
 ```lua
 function RushDuel.GetBaseAttackOnDestroy(c)

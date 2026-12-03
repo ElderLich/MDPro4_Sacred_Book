@@ -5,12 +5,12 @@ Alias: `RD.CreateNoEffectDamageEffect`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.CreateNoEffectDamageEffect(any e, any desc, any value, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateNoEffectDamageEffect(e, desc, value, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers a damage-changing effect and an effect-damage prevention effect for the selected players, both using value. Returns both so the caller can adjust either effect.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 不会受到效果伤害
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:411`
+[`Rush/Utilities/RDLimit.lua:411`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L411)
 
 ```lua
 function RushDuel.CreateNoEffectDamageEffect(e, desc, value, player, s_range, o_range, reset)

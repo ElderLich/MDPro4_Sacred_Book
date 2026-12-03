@@ -5,12 +5,12 @@ Alias: `RD.CanSetCard`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CanSetCard(any player, any desc, any card, any effect, any break_effect) -> any
+RushDuel.CanSetCard(player, desc, card, effect, break_effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Asks whether to Set a legal Spell or Trap, or Special Summon a legal monster face-down and confirm it to the opponent. Returns true when the player accepts and the move is attempted.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 把怪兽或魔陷盖放
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:533`
+[`Rush/Utilities/RDAction.lua:533`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L533)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CanSetCard(player, desc, card, effect, break_effect)
@@ -54,3 +45,5 @@ function RushDuel.CanSetCard(player, desc, card, effect, break_effect)
     return false
 end
 ```
+
+:::

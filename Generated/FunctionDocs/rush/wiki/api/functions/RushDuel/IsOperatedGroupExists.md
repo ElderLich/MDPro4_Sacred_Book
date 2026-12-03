@@ -5,32 +5,34 @@ Alias: `RD.IsOperatedGroupExists`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.IsOperatedGroupExists(any filter, any count, any expect) -> any
+RushDuel.IsOperatedGroupExists([function filter], [int count], [Card|Group|nil expect]) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-额外条件: 最后的操作是否包含某种卡
-```
+Tests the Group from the most recent core operation. Read it immediately after that operation. Pass a location check in filter when the outcome depends on where a card ended up.
 
 ## Parameters
 
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
+- `filter` `function` (optional) — Predicate tested on each operated Card. Omit it to skip the check entirely.
+- `count` `int` (optional) — Minimum required matches when a predicate is supplied.
+- `expect` `Card|Group|nil` (optional) — Cards excluded from the matches.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: True if filter is nil, otherwise the result of Group.IsExists.
+
+## Example
+
+```lua
+-- Sevens Road Witch (c120115001.lua) checks its Special Summon result first,
+-- then checks that the operated Group contains its named monster.
+local summoned_named_card=RD.IsOperatedGroupExists(cm.exfilter,1,nil)
+```
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:426`
+[`Rush/Utilities/RDCondition.lua:426`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L426)
 
 ```lua
 function RushDuel.IsOperatedGroupExists(filter, count, expect)

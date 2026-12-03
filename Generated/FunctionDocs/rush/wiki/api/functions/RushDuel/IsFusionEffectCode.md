@@ -5,12 +5,12 @@ Alias: `RD.IsFusionEffectCode`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsFusionEffectCode(any code) -> any
+RushDuel.IsFusionEffectCode(code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks whether the handler of RD.CurrentFusionEffect has the supplied passcode. Returns false outside a Rush Fusion effect context.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 当前的融合效果的卡片编号
 ```
 
-## Parameters
-
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:144`
+[`Rush/Utilities/RDCondition.lua:144`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L144)
 
 ```lua
 function RushDuel.IsFusionEffectCode(code)

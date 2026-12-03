@@ -14,7 +14,7 @@ Returns a cost callback that checks Duel.CheckLPCost during chk==0, then pays th
 
 ## Parameters
 
-- `lp` `int`: LP to pay.
+- `lp` `int` — LP to pay.
 
 ## Returns
 
@@ -28,7 +28,7 @@ e1:SetCost(RD.CostPayLP(1000))
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:196`
+[`Rush/Utilities/RDCost.lua:196`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L196)
 
 ```lua
 function RushDuel.CostPayLP(lp)

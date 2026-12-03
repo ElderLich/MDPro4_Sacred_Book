@@ -5,12 +5,12 @@ Alias: `RD.CreateAdvanceCheck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CreateAdvanceCheck(any card, any filter, any count, any flag) -> any
+RushDuel.CreateAdvanceCheck(card, filter, count, flag)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a material-check effect and a summon-success listener. It flags a Tribute Summon if enough released cards match filter, capping the required count at the number released. A Level 6 or lower monster cannot satisfy the two-Tribute check.
 
 ### Upstream source comment
 
@@ -18,20 +18,12 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 上级召唤时的解放怪兽检测
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:180`
+[`Rush/Utilities/RDSummon.lua:180`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L180)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateAdvanceCheck(card, filter, count, flag)
@@ -61,3 +53,5 @@ function RushDuel.CreateAdvanceCheck(card, filter, count, flag)
     return e1, e2
 end
 ```
+
+:::

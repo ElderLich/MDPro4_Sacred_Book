@@ -5,12 +5,12 @@ Alias: `RD.CreateCannotActivateSameCodeEffect`. Requires the matching Rush Duel 
 ## Signature
 
 ```lua
-RushDuel.CreateCannotActivateSameCodeEffect(any e, any desc, any flag, any player, any code) -> any
+RushDuel.CreateCannotActivateSameCodeEffect(e, desc, flag, player, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Stops player from activating effects of cards currently named code for the rest of the turn. Returns the restriction on the first call, or nil if that player's flag is already set.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 这个回合，自己不能把「卡名」的效果发动
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:346`
+[`Rush/Utilities/RDLimit.lua:346`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L346)
 
 ```lua
 function RushDuel.CreateCannotActivateSameCodeEffect(e, desc, flag, player, code)

@@ -5,31 +5,17 @@ Alias: `RD.CheckFusionMaterialsStep`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.CheckFusionMaterialsStep(any c, any mg, any sg, any fc, any sub, any fun1, any fun2, ... any) -> any
+RushDuel.CheckFusionMaterialsStep(c, mg, sg, fc, sub, fun1, fun2, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Recursive predicate used by CheckFusionMaterials. Tries the candidate for the current material, excludes chosen cards from later slots, and consumes the substitute allowance when that candidate needs it.
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `mg` `any`: Type and behavior are not yet reviewed; see the source.
-- `sg` `any`: Type and behavior are not yet reviewed; see the source.
-- `fc` `any`: Type and behavior are not yet reviewed; see the source.
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `fun1` `any`: Type and behavior are not yet reviewed; see the source.
-- `fun2` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:234`
+[`Rush/Utilities/RDFunction.lua:234`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L234)
 
 ```lua
 function RushDuel.CheckFusionMaterialsStep(c, mg, sg, fc, sub, fun1, fun2, ...)

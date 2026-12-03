@@ -5,33 +5,34 @@ Alias: `RD.CanDraw`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CanDraw(any desc, any player, any count, any break_effect) -> any
+RushDuel.CanDraw(int desc, int player, int count, [bool break_effect]) -> int
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-可选操作: 抽卡
-```
+Offers an optional draw during resolution. It checks draw legality, prompts the drawing player, and calls Duel.Draw with REASON_EFFECT if accepted. Use Duel.IsPlayerCanDraw for an activation-stage legality check that must not prompt the player.
 
 ## Parameters
 
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
+- `desc` `int` — Yes/no description ID.
+- `player` `int` — Player who answers the prompt and draws.
+- `count` `int` — Number of cards to draw.
+- `break_effect` `bool` (optional) — If true, calls Duel.BreakEffect after acceptance and before drawing.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `int`: Duel.Draw's count on acceptance, or 0 if the draw is unavailable or declined.
+
+## Example
+
+```lua
+-- Heavenly Gift (c120150050.lua) offers two cards if the monsters sent to the GY total at least 10 Levels.
+RD.CanDraw(aux.Stringid(m,1),tp,2)
+```
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:570`
+[`Rush/Utilities/RDAction.lua:570`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L570)
 
 ```lua
 function RushDuel.CanDraw(desc, player, count, break_effect)

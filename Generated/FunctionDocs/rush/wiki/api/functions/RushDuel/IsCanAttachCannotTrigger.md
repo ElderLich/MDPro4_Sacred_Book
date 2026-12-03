@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachCannotTrigger`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachCannotTrigger(any card) -> any
+RushDuel.IsCanAttachCannotTrigger(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks that the card currently lacks EFFECT_CANNOT_TRIGGER before a script grants an activation prohibition.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 不能发动效果
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:354`
+[`Rush/Utilities/RDCondition.lua:354`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L354)
 
 ```lua
 function RushDuel.IsCanAttachCannotTrigger(card)

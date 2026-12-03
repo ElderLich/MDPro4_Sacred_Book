@@ -5,12 +5,12 @@ Alias: `RD.CreateOnlyThatAttackEffect`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.CreateOnlyThatAttackEffect(any e, any card, any code, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateOnlyThatAttackEffect(e, card, code, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Marks the specified card and prevents other affected monsters from declaring attacks. The exception follows that marked instance through being Set and ends when its flags reset.
 
 ### Upstream source comment
 
@@ -18,23 +18,12 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 只能用那只进行攻击
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:252`
+[`Rush/Utilities/RDLimit.lua:252`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L252)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateOnlyThatAttackEffect(e, card, code, player, s_range, o_range, reset)
@@ -54,3 +43,5 @@ function RushDuel.CreateOnlyThatAttackEffect(e, card, code, player, s_range, o_r
     card:RegisterFlagEffect(flag, RESET_EVENT + RESETS_STANDARD - RESET_TURN_SET + reset, 0, 1)
 end
 ```
+
+:::

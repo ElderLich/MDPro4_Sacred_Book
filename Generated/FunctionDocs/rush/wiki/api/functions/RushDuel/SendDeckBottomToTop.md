@@ -5,12 +5,12 @@ Alias: `RD.SendDeckBottomToTop`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SendDeckBottomToTop(any player, any count) -> any
+RushDuel.SendDeckBottomToTop(player, count)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Moves the lowest-sequence card in player's Deck to the top count times, looking up the current bottom card on each move.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 将玩家卡组最下面的N张卡移到卡组最上面
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:145`
+[`Rush/Utilities/RDFunction.lua:145`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L145)
 
 ```lua
 function RushDuel.SendDeckBottomToTop(player, count)

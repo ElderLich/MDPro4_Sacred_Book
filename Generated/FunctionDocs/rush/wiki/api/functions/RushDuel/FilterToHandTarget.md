@@ -5,12 +5,12 @@ Alias: `RD.FilterToHandTarget`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FilterToHandTarget(any card, any effect, any player, any reason, any hints) -> any
+RushDuel.FilterToHandTarget(card, effect, player, reason, hints)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks Rush protection against returning a card to hand and adds a blocking protection's handler to hints. Returns true if the move passes, including when the incoming effect ignores immunity.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 过滤可以加入手卡的卡
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
-- `hints` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:255`
+[`Rush/Utilities/RDAction.lua:255`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L255)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.FilterToHandTarget(card, effect, player, reason, hints)
@@ -53,3 +44,5 @@ function RushDuel.FilterToHandTarget(card, effect, player, reason, hints)
     return true
 end
 ```
+
+:::

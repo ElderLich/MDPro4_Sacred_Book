@@ -5,12 +5,12 @@ Alias: `RD.ContinuousAttackNotChainTrap`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.ContinuousAttackNotChainTrap(any card) -> any
+RushDuel.ContinuousAttackNotChainTrap(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an attack-declaration listener on card. When this card attacks, the opponent cannot activate a Trap Card in that response chain.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracte
 永续效果: 攻击宣言时, 对方不能把陷阱卡发动
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDContinuous.lua:67`
+[`Rush/Utilities/RDContinuous.lua:67`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L67)
 
 ```lua
 function RushDuel.ContinuousAttackNotChainTrap(card)

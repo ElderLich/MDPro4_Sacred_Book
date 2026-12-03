@@ -5,12 +5,12 @@ Alias: `RD.SetFusionEffectParameter`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.SetFusionEffectParameter(any e) -> any
+RushDuel.SetFusionEffectParameter(e)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sets the current Fusion effect. If it has EFFECT_FLAG_SPSUM_PARAM, reads its two labels as the minimum and maximum material counts. Calling with nil clears the effect and both bounds.
 
 ### Upstream source comment
 
@@ -18,17 +18,12 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合召唤 - 设置融合效果的额外参数
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:378`
+[`Rush/Utilities/RDFusion.lua:378`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L378)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.SetFusionEffectParameter(e)
@@ -49,3 +44,5 @@ function RushDuel.SetFusionEffectParameter(e)
     end
 end
 ```
+
+:::

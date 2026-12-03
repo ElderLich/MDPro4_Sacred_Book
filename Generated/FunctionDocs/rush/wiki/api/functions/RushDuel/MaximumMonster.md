@@ -5,25 +5,17 @@ Alias: `RD.MaximumMonster`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.MaximumMonster(any e, any c) -> any
+RushDuel.MaximumMonster(e, c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true when the card has EFFECT_MAXIMUM_MODE and at least one attached material. The global position rules use this predicate.
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:29`
+[`Rush/Utilities/RDMaximum.lua:29`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L29)
 
 ```lua
 function RushDuel.MaximumMonster(e, c)

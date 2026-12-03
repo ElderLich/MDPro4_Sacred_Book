@@ -5,12 +5,12 @@ Alias: `RD.IsCanBeRitualMaterial`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.IsCanBeRitualMaterial(any c, any rc) -> any
+RushDuel.IsCanBeRitualMaterial(c, rc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the core's Ritual Material permission for cards in the hand, Deck or field. In every location it also rejects an explicit EFFECT_CANNOT_BE_RITUAL_MATERIAL whose value is 1 or whose callback forbids the Ritual Summon.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 可以作为仪式素材
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `rc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:112`
+[`Rush/Utilities/RDRitual.lua:112`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L112)
 
 ```lua
 function RushDuel.IsCanBeRitualMaterial(c, rc)

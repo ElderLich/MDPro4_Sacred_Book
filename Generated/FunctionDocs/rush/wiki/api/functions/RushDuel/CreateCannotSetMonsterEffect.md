@@ -5,12 +5,12 @@ Alias: `RD.CreateCannotSetMonsterEffect`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.CreateCannotSetMonsterEffect(any e, any desc, any target, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateCannotSetMonsterEffect(e, desc, target, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Blocks affected players from Normal Setting monsters and from Special Summoning them face-down. An optional target narrows both restrictions. Returns the two effects in that order.
 
 ### Upstream source comment
 
@@ -18,23 +18,12 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 不能盖放怪兽
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:124`
+[`Rush/Utilities/RDLimit.lua:124`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L124)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateCannotSetMonsterEffect(e, desc, target, player, s_range, o_range, reset)
@@ -62,3 +51,5 @@ function RushDuel.CreateCannotSetMonsterEffect(e, desc, target, player, s_range,
     return e1, e2
 end
 ```
+
+:::

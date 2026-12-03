@@ -14,8 +14,8 @@ Stores the target player and draw count on the current chain link and declares C
 
 ## Parameters
 
-- `player` `int`: Drawing player.
-- `count` `int`: Number to draw.
+- `player` `int` — Drawing player.
+- `count` `int` — Number to draw.
 
 ## Returns
 
@@ -23,7 +23,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:5`
+[`Rush/Utilities/RDTarget.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L5)
 
 ```lua
 function RushDuel.TargetDraw(player, count)

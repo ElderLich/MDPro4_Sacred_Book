@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachDoubleTribute`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachDoubleTribute(any card, any value) -> any
+RushDuel.IsCanAttachDoubleTribute(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Rejects a monster that cannot be Tributed for a Summon or whose controller has EFFECT_CANNOT_DOUBLE_TRIBUTE. It then compares the proposed value with existing labeled double-Tribute grants for duplicate coverage.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 双重解放
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:281`
+[`Rush/Utilities/RDCondition.lua:281`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L281)
 
 ```lua
 function RushDuel.IsCanAttachDoubleTribute(card, value)

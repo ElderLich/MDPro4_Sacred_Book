@@ -5,12 +5,12 @@ Alias: `RD.IsPlayerNoActivateInThisTurn`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.IsPlayerNoActivateInThisTurn(any player, any code) -> any
+RushDuel.IsPlayerNoActivateInThisTurn(player, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true when the player's Rush activation table has no entry for the given passcode. The rule module records the handler's current code during chain solving and clears the table at the start of the Draw Phase.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 玩家在这个回合没有发动过特定卡名的效果
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:81`
+[`Rush/Utilities/RDCondition.lua:81`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L81)
 
 ```lua
 function RushDuel.IsPlayerNoActivateInThisTurn(player, code)

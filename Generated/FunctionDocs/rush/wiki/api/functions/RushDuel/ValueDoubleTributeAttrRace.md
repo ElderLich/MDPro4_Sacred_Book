@@ -5,12 +5,12 @@ Alias: `RD.ValueDoubleTributeAttrRace`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.ValueDoubleTributeAttrRace(any attribute, any race, any ignore) -> any
+RushDuel.ValueDoubleTributeAttrRace(attribute, race, ignore)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a double-Tribute value callback that checks the summon candidate's Attribute and race. Both supplied criteria must match, and nil leaves a criterion unrestricted.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted fro
 效果值: 双重解放 属性/种族
 ```
 
-## Parameters
-
-- `attribute` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-- `ignore` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDValue.lua:65`
+[`Rush/Utilities/RDValue.lua:65`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDValue.lua#L65)
 
 ```lua
 function RushDuel.ValueDoubleTributeAttrRace(attribute, race, ignore)

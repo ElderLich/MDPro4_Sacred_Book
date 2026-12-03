@@ -5,36 +5,41 @@ Alias: `RD.CreateRaceCannotAttackEffect`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.CreateRaceCannotAttackEffect(any e, any desc, any race, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateRaceCannotAttackEffect(Effect e, int desc, int race, int player, int s_range, int o_range, int reset) -> Effect,Effect
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-创建限制: 不能用某些种族攻击
-```
+Registers an attack restriction for monsters matching race and a player hint carrying the same race mask. The two side selectors are 0 or 1. Each enabled side becomes LOCATION_MZONE for the restriction. Use CreateAttackLimitEffect for a custom card predicate.
 
 ## Parameters
 
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
+- `e` `Effect` — Resolving source effect.
+- `desc` `int` — Description ID for the restriction hint.
+- `race` `int` — Race mask for the monsters that cannot attack.
+- `player` `int` — Player registering the effects.
+- `s_range` `int` — 1 to restrict this player's monsters, 0 to leave them eligible.
+- `o_range` `int` — 1 to restrict the opponent's monsters, 0 to leave them eligible.
+- `reset` `int` — Reset mask for both effects.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `Effect`: Registered EFFECT_CANNOT_ATTACK restriction.
+- `Effect`: Registered Rush race restriction and client hint.
+
+## Example
+
+```lua
+-- Royal Rebel's Blues (c120109004.lua) restricts its player's non-Fiends through the End Phase.
+RD.CreateRaceCannotAttackEffect(e,aux.Stringid(m,1),RACE_ALL-RACE_FIEND,
+    tp,1,0,RESET_PHASE+PHASE_END)
+```
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:45`
+[`Rush/Utilities/RDLimit.lua:45`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L45)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateRaceCannotAttackEffect(e, desc, race, player, s_range, o_range, reset)
@@ -67,3 +72,5 @@ function RushDuel.CreateRaceCannotAttackEffect(e, desc, race, player, s_range, o
     return e1, e2
 end
 ```
+
+:::

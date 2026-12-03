@@ -5,12 +5,12 @@ Alias: `RD.RitualToDeckBottom`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualToDeckBottom(any tp, any mat) -> any
+RushDuel.RitualToDeckBottom(tp, mat)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reveals face-down Ritual Materials, then passes the selected group to the Deck-bottom placement helper with the effect, material and Ritual reasons.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 素材去向: 卡组下面
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:489`
+[`Rush/Utilities/RDRitual.lua:489`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L489)
 
 ```lua
 function RushDuel.RitualToDeckBottom(tp, mat)

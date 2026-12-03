@@ -5,24 +5,17 @@ Alias: `RD.InitLegendCard`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.InitLegendCard(any c) -> any
+RushDuel.InitLegendCard(c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers an uncopiable Legend marker on c that remains available while Set. Its value is c's original rule code.
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:15`
+[`Rush/Utilities/RDLegend.lua:15`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L15)
 
 ```lua
 function RushDuel.InitLegendCard(c)

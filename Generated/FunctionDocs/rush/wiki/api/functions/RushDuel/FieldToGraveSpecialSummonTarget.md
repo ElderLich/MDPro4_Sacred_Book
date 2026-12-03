@@ -5,26 +5,17 @@ Alias: `RD.FieldToGraveSpecialSummonTarget`. Requires the matching Rush Duel Lua
 ## Signature
 
 ```lua
-RushDuel.FieldToGraveSpecialSummonTarget(any filter, any count, any location) -> any
+RushDuel.FieldToGraveSpecialSummonTarget(filter, count, location)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the cancelable selection of exactly count matching cards in your specified location. Verifies their departure leaves a Monster Zone, keeps the selected Group alive on the effect and returns whether selection succeeded.
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `location` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:502`
+[`Rush/Utilities/RDSummon.lua:502`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L502)
 
 ```lua
 function RushDuel.FieldToGraveSpecialSummonTarget(filter, count, location)

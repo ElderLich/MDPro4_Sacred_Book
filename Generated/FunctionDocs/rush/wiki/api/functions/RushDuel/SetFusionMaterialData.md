@@ -5,12 +5,12 @@ Alias: `RD.SetFusionMaterialData`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.SetFusionMaterialData(any card, any codes, any min, any max) -> any
+RushDuel.SetFusionMaterialData(card, codes, min, max)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Adds named material codes to the card's code list and records them as a lookup table. Initializes material_count to the supplied minimum and maximum if the script has not set it already.
 
 ### Upstream source comment
 
@@ -18,20 +18,12 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 设置融合素材数据
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `codes` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:110`
+[`Rush/Utilities/RDFusion.lua:110`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L110)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.SetFusionMaterialData(card, codes, min, max)
@@ -51,3 +43,5 @@ function RushDuel.SetFusionMaterialData(card, codes, min, max)
     end
 end
 ```
+
+:::

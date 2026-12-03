@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttack`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsCanAttack(any card) -> any
+RushDuel.IsCanAttack(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Tests for the absence of EFFECT_CANNOT_ATTACK on the card. Other attack-declaration requirements, including valid targets, are outside this marker check.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可以攻击
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:235`
+[`Rush/Utilities/RDCondition.lua:235`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L235)
 
 ```lua
 function RushDuel.IsCanAttack(card)

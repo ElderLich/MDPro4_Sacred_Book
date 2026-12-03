@@ -5,12 +5,12 @@ Alias: `RD.FusionProcedureOperation`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.FusionProcedureOperation(any sub, any insf, any funcs, any rep, any min, any max, any checker) -> any
+RushDuel.FusionProcedureOperation(sub, insf, funcs, rep, min, max, checker)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the selection callback. It clamps the permitted count to the active effect's limits, asks the player for a legal group and passes it to Duel.SetFusionMaterial. Cancellation supplies an empty Group.
 
 ### Upstream source comment
 
@@ -18,23 +18,12 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合手续 - 操作
 ```
 
-## Parameters
-
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `insf` `any`: Type and behavior are not yet reviewed; see the source.
-- `funcs` `any`: Type and behavior are not yet reviewed; see the source.
-- `rep` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `checker` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:187`
+[`Rush/Utilities/RDFusion.lua:187`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L187)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.FusionProcedureOperation(sub, insf, funcs, rep, min, max, checker)
@@ -61,3 +50,5 @@ function RushDuel.FusionProcedureOperation(sub, insf, funcs, rep, min, max, chec
     end
 end
 ```
+
+:::

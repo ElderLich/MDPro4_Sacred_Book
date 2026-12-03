@@ -5,12 +5,12 @@ Alias: `RD.CostChangeSelfPosition`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.CostChangeSelfPosition(any pos1, any pos2) -> any
+RushDuel.CostChangeSelfPosition(pos1, pos2)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost callback that checks the handler's ability to change position and optional starting mask pos1. Payment uses RD.ChangePosition with pos2, or toggles to the opposite face-up battle position when pos2 is omitted.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 改变自身的表示形式
 ```
 
-## Parameters
-
-- `pos1` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos2` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:515`
+[`Rush/Utilities/RDCost.lua:515`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L515)
 
 ```lua
 function RushDuel.CostChangeSelfPosition(pos1, pos2)

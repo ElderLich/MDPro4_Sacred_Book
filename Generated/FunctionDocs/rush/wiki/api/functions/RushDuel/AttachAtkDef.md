@@ -16,12 +16,12 @@ This helper returns no values and does not report whether the card's final stats
 
 ## Parameters
 
-- `e` `Effect`: Resolving source effect; its handler owns the modifiers.
-- `card` `Card`: Card receiving the modifiers.
-- `atk` `int|function|nil`: ATK delta or value callback; nil and numeric 0 skip this branch.
-- `def` `int|function|nil`: DEF delta or value callback; nil and numeric 0 skip this branch, and RD.IsCanChangeDef must pass.
-- `reset` `int` (optional): Explicit reset mask shared by both modifiers. Omitting it adds no reset policy.
-- `forced` `bool` (optional): Passed to Card.RegisterEffect. Normally omit it rather than bypassing immunity.
+- `e` `Effect` — Resolving source effect; its handler owns the modifiers.
+- `card` `Card` — Card receiving the modifiers.
+- `atk` `int|function|nil` — ATK delta or value callback; nil and numeric 0 skip this branch.
+- `def` `int|function|nil` — DEF delta or value callback; nil and numeric 0 skip this branch, and RD.IsCanChangeDef must pass.
+- `reset` `int` (optional) — Explicit reset mask shared by both modifiers. Omitting it adds no reset policy.
+- `forced` `bool` (optional) — Passed to Card.RegisterEffect. Normally omit it rather than bypassing immunity.
 
 ## Returns
 
@@ -36,7 +36,7 @@ RD.AttachAtkDef(e, tc, 1000, 0,
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:5`
+[`Rush/Utilities/RDAttach.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L5)
 
 ```lua
 function RushDuel.AttachAtkDef(e, card, atk, def, reset, forced)

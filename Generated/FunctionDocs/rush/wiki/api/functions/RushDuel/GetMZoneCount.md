@@ -14,8 +14,8 @@ Returns the available Monster Zone count capped by max, with the helper's specia
 
 ## Parameters
 
-- `player` `int`: Player, 0 or 1.
-- `max` `int`: Upper bound; required by math.min.
+- `player` `int` — Player, 0 or 1.
+- `max` `int` — Upper bound; required by math.min.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Returns the available Monster Zone count capped by max, with the helper's specia
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:125`
+[`Rush/Utilities/RDFunction.lua:125`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L125)
 
 ```lua
 function RushDuel.GetMZoneCount(player, max)

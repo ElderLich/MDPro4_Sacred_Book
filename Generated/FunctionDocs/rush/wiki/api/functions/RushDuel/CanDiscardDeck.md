@@ -5,12 +5,12 @@ Alias: `RD.CanDiscardDeck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CanDiscardDeck(any desc, any player, any min, any max, any break_effect, any target_player) -> any
+RushDuel.CanDiscardDeck(desc, player, min, max, break_effect, target_player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers player a choice of legal quantities between min and max to send from the top of target_player's Deck by effect. Defaults to the choosing player's Deck and to min cards. Returns the moved count.
 
 ### Upstream source comment
 
@@ -18,22 +18,12 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 盲堆
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `target_player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:580`
+[`Rush/Utilities/RDAction.lua:580`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L580)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CanDiscardDeck(desc, player, min, max, break_effect, target_player)
@@ -62,3 +52,5 @@ function RushDuel.CanDiscardDeck(desc, player, min, max, break_effect, target_pl
     return 0
 end
 ```
+
+:::

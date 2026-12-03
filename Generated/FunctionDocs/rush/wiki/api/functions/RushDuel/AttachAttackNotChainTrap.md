@@ -5,12 +5,12 @@ Alias: `RD.AttachAttackNotChainTrap`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.AttachAttackNotChainTrap(any e, any code, any card, any desc, any reset, any forced) -> any
+RushDuel.AttachAttackNotChainTrap(e, code, card, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+On card's attack declaration, shows code and blocks opposing Trap Card activations in the response chain. Returns the attack listener and a marker other Rush effects can check.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 攻击宣言时, 对方不能把陷阱卡发动
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:124`
+[`Rush/Utilities/RDAttach.lua:124`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L124)
 
 ```lua
 function RushDuel.AttachAttackNotChainTrap(e, code, card, desc, reset, forced)

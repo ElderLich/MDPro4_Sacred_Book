@@ -5,26 +5,19 @@ Alias: `RD.UnionOperation`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.UnionOperation(any target, any operation, any limit) -> any
+RushDuel.UnionOperation(target, operation, limit)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the resolution callback. Selects another eligible monster you control, attempts to equip the handler while it is related to the effect, then passes that monster to the optional operation. The optional limit runs afterward even if no monster was selected.
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-- `limit` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDUnion.lua:47`
+[`Rush/Utilities/RDUnion.lua:47`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L47)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.UnionOperation(target, operation, limit)
@@ -46,3 +39,5 @@ function RushDuel.UnionOperation(target, operation, limit)
     end
 end
 ```
+
+:::

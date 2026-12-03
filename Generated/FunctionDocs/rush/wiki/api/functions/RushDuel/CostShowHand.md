@@ -5,12 +5,12 @@ Alias: `RD.CostShowHand`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostShowHand(any filter, any min, any max, any set_label, any set_object) -> any
+RushDuel.CostShowHand(filter, min, max, set_label, set_object)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a reveal cost that excludes the effect handler from the player's hand. After a selection it runs the optional label callbacks, confirms the chosen cards to the opponent, then shuffles the hand.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 把手卡给对方观看
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:206`
+[`Rush/Utilities/RDCost.lua:206`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L206)
 
 ```lua
 function RushDuel.CostShowHand(filter, min, max, set_label, set_object)

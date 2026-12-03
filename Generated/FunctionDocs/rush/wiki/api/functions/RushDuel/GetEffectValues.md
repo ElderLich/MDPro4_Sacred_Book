@@ -5,12 +5,12 @@ Alias: `RD.GetEffectValues`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetEffectValues(any card, any code) -> any
+RushDuel.GetEffectValues(card, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns an array of the values stored on matching effects created through the Rush attachment helper. Function-valued effects are returned as callbacks.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 获取效果值列表
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:303`
+[`Rush/Utilities/RDBase.lua:303`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L303)
 
 ```lua
 function RushDuel.GetEffectValues(card, code)

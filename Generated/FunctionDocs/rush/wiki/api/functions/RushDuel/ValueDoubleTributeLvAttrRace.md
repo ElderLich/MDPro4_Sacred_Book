@@ -5,12 +5,12 @@ Alias: `RD.ValueDoubleTributeLvAttrRace`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.ValueDoubleTributeLvAttrRace(any level, any attribute, any race, any ignore) -> any
+RushDuel.ValueDoubleTributeLvAttrRace(level, attribute, race, ignore)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a double-Tribute value callback that checks exact Level, Attribute and race on the monster to be Summoned. Double Twin Dragon passes (7, nil, RACE_DRAGON), so any Attribute qualifies for a Level 7 Dragon.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted fro
 效果值: 双重解放 等级/属性/种族
 ```
 
-## Parameters
-
-- `level` `any`: Type and behavior are not yet reviewed; see the source.
-- `attribute` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-- `ignore` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDValue.lua:73`
+[`Rush/Utilities/RDValue.lua:73`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDValue.lua#L73)
 
 ```lua
 function RushDuel.ValueDoubleTributeLvAttrRace(level, attribute, race, ignore)

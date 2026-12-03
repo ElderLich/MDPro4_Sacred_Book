@@ -14,8 +14,8 @@ Accepts passcodes or flat tables of passcodes, registering each through Auxiliar
 
 ## Parameters
 
-- `card` `Card`: Card whose script mentions these passcodes.
-- `...` `int|table`: Passcodes or flat tables of passcodes.
+- `card` `Card` — Card whose script mentions these passcodes.
+- `...` `int|table` — Passcodes or flat tables of passcodes.
 
 ## Returns
 
@@ -23,7 +23,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:279`
+[`Rush/Utilities/RDBase.lua:279`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L279)
 
 ```lua
 function RushDuel.AddCodeList(card, ...)

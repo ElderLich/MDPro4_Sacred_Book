@@ -5,12 +5,12 @@ Alias: `RD.CreateCannotActivateTrapBattle`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.CreateCannotActivateTrapBattle(any e, any desc, any player, any s_range, any o_range) -> any
+RushDuel.CreateCannotActivateTrapBattle(e, desc, player, s_range, o_range)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Blocks Trap Card activations by the selected players during the Battle Phase of this turn. Returns the activation restriction and its Battle Phase marker.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 战斗阶段, 不能发动陷阱卡
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:329`
+[`Rush/Utilities/RDLimit.lua:329`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L329)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateCannotActivateTrapBattle(e, desc, player, s_range, o_range)
@@ -52,3 +43,5 @@ function RushDuel.CreateCannotActivateTrapBattle(e, desc, player, s_range, o_ran
     return e1, e2
 end
 ```
+
+:::

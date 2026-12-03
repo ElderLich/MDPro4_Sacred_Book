@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachPierce`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachPierce(any card) -> any
+RushDuel.IsCanAttachPierce(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts a monster without EFFECT_CANNOT_ATTACK that has no existing FLAG_ATTACH_EFFECT grant for EFFECT_PIERCE.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 贯通
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:247`
+[`Rush/Utilities/RDCondition.lua:247`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L247)
 
 ```lua
 function RushDuel.IsCanAttachPierce(card)

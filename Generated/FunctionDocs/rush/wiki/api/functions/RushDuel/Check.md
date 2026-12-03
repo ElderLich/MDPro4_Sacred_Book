@@ -14,8 +14,7 @@ Returns a group predicate that invokes check(g, ...) with captured extra argumen
 
 ## Parameters
 
-- `check` `function`: Predicate receiving the selected Group and captured arguments.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
+- `check` `function` — Predicate receiving the selected Group and captured arguments.
 
 ## Returns
 
@@ -23,7 +22,7 @@ Returns a group predicate that invokes check(g, ...) with captured extra argumen
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:24`
+[`Rush/Utilities/RDFunction.lua:24`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L24)
 
 ```lua
 function RushDuel.Check(check, ...)

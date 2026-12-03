@@ -12,24 +12,13 @@ RushDuel.CanSelect(any desc, any hint, any player, any group, any check, any min
 
 Asks the player whether to select. Declining returns nil; canceling the card selection returns to the yes/no prompt. A completed selection returns its Group.
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `group` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
 ## Returns
 
 - `Group|nil`: Selected Group, or nil when the player declines.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:45`
+[`Rush/Utilities/RDFunction.lua:45`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L45)
 
 ```lua
 function RushDuel.CanSelect(desc, hint, player, group, check, min, max, ...)

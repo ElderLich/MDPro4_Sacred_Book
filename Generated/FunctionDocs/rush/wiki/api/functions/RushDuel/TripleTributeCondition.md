@@ -5,26 +5,17 @@ Alias: `RD.TripleTributeCondition`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.TripleTributeCondition(any e, any c, any minc) -> any
+RushDuel.TripleTributeCondition(e, c, minc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks that the procedure's handler belongs to the monster's legal Tribute group, that its release leaves an available Monster Zone and that the required minimum is at most three.
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `minc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:341`
+[`Rush/Utilities/RDSummon.lua:341`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L341)
 
 ```lua
 function RushDuel.TripleTributeCondition(e, c, minc)

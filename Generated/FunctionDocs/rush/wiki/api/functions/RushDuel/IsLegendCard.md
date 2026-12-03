@@ -14,7 +14,7 @@ Checks TYPE_LEGEND or an EFFECT_LEGEND_CARD marker. This supports both the print
 
 ## Parameters
 
-- `card` `Card`: Card to inspect.
+- `card` `Card` — Card to inspect.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks TYPE_LEGEND or an EFFECT_LEGEND_CARD marker. This supports both the print
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:26`
+[`Rush/Utilities/RDLegend.lua:26`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L26)
 
 ```lua
 function RushDuel.IsLegendCard(card)

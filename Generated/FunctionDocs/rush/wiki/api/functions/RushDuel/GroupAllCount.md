@@ -5,12 +5,12 @@ Alias: `RD.GroupAllCount`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GroupAllCount(any group, any filter, any count, ... any) -> any
+RushDuel.GroupAllCount(group, filter, count, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true only if the Group contains exactly count cards and every member satisfies filter. Extra arguments are passed to the filter after each Card.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 卡片组全部满足条件与数量
 ```
 
-## Parameters
-
-- `group` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:431`
+[`Rush/Utilities/RDCondition.lua:431`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L431)
 
 ```lua
 function RushDuel.GroupAllCount(group, filter, count, ...)

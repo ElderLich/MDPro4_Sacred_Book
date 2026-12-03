@@ -5,12 +5,12 @@ Alias: `RD.InitFlag`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.InitFlag() -> any
+RushDuel.InitFlag()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRule.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers global listeners for successful Normal and Special Summons, flips, attacks and draws. These events mark cards and players with the turn or phase flags read by Rush predicates such as RD.IsSpecialSummonMainPhase.
 
 ### Upstream source comment
 
@@ -18,13 +18,12 @@ Rush Duel helper declared in `RDRule.lua`. Its argument names are extracted from
 初始化标记
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRule.lua:99`
+[`Rush/Utilities/RDRule.lua:99`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRule.lua#L99)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.InitFlag()
@@ -69,3 +68,5 @@ function RushDuel.InitFlag()
     RushDuel.CreateFieldGlobalEffect(true, EVENT_DRAW, reg_draw)
 end
 ```
+
+:::

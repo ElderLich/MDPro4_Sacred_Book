@@ -5,12 +5,12 @@ Alias: `RD.IsPlayerNoDrawInThisMain`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.IsPlayerNoDrawInThisMain(any player) -> any
+RushDuel.IsPlayerNoDrawInThisMain(player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true when the player lacks the current Main Phase draw flag. Use after checking that the effect is being used in the intended phase.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 玩家在这次主要阶段没有抽卡
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:73`
+[`Rush/Utilities/RDCondition.lua:73`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L73)
 
 ```lua
 function RushDuel.IsPlayerNoDrawInThisMain(player)

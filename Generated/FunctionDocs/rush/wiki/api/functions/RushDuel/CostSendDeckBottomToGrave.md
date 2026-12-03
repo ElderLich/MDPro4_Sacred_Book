@@ -5,12 +5,12 @@ Alias: `RD.CostSendDeckBottomToGrave`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.CostSendDeckBottomToGrave(any count, any set_label, any set_object) -> any
+RushDuel.CostSendDeckBottomToGrave(count, set_label, set_object)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cost that checks eligibility with Duel.IsPlayerCanDiscardDeckAsCost, retrieves the specified number of bottom cards, disables the shuffle check and sends them to the GY. Successful movement can populate the effect's label or label object.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 从卡组下面把卡送去墓地
 ```
 
-## Parameters
-
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:274`
+[`Rush/Utilities/RDCost.lua:274`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L274)
 
 ```lua
 function RushDuel.CostSendDeckBottomToGrave(count, set_label, set_object)

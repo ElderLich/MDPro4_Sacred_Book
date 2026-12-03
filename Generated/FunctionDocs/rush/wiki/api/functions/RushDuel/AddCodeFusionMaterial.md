@@ -5,12 +5,12 @@ Alias: `RD.AddCodeFusionMaterial`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.AddCodeFusionMaterial(any codes, any funcs, any code) -> any
+RushDuel.AddCodeFusionMaterial(codes, funcs, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Appends the named code to codes and a matcher to funcs. A candidate satisfies that slot if it has the required Fusion name or substitution is enabled and it can substitute for this Fusion Monster.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合素材 - 卡名
 ```
 
-## Parameters
-
-- `codes` `any`: Type and behavior are not yet reviewed; see the source.
-- `funcs` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:76`
+[`Rush/Utilities/RDFusion.lua:76`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L76)
 
 ```lua
 function RushDuel.AddCodeFusionMaterial(codes, funcs, code)

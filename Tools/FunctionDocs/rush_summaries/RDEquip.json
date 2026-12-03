@@ -1,0 +1,5 @@
+{
+  "EquipFilter": "Builds the equip-limit predicate. It accepts the existing equip target, or a candidate accepted by target(c, e, handlerPlayer, false). The final argument distinguishes this check from activation and selection.",
+  "EquipOperation": "Builds the resolution callback. The player selects one matching monster on either field with the filter's last argument set to true. If the Equip Card is still related to its effect, equips it to that monster.",
+  "EquipTarget": "Builds the activation callback. With chk equal to zero it checks either Monster Zone using target(c, e, tp, true). At activation it announces the equip and leaves selection to resolution."
+}

@@ -5,12 +5,12 @@ Alias: `RD.EnableContactFusion`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EnableContactFusion(any card, any desc) -> any
+RushDuel.EnableContactFusion(card, desc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an Extra Deck Fusion Summon procedure that uses face-up monsters you control and returns them to the Deck as its cost.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 可以进行接触融合术
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:253`
+[`Rush/Utilities/RDFusion.lua:253`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L253)
 
 ```lua
 function RushDuel.EnableContactFusion(card, desc)

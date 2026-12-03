@@ -5,12 +5,12 @@ Alias: `RD.EnableFakeLegend`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EnableFakeLegend(any card, any location) -> any
+RushDuel.EnableFakeLegend(card, location)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Legend marker with value zero in the specified locations. The marker remains available while Set and lets IsLegendCard recognize the card there.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted fr
 当作传说卡 (赝品)
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `location` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:63`
+[`Rush/Utilities/RDLegend.lua:63`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L63)
 
 ```lua
 function RushDuel.EnableFakeLegend(card, location)

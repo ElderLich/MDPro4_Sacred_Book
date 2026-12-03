@@ -18,7 +18,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDRule.lua:10`
+[`Rush/Utilities/RDRule.lua:10`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRule.lua#L10)
 
 ```lua
 function RushDuel.Init()

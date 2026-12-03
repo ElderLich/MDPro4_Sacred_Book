@@ -5,24 +5,19 @@ Alias: `RD.AdvanceMaterialCheckValue`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.AdvanceMaterialCheckValue(any getter) -> any
+RushDuel.AdvanceMaterialCheckValue(getter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the material callback that weights getter(card, numberOfCards, requiredTributes) by each card's Tribute contribution. Writes two totals on the linked effect when either of two cards could count double, or repeats the same total when the contribution is determined.
 
-## Parameters
-
-- `getter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:256`
+[`Rush/Utilities/RDSummon.lua:256`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L256)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AdvanceMaterialCheckValue(getter)
@@ -57,3 +52,5 @@ function RushDuel.AdvanceMaterialCheckValue(getter)
     end
 end
 ```
+
+:::

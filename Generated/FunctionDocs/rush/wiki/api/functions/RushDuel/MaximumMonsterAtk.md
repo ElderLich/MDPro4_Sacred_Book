@@ -5,25 +5,17 @@ Alias: `RD.MaximumMonsterAtk`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.MaximumMonsterAtk(any e, any c) -> any
+RushDuel.MaximumMonsterAtk(e, c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Tests whether the card is a monster in Maximum Mode currently in face-up Attack Position, for effects that prevent position changes.
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:32`
+[`Rush/Utilities/RDMaximum.lua:32`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L32)
 
 ```lua
 function RushDuel.MaximumMonsterAtk(e, c)

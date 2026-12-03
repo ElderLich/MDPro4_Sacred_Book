@@ -5,12 +5,12 @@ Alias: `RD.RitualChecker`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualChecker(any mg, any rc, any tp, any type, any gc) -> any
+RushDuel.RitualChecker(mg, rc, tp, type, gc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Validates a complete group against the required card, group predicates and summon-zone check, then tests its Ritual Levels or current ATK against the required exact or at-least total.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 仪式素材检测
 ```
 
-## Parameters
-
-- `mg` `any`: Type and behavior are not yet reviewed; see the source.
-- `rc` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-- `gc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:194`
+[`Rush/Utilities/RDRitual.lua:194`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L194)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.RitualChecker(mg, rc, tp, type, gc)
@@ -61,3 +52,5 @@ function RushDuel.RitualChecker(mg, rc, tp, type, gc)
     return false
 end
 ```
+
+:::

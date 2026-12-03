@@ -5,12 +5,12 @@ Alias: `RD.ResetFusionSummonMaterialCount`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.ResetFusionSummonMaterialCount(any e) -> any
+RushDuel.ResetFusionSummonMaterialCount(e)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sets the effect's property and label to zero after a temporary Fusion material-count restriction. This clears other property flags on that effect as well.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 重置进行融合召唤的素材数量限制 (需要使用 Property 和 Label)
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:614`
+[`Rush/Utilities/RDFusion.lua:614`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L614)
 
 ```lua
 function RushDuel.ResetFusionSummonMaterialCount(e)

@@ -5,12 +5,12 @@ Alias: `RD.CanFusionSummon`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CanFusionSummon(any desc, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any mat_move, any e, any tp, any pos, any break_effect, any including_self, any self_leave) -> any
+RushDuel.CanFusionSummon(desc, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, e, tp, pos, break_effect, including_self, self_leave)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers an optional Fusion Summon if a legal choice exists. A canceled monster selection returns to the yes/no prompt. Returns the chosen Fusion Monster or nil if the player declines or no choice exists.
 
 ### Upstream source comment
 
@@ -18,30 +18,12 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 可以进行融合召唤
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `matfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `spfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `exfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat_check` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat_move` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `including_self` `any`: Type and behavior are not yet reviewed; see the source.
-- `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:587`
+[`Rush/Utilities/RDFusion.lua:587`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L587)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CanFusionSummon(desc, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, e, tp, pos, break_effect, including_self, self_leave)
@@ -64,3 +46,5 @@ function RushDuel.CanFusionSummon(desc, matfilter, spfilter, exfilter, s_range, 
     return fc
 end
 ```
+
+:::

@@ -5,12 +5,12 @@ Alias: `RD.CreateFusionProcedure`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.CreateFusionProcedure(any card, any sub, any insf, any funcs, any rep, any min, any max, any checker) -> any
+RushDuel.CreateFusionProcedure(card, sub, insf, funcs, rep, min, max, checker)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an EFFECT_FUSION_MATERIAL on the monster. Its condition and operation use the specified fixed-slot predicates, repeatable predicate, count bounds and optional whole-group check.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 创建融合手续
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `insf` `any`: Type and behavior are not yet reviewed; see the source.
-- `funcs` `any`: Type and behavior are not yet reviewed; see the source.
-- `rep` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `checker` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:136`
+[`Rush/Utilities/RDFusion.lua:136`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L136)
 
 ```lua
 function RushDuel.CreateFusionProcedure(card, sub, insf, funcs, rep, min, max, checker)

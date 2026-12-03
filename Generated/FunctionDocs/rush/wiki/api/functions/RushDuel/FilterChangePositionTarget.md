@@ -5,12 +5,12 @@ Alias: `RD.FilterChangePositionTarget`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.FilterChangePositionTarget(any card, any effect, any player, any reason, any hints) -> any
+RushDuel.FilterChangePositionTarget(card, effect, player, reason, hints)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks Rush position-change protection. If a protection has value 1 or its callback accepts the incoming effect, reason and player, adds its handler to hints and returns false. Otherwise returns true.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 过滤可以改变表示形式的卡
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
-- `hints` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:221`
+[`Rush/Utilities/RDAction.lua:221`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L221)
 
 ```lua
 function RushDuel.FilterChangePositionTarget(card, effect, player, reason, hints)

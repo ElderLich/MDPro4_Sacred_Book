@@ -14,10 +14,10 @@ Registers the center monster's Maximum Summon procedure, Maximum ATK and zone-li
 
 ## Parameters
 
-- `card` `Card`: Center Maximum monster.
-- `max_atk` `int`: ATK while in Maximum mode.
-- `left_code` `int`: Left component passcode.
-- `right_code` `int`: Right component passcode.
+- `card` `Card` — Center Maximum monster.
+- `max_atk` `int` — ATK while in Maximum mode.
+- `left_code` `int` — Left component passcode.
+- `right_code` `int` — Right component passcode.
 
 ## Returns
 
@@ -32,7 +32,9 @@ RD.AddMaximumProcedure(c, 4000, 120150001, 120150003)
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:37`
+[`Rush/Utilities/RDMaximum.lua:37`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L37)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AddMaximumProcedure(card, max_atk, left_code, right_code)
@@ -84,3 +86,5 @@ function RushDuel.AddMaximumProcedure(card, max_atk, left_code, right_code)
 	card:RegisterEffect(e4)
 end
 ```
+
+:::

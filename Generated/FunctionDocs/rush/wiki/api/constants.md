@@ -6,7 +6,7 @@ These values belong to the Rush bootstrap. `TYPE_LEGEND = 0x8` and `TYPE_MAXIMUM
 
 `CARD_CODE_OTS = 120000010`
 
-Rush-specific constant; see the upstream source comment.
+Passcode 120000010 for OuTerverSe. Use it in card-name tests and effects that refer to that name.
 
 Upstream comment:
 
@@ -18,7 +18,7 @@ Upstream comment:
 
 `CARD_CODE_FuSiGiNaKoBiTo = 120000011`
 
-Rush-specific constant; see the upstream source comment.
+Passcode 120000011 for The Mysterious Liliputians. Lua identifiers preserve this capitalization.
 
 Upstream comment:
 
@@ -30,7 +30,7 @@ Upstream comment:
 
 `CARD_CODE_ZeILuNoIBuTsu = 120000012`
 
-Rush-specific constant; see the upstream source comment.
+Passcode 120000012 for The Legacy of Zeil. Lua identifiers preserve this capitalization.
 
 Upstream comment:
 
@@ -132,7 +132,7 @@ Upstream comment:
 
 `EFFECT_CANNOT_SINGLE_TRIBUTE = 120170045`
 
-Rush-specific constant; see the upstream source comment.
+Rush player marker for a one-Tribute restriction. RD.IsCanAttachOpponentTribute checks it together with EFFECT_CANNOT_DOUBLE_TRIBUTE.
 
 Upstream comment:
 
@@ -144,7 +144,7 @@ Upstream comment:
 
 `EFFECT_CANNOT_DOUBLE_TRIBUTE = 120120029`
 
-Rush-specific constant; see the upstream source comment.
+Rush player marker for a two-Tribute restriction. RD.IsCanAttachDoubleTribute and RD.IsCanAttachTripleTribute reject grants to monsters controlled by an affected player.
 
 Upstream comment:
 
@@ -156,7 +156,7 @@ Upstream comment:
 
 `EFFECT_PLAYER_CANNOT_ATTACK = 120155054`
 
-Rush-specific constant; see the upstream source comment.
+Rush player marker recorded alongside an attack ban. RD.IsPlayerCanUseRaceAttack checks it before testing individual race restrictions.
 
 Upstream comment:
 
@@ -168,7 +168,7 @@ Upstream comment:
 
 `EFFECT_PLAYER_RACE_CANNOT_ATTACK = 120155055`
 
-Rush-specific constant; see the upstream source comment.
+Rush player marker whose value holds the blocked race mask. RD.CreateRaceCannotAttackEffect registers it alongside the attack restriction.
 
 Upstream comment:
 
@@ -180,7 +180,7 @@ Upstream comment:
 
 `EFFECT_PLAYER_CANNOT_ACTIVATE_TRAP = 120247013`
 
-Rush-specific constant; see the upstream source comment.
+Rush player marker for a Trap activation ban. RD.IsPlayerCanActivateTrap checks it when testing an activation restriction.
 
 Upstream comment:
 
@@ -192,7 +192,7 @@ Upstream comment:
 
 `EFFECT_PLAYER_CANNOT_ACTIVATE_TRAP_BATTLE = 120261022`
 
-Rush-specific constant; see the upstream source comment.
+Rush player marker for a Battle Phase Trap activation ban. RD.IsPlayerCanActivateTrapBattle also checks the general Trap ban.
 
 Upstream comment:
 
@@ -204,7 +204,7 @@ Upstream comment:
 
 `EFFECT_ATTACK_NOT_CHAIN_TRAP = 120140004`
 
-Rush-specific constant; see the upstream source comment.
+Marker for an attached effect that prevents the opponent from activating a Trap in response to that monster's attack declaration. The grant helper checks it to avoid duplicating the restriction.
 
 Upstream comment:
 
@@ -216,7 +216,7 @@ Upstream comment:
 
 `EFFECT_DOUBLE_FUSION_MATERIAL = 120252004`
 
-Rush-specific constant; see the upstream source comment.
+Marks a card that can fill two Fusion Material slots for a specific code. RD.IsCanBeDoubleFusionMaterial compares the effect value with the requested code and checks the optional target callback.
 
 Upstream comment:
 
@@ -228,7 +228,7 @@ Upstream comment:
 
 `EFFECT_ONLY_FUSION_SUMMON = 120263031`
 
-Rush-specific constant; see the upstream source comment.
+Marker for monsters restricted to Fusion Summons. RD.OnlyFusionSummon registers it alongside the EFFECT_SPSUMMON_CONDITION that enforces the restriction.
 
 Upstream comment:
 
@@ -252,7 +252,7 @@ Upstream comment:
 
 `EFFECT_CANNOT_TO_HAND_EFFECT = 120274001`
 
-Rush-specific constant; see the upstream source comment.
+Return-to-hand protection read by the Rush movement helpers. An effect value of 1 blocks the move, or a value callback can decide for the specific effect, reason and player.
 
 Upstream comment:
 
@@ -264,7 +264,7 @@ Upstream comment:
 
 `EFFECT_CANNOT_TO_DECK_EFFECT = 120274002`
 
-Rush-specific constant; see the upstream source comment.
+Return-to-Deck protection checked by RD.FilterToDeckTarget before Rush movement. An effect with EFFECT_FLAG_IGNORE_IMMUNE passes this filter directly.
 
 Upstream comment:
 
@@ -276,7 +276,7 @@ Upstream comment:
 
 `EFFECT_CANNOT_CHANGE_POSITION_EFFECT = 120277011`
 
-Rush-specific constant; see the upstream source comment.
+Rush position-change protection. RD.ChangePosition skips a card if its protection has value 1 or a value callback that accepts the resolving effect, reason and player.
 
 Upstream comment:
 
@@ -288,7 +288,7 @@ Upstream comment:
 
 `EFFECT_NO_COST_SEND_HAND_TO_GRAVE = 120294004`
 
-Rush-specific constant; see the upstream source comment.
+Rush player effect that can waive a hand-to-GY cost through RD.NoCostCheck. A value of 1 or a matching value callback grants the waiver.
 
 Upstream comment:
 
@@ -300,7 +300,7 @@ Upstream comment:
 
 `EFFECT_CANNOT_BE_RITUAL_MATERIAL = 120294063`
 
-Rush-specific constant; see the upstream source comment.
+Rush protection checked by the Ritual material filter. A value of 1 excludes the card, or a value callback can exclude it for SUMMON_TYPE_RITUAL.
 
 Upstream comment:
 
@@ -312,7 +312,7 @@ Upstream comment:
 
 `EFFECT_RITUAL_MATERIAL = 120300052`
 
-Rush-specific constant; see the upstream source comment.
+Player effect supplying an alternative Rush Ritual material route. The route's target builds an additional material group and its operation handles material movement.
 
 Upstream comment:
 
@@ -324,7 +324,7 @@ Upstream comment:
 
 `EFFECT_UNION_FUSION_MATERIAL = 120305005`
 
-Rush-specific constant; see the upstream source comment.
+Marks a Union card able to satisfy two named Fusion Material slots. The Rush checker reads the two passcodes from the effect's labels and accepts either order.
 
 Upstream comment:
 
@@ -336,7 +336,7 @@ XY-神龙炮 (作为2只不同卡名的融合术素材)
 
 `EFFECT_UNION_TARGET = 120306017`
 
-Rush-specific constant; see the upstream source comment.
+Stores a Union monster's equip-target filter as an effect value. RD.CheckUnionEquip consults these filters when checking a proposed equip target.
 
 Upstream comment:
 
@@ -348,7 +348,7 @@ Upstream comment:
 
 `FLAG_SUMMON_TURN = 120000011`
 
-Rush-specific constant; see the upstream source comment.
+Card flag set on a successful Normal or Special Summon. Rush turn predicates combine it with the summon reason and status. It resets by the End Phase.
 
 Upstream comment:
 
@@ -360,7 +360,7 @@ Upstream comment:
 
 `FLAG_FLIP_TURN = 120000012`
 
-Rush-specific constant; see the upstream source comment.
+Card flag set when a monster flips face-up. The bootstrap shows a client hint and clears it by the End Phase.
 
 Upstream comment:
 
@@ -372,7 +372,7 @@ Upstream comment:
 
 `FLAG_SUMMON_MAIN_PHASE = 120000013`
 
-Rush-specific constant; see the upstream source comment.
+Card flag for a successful Normal or Special Summon in the Main Phase. It expires at the phase boundary so same-phase effects cannot carry into a later Main Phase.
 
 Upstream comment:
 
@@ -384,7 +384,7 @@ Upstream comment:
 
 `FLAG_FLIP_MAIN_PHASE = 120000014`
 
-Rush-specific constant; see the upstream source comment.
+Card flag checked by RD.IsFlipMainPhase when a monster flipped face-up during this Main Phase. It resets at the phase boundary.
 
 Upstream comment:
 
@@ -396,7 +396,7 @@ Upstream comment:
 
 `FLAG_ATTACK_ANNOUNCED = 120000021`
 
-Rush-specific constant; see the upstream source comment.
+Player flag recorded on attack declaration and reset in the Damage Step. RD.IsAttacking uses this to identify an attack already in progress.
 
 Upstream comment:
 
@@ -408,7 +408,7 @@ Upstream comment:
 
 `FLAG_ATTACH_EFFECT = 120000022`
 
-Rush-specific constant; see the upstream source comment.
+Label used by RD.CreateSingleEffect on granted effects. RD.GetAttachEffects uses it to find existing grants when checking whether another would add anything.
 
 Upstream comment:
 
@@ -420,7 +420,7 @@ Upstream comment:
 
 `FLAG_CANNOT_ATTACK_NEXT_TURN = 120231059`
 
-Rush-specific constant; see the upstream source comment.
+Card-script flag marking an existing next-turn attack restriction. Check it before granting another restriction with the same duration.
 
 Upstream comment:
 
@@ -432,7 +432,7 @@ Upstream comment:
 
 `FLAG_CANNOT_ATTACK_UNTIL_NEXT_TURN = 120247006`
 
-Rush-specific constant; see the upstream source comment.
+Card-script flag marking an attack restriction lasting through the specified next turn. Set it with the restriction's reset mask after the effect applies.
 
 Upstream comment:
 
@@ -444,7 +444,7 @@ Upstream comment:
 
 `FLAG_HAS_DRAW_IN_MAIN_PHASE = 120261037`
 
-Rush-specific constant; see the upstream source comment.
+Player flag recorded when that player draws in a Main Phase. The bootstrap clears it at the end of that Main Phase.
 
 Upstream comment:
 
@@ -456,7 +456,7 @@ Upstream comment:
 
 `FLAG_HAS_DRAW_IN_TURN = 120294034`
 
-Rush-specific constant; see the upstream source comment.
+Player flag recorded when that player draws. It remains through the turn until its End Phase reset.
 
 Upstream comment:
 
@@ -468,7 +468,7 @@ Upstream comment:
 
 `FLAG_SKIP_MAIN_PHASE = 120306067`
 
-Rush-specific constant; see the upstream source comment.
+Player flag set by the Rush skip-Main-Phase action. RD.IsMainPhase checks it when deciding whether Main Phase conditions are available.
 
 Upstream comment:
 
@@ -480,7 +480,7 @@ Upstream comment:
 
 `FLAG_MAX_ATTACK_TWICE_NEXT_TURN = 120285044`
 
-Rush-specific constant; see the upstream source comment.
+Player flag recording an existing two-attack limit for the opponent's next turn. Card scripts pair it with the attack-count restriction to avoid applying duplicates.
 
 Upstream comment:
 
@@ -492,7 +492,7 @@ Upstream comment:
 
 `HINTMSG_MAXSUMMON = Auxiliary.Stringid(120000000, 0)`
 
-Rush-specific constant; see the upstream source comment.
+Description ID for the Maximum Summon procedure from the hand.
 
 Upstream comment:
 
@@ -504,7 +504,7 @@ Upstream comment:
 
 `HINTMSG_MAXMATERIAL = Auxiliary.Stringid(120000000, 1)`
 
-Rush-specific constant; see the upstream source comment.
+Maximum Summon selection prompt. With the center monster already chosen, RD.MaximumSummonTarget uses it to select the two side pieces.
 
 Upstream comment:
 
@@ -516,7 +516,7 @@ Upstream comment:
 
 `HINTMSG_FUSION_MATERIAL = Auxiliary.Stringid(120000000, 2)`
 
-Rush-specific constant; see the upstream source comment.
+Selection prompt shown when choosing cards for a Rush Fusion Summon.
 
 Upstream comment:
 
@@ -528,7 +528,7 @@ Upstream comment:
 
 `HINTMSG_RITUAL_MATERIAL = Auxiliary.Stringid(120000000, 3)`
 
-Rush-specific constant; see the upstream source comment.
+Selection prompt shown when choosing cards for a Rush Ritual Summon.
 
 Upstream comment:
 
@@ -540,7 +540,7 @@ Upstream comment:
 
 `HINTMSG_OPERATE_COUNT = Auxiliary.Stringid(120000000, 4)`
 
-Rush-specific constant; see the upstream source comment.
+Prompt shown when the player chooses how many cards an operation will affect.
 
 Upstream comment:
 
@@ -552,7 +552,7 @@ Upstream comment:
 
 `HINTMSG_ANNOUNCE_MONSTER = Auxiliary.Stringid(120000001, 0)`
 
-Rush-specific constant; see the upstream source comment.
+Prompt to declare a non-Legend monster.
 
 Upstream comment:
 
@@ -564,7 +564,7 @@ Upstream comment:
 
 `HINTMSG_ANNOUNCE_LEGEND = Auxiliary.Stringid(120000001, 1)`
 
-Rush-specific constant; see the upstream source comment.
+Prompt to declare a Legend monster.
 
 Upstream comment:
 
@@ -576,7 +576,7 @@ Upstream comment:
 
 `HINTMSG_SUMMON_TURN = Auxiliary.Stringid(120000002, 0)`
 
-Rush-specific constant; see the upstream source comment.
+Client hint for a monster Normal Summoned this turn. Used when registering FLAG_SUMMON_TURN.
 
 Upstream comment:
 
@@ -588,7 +588,7 @@ Upstream comment:
 
 `HINTMSG_SPSUMMON_TURN = Auxiliary.Stringid(120000002, 1)`
 
-Rush-specific constant; see the upstream source comment.
+Client hint for a monster Special Summoned this turn. Used when registering FLAG_SUMMON_TURN.
 
 Upstream comment:
 
@@ -600,7 +600,7 @@ Upstream comment:
 
 `HINTMSG_FILP_TURN = 1071`
 
-Rush-specific constant; see the upstream source comment.
+System string 1071, Flip, used as the Rush flip-turn flag's client hint. The identifier is spelled FILP in the library.
 
 Upstream comment:
 
@@ -612,7 +612,7 @@ Upstream comment:
 
 `HINTMSG_EFFECT_USED = Auxiliary.Stringid(120000002, 2)`
 
-Rush-specific constant; see the upstream source comment.
+Client hint indicating that the marked effect has already been used this turn.
 
 Upstream comment:
 
@@ -708,7 +708,7 @@ Ritual material comparison mode: current ATK, at least the requirement.
 
 `SUMMON_VALUE_ZERO = 0x20`
 
-Rush-specific constant; see the upstream source comment.
+Value bit marking a Rush alternative Normal Summon procedure using zero Tributes. RD.GetTributeCount reads the procedure's value bits.
 
 Upstream comment:
 
@@ -720,7 +720,7 @@ Upstream comment:
 
 `SUMMON_VALUE_ONE = 0x40`
 
-Rush-specific constant; see the upstream source comment.
+Value bit marking a Rush alternative Tribute Summon procedure using one Tribute.
 
 Upstream comment:
 
@@ -732,7 +732,7 @@ Upstream comment:
 
 `SUMMON_VALUE_TWO = 0x80`
 
-Rush-specific constant; see the upstream source comment.
+Value bit marking a Rush alternative Tribute Summon procedure using two Tributes.
 
 Upstream comment:
 
@@ -744,7 +744,7 @@ Upstream comment:
 
 `SUMMON_VALUE_THREE = 0x100`
 
-Rush-specific constant; see the upstream source comment.
+Value bit marking a Rush alternative Tribute Summon procedure using three Tributes.
 
 Upstream comment:
 

@@ -5,12 +5,12 @@ Alias: `RD.AddHealthySummonProcedure`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.AddHealthySummonProcedure(any card, any desc, any attack) -> any
+RushDuel.AddHealthySummonProcedure(card, desc, attack)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a no-Tribute Normal Summon procedure for a Level 5 or higher monster. Summoning this way sets its base ATK to attack in the Monster Zone.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加不用解放的妥协召唤手续 (改变原本攻击力)
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `attack` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:170`
+[`Rush/Utilities/RDSummon.lua:170`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L170)
 
 ```lua
 function RushDuel.AddHealthySummonProcedure(card, desc, attack)

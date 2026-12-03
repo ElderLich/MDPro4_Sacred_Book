@@ -64,6 +64,33 @@ class RushReferenceTests(unittest.TestCase):
         self.assertEqual(self.docs["RushDuel.Select"]["returns"][0]["type"], "Group|nil")
         self.assertEqual(self.docs["RushDuel.AddMaximumProcedure"]["returns"], [])
 
+    def test_long_implementations_can_be_expanded_after_the_example(self):
+        pages = self.output / "wiki/api/functions/RushDuel"
+        long_page = (pages / "AddMaximumProcedure.md").read_text(encoding="utf-8")
+        self.assertLess(long_page.index("## Example"), long_page.index("## Source"))
+        self.assertIn("::: details Read the full Lua implementation\n\n```lua\nfunction RushDuel.AddMaximumProcedure", long_page)
+        self.assertTrue(long_page.rstrip().endswith("end\n```\n\n:::"))
+        short_page = (pages / "IsDefense.md").read_text(encoding="utf-8")
+        self.assertIn("```lua\nfunction RushDuel.IsDefense", short_page)
+        self.assertNotIn("::: details", short_page)
+
+    def test_summary_only_helpers_keep_their_declared_arguments(self):
+        helper = self.docs["RushDuel.RitualOperation"]
+        self.assertEqual(helper["english_status"], "reviewed_summary")
+        self.assertEqual(helper["returns"][0]["type"], "any")
+        signature = "RushDuel.RitualOperation(" + ", ".join(p["name"] for p in helper["params"]) + ")"
+        page = (self.output / "wiki/api/functions/RushDuel/RitualOperation.md").read_text(encoding="utf-8")
+        self.assertIn(signature, page)
+        self.assertIn(helper["description_en"][0], page)
+
+    def test_rush_source_links_point_to_the_active_vendored_line(self):
+        helper = self.docs["RushDuel.ConfirmCardFilter"]
+        source = helper["source_files"][0]
+        path, line = source["path"], source["line"]
+        page = (self.output / "wiki/api/functions/RushDuel/ConfirmCardFilter.md").read_text(encoding="utf-8")
+        self.assertIn(f"https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/{path}#L{line}", page)
+        self.assertIn("function RushDuel.ConfirmCardFilter(", api.read_text(self.workspace / path).splitlines()[line - 1])
+
     def test_prose_escapes_html_without_damaging_inline_code(self):
         self.assertEqual(prose("Loads c<code>.lua; use `count < 2`."),
                          "Loads c&lt;code&gt;.lua; use `count < 2`.")

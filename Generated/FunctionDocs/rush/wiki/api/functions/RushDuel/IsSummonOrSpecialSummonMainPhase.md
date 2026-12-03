@@ -5,12 +5,12 @@ Alias: `RD.IsSummonOrSpecialSummonMainPhase`. Requires the matching Rush Duel Lu
 ## Signature
 
 ```lua
-RushDuel.IsSummonOrSpecialSummonMainPhase(any card) -> any
+RushDuel.IsSummonOrSpecialSummonMainPhase(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Requires a Normal or Special Summon reason and turn status and an active Main Phase summon marker. The marker expires at the phase boundary.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 这张卡召唤·特殊召唤的自己主要阶段
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:47`
+[`Rush/Utilities/RDCondition.lua:47`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L47)
 
 ```lua
 function RushDuel.IsSummonOrSpecialSummonMainPhase(card)

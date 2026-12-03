@@ -14,8 +14,8 @@ Returns a cost callback that checks both costs with short-circuit 'and' when chk
 
 ## Parameters
 
-- `cost1` `function`: First cost callback.
-- `cost2` `function`: Second cost callback.
+- `cost1` `function` — First cost callback.
+- `cost2` `function` — Second cost callback.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Returns a cost callback that checks both costs with short-circuit 'and' when chk
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:531`
+[`Rush/Utilities/RDCost.lua:531`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L531)
 
 ```lua
 function RushDuel.CostMerge(cost1, cost2)

@@ -5,25 +5,17 @@ Alias: `RD.MaximumSummonCondition`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.MaximumSummonCondition(any left_code, any right_code) -> any
+RushDuel.MaximumSummonCondition(left_code, right_code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the summon condition. Requires one of each side piece in hand and an available Monster Zone after accounting for all monsters the player currently controls leaving.
 
-## Parameters
-
-- `left_code` `any`: Type and behavior are not yet reviewed; see the source.
-- `right_code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:92`
+[`Rush/Utilities/RDMaximum.lua:92`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L92)
 
 ```lua
 function RushDuel.MaximumSummonCondition(left_code, right_code)

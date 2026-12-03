@@ -5,12 +5,12 @@ Alias: `RD.SendDeckTopToGraveAndSelect`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.SendDeckTopToGraveAndSelect(any player, any count, any hint, any filter, any min, any max, ... any) -> any
+RushDuel.SendDeckTopToGraveAndSelect(player, count, hint, filter, min, max, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sends count cards from the top of the Deck to the GY by effect and selects matches from the operated Group. Returns the selection and the unselected operated cards. Include a GY-location test if redirection matters.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 从卡组上面把卡送去墓地, 并选择被送去墓地的卡片
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:485`
+[`Rush/Utilities/RDAction.lua:485`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L485)
 
 ```lua
 function RushDuel.SendDeckTopToGraveAndSelect(player, count, hint, filter, min, max, ...)

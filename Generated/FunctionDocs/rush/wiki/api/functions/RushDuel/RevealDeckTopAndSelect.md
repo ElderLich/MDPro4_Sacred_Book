@@ -5,12 +5,12 @@ Alias: `RD.RevealDeckTopAndSelect`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.RevealDeckTopAndSelect(any player, any count, any hint, any filter, any min, any max, ... any) -> any
+RushDuel.RevealDeckTopAndSelect(player, count, hint, filter, min, max, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reveals count cards and returns the selected matching cards and the rest of the revealed cards as two Groups. Too few matches yields an empty selection. With min zero, selecting nothing can yield no return values.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 翻开卡组并选择卡
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:427`
+[`Rush/Utilities/RDAction.lua:427`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L427)
 
 ```lua
 function RushDuel.RevealDeckTopAndSelect(player, count, hint, filter, min, max, ...)

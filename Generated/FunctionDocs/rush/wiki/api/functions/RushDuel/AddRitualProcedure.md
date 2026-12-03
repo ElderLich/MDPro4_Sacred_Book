@@ -14,7 +14,7 @@ Registers the Rush Ritual monster's type-adjustment effect, removing the TYPE_FU
 
 ## Parameters
 
-- `card` `Card`: Rush Ritual monster.
+- `card` `Card` — Rush Ritual monster.
 
 ## Returns
 
@@ -22,7 +22,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:32`
+[`Rush/Utilities/RDRitual.lua:32`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L32)
 
 ```lua
 function RushDuel.AddRitualProcedure(card)

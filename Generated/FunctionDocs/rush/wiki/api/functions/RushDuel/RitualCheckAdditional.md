@@ -5,12 +5,12 @@ Alias: `RD.RitualCheckAdditional`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.RitualCheckAdditional(any rc, any type) -> any
+RushDuel.RitualCheckAdditional(rc, type)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a partial-selection predicate. For exact totals it rejects groups already over the threshold. For at-least totals it tests the sum without the newly considered card, and also honors any additional group check.
 
 ### Upstream source comment
 
@@ -18,18 +18,12 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 素材不能超过必要的数量
 ```
 
-## Parameters
-
-- `rc` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:176`
+[`Rush/Utilities/RDRitual.lua:176`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L176)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.RitualCheckAdditional(rc, type)
@@ -50,3 +44,5 @@ function RushDuel.RitualCheckAdditional(rc, type)
     end
 end
 ```
+
+:::

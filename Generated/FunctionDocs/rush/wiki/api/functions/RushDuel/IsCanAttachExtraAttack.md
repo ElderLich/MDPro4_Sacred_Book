@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachExtraAttack`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachExtraAttack(any card, any value) -> any
+RushDuel.IsCanAttachExtraAttack(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the card's attack ban and existing Rush extra-attack values. A proposed numeric value must exceed each existing labeled EFFECT_EXTRA_ATTACK value.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 多次攻击
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:251`
+[`Rush/Utilities/RDCondition.lua:251`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L251)
 
 ```lua
 function RushDuel.IsCanAttachExtraAttack(card, value)

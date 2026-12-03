@@ -1,0 +1,10 @@
+{
+  "ContinuousSummonNotChainTrap": "Registers three field effects that watch Normal and Special Summons matching filter. They block the opponent from activating Trap Cards in the response chain and use flag to carry a qualifying Summon across the end of a resolving chain. Returns the three effects.",
+  "AttachSummonNotChainTrapLimit": "Chain-limit predicate for a Summon response. Returns false when the opposing player tries to activate a Trap Card and permits other responses.",
+  "ContinuousAttackNotChainTrap": "Registers and returns an attack-declaration listener on card. When this card attacks, the opponent cannot activate a Trap Card in that response chain.",
+  "AttackNotChainTrapOperation": "Shows the card code stored in the attack listener's label and installs the Trap Card restriction until the response chain ends.",
+  "AttachAttackNotChainTrapLimit": "Chain-limit predicate for an attack declaration. Rejects an opposing Trap Card activation while allowing other chain links.",
+  "ContinuousBattleDestroyToGrave": "Builds a continuous battle-destruction effect that calls operation with the destroyed monster as its last argument. Returns the effect and registers it unless register is false.",
+  "BattleDestroyToGraveCondition": "Returns an event condition that requires the handler to remain related to battle and its battle target to be a monster in the GY. A supplied condition must also pass.",
+  "BattleDestroyToGraveOperation": "Returns an event callback that appends the handler's current battle target to the arguments passed to operation."
+}

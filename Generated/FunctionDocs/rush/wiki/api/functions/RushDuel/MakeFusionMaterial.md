@@ -5,12 +5,12 @@ Alias: `RD.MakeFusionMaterial`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.MakeFusionMaterial(any card, ... any) -> any
+RushDuel.MakeFusionMaterial(card, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the list of named card codes followed by the list of material-slot predicates. Each number creates a named slot, each function a conditional slot, and each table a single slot with alternatives.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 生成融合素材
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:60`
+[`Rush/Utilities/RDFusion.lua:60`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L60)
 
 ```lua
 function RushDuel.MakeFusionMaterial(card, ...)

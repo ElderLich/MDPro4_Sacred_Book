@@ -5,12 +5,12 @@ Alias: `RD.CreateNoBattleDamageEffect`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.CreateNoBattleDamageEffect(any e, any desc, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateNoBattleDamageEffect(e, desc, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Prevents the selected players from taking battle damage until reset. Returns the player-targeting effect with the supplied client hint.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 不会受到战斗伤害
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:398`
+[`Rush/Utilities/RDLimit.lua:398`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L398)
 
 ```lua
 function RushDuel.CreateNoBattleDamageEffect(e, desc, player, s_range, o_range, reset)

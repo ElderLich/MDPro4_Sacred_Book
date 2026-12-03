@@ -5,12 +5,12 @@ Alias: `RD.TargetDiscardDeck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.TargetDiscardDeck(any player, any count) -> any
+RushDuel.TargetDiscardDeck(player, count)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Stores the player and number of cards to send from the Deck, and declares CATEGORY_DECKDES. RD.DiscardDeck() performs the movement during resolution.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted fr
 对玩家效果: 盲堆 - 对象
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:23`
+[`Rush/Utilities/RDTarget.lua:23`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L23)
 
 ```lua
 function RushDuel.TargetDiscardDeck(player, count)

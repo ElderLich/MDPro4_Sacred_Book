@@ -5,34 +5,37 @@ Alias: `RD.ChangePosition`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.ChangePosition(any target, any effect, any player, any reason, any pos) -> any
+RushDuel.ChangePosition(Card|Group|Effect target, Effect effect, int player, int reason, [int pos]) -> int
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-操作: 改变表示形式
-```
+Changes battle position during resolution after filtering cards protected by the Rush EFFECT_CANNOT_CHANGE_POSITION_EFFECT marker. With pos omitted, Attack Position goes to face-up Defense and Defense Position goes to face-up Attack. Use pos for a specific destination. Use RD.IsCanChangePosition when selecting candidates to exclude Maximum Mode.
 
 ## Parameters
 
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `any`: Type and behavior are not yet reviewed; see the source.
+- `target` `Card|Group|Effect` — Cards to change, or an Effect whose handler supplies the card.
+- `effect` `Effect` — Resolving effect passed to protection callbacks.
+- `player` `int` — Acting player passed to protection callbacks.
+- `reason` `int` — Reason mask passed to protection callbacks.
+- `pos` `int` (optional) — Explicit destination such as POS_FACEUP_ATTACK.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `int`: Count returned by Duel.ChangePosition, or 0 if all cards were filtered out.
+
+## Example
+
+```lua
+-- Unknown Flyleon (c120109013.lua) selects a face-down monster and turns it to Attack.
+RD.ChangePosition(g,e,tp,REASON_EFFECT,POS_FACEUP_ATTACK)
+```
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:236`
+[`Rush/Utilities/RDAction.lua:236`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L236)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.ChangePosition(target, effect, player, reason, pos)
@@ -53,3 +56,5 @@ function RushDuel.ChangePosition(target, effect, player, reason, pos)
     end
 end
 ```
+
+:::

@@ -14,7 +14,7 @@ Converts the input to a Group and includes overlay components of cards satisfyin
 
 ## Parameters
 
-- `target` `Group|Card|Effect`: Object to convert and expand.
+- `target` `Group|Card|Effect` — Object to convert and expand.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Converts the input to a Group and includes overlay components of cards satisfyin
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:112`
+[`Rush/Utilities/RDFunction.lua:112`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L112)
 
 ```lua
 function RushDuel.ToMaximunGroup(target)

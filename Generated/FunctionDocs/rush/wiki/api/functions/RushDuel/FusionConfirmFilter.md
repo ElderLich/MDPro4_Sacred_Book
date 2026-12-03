@@ -5,12 +5,12 @@ Alias: `RD.FusionConfirmFilter`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FusionConfirmFilter(any c) -> any
+RushDuel.FusionConfirmFilter(c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Identifies cards in hand and face-down cards in a Monster Zone so the effect can reveal them to the opponent before returning them to the Deck.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 需要给对方确认的素材
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:620`
+[`Rush/Utilities/RDFusion.lua:620`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L620)
 
 ```lua
 function RushDuel.FusionConfirmFilter(c)

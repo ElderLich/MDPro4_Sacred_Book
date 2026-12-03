@@ -5,12 +5,12 @@ Alias: `RD.IsAbleToHandOrSpecialSummon`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.IsAbleToHandOrSpecialSummon(any card, any effect, any player, any position) -> any
+RushDuel.IsAbleToHandOrSpecialSummon(card, effect, player, position)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts a card that can enter the hand, or one the given player can Special Summon with effect in position while a Monster Zone is free.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否加入手卡或特殊召唤
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `position` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:130`
+[`Rush/Utilities/RDCondition.lua:130`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L130)
 
 ```lua
 function RushDuel.IsAbleToHandOrSpecialSummon(card, effect, player, position)

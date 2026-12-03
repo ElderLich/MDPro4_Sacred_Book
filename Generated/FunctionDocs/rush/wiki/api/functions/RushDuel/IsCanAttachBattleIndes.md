@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachBattleIndes`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachBattleIndes(any card, any value) -> any
+RushDuel.IsCanAttachBattleIndes(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Looks for a Rush-labeled battle-destruction protection whose value is exactly 1. Such a blanket grant prevents another attachment. The supplied value is unused.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 战斗破坏抗性
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:310`
+[`Rush/Utilities/RDCondition.lua:310`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L310)
 
 ```lua
 function RushDuel.IsCanAttachBattleIndes(card, value)

@@ -15,12 +15,12 @@ The filter must include the intended payment legality. This registers a procedur
 
 ## Parameters
 
-- `card` `Card`: Monster receiving the procedure.
-- `desc` `int`: Summon option description identifier.
-- `filter` `function`: Hand-card predicate; receives candidate, effect, player. The summoning card is excluded.
-- `count` `int`: Exact number of other hand cards to send.
-- `value` `int|function` (optional): Optional summon-procedure value.
-- `position` `int` (optional): Optional summon position; supplied through EFFECT_FLAG_SPSUM_PARAM.
+- `card` `Card` — Monster receiving the procedure.
+- `desc` `int` — Summon option description identifier.
+- `filter` `function` — Hand-card predicate; receives candidate, effect, player. The summoning card is excluded.
+- `count` `int` — Exact number of other hand cards to send.
+- `value` `int|function` (optional) — Optional summon-procedure value.
+- `position` `int` (optional) — Optional summon position; supplied through EFFECT_FLAG_SPSUM_PARAM.
 
 ## Returns
 
@@ -28,7 +28,7 @@ The filter must include the intended payment legality. This registers a procedur
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:448`
+[`Rush/Utilities/RDSummon.lua:448`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L448)
 
 ```lua
 function RushDuel.AddHandToGraveSpecialSummonProcedure(card, desc, filter, count, value, position)

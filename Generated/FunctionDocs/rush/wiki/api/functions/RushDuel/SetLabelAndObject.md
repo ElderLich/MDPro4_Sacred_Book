@@ -5,12 +5,12 @@ Alias: `RD.SetLabelAndObject`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SetLabelAndObject(any effect, any target, any set_label, any set_object) -> any
+RushDuel.SetLabelAndObject(effect, target, set_label, set_object)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Calls set_label and set_object on target when supplied and writes their results into effect's label and label object respectively. Skips the update when either effect or target is absent.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 为效果设置标签
 ```
 
-## Parameters
-
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:5`
+[`Rush/Utilities/RDFunction.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L5)
 
 ```lua
 function RushDuel.SetLabelAndObject(effect, target, set_label, set_object)

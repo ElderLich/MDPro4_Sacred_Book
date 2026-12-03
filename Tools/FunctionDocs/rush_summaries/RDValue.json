@@ -1,0 +1,11 @@
+{
+  "ValueDoubleTributeMix": "Builds a value callback that lets a card count as two Tributes for a summon candidate matching every supplied criterion. Nil skips that criterion. Calling the callback with nil for its effect returns the ignore flag and a table describing the filter for duplicate-grant checks.",
+  "ValueDoubleTributeAll": "Builds an unconditional double-Tribute value callback. When a grant checker calls it with nil for the effect, it returns ignore and the value 1 to indicate unrestricted coverage.",
+  "ValueDoubleTributeCode": "Builds a double-Tribute value callback for a monster with the specified passcode. The optional ignore flag allows an existing grant to be skipped when testing a later grant for duplication.",
+  "ValueDoubleTributeAttrRace": "Builds a double-Tribute value callback that checks the summon candidate's Attribute and race. Both supplied criteria must match, and nil leaves a criterion unrestricted.",
+  "ValueDoubleTributeAttrType": "Builds a double-Tribute value callback that requires the specified Attribute and card type on the summon candidate. Pass nil for either unrestricted criterion.",
+  "ValueDoubleTributeLvAttrRace": "Builds a double-Tribute value callback that checks exact Level, Attribute and race on the monster to be Summoned. Double Twin Dragon passes (7, nil, RACE_DRAGON), so any Attribute qualifies for a Level 7 Dragon.",
+  "ValueDoubleTributeAtkDef": "Builds a double-Tribute value callback that compares the summon candidate's ATK and DEF with the supplied values. A nil ATK or DEF omits that comparison.",
+  "CheckValueDoubleTribute": "Tests a proposed double-Tribute callback against existing grant values. A blanket grant blocks another grant, as does a non-ignored callback with the same seven filter fields. A new blanket grant can extend an existing limited grant.",
+  "CheckValueEffectIndesType": "Returns whether a proposed destruction protection adds an uncovered effect-type bit for either player. It combines existing non-ignored grants, swapping the masks for grants whose handler and owner players differ. An existing blanket value of 1 blocks a further grant."
+}

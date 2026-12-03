@@ -5,12 +5,12 @@ Alias: `RD.OnlyFusionSummon`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.OnlyFusionSummon(any card) -> any
+RushDuel.OnlyFusionSummon(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Restricts card to Fusion Summons and marks it so Rush scripts can recognize the restriction. Returns the Summon condition and marker.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 这张卡不用融合术召唤不能特殊召唤
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:88`
+[`Rush/Utilities/RDBase.lua:88`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L88)
 
 ```lua
 function RushDuel.OnlyFusionSummon(card)

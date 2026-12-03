@@ -5,25 +5,17 @@ Alias: `RD.HandToGraveSpecialSummonCondition`. Requires the matching Rush Duel L
 ## Signature
 
 ```lua
-RushDuel.HandToGraveSpecialSummonCondition(any filter, any count) -> any
+RushDuel.HandToGraveSpecialSummonCondition(filter, count)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a condition requiring an open Monster Zone and at least count other cards in the player's hand accepted by filter(candidate, e, tp).
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:455`
+[`Rush/Utilities/RDSummon.lua:455`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L455)
 
 ```lua
 function RushDuel.HandToGraveSpecialSummonCondition(filter, count)

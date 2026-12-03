@@ -5,12 +5,12 @@ Alias: `RD.IsAdvanceSummonTurn`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsAdvanceSummonTurn(any card) -> any
+RushDuel.IsAdvanceSummonTurn(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Requires a successful RD.IsSummonTurn check and SUMMON_TYPE_ADVANCE on the monster. Use it for an effect available on the turn of its Tribute Summon.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 这张卡攻击表示上级召唤的回合
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:34`
+[`Rush/Utilities/RDCondition.lua:34`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L34)
 
 ```lua
 function RushDuel.IsAdvanceSummonTurn(card)

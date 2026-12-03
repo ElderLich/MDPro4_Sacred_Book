@@ -5,12 +5,12 @@ Alias: `RD.SetFusionSummonMaterialCount`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.SetFusionSummonMaterialCount(any e, any min, any max) -> any
+RushDuel.SetFusionSummonMaterialCount(e, min, max)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Stores min and max in the effect's labels and sets its property to EFFECT_FLAG_SPSUM_PARAM so Fusion checks can read them. This replaces previously set property flags.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 设置进行融合召唤的素材数量限制 (需要使用 Property 和 Label)
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:608`
+[`Rush/Utilities/RDFusion.lua:608`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L608)
 
 ```lua
 function RushDuel.SetFusionSummonMaterialCount(e, min, max)

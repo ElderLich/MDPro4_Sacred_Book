@@ -5,12 +5,12 @@ Alias: `RD.AddPrimeSummonProcedure`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.AddPrimeSummonProcedure(any card, any desc, any attack, any filter) -> any
+RushDuel.AddPrimeSummonProcedure(card, desc, attack, filter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a one-Tribute Normal Summon procedure for a Level 7 or higher monster. The optional filter limits eligible Tributes and this procedure sets the summoned monster's base ATK to attack.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加解放1只的妥协召唤手续 (改变原本攻击力)
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `attack` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:175`
+[`Rush/Utilities/RDSummon.lua:175`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L175)
 
 ```lua
 function RushDuel.AddPrimeSummonProcedure(card, desc, attack, filter)

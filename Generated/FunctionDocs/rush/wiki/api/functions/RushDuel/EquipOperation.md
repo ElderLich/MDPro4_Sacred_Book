@@ -5,24 +5,17 @@ Alias: `RD.EquipOperation`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EquipOperation(any target) -> any
+RushDuel.EquipOperation(target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDEquip.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the resolution callback. The player selects one matching monster on either field with the filter's last argument set to true. If the Equip Card is still related to its effect, equips it to that monster.
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDEquip.lua:40`
+[`Rush/Utilities/RDEquip.lua:40`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDEquip.lua#L40)
 
 ```lua
 function RushDuel.EquipOperation(target)

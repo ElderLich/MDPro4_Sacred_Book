@@ -5,12 +5,12 @@ Alias: `RD.ValueDoubleTributeAtkDef`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.ValueDoubleTributeAtkDef(any attack, any defense, any ignore) -> any
+RushDuel.ValueDoubleTributeAtkDef(attack, defense, ignore)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a double-Tribute value callback that compares the summon candidate's ATK and DEF with the supplied values. A nil ATK or DEF omits that comparison.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted fro
 效果值: 双重解放 攻击力/守备力
 ```
 
-## Parameters
-
-- `attack` `any`: Type and behavior are not yet reviewed; see the source.
-- `defense` `any`: Type and behavior are not yet reviewed; see the source.
-- `ignore` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDValue.lua:77`
+[`Rush/Utilities/RDValue.lua:77`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDValue.lua#L77)
 
 ```lua
 function RushDuel.ValueDoubleTributeAtkDef(attack, defense, ignore)

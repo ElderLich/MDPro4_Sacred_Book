@@ -5,31 +5,32 @@ Alias: `RD.IsDefense`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsDefense(any card, any def) -> any
+RushDuel.IsDefense(Card card, int def) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-条件: 守备力为 def
-```
+Tests the card's current DEF for exact equality. Rush monsters in Maximum Mode fail this check, including a search for 0 DEF.
 
 ## Parameters
 
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `def` `any`: Type and behavior are not yet reviewed; see the source.
+- `card` `Card` — Candidate whose current DEF is tested.
+- `def` `int` — Exact DEF required.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: Whether the candidate has that DEF outside Maximum Mode.
+
+## Example
+
+```lua
+-- Satellite Soldier (c120109027.lua) also requires a face-up Level 6 or lower monster.
+return c:IsFaceup() and c:IsLevelBelow(6) and RD.IsDefense(c,1000)
+```
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:91`
+[`Rush/Utilities/RDCondition.lua:91`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L91)
 
 ```lua
 function RushDuel.IsDefense(card, def)

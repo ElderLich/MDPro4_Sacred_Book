@@ -5,25 +5,17 @@ Alias: `RD.SummonProcedureConditionOne`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.SummonProcedureConditionOne(any filter, any condition) -> any
+RushDuel.SummonProcedureConditionOne(filter, condition)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a condition requiring a Level 7 or higher monster, a minimum Tribute requirement of at most one, a legal one-Tribute choice and any supplied condition(c, e, tp).
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:57`
+[`Rush/Utilities/RDSummon.lua:57`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L57)
 
 ```lua
 function RushDuel.SummonProcedureConditionOne(filter, condition)

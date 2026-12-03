@@ -14,7 +14,7 @@ Effect-condition callback: checks that the handler has EFFECT_MAXIMUM_MODE and a
 
 ## Parameters
 
-- `e` `Effect`: Effect whose handler is checked.
+- `e` `Effect` — Effect whose handler is checked.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Effect-condition callback: checks that the handler has EFFECT_MAXIMUM_MODE and a
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:183`
+[`Rush/Utilities/RDMaximum.lua:183`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L183)
 
 ```lua
 function RushDuel.MaximumMode(e)

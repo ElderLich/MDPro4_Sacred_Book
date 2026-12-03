@@ -5,31 +5,17 @@ Alias: `RD.MaximumRedirectOperation`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.MaximumRedirectOperation(any e, any tp, any eg, any ep, any ev, any re, any r, any rp) -> any
+RushDuel.MaximumRedirectOperation(e, tp, eg, ep, ev, re, r, rp)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Handles a bottom-of-Deck battle redirect by gathering the center and attached pieces on top, having the recorded player order them, then moving all three to the bottom. Releases the saved Group afterward.
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `eg` `any`: Type and behavior are not yet reviewed; see the source.
-- `ep` `any`: Type and behavior are not yet reviewed; see the source.
-- `ev` `any`: Type and behavior are not yet reviewed; see the source.
-- `re` `any`: Type and behavior are not yet reviewed; see the source.
-- `r` `any`: Type and behavior are not yet reviewed; see the source.
-- `rp` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:157`
+[`Rush/Utilities/RDMaximum.lua:157`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L157)
 
 ```lua
 function RushDuel.MaximumRedirectOperation(e, tp, eg, ep, ev, re, r, rp)

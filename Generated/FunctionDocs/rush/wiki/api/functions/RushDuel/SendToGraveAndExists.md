@@ -5,12 +5,12 @@ Alias: `RD.SendToGraveAndExists`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SendToGraveAndExists(any target, any filter, any count, any expect) -> any
+RushDuel.SendToGraveAndExists(target, filter, count, expect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sends target and any attached Maximum components to the GY by effect. Returns true if cards moved and the operated Group satisfies the optional filter and count.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 送去墓地
 ```
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:299`
+[`Rush/Utilities/RDAction.lua:299`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L299)
 
 ```lua
 function RushDuel.SendToGraveAndExists(target, filter, count, expect)

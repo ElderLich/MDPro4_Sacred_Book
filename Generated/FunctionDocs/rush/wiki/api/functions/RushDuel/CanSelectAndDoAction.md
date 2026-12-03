@@ -16,16 +16,16 @@ Like RD.SelectAndDoAction, it creates no activation target relation, passes no e
 
 ## Parameters
 
-- `desc` `int`: Yes/no question description identifier.
-- `hint` `int`: Card-selection prompt identifier.
-- `filter` `function`: Card predicate including required action-legality checks.
-- `tp` `int`: Selecting player; 0 or 1.
-- `s_range` `int`: Locations on tp's side.
-- `o_range` `int`: Locations on the opponent's side.
-- `min` `int`: Minimum selected count.
-- `max` `int`: Maximum selected count.
-- `expect` `Card|Group|nil`: Card(s) excluded from matching; pass nil for none.
-- `action` `function`: Called as action(selected_group) after the player accepts and completes selection.
+- `desc` `int` — Yes/no question description identifier.
+- `hint` `int` — Card-selection prompt identifier.
+- `filter` `function` — Card predicate including required action-legality checks.
+- `tp` `int` — Selecting player; 0 or 1.
+- `s_range` `int` — Locations on tp's side.
+- `o_range` `int` — Locations on the opponent's side.
+- `min` `int` — Minimum selected count.
+- `max` `int` — Maximum selected count.
+- `expect` `Card|Group|nil` — Card(s) excluded from matching; pass nil for none.
+- `action` `function` — Called as action(selected_group) after the player accepts and completes selection.
 
 ## Returns
 
@@ -33,7 +33,7 @@ Like RD.SelectAndDoAction, it creates no activation target relation, passes no e
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:107`
+[`Rush/Utilities/RDAction.lua:107`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L107)
 
 ```lua
 function RushDuel.CanSelectAndDoAction(desc, hint, filter, tp, s_range, o_range, min, max, expect, action)

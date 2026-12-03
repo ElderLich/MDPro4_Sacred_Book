@@ -15,10 +15,10 @@ It does not check or reserve a free zone. If the destination player differs from
 
 ## Parameters
 
-- `card` `Card`: Monster to check.
-- `effect` `Effect`: Summoning effect.
-- `player` `int`: Summoning player and default destination player.
-- `position` `int`: Position mask to match the later summon.
+- `card` `Card` — Monster to check.
+- `effect` `Effect` — Summoning effect.
+- `player` `int` — Summoning player and default destination player.
+- `position` `int` — Position mask to match the later summon.
 
 ## Returns
 
@@ -26,7 +26,7 @@ It does not check or reserve a free zone. If the destination player differs from
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:126`
+[`Rush/Utilities/RDCondition.lua:126`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L126)
 
 ```lua
 function RushDuel.IsCanBeSpecialSummoned(card, effect, player, position)

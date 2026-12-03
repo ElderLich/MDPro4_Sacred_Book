@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachDirectAttack`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachDirectAttack(any card) -> any
+RushDuel.IsCanAttachDirectAttack(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks that the card has neither an attack ban nor a direct-attack ban and has no Rush-labeled EFFECT_DIRECT_ATTACK grant already.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 直接攻击
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:243`
+[`Rush/Utilities/RDCondition.lua:243`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L243)
 
 ```lua
 function RushDuel.IsCanAttachDirectAttack(card)

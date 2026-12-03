@@ -14,8 +14,8 @@ Returns the available Spell &amp; Trap Zone count capped by max.
 
 ## Parameters
 
-- `player` `int`: Player, 0 or 1.
-- `max` `int`: Upper bound; required by math.min.
+- `player` `int` — Player, 0 or 1.
+- `max` `int` — Upper bound; required by math.min.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Returns the available Spell &amp; Trap Zone count capped by max.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:133`
+[`Rush/Utilities/RDFunction.lua:133`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L133)
 
 ```lua
 function RushDuel.GetSZoneCount(player, max)

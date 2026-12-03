@@ -5,12 +5,12 @@ Alias: `RD.CostShowGroupHand`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostShowGroupHand(any filter, any check, any min, any max, any set_label, any set_object) -> any
+RushDuel.CostShowGroupHand(filter, check, min, max, set_label, set_object)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a reveal cost that requires a subgroup satisfying check among the player's other hand cards. It stores any requested label data, confirms the cards to the opponent and shuffles the hand.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 把手卡给对方观看 (子卡片组)
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:215`
+[`Rush/Utilities/RDCost.lua:215`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L215)
 
 ```lua
 function RushDuel.CostShowGroupHand(filter, check, min, max, set_label, set_object)

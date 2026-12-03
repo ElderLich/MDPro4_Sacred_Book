@@ -5,33 +5,36 @@ Alias: `RD.IsCanChangePosition`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsCanChangePosition(any card, any effect, any player, any reason) -> any
+RushDuel.IsCanChangePosition(Card card, [Effect effect], [int player], [int reason]) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-条件: 可否改变表示形式
-```
+Tests Card.IsCanChangePosition and excludes monsters in Maximum Mode. Use it when gathering candidates. RD.ChangePosition checks the Rush effect-specific protection on resolution, so a candidate can still resist the effect.
 
 ## Parameters
 
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
+- `card` `Card` — Monster to check.
+- `effect` `Effect` (optional) — Source effect accepted by the predicate. This implementation only inspects the card.
+- `player` `int` (optional) — Acting player accepted for use in card filters.
+- `reason` `int` (optional) — Reason mask accepted for use in card filters.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: Whether the card passes the core capability and Maximum Mode checks.
+
+## Example
+
+```lua
+-- Torna the Windweaver (c120105002.lua) passes this filter to its searches.
+function cm.posfilter(c,e,tp)
+    return RD.IsCanChangePosition(c,e,tp,REASON_EFFECT)
+end
+```
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:111`
+[`Rush/Utilities/RDCondition.lua:111`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L111)
 
 ```lua
 function RushDuel.IsCanChangePosition(card, effect, player, reason)

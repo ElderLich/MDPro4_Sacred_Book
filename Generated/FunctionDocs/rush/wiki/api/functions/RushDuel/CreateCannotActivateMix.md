@@ -5,12 +5,12 @@ Alias: `RD.CreateCannotActivateMix`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.CreateCannotActivateMix(any e, any desc, any player, any s_range, any o_range, any reset, any value) -> any
+RushDuel.CreateCannotActivateMix(e, desc, player, s_range, o_range, reset, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a player-targeting activation restriction with a client hint. Put the predicate that identifies prohibited activations in the last argument, after reset.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 不能发动卡的效果
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:297`
+[`Rush/Utilities/RDLimit.lua:297`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L297)
 
 ```lua
 function RushDuel.CreateCannotActivateMix(e, desc, player, s_range, o_range, reset, value)

@@ -5,12 +5,12 @@ Alias: `RD.FusionProcedureCheckStep`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.FusionProcedureCheckStep(any c, any mg, any sg, any fc, any sub, any rep, any func1, any func2, ... any) -> any
+RushDuel.FusionProcedureCheckStep(c, mg, sg, fc, sub, rep, func1, func2, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Recursively tries distinct cards for successive fixed slots and tracks whether a substitute remains available. When only a repeatable predicate is supplied, every remaining candidate must pass it.
 
 ### Upstream source comment
 
@@ -18,25 +18,12 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合手续 - 素材组合
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `mg` `any`: Type and behavior are not yet reviewed; see the source.
-- `sg` `any`: Type and behavior are not yet reviewed; see the source.
-- `fc` `any`: Type and behavior are not yet reviewed; see the source.
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `rep` `any`: Type and behavior are not yet reviewed; see the source.
-- `func1` `any`: Type and behavior are not yet reviewed; see the source.
-- `func2` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:231`
+[`Rush/Utilities/RDFusion.lua:231`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L231)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.FusionProcedureCheckStep(c, mg, sg, fc, sub, rep, func1, func2, ...)
@@ -60,3 +47,5 @@ function RushDuel.FusionProcedureCheckStep(c, mg, sg, fc, sub, rep, func1, func2
     return false
 end
 ```
+
+:::

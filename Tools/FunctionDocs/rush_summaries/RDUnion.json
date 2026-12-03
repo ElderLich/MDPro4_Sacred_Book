@@ -1,0 +1,8 @@
+{
+  "CheckUnionEquip": "Returns true if any EFFECT_UNION_TARGET on the proposed Union card ec accepts monster c. Its predicate receives the monster, the registered Union effect and the requesting effect.",
+  "RegisterUnionEffect": "Registers and returns the monster's ignition effect for equipping itself to another face-up monster you control. Also registers its equip limit and stores the eligibility predicate so other effects can check the same pairing.",
+  "UnionEquip": "Equips ec to c for player tp. On success, grants ec EFFECT_UNION_STATUS until a standard reset and returns true. Returns false if either card is missing or the equip fails.",
+  "UnionFilter": "Builds the equip-limit predicate for the Union card. It accepts its current equip target. The supplied target argument is unused.",
+  "UnionOperation": "Builds the resolution callback. Selects another eligible monster you control, attempts to equip the handler while it is related to the effect, then passes that monster to the optional operation. The optional limit runs afterward even if no monster was selected.",
+  "UnionTarget": "Builds the activation check for an open Spell & Trap Zone and a matching monster you control other than the handler. Announces an equip at activation and leaves monster selection to resolution."
+}

@@ -5,26 +5,17 @@ Alias: `RD.FieldToGraveSpecialSummonCondition`. Requires the matching Rush Duel 
 ## Signature
 
 ```lua
-RushDuel.FieldToGraveSpecialSummonCondition(any filter, any count, any location) -> any
+RushDuel.FieldToGraveSpecialSummonCondition(filter, count, location)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a hand summon condition that tests whether exactly count cards matching filter in your chosen location can leave while allowing the summoned monster a Monster Zone.
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `location` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:492`
+[`Rush/Utilities/RDSummon.lua:492`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L492)
 
 ```lua
 function RushDuel.FieldToGraveSpecialSummonCondition(filter, count, location)

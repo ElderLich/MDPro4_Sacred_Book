@@ -5,12 +5,12 @@ Alias: `RD.AddSummonProcedureOne`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.AddSummonProcedureOne(any card, any desc, any condition, any filter, any operation) -> any
+RushDuel.AddSummonProcedureOne(card, desc, condition, filter, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a one-Tribute alternative for a Level 7 or higher monster. The optional condition gates the summon, filter restricts the Tribute pool and operation receives the released materials.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加解放1只的妥协召唤手续
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:45`
+[`Rush/Utilities/RDSummon.lua:45`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L45)
 
 ```lua
 function RushDuel.AddSummonProcedureOne(card, desc, condition, filter, operation)

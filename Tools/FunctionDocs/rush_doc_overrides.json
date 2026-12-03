@@ -1,5 +1,291 @@
 {
   "functions": {
+    "AddContinuousEffect": {
+      "summary_en": ["Records effects on the card's Lua metatable so Rush scripts can recognize a monster with a Continuous Effect. Register each engine effect separately, or pass an effect returned by a helper that registered it. The recorder skips copied effects."],
+      "params": [
+        {"name":"c","type":"Card","description":"Card whose script declares the effects."},
+        {"name":"...","type":"Effect","description":"One or more Effect objects to record in declaration order."}
+      ],
+      "returns": [],
+      "example": [
+        "-- Botanical Lion (c120109052.lua) registers its ATK and control effects,",
+        "-- then records both for Rush card filters.",
+        "RD.AddContinuousEffect(c,e1,e2)"
+      ]
+    },
+    "IsHasContinuousEffect": {
+      "summary_en": ["Looks up continuous effects recorded with RD.AddContinuousEffect. For a monster in Maximum Mode the lookup also checks its attached components. Use the returned table as a truthy value in filters."],
+      "params": [
+        {"name":"card","type":"Card","description":"Monster being checked."}
+      ],
+      "returns": [{"type":"table|nil","description":"Recorded effect list, or nil when neither the card nor its Maximum components have one."}],
+      "example": [
+        "-- Ancient Gear Tyranno (c120271005.lua) looks for an EARTH Machine with a Continuous Effect.",
+        "return c:IsFaceup() and RD.IsHasContinuousEffect(c)",
+        "    and c:IsAttribute(ATTRIBUTE_EARTH) and c:IsRace(RACE_MACHINE)"
+      ]
+    },
+    "IsDefense": {
+      "summary_en": ["Tests the card's current DEF for exact equality. Rush monsters in Maximum Mode fail this check, including a search for 0 DEF."],
+      "params": [
+        {"name":"card","type":"Card","description":"Candidate whose current DEF is tested."},
+        {"name":"def","type":"int","description":"Exact DEF required."}
+      ],
+      "returns": [{"type":"bool","description":"Whether the candidate has that DEF outside Maximum Mode."}],
+      "example": [
+        "-- Satellite Soldier (c120109027.lua) also requires a face-up Level 6 or lower monster.",
+        "return c:IsFaceup() and c:IsLevelBelow(6) and RD.IsDefense(c,1000)"
+      ]
+    },
+    "IsCanChangePosition": {
+      "summary_en": ["Tests Card.IsCanChangePosition and excludes monsters in Maximum Mode. Use it when gathering candidates. RD.ChangePosition checks the Rush effect-specific protection on resolution, so a candidate can still resist the effect."],
+      "params": [
+        {"name":"card","type":"Card","description":"Monster to check."},
+        {"name":"effect","type":"Effect","optional":true,"description":"Source effect accepted by the predicate. This implementation only inspects the card."},
+        {"name":"player","type":"int","optional":true,"description":"Acting player accepted for use in card filters."},
+        {"name":"reason","type":"int","optional":true,"description":"Reason mask accepted for use in card filters."}
+      ],
+      "returns": [{"type":"bool","description":"Whether the card passes the core capability and Maximum Mode checks."}],
+      "example": [
+        "-- Torna the Windweaver (c120105002.lua) passes this filter to its searches.",
+        "function cm.posfilter(c,e,tp)",
+        "    return RD.IsCanChangePosition(c,e,tp,REASON_EFFECT)",
+        "end"
+      ]
+    },
+    "ChangePosition": {
+      "summary_en": ["Changes battle position during resolution after filtering cards protected by the Rush EFFECT_CANNOT_CHANGE_POSITION_EFFECT marker. With pos omitted, Attack Position goes to face-up Defense and Defense Position goes to face-up Attack. Use pos for a specific destination. Use RD.IsCanChangePosition when selecting candidates to exclude Maximum Mode."],
+      "params": [
+        {"name":"target","type":"Card|Group|Effect","description":"Cards to change, or an Effect whose handler supplies the card."},
+        {"name":"effect","type":"Effect","description":"Resolving effect passed to protection callbacks."},
+        {"name":"player","type":"int","description":"Acting player passed to protection callbacks."},
+        {"name":"reason","type":"int","description":"Reason mask passed to protection callbacks."},
+        {"name":"pos","type":"int","optional":true,"description":"Explicit destination such as POS_FACEUP_ATTACK."}
+      ],
+      "returns": [{"type":"int","description":"Count returned by Duel.ChangePosition, or 0 if all cards were filtered out."}],
+      "example": [
+        "-- Unknown Flyleon (c120109013.lua) selects a face-down monster and turns it to Attack.",
+        "RD.ChangePosition(g,e,tp,REASON_EFFECT,POS_FACEUP_ATTACK)"
+      ]
+    },
+    "CostSendGraveToDeck": {
+      "summary_en": ["Builds an activation cost that returns selected cards from the player's GY to the Deck with REASON_COST. The legality check counts cards passing filter. Include the appropriate cost-movement predicate there. Payment confirms the selection to the opponent and uses SEQ_DECKSHUFFLE."],
+      "params": [
+        {"name":"filter","type":"function","description":"Receives card, e, tp, eg, ep, ev, re, r, rp."},
+        {"name":"min","type":"int|function","description":"Minimum count, or callback evaluated with the cost arguments and chk."},
+        {"name":"max","type":"int|function","description":"Maximum count, or callback evaluated with the same arguments."},
+        {"name":"set_label_before","type":"function","optional":true,"description":"Receives the selected Group and supplies the Effect label before movement."},
+        {"name":"set_object_before","type":"function","optional":true,"description":"Receives the selected Group and supplies the label object before movement."},
+        {"name":"set_label_after","type":"function","optional":true,"description":"Receives the operated Group and supplies the Effect label after movement."},
+        {"name":"set_object_after","type":"function","optional":true,"description":"Receives the operated Group and supplies the label object after movement."}
+      ],
+      "returns": [{"type":"function","description":"Cost callback for Effect.SetCost. It tests the minimum at chk==0 and performs selection and movement when paying."}],
+      "example": [
+        "-- Dark Revelation (c120105013.lua) must return exactly four eligible Spellcasters.",
+        "function cm.costfilter(c)",
+        "    return c:IsRace(RACE_SPELLCASTER) and c:IsAbleToDeckOrExtraAsCost()",
+        "end",
+        "cm.cost=RD.CostSendGraveToDeck(cm.costfilter,4,4)"
+      ]
+    },
+    "ValueEffectIndesType": {
+      "summary_en": ["Builds the value callback for protection from destruction by card effects. When an effect would destroy the monster, the callback selects the type mask for the responsible player and tests the destroying effect's active type. Rush helpers also call it with nil to inspect the two masks before attaching more protection."],
+      "params": [
+        {"name":"self_type","type":"int","optional":true,"description":"Types of effects from the protective effect's owner to block. Defaults to 0."},
+        {"name":"opponent_type","type":"int","optional":true,"description":"Types of effects from the other player to block. Defaults to 0."},
+        {"name":"ignore","type":"bool","optional":true,"description":"When true, an existing protection using this value is omitted from the helper's duplicate-coverage check."}
+      ],
+      "returns": [{"type":"function","description":"Value callback (effect, destroying_effect, reason_player). Called with nil it returns ignore, self mask and opponent mask."}],
+      "example": [
+        "-- Defender of Dragon Sorcerers (c120120031.lua) gives protection from the opponent's effects.",
+        "cm.indval=RD.ValueEffectIndesType(0,TYPE_MONSTER+TYPE_SPELL+TYPE_TRAP)"
+      ]
+    },
+    "IsCanAttachEffectIndes": {
+      "summary_en": ["Checks whether the proposed value would add a new type of destruction protection to the card. Only protections labeled FLAG_ATTACH_EFFECT are compared. An existing blanket value of 1 blocks another grant. Use this check in the selection filter before RD.AttachEffectIndes."],
+      "params": [
+        {"name":"card","type":"Card","description":"Candidate receiving protection."},
+        {"name":"player","type":"int","description":"Acting player supplied by the card script. The comparison uses the effects' handler and owner players."},
+        {"name":"value","type":"function","description":"Value callback from RD.ValueEffectIndesType, callable with nil to inspect the masks."}
+      ],
+      "returns": [{"type":"bool","description":"Whether either of the proposed type masks adds coverage."}],
+      "example": [
+        "-- Defender of Dragon Sorcerers (c120120031.lua) checks the value it will apply.",
+        "function cm.filter(c,tp)",
+        "    return RD.IsCanAttachEffectIndes(c,tp,cm.indval)",
+        "end"
+      ]
+    },
+    "AttachEffectIndes": {
+      "summary_en": ["Registers protection from effect destruction on one card. The source effect's handler player becomes the owner player for the self/opponent masks. The FLAG_ATTACH_EFFECT label lets later grants compare this protection with existing ones."],
+      "params": [
+        {"name":"e","type":"Effect","description":"Resolving source effect."},
+        {"name":"card","type":"Card","description":"Monster receiving protection."},
+        {"name":"value","type":"int|function","description":"Use 1 for blanket protection, or a callback from RD.ValueEffectIndesType for specific effects."},
+        {"name":"desc","type":"int","optional":true,"description":"Client hint description identifier. Pass nil to omit the hint."},
+        {"name":"reset","type":"int","optional":true,"description":"Duration of the applied effect."},
+        {"name":"forced","type":"bool","optional":true,"description":"Passed to Card.RegisterEffect when attaching the effect."}
+      ],
+      "returns": [{"type":"Effect","description":"Registered protection effect."}],
+      "example": [
+        "-- Defender of Dragon Sorcerers (c120120031.lua) protects its selected monster through the End Phase.",
+        "RD.AttachEffectIndes(e,g:GetFirst(),cm.indval,aux.Stringid(m,2),",
+        "    RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)"
+      ]
+    },
+    "ConditionSummonTurn": {
+      "summary_en": ["Condition callback for an effect usable during the turn its handler was Normal Summoned. It calls RD.IsSummonTurn on the handler and requires the Normal Summon reason, turn status and Rush summon-turn flag."],
+      "params": [
+        {"name":"e","type":"Effect","description":"Effect whose handler was Normal Summoned."}
+      ],
+      "returns": [{"type":"bool","description":"Whether the handler satisfies the Normal Summon turn requirement."}],
+      "example": [
+        "-- Royal Rebel's Blues (c120109004.lua) restricts its ignition effect this way.",
+        "e1:SetCondition(RD.ConditionSummonTurn)"
+      ]
+    },
+    "ConditionSummonOrSpecialSummonMainPhase": {
+      "summary_en": ["Condition callback for an effect usable in the Main Phase in which its handler was Normal or Special Summoned. The Rush bootstrap records that phase on a successful summon and resets the marker at the end of the Main Phase."],
+      "params": [
+        {"name":"e","type":"Effect","description":"Effect whose handler is checked."}
+      ],
+      "returns": [{"type":"bool","description":"Whether its summon reason, turn status and Main Phase marker match."}],
+      "example": [
+        "-- Cyber Search Dragon (c120109022.lua) gates its revival effect on its own summon.",
+        "e1:SetCondition(RD.ConditionSummonOrSpecialSummonMainPhase)"
+      ]
+    },
+    "SendDeckTopToGraveAndExists": {
+      "summary_en": ["Sends the top card_count cards of player's Deck to the GY with Duel.DiscardDeck and REASON_EFFECT. A positive movement count enables the optional check on Duel.GetOperatedGroup(). Include a location test in filter when the follow-up specifically requires arrival in the GY."],
+      "params": [
+        {"name":"player","type":"int","description":"Player whose Deck supplies the cards."},
+        {"name":"card_count","type":"int","description":"Number of cards to send."},
+        {"name":"filter","type":"function","optional":true,"description":"Predicate on the operated cards. Omit it when any positive movement count suffices."},
+        {"name":"count","type":"int","optional":true,"description":"Minimum matching operated cards. Supply this when using filter."},
+        {"name":"expect","type":"Card|Group|nil","optional":true,"description":"Card or Group excluded from that check."}
+      ],
+      "returns": [{"type":"bool","description":"Whether any cards were moved and the optional operated-group check passed."}],
+      "example": [
+        "-- Harpie Cielo (c120102003.lua) offers a follow-up if the operated cards contain a listed Harpie.",
+        "if RD.SendDeckTopToGraveAndExists(tp,3,cm.exfilter,1,nil) then",
+        "    -- Offer the card's recovery effect.",
+        "end"
+      ]
+    },
+    "IsOperatedGroupExists": {
+      "summary_en": ["Tests the Group from the most recent core operation. Read it immediately after that operation. Pass a location check in filter when the outcome depends on where a card ended up."],
+      "params": [
+        {"name":"filter","type":"function","optional":true,"description":"Predicate tested on each operated Card. Omit it to skip the check entirely."},
+        {"name":"count","type":"int","optional":true,"description":"Minimum required matches when a predicate is supplied."},
+        {"name":"expect","type":"Card|Group|nil","optional":true,"description":"Cards excluded from the matches."}
+      ],
+      "returns": [{"type":"bool","description":"True if filter is nil, otherwise the result of Group.IsExists."}],
+      "example": [
+        "-- Sevens Road Witch (c120115001.lua) checks its Special Summon result first,",
+        "-- then checks that the operated Group contains its named monster.",
+        "local summoned_named_card=RD.IsOperatedGroupExists(cm.exfilter,1,nil)"
+      ]
+    },
+    "SendToDeckAndExists": {
+      "summary_en": ["Returns eligible cards to their owners' Decks with REASON_EFFECT and SEQ_DECKSHUFFLE. It checks Rush return-to-Deck protection, expands Maximum Mode monsters to include their pieces, then optionally tests the operated Group. Include Card.IsLocation in the filter when a follow-up requires a particular destination."],
+      "params": [
+        {"name":"target","type":"Card|Group|Effect","description":"Cards to move, or an Effect whose handler supplies the card."},
+        {"name":"effect","type":"Effect","description":"Resolving effect checked by Rush return-to-Deck protection."},
+        {"name":"player","type":"int","description":"Acting player supplied to protection callbacks."},
+        {"name":"reason","type":"int","description":"Reason mask for the Rush protection check. The movement itself uses REASON_EFFECT."},
+        {"name":"filter","type":"function","optional":true,"description":"Predicate on each operated Card."},
+        {"name":"count","type":"int","optional":true,"description":"Minimum matching operated cards when filter is supplied."},
+        {"name":"expect","type":"Card|Group|nil","optional":true,"description":"Cards excluded from that check."}
+      ],
+      "returns": [{"type":"bool","description":"Whether the core returned a positive movement count and the optional filter passed."}],
+      "example": [
+        "-- The Trinity Dragiastar (c120109031.lua) counts named monsters that reached the Main Deck.",
+        "if RD.SendToDeckAndExists(g,e,tp,REASON_EFFECT) then",
+        "    local ct=Duel.GetOperatedGroup():FilterCount(cm.exfilter,nil)",
+        "    -- Its follow-up can destroy up to ct cards.",
+        "end"
+      ]
+    },
+    "EnableChangeCode": {
+      "summary_en": ["Registers a single-range EFFECT_CHANGE_CODE and adds the referenced passcode to the card's mention list. The chosen name applies while the card occupies the specified range and its optional condition holds."],
+      "params": [
+        {"name":"c","type":"Card","description":"Card whose name changes."},
+        {"name":"code","type":"int","description":"Replacement passcode."},
+        {"name":"location","type":"int","optional":true,"description":"Active locations. Defaults to the Monster Zone for an originally printed monster, otherwise the Spell & Trap Zone."},
+        {"name":"condition","type":"function","optional":true,"description":"Condition for the single effect."}
+      ],
+      "returns": [{"type":"Effect","description":"Registered name-changing effect, suitable for RD.AddContinuousEffect."}],
+      "example": [
+        "-- Proto-Cyber Dragon (c120231026.lua) uses Cyber Dragon's name in the Monster Zone.",
+        "RD.AddContinuousEffect(c,RD.EnableChangeCode(c,list[1]))"
+      ]
+    },
+    "CreateRaceCannotAttackEffect": {
+      "summary_en": ["Registers an attack restriction for monsters matching race and a player hint carrying the same race mask. The two side selectors are 0 or 1. Each enabled side becomes LOCATION_MZONE for the restriction. Use CreateAttackLimitEffect for a custom card predicate."],
+      "params": [
+        {"name":"e","type":"Effect","description":"Resolving source effect."},
+        {"name":"desc","type":"int","description":"Description ID for the restriction hint."},
+        {"name":"race","type":"int","description":"Race mask for the monsters that cannot attack."},
+        {"name":"player","type":"int","description":"Player registering the effects."},
+        {"name":"s_range","type":"int","description":"1 to restrict this player's monsters, 0 to leave them eligible."},
+        {"name":"o_range","type":"int","description":"1 to restrict the opponent's monsters, 0 to leave them eligible."},
+        {"name":"reset","type":"int","description":"Reset mask for both effects."}
+      ],
+      "returns": [{"type":"Effect","description":"Registered EFFECT_CANNOT_ATTACK restriction."},{"type":"Effect","description":"Registered Rush race restriction and client hint."}],
+      "example": [
+        "-- Royal Rebel's Blues (c120109004.lua) restricts its player's non-Fiends through the End Phase.",
+        "RD.CreateRaceCannotAttackEffect(e,aux.Stringid(m,1),RACE_ALL-RACE_FIEND,",
+        "    tp,1,0,RESET_PHASE+PHASE_END)"
+      ]
+    },
+    "CreateAttackLimitEffect": {
+      "summary_en": ["Registers a field effect that prevents attacks by cards in the supplied location masks which match target. With a nil target it covers every card in range. The restriction ignores immunity and lasts until reset."],
+      "params": [
+        {"name":"e","type":"Effect","description":"Resolving source effect."},
+        {"name":"target","type":"function|nil","description":"Effect target callback receiving the restriction effect and a candidate Card."},
+        {"name":"player","type":"int","description":"Player registering the field effect."},
+        {"name":"s_range","type":"int","description":"Locations on the registering player's side."},
+        {"name":"o_range","type":"int","description":"Locations on the other side."},
+        {"name":"reset","type":"int","description":"Reset mask for the restriction."}
+      ],
+      "returns": [{"type":"Effect","description":"Registered EFFECT_CANNOT_ATTACK field effect."}],
+      "example": [
+        "-- Ecliceras Drakon (c120109033.lua) prevents its player's Level 6 or lower Effect Monsters from attacking.",
+        "RD.CreateAttackLimitEffect(e,cm.atktg,tp,LOCATION_MZONE,0,RESET_PHASE+PHASE_END)",
+        "-- cm.atktg(e,c) returns c:IsType(TYPE_EFFECT) and c:IsLevelBelow(6)."
+      ]
+    },
+    "CreateHintEffect": {
+      "summary_en": ["Registers a player-targeted client hint lasting until reset. Use it alongside a separate effect when a card also imposes a gameplay restriction. Ecliceras Drakon installs this hint and then calls RD.CreateAttackLimitEffect to enforce its attack limit."],
+      "params": [
+        {"name":"e","type":"Effect","description":"Source effect whose handler owns the hint."},
+        {"name":"desc","type":"int","description":"Message description ID."},
+        {"name":"player","type":"int","description":"Player registering the hint."},
+        {"name":"s_range","type":"int","description":"1 to mark the registering player, 0 to omit."},
+        {"name":"o_range","type":"int","description":"1 to mark the opponent, 0 to omit."},
+        {"name":"reset","type":"int","description":"Reset mask which ends the hint."}
+      ],
+      "returns": [{"type":"Effect","description":"Registered hint effect."}],
+      "example": [
+        "-- Ecliceras Drakon (c120109033.lua), inside its operation.",
+        "RD.CreateHintEffect(e,aux.Stringid(m,1),tp,1,0,RESET_PHASE+PHASE_END)",
+        "RD.CreateAttackLimitEffect(e,cm.atktg,tp,LOCATION_MZONE,0,RESET_PHASE+PHASE_END)"
+      ]
+    },
+    "CanDraw": {
+      "summary_en": ["Offers an optional draw during resolution. It checks draw legality, prompts the drawing player, and calls Duel.Draw with REASON_EFFECT if accepted. Use Duel.IsPlayerCanDraw for an activation-stage legality check that must not prompt the player."],
+      "params": [
+        {"name":"desc","type":"int","description":"Yes/no description ID."},
+        {"name":"player","type":"int","description":"Player who answers the prompt and draws."},
+        {"name":"count","type":"int","description":"Number of cards to draw."},
+        {"name":"break_effect","type":"bool","optional":true,"description":"If true, calls Duel.BreakEffect after acceptance and before drawing."}
+      ],
+      "returns": [{"type":"int","description":"Duel.Draw's count on acceptance, or 0 if the draw is unavailable or declined."}],
+      "example": [
+        "-- Heavenly Gift (c120150050.lua) offers two cards if the monsters sent to the GY total at least 10 Levels.",
+        "RD.CanDraw(aux.Stringid(m,1),tp,2)"
+      ]
+    },
     "Init": {
       "summary_en": ["Initializes Rush rules, tracking flags and function overrides, and schedules the opening-turn setup. The pinned special.lua calls this through Auxiliary.PreloadUds; an MDPro4 integration may install its own bootstrap. This function is not guarded against repeated calls: do not call it from every card script."],
       "returns": []
@@ -828,6 +1114,53 @@
     }
   },
   "constants": {
+    "CARD_CODE_OTS": "Passcode 120000010 for OuTerverSe. Use it in card-name tests and effects that refer to that name.",
+    "CARD_CODE_FuSiGiNaKoBiTo": "Passcode 120000011 for The Mysterious Liliputians. Lua identifiers preserve this capitalization.",
+    "CARD_CODE_ZeILuNoIBuTsu": "Passcode 120000012 for The Legacy of Zeil. Lua identifiers preserve this capitalization.",
+    "EFFECT_CANNOT_SINGLE_TRIBUTE": "Rush player marker for a one-Tribute restriction. RD.IsCanAttachOpponentTribute checks it together with EFFECT_CANNOT_DOUBLE_TRIBUTE.",
+    "EFFECT_CANNOT_DOUBLE_TRIBUTE": "Rush player marker for a two-Tribute restriction. RD.IsCanAttachDoubleTribute and RD.IsCanAttachTripleTribute reject grants to monsters controlled by an affected player.",
+    "EFFECT_PLAYER_CANNOT_ATTACK": "Rush player marker recorded alongside an attack ban. RD.IsPlayerCanUseRaceAttack checks it before testing individual race restrictions.",
+    "EFFECT_PLAYER_RACE_CANNOT_ATTACK": "Rush player marker whose value holds the blocked race mask. RD.CreateRaceCannotAttackEffect registers it alongside the attack restriction.",
+    "EFFECT_PLAYER_CANNOT_ACTIVATE_TRAP": "Rush player marker for a Trap activation ban. RD.IsPlayerCanActivateTrap checks it when testing an activation restriction.",
+    "EFFECT_PLAYER_CANNOT_ACTIVATE_TRAP_BATTLE": "Rush player marker for a Battle Phase Trap activation ban. RD.IsPlayerCanActivateTrapBattle also checks the general Trap ban.",
+    "EFFECT_ATTACK_NOT_CHAIN_TRAP": "Marker for an attached effect that prevents the opponent from activating a Trap in response to that monster's attack declaration. The grant helper checks it to avoid duplicating the restriction.",
+    "EFFECT_DOUBLE_FUSION_MATERIAL": "Marks a card that can fill two Fusion Material slots for a specific code. RD.IsCanBeDoubleFusionMaterial compares the effect value with the requested code and checks the optional target callback.",
+    "EFFECT_ONLY_FUSION_SUMMON": "Marker for monsters restricted to Fusion Summons. RD.OnlyFusionSummon registers it alongside the EFFECT_SPSUMMON_CONDITION that enforces the restriction.",
+    "EFFECT_CANNOT_TO_HAND_EFFECT": "Return-to-hand protection read by the Rush movement helpers. An effect value of 1 blocks the move, or a value callback can decide for the specific effect, reason and player.",
+    "EFFECT_CANNOT_TO_DECK_EFFECT": "Return-to-Deck protection checked by RD.FilterToDeckTarget before Rush movement. An effect with EFFECT_FLAG_IGNORE_IMMUNE passes this filter directly.",
+    "EFFECT_CANNOT_CHANGE_POSITION_EFFECT": "Rush position-change protection. RD.ChangePosition skips a card if its protection has value 1 or a value callback that accepts the resolving effect, reason and player.",
+    "EFFECT_NO_COST_SEND_HAND_TO_GRAVE": "Rush player effect that can waive a hand-to-GY cost through RD.NoCostCheck. A value of 1 or a matching value callback grants the waiver.",
+    "EFFECT_CANNOT_BE_RITUAL_MATERIAL": "Rush protection checked by the Ritual material filter. A value of 1 excludes the card, or a value callback can exclude it for SUMMON_TYPE_RITUAL.",
+    "EFFECT_RITUAL_MATERIAL": "Player effect supplying an alternative Rush Ritual material route. The route's target builds an additional material group and its operation handles material movement.",
+    "EFFECT_UNION_FUSION_MATERIAL": "Marks a Union card able to satisfy two named Fusion Material slots. The Rush checker reads the two passcodes from the effect's labels and accepts either order.",
+    "EFFECT_UNION_TARGET": "Stores a Union monster's equip-target filter as an effect value. RD.CheckUnionEquip consults these filters when checking a proposed equip target.",
+    "FLAG_SUMMON_TURN": "Card flag set on a successful Normal or Special Summon. Rush turn predicates combine it with the summon reason and status. It resets by the End Phase.",
+    "FLAG_FLIP_TURN": "Card flag set when a monster flips face-up. The bootstrap shows a client hint and clears it by the End Phase.",
+    "FLAG_SUMMON_MAIN_PHASE": "Card flag for a successful Normal or Special Summon in the Main Phase. It expires at the phase boundary so same-phase effects cannot carry into a later Main Phase.",
+    "FLAG_FLIP_MAIN_PHASE": "Card flag checked by RD.IsFlipMainPhase when a monster flipped face-up during this Main Phase. It resets at the phase boundary.",
+    "FLAG_ATTACK_ANNOUNCED": "Player flag recorded on attack declaration and reset in the Damage Step. RD.IsAttacking uses this to identify an attack already in progress.",
+    "FLAG_ATTACH_EFFECT": "Label used by RD.CreateSingleEffect on granted effects. RD.GetAttachEffects uses it to find existing grants when checking whether another would add anything.",
+    "FLAG_CANNOT_ATTACK_NEXT_TURN": "Card-script flag marking an existing next-turn attack restriction. Check it before granting another restriction with the same duration.",
+    "FLAG_CANNOT_ATTACK_UNTIL_NEXT_TURN": "Card-script flag marking an attack restriction lasting through the specified next turn. Set it with the restriction's reset mask after the effect applies.",
+    "FLAG_HAS_DRAW_IN_MAIN_PHASE": "Player flag recorded when that player draws in a Main Phase. The bootstrap clears it at the end of that Main Phase.",
+    "FLAG_HAS_DRAW_IN_TURN": "Player flag recorded when that player draws. It remains through the turn until its End Phase reset.",
+    "FLAG_SKIP_MAIN_PHASE": "Player flag set by the Rush skip-Main-Phase action. RD.IsMainPhase checks it when deciding whether Main Phase conditions are available.",
+    "FLAG_MAX_ATTACK_TWICE_NEXT_TURN": "Player flag recording an existing two-attack limit for the opponent's next turn. Card scripts pair it with the attack-count restriction to avoid applying duplicates.",
+    "HINTMSG_MAXSUMMON": "Description ID for the Maximum Summon procedure from the hand.",
+    "HINTMSG_MAXMATERIAL": "Maximum Summon selection prompt. With the center monster already chosen, RD.MaximumSummonTarget uses it to select the two side pieces.",
+    "HINTMSG_FUSION_MATERIAL": "Selection prompt shown when choosing cards for a Rush Fusion Summon.",
+    "HINTMSG_RITUAL_MATERIAL": "Selection prompt shown when choosing cards for a Rush Ritual Summon.",
+    "HINTMSG_OPERATE_COUNT": "Prompt shown when the player chooses how many cards an operation will affect.",
+    "HINTMSG_ANNOUNCE_MONSTER": "Prompt to declare a non-Legend monster.",
+    "HINTMSG_ANNOUNCE_LEGEND": "Prompt to declare a Legend monster.",
+    "HINTMSG_SUMMON_TURN": "Client hint for a monster Normal Summoned this turn. Used when registering FLAG_SUMMON_TURN.",
+    "HINTMSG_SPSUMMON_TURN": "Client hint for a monster Special Summoned this turn. Used when registering FLAG_SUMMON_TURN.",
+    "HINTMSG_FILP_TURN": "System string 1071, Flip, used as the Rush flip-turn flag's client hint. The identifier is spelled FILP in the library.",
+    "HINTMSG_EFFECT_USED": "Client hint indicating that the marked effect has already been used this turn.",
+    "SUMMON_VALUE_ZERO": "Value bit marking a Rush alternative Normal Summon procedure using zero Tributes. RD.GetTributeCount reads the procedure's value bits.",
+    "SUMMON_VALUE_ONE": "Value bit marking a Rush alternative Tribute Summon procedure using one Tribute.",
+    "SUMMON_VALUE_TWO": "Value bit marking a Rush alternative Tribute Summon procedure using two Tributes.",
+    "SUMMON_VALUE_THREE": "Value bit marking a Rush alternative Tribute Summon procedure using three Tributes.",
     "TYPE_LEGEND": "Rush Legend type bit. The value 0x8 has a different meaning in standard formats; use only with Rush data and helpers.",
     "TYPE_MAXIMUM": "Rush Maximum monster type bit. The value 0x8000 overlaps the standard Token bit; use only with Rush data and helpers.",
     "SUMMON_TYPE_MAXIMUM": "Summon-type identifier used by the pinned Rush Maximum procedure.",

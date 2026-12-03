@@ -5,12 +5,12 @@ Alias: `RD.AttachDisableContinuous`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.AttachDisableContinuous(any e, any card, any desc, any reset, any forced) -> any
+RushDuel.AttachDisableContinuous(e, card, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns EFFECT_DISABLE on card to negate its continuous effects until reset.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 永续效果无效化
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:198`
+[`Rush/Utilities/RDAttach.lua:198`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L198)
 
 ```lua
 function RushDuel.AttachDisableContinuous(e, card, desc, reset, forced)

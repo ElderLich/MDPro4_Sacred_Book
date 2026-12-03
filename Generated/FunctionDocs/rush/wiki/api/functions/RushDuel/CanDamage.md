@@ -5,12 +5,12 @@ Alias: `RD.CanDamage`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CanDamage(any desc, any player, any damage, any break_effect) -> any
+RushDuel.CanDamage(desc, player, damage, break_effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers player the choice to deal a positive amount of effect damage to the opponent. An optional break occurs before damage. Returns the damage result or zero if declined.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 伤害
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `damage` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:616`
+[`Rush/Utilities/RDAction.lua:616`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L616)
 
 ```lua
 function RushDuel.CanDamage(desc, player, damage, break_effect)

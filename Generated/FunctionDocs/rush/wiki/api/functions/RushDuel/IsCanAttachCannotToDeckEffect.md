@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachCannotToDeckEffect`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachCannotToDeckEffect(any card, any value) -> any
+RushDuel.IsCanAttachCannotToDeckEffect(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns false if a labeled EFFECT_CANNOT_TO_DECK_EFFECT already has the blanket value 1. The check does not compare the proposed value with individual callback protections.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 不会因效果回到手卡
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:335`
+[`Rush/Utilities/RDCondition.lua:335`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L335)
 
 ```lua
 function RushDuel.IsCanAttachCannotToDeckEffect(card, value)

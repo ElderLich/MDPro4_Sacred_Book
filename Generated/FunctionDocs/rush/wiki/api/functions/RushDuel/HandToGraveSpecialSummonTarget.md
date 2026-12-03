@@ -5,25 +5,17 @@ Alias: `RD.HandToGraveSpecialSummonTarget`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.HandToGraveSpecialSummonTarget(any filter, any count) -> any
+RushDuel.HandToGraveSpecialSummonTarget(filter, count)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cancelable selection of exactly count matching hand cards other than the monster being summoned. Keeps the Group alive on the effect for the operation and returns whether the selection succeeded.
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:465`
+[`Rush/Utilities/RDSummon.lua:465`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L465)
 
 ```lua
 function RushDuel.HandToGraveSpecialSummonTarget(filter, count)

@@ -5,12 +5,12 @@ Alias: `RD.GetAttachEffects`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetAttachEffects(any card, any code) -> any
+RushDuel.GetAttachEffects(card, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a Lua array of effects on card with the requested code and the FLAG_ATTACH_EFFECT label set by CreateSingleEffect.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 获取附加的效果
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:291`
+[`Rush/Utilities/RDBase.lua:291`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L291)
 
 ```lua
 function RushDuel.GetAttachEffects(card, code)

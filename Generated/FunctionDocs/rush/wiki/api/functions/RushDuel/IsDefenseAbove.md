@@ -5,12 +5,12 @@ Alias: `RD.IsDefenseAbove`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsDefenseAbove(any card, any def) -> any
+RushDuel.IsDefenseAbove(card, def)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Requires the core's inclusive current-DEF threshold and excludes monsters in Maximum Mode. A card at exactly the specified DEF qualifies if the core recognizes its DEF.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 守备力在 def 以上
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `def` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:95`
+[`Rush/Utilities/RDCondition.lua:95`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L95)
 
 ```lua
 function RushDuel.IsDefenseAbove(card, def)

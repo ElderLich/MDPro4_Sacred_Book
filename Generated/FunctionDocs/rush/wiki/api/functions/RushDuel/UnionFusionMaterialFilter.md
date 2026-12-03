@@ -5,12 +5,12 @@ Alias: `RD.UnionFusionMaterialFilter`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.UnionFusionMaterialFilter(any c, any fc) -> any
+RushDuel.UnionFusionMaterialFilter(c, fc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts a face-up card that can serve as material for fc and return to the Deck or Extra Deck as a cost. Its caller searches both the Monster Zones and Spell &amp; Trap Zones.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 同盟融合术: 素材过滤
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `fc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:324`
+[`Rush/Utilities/RDFusion.lua:324`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L324)
 
 ```lua
 function RushDuel.UnionFusionMaterialFilter(c, fc)

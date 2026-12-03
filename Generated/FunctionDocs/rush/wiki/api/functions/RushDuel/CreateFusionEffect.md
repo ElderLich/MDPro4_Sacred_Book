@@ -15,20 +15,20 @@ Legality checks do not choose the monster or materials. Resolution rebuilds both
 
 ## Parameters
 
-- `card` `Card`: Card receiving the unregistered summoning Effect.
-- `matfilter` `function|nil` (optional): Filter for the ordinary material pool, called with a Card.
-- `spfilter` `function|nil` (optional): Summon-candidate filter receiving card, effect, player, material Group, optional route filter and check flags.
-- `exfilter` `function|nil` (optional): Filter for extra material locations; separate from matfilter.
-- `s_range` `int` (optional): Extra material locations on the player side; default 0. These add to the ordinary pool.
-- `o_range` `int` (optional): Extra material locations on the opponent side; default 0.
-- `mat_check` `function|nil` (optional): Whole-material-Group restriction evaluated with player, selected Group and summon candidate (plus Fusion check flags for Fusion).
-- `mat_move` `function` (optional): Material-movement callback (player, selected Group, effect); defaults to the matching FusionToGrave or RitualToGrave helper.
-- `target_action` `function|nil` (optional): Additional target-stage action; not called for chk==0.
-- `operation_action` `function|nil` (optional): Additional resolution callback (e,tp,eg,ep,ev,re,r,rp,materials,summon_card) after the executor returns; not proof of a positive summon count.
-- `limit_action` `function|nil` (optional): Runs after resolution cleanup even when no candidate remains.
-- `sum_pos` `int` (optional): Allowed summon positions; defaults to POS_FACEUP.
-- `including_self` `bool` (optional): Require the handler among selected materials; default false.
-- `self_leave` `bool` (optional): Exclude the handler from materials and account for its departure when checking zones; default false.
+- `card` `Card` — Card receiving the unregistered summoning Effect.
+- `matfilter` `function|nil` (optional) — Filter for the ordinary material pool, called with a Card.
+- `spfilter` `function|nil` (optional) — Summon-candidate filter receiving card, effect, player, material Group, optional route filter and check flags.
+- `exfilter` `function|nil` (optional) — Filter for extra material locations; separate from matfilter.
+- `s_range` `int` (optional) — Extra material locations on the player side; default 0. These add to the ordinary pool.
+- `o_range` `int` (optional) — Extra material locations on the opponent side; default 0.
+- `mat_check` `function|nil` (optional) — Whole-material-Group restriction evaluated with player, selected Group and summon candidate (plus Fusion check flags for Fusion).
+- `mat_move` `function` (optional) — Material-movement callback (player, selected Group, effect); defaults to the matching FusionToGrave or RitualToGrave helper.
+- `target_action` `function|nil` (optional) — Additional target-stage action; not called for chk==0.
+- `operation_action` `function|nil` (optional) — Additional resolution callback (e,tp,eg,ep,ev,re,r,rp,materials,summon_card) after the executor returns; not proof of a positive summon count.
+- `limit_action` `function|nil` (optional) — Runs after resolution cleanup even when no candidate remains.
+- `sum_pos` `int` (optional) — Allowed summon positions; defaults to POS_FACEUP.
+- `including_self` `bool` (optional) — Require the handler among selected materials; default false.
+- `self_leave` `bool` (optional) — Exclude the handler from materials and account for its departure when checking zones; default false.
 
 ## Returns
 
@@ -36,7 +36,7 @@ Legality checks do not choose the monster or materials. Resolution rebuilds both
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:365`
+[`Rush/Utilities/RDFusion.lua:365`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L365)
 
 ```lua
 function RushDuel.CreateFusionEffect(card, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, target_action, operation_action, limit_action, sum_pos, including_self, self_leave)

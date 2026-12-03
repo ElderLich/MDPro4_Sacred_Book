@@ -14,15 +14,9 @@ Offers an optional Ritual Summon using previously chosen materials. Pass the mat
 
 ## Parameters
 
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `Card|Group`: Previously selected materials.
-- `spfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat_move` `function`: Called with tp, mat and e.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `int`: Allowed summon positions.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
+- `mat` `Card|Group` — Previously selected materials.
+- `mat_move` `function` — Called with tp, mat and e.
+- `pos` `int` — Allowed summon positions.
 
 ## Returns
 
@@ -30,7 +24,9 @@ Offers an optional Ritual Summon using previously chosen materials. Pass the mat
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:442`
+[`Rush/Utilities/RDRitual.lua:442`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L442)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CanRitualSummonWithMaterial(desc, type, mat, spfilter, mat_move, e, tp, pos, break_effect)
@@ -67,3 +63,5 @@ function RushDuel.CanRitualSummonWithMaterial(desc, type, mat, spfilter, mat_mov
     return rc
 end
 ```
+
+:::

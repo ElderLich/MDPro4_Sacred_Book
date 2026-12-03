@@ -1,0 +1,22 @@
+{
+  "CreateCannotAttackEffect": "Pass 1 for each affected player. Blocks attacks by monsters on those sides regardless of immunity and adds a player marker visible to other Rush effects. Returns the restriction and the marker.",
+  "CreateCannotDirectAttackEffect": "Blocks direct attacks by monsters in the supplied location ranges until reset, regardless of immunity. Use target to narrow the affected monsters. Returns the registered effect.",
+  "CreateCannotSelectBattleTargetEffect": "Restricts which battle targets affected attackers may select. The target callback chooses attackers and value identifies forbidden defenders. The restriction checks condition and the absence of the Rush attack-declaration flag. Returns the field effect.",
+  "CreateCannotSummonEffect": "Registers and returns a Normal Summon restriction on the selected players until reset. Pass target to limit which monsters they cannot Summon.",
+  "CreateCannotSetMonsterEffect": "Blocks affected players from Normal Setting monsters and from Special Summoning them face-down. An optional target narrows both restrictions. Returns the two effects in that order.",
+  "CreateCannotSpecialSummonEffect": "Registers and returns a player restriction on Special Summons. Use target to distinguish attempted Summons by monster, position, player, or summoning effect.",
+  "CreateCannotFaceupSpecialSummonEffect": "Registers and returns a position restriction on Special Summons whose proposed position mask includes a face-up position. A supplied target further filters the monster.",
+  "CreateOnlySoleAttackEffect": "Records the first attacker's field ID under a player flag. While that flag persists, other monsters in the affected location ranges cannot declare attacks.",
+  "CreateOnlySoleDirectAttackEffect": "Records the first direct attacker's field ID and prevents other affected monsters from attacking directly. A disabled direct attack clears the player flag so a later attacker can qualify.",
+  "CreateOnlyThisAttackEffect": "Uses the source effect's handler as the only monster allowed to declare attacks among monsters in the specified location ranges until reset.",
+  "CreateOnlyThatAttackEffect": "Marks the specified card and prevents other affected monsters from declaring attacks. The exception follows that marked instance through being Set and ends when its flags reset.",
+  "CreateLimitAttackCountEffect": "Counts attack declarations after registration. Once count is reached, the selected players cannot declare another attack until reset. Returns the restriction and its counting listener.",
+  "CreateCannotActivateMix": "Registers and returns a player-targeting activation restriction with a client hint. Put the predicate that identifies prohibited activations in the last argument, after reset.",
+  "CreateCannotActivateEffect": "Blocks activations that satisfy value for the selected players until reset. This wrapper accepts the predicate immediately after desc and returns the registered restriction.",
+  "CreateCannotActivateTrapTurn": "Prevents the selected players from activating Trap Cards for the rest of the turn. Returns the activation restriction and the player marker checked by other Rush scripts.",
+  "CreateCannotActivateTrapBattle": "Blocks Trap Card activations by the selected players during the Battle Phase of this turn. Returns the activation restriction and its Battle Phase marker.",
+  "CreateCannotActivateSameCodeEffect": "Stops player from activating effects of cards currently named code for the rest of the turn. Returns the restriction on the first call, or nil if that player's flag is already set.",
+  "CreateActivateCountLimitEffect": "Counts matching chain links activated by player and blocks further matching activations at count. Returns the restriction. Negated activations still count because this snapshot never registers the listener that subtracts them.",
+  "CreateNoBattleDamageEffect": "Prevents the selected players from taking battle damage until reset. Returns the player-targeting effect with the supplied client hint.",
+  "CreateNoEffectDamageEffect": "Registers a damage-changing effect and an effect-damage prevention effect for the selected players, both using value. Returns both so the caller can adjust either effect."
+}

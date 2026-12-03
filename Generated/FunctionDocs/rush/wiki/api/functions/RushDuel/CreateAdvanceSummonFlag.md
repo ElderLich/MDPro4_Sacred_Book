@@ -5,12 +5,12 @@ Alias: `RD.CreateAdvanceSummonFlag`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.CreateAdvanceSummonFlag(any card, any flag) -> any
+RushDuel.CreateAdvanceSummonFlag(card, flag)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Normal Summon success listener that flags the card only when it was Tribute Summoned. Later effects can read the flag until a standard reset.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 记录攻击表示上级召唤的状态
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:289`
+[`Rush/Utilities/RDSummon.lua:289`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L289)
 
 ```lua
 function RushDuel.CreateAdvanceSummonFlag(card, flag)

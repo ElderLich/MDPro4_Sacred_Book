@@ -5,12 +5,12 @@ Alias: `RD.IsCanChangeDef`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsCanChangeDef(any card) -> any
+RushDuel.IsCanChangeDef(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts a monster with current DEF of at least zero outside Maximum Mode. RD.AttachAtkDef uses this to decide whether to register the DEF modifier.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否改变守备力
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:107`
+[`Rush/Utilities/RDCondition.lua:107`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L107)
 
 ```lua
 function RushDuel.IsCanChangeDef(card)

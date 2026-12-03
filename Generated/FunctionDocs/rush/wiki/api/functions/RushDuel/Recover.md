@@ -5,12 +5,12 @@ Alias: `RD.Recover`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.Recover(any player, any recover) -> any
+RushDuel.Recover(player, recover)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Applies LP recovery with REASON_EFFECT and returns Duel.Recover's result. Each omitted argument defaults independently to the target player or amount recorded on the chain link.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted fr
 对玩家效果: 恢复 - 结算
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `recover` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:39`
+[`Rush/Utilities/RDTarget.lua:39`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L39)
 
 ```lua
 function RushDuel.Recover(player, recover)

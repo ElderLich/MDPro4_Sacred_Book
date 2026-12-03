@@ -5,12 +5,12 @@ Alias: `RD.GetBaseAttackOnTribute`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.GetBaseAttackOnTribute(any c) -> any
+RushDuel.GetBaseAttackOnTribute(c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the card's printed ATK or its Maximum ATK if it is currently in Maximum Mode. Negative values count as zero.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 获取被上级召唤解放时的基础攻击力
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:178`
+[`Rush/Utilities/RDFunction.lua:178`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L178)
 
 ```lua
 function RushDuel.GetBaseAttackOnTribute(c)

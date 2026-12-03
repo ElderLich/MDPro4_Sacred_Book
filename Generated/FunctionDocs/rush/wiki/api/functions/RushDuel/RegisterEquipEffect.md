@@ -14,11 +14,11 @@ Registers a Rush Equip Spell activation and its equip limit. The target argument
 
 ## Parameters
 
-- `card` `Card`: Equip Spell.
-- `condition` `function|nil`: Activation condition, or nil.
-- `cost` `function|nil`: Cost callback, or nil.
-- `target` `function`: Predicate receiving card, effect, player and a legality-check flag.
-- `property` `int|nil`: Optional activation property flags.
+- `card` `Card` — Equip Spell.
+- `condition` `function|nil` — Activation condition, or nil.
+- `cost` `function|nil` — Cost callback, or nil.
+- `target` `function` — Predicate receiving card, effect, player and a legality-check flag.
+- `property` `int|nil` — Optional activation property flags.
 
 ## Returns
 
@@ -26,7 +26,9 @@ Registers a Rush Equip Spell activation and its equip limit. The target argument
 
 ## Source
 
-`Rush/Utilities/RDEquip.lua:5`
+[`Rush/Utilities/RDEquip.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDEquip.lua#L5)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.RegisterEquipEffect(card, condition, cost, target, property)
@@ -57,3 +59,5 @@ function RushDuel.RegisterEquipEffect(card, condition, cost, target, property)
     return e1
 end
 ```
+
+:::

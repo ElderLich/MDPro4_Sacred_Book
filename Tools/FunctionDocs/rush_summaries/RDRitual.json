@@ -1,0 +1,23 @@
+{
+  "CheckRitualMaterial": "Returns whether the pool contains a group satisfying the Ritual total, any required card and the active material-count bounds. Applies the partial-group check during the search.",
+  "ConfirmCardFilter": "Identifies materials to reveal to the opponent before movement. Accepts any card in hand and any face-down card in a Monster Zone.",
+  "GetRitualMaterial": "Returns a filtered material Group and its default maximum size. Excludes the Ritual Monster itself, checks material legality and its mat_filter, and caps the size at the smaller of the pool size and the required Level or ATK.",
+  "GetRitualMaterialGetter": "Returns the partial-group scoring function for the Ritual mode. Level modes use the smaller applicable Ritual Level and ATK modes use capped current ATK.",
+  "GetRitualSummonData": "Returns a feasibility boolean, a list of legal routes, the checking player and any required handler. Each route groups its material-granting effect (nil for the normal route), its candidate materials and the Extra Deck Ritual Monsters they can summon.",
+  "GetRitualTypeValue": "Returns the Ritual Monster's required total for the chosen mode. The threshold comes from its original Level, current Level, base ATK or current ATK. The equal-or-greater comparison is applied by the group checker.",
+  "IsCanBeRitualMaterial": "Checks the core's Ritual Material permission for cards in the hand, Deck or field. In every location it also rejects an explicit EFFECT_CANNOT_BE_RITUAL_MATERIAL whose value is 1 or whose callback forbids the Ritual Summon.",
+  "RitualCheckAdditional": "Builds a partial-selection predicate. For exact totals it rejects groups already over the threshold. For at-least totals it tests the sum without the newly considered card, and also honors any additional group check.",
+  "RitualCheckAdditionalAttack": "Returns the material's current ATK capped at MAX_PARAMETER for the partial-selection sum.",
+  "RitualCheckAdditionalLevel": "Returns the smaller available Ritual Level for c when used for rc. Reads both halves of GetRitualLevel's packed value, using the lower half alone when no second value is present.",
+  "RitualChecker": "Validates a complete group against the required card, group predicates and summon-zone check, then tests its Ritual Levels or current ATK against the required exact or at-least total.",
+  "RitualCheckLocation": "Builds the group predicate that checks space after the materials leave. self_leave also counts the handler's departure. It checks Extra Deck summon zones for an Extra Deck monster, ordinary Monster Zones otherwise, and applies any extra(tp, group, monster) predicate.",
+  "RitualMaterialFilter": "Returns whether the card has positive Level or ATK as required by the mode, passes the optional filter(c) and is susceptible to the supplied effect.",
+  "RitualOperation": "Builds the resolution callback that reapplies the card's material restrictions and selects a legal Ritual route. After a summon it gives action the materials followed by the monster. Clears the active checks and runs limit even if no route was available.",
+  "RitualSpecialSummonFilter": "Tests a Ritual Monster's filters, positive Level or ATK threshold, summon position and legal material group. Applies the current effect's extra material filter for this candidate and enforces any required material.",
+  "RitualTarget": "Builds the activation callback. Its feasibility check applies the card's ritual_mat_filter and any material-count bounds stored on a flagged effect. On activation it calls the optional action and announces an Extra Deck Special Summon.",
+  "RitualToDeck": "Reveals face-down Ritual Materials to the opponent, then returns the selected group using the Deck shuffle sequence with the effect, material and Ritual reasons.",
+  "RitualToDeckBottom": "Reveals face-down Ritual Materials, then passes the selected group to the Deck-bottom placement helper with the effect, material and Ritual reasons.",
+  "RitualToGrave": "Sends the selected group to the GY with the effect, material and Ritual reasons. This is the default material movement in CreateRitualEffect.",
+  "RitualTypeFilter": "Checks the candidate material's current Level or ATK, depending on the Ritual mode. Both original and current Level modes require Level 1 or higher, and both ATK modes require at least 1 ATK.",
+  "SelectRitualMaterial": "Prompts the player to select a legal Ritual Material group within the active count bounds. Enforces the same partial and complete group checks as the feasibility test. Returns the chosen Group or nil on cancellation."
+}

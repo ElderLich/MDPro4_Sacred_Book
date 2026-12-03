@@ -5,12 +5,12 @@ Alias: `RD.RegisterUnionEffect`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RegisterUnionEffect(any card, any target, any condition, any cost, any operation, any limit) -> any
+RushDuel.RegisterUnionEffect(card, target, condition, cost, operation, limit)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns the monster's ignition effect for equipping itself to another face-up monster you control. Also registers its equip limit and stores the eligibility predicate so other effects can check the same pairing.
 
 ### Upstream source comment
 
@@ -18,22 +18,12 @@ Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted fro
 注册效果: 同盟怪兽的同盟效果
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `cost` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-- `limit` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDUnion.lua:5`
+[`Rush/Utilities/RDUnion.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L5)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.RegisterUnionEffect(card, target, condition, cost, operation, limit)
@@ -71,3 +61,5 @@ function RushDuel.RegisterUnionEffect(card, target, condition, cost, operation, 
     return e1
 end
 ```
+
+:::

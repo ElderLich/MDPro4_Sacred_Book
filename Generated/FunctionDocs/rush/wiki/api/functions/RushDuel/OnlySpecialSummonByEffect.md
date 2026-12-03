@@ -5,12 +5,12 @@ Alias: `RD.OnlySpecialSummonByEffect`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.OnlySpecialSummonByEffect(any card, any filter) -> any
+RushDuel.OnlySpecialSummonByEffect(card, filter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Special Summon condition requiring a summoning effect. The filter receives the restriction effect, summoning effect, summoning player, and Summon type.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 这张卡不用某个效果不能特殊召唤
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:103`
+[`Rush/Utilities/RDBase.lua:103`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L103)
 
 ```lua
 function RushDuel.OnlySpecialSummonByEffect(card, filter)

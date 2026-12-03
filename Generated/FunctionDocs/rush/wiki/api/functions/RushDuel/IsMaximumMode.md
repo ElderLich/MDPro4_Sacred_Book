@@ -14,7 +14,7 @@ Checks that the card is in a Monster Zone, has the Maximum Summon type and still
 
 ## Parameters
 
-- `card` `Card`: Card to inspect.
+- `card` `Card` — Card to inspect.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks that the card is in a Monster Zone, has the Maximum Summon type and still
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:13`
+[`Rush/Utilities/RDCondition.lua:13`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L13)
 
 ```lua
 function RushDuel.IsMaximumMode(card)

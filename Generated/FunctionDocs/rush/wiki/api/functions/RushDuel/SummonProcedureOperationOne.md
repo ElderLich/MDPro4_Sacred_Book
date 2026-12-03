@@ -5,25 +5,17 @@ Alias: `RD.SummonProcedureOperationOne`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.SummonProcedureOperationOne(any filter, any operation) -> any
+RushDuel.SummonProcedureOperationOne(filter, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the callback that selects one Tribute's worth of material, records and releases the selection, then calls the optional operation with the summoned card and material Group as the last arguments.
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:68`
+[`Rush/Utilities/RDSummon.lua:68`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L68)
 
 ```lua
 function RushDuel.SummonProcedureOperationOne(filter, operation)

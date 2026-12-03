@@ -14,10 +14,10 @@ Registers a Rush Fusion material procedure using fixed material slots. Each slot
 
 ## Parameters
 
-- `card` `Card`: Fusion monster.
-- `sub` `bool|any`: Substitute permission; non-booleans are interpreted as the first material slot.
-- `insf` `bool|any`: Non-Fusion summon allowance; non-booleans are interpreted as a material slot.
-- `...` `int|function|table`: Material slots.
+- `card` `Card` — Fusion monster.
+- `sub` `bool|any` — Substitute permission; non-booleans are interpreted as the first material slot.
+- `insf` `bool|any` — Non-Fusion summon allowance; non-booleans are interpreted as a material slot.
+- `...` `int|function|table` — Material slots.
 
 ## Returns
 
@@ -25,7 +25,9 @@ Registers a Rush Fusion material procedure using fixed material slots. Each slot
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:15`
+[`Rush/Utilities/RDFusion.lua:15`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L15)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AddFusionProcedure(card, sub, insf, ...)
@@ -49,3 +51,5 @@ function RushDuel.AddFusionProcedure(card, sub, insf, ...)
     return RushDuel.CreateFusionProcedure(card, sub, insf, funcs, nil, 0, 0, nil)
 end
 ```
+
+:::

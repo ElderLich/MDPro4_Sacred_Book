@@ -5,12 +5,12 @@ Alias: `RD.InitRule`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.InitRule() -> any
+RushDuel.InitRule()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRule.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Installs duel-wide Rush rules. It restricts the field zones, draws up to five cards with a minimum draw of one, skips Standby and Main Phase 2, sets Normal Summon and hand limits to 100, tracks used effects, restricts Trap chains and initializes Maximum rules. Call from the Rush bootstrap.
 
 ### Upstream source comment
 
@@ -18,13 +18,12 @@ Rush Duel helper declared in `RDRule.lua`. Its argument names are extracted from
 初始化规则
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRule.lua:26`
+[`Rush/Utilities/RDRule.lua:26`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRule.lua#L26)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.InitRule()
@@ -100,3 +99,5 @@ function RushDuel.InitRule()
     RushDuel.InitMaximum()
 end
 ```
+
+:::

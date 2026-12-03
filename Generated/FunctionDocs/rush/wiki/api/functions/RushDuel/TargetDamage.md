@@ -5,12 +5,12 @@ Alias: `RD.TargetDamage`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.TargetDamage(any player, any damage) -> any
+RushDuel.TargetDamage(player, damage)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Stores the player and damage amount on the current chain link and declares CATEGORY_DAMAGE. RD.Damage() later reads them when its arguments are omitted.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted fr
 对玩家效果: 伤害 - 对象
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `damage` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:17`
+[`Rush/Utilities/RDTarget.lua:17`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L17)
 
 ```lua
 function RushDuel.TargetDamage(player, damage)

@@ -14,7 +14,7 @@ Checks REASON_SPSUMMON, STATUS_SPSUMMON_TURN and the Rush FLAG_SUMMON_TURN marke
 
 ## Parameters
 
-- `card` `Card`: Card to inspect.
+- `card` `Card` — Card to inspect.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks REASON_SPSUMMON, STATUS_SPSUMMON_TURN and the Rush FLAG_SUMMON_TURN marke
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:38`
+[`Rush/Utilities/RDCondition.lua:38`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L38)
 
 ```lua
 function RushDuel.IsSpecialSummonTurn(card)

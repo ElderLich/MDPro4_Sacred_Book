@@ -5,24 +5,17 @@ Alias: `RD.EquipTarget`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EquipTarget(any target) -> any
+RushDuel.EquipTarget(target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDEquip.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the activation callback. With chk equal to zero it checks either Monster Zone using target(c, e, tp, true). At activation it announces the equip and leaves selection to resolution.
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDEquip.lua:32`
+[`Rush/Utilities/RDEquip.lua:32`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDEquip.lua#L32)
 
 ```lua
 function RushDuel.EquipTarget(target)

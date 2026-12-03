@@ -5,25 +5,17 @@ Alias: `RD.SummonProcedureOperationThree`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.SummonProcedureOperationThree(any filter, any operation) -> any
+RushDuel.SummonProcedureOperationThree(filter, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the callback that selects three Tributes' worth of material, records and releases the selection, then passes the summoned card and the actual material Group to the optional operation.
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:142`
+[`Rush/Utilities/RDSummon.lua:142`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L142)
 
 ```lua
 function RushDuel.SummonProcedureOperationThree(filter, operation)

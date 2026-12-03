@@ -5,12 +5,12 @@ Alias: `RD.TargetAnnounceType`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.TargetAnnounceType(any player) -> any
+RushDuel.TargetAnnounceType(player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Asks the player to declare Monster, Spell or Trap with Duel.AnnounceType, then stores its result in the current chain link's target parameter for filters such as RD.IsAnnounceType.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted fr
 对玩家效果: 宣言卡片的种类（怪兽·魔法·陷阱）
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:29`
+[`Rush/Utilities/RDTarget.lua:29`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L29)
 
 ```lua
 function RushDuel.TargetAnnounceType(player)

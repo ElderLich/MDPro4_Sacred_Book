@@ -5,12 +5,12 @@ Alias: `RD.IsCanBeUnionFusionMaterial`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.IsCanBeUnionFusionMaterial(any card, any code) -> any
+RushDuel.IsCanBeUnionFusionMaterial(card, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the two passcodes stored as labels on each EFFECT_UNION_FUSION_MATERIAL effect. Returns true if either label matches code.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 是否可以作为2只不同卡名的融合术素材
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:166`
+[`Rush/Utilities/RDCondition.lua:166`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L166)
 
 ```lua
 function RushDuel.IsCanBeUnionFusionMaterial(card, code)

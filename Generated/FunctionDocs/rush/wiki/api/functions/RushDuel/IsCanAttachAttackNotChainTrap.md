@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachAttackNotChainTrap`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachAttackNotChainTrap(any card) -> any
+RushDuel.IsCanAttachAttackNotChainTrap(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Allows the grant when the opponent can activate Traps in battle, the card lacks an attack ban, and it has no existing Rush grant barring Trap responses to its attack.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 攻击宣言时, 对方不能把陷阱卡发动
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:345`
+[`Rush/Utilities/RDCondition.lua:345`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L345)
 
 ```lua
 function RushDuel.IsCanAttachAttackNotChainTrap(card)

@@ -1,0 +1,17 @@
+{
+  "SetLabelAndObject": "Calls set_label and set_object on target when supplied and writes their results into effect's label and label object respectively. Skips the update when either effect or target is absent.",
+  "GroupBor": "Returns the bitwise OR of func(card, ...) for every card in g, starting at zero. Use it to combine property masks across a Group.",
+  "HintOrConfirm": "Highlights the selected Group when hint_selection is true. Otherwise, when confirm is true, reveals it to target_player.",
+  "SendDeckTopToBottom": "Moves the current top card of player's Deck to the bottom count times. Supply a count the Deck can cover.",
+  "SendDeckBottomToTop": "Moves the lowest-sequence card in player's Deck to the top count times, looking up the current bottom card on each move.",
+  "GetDeckBottomGroup": "Returns up to count cards from the bottom of player's Deck by removing the other cards from a temporary Group. Leaves the Deck order intact.",
+  "SendToDeckSort": "Places cards at the top or bottom with sort_player choosing the order, including Maximum materials at those destinations. For other sequences it calls Duel.SendtoDeck directly. Returns the operated Group followed by the moved count.",
+  "GetBaseAttackOnTribute": "Returns the card's printed ATK or its Maximum ATK if it is currently in Maximum Mode. Negative values count as zero.",
+  "GetBaseAttackOnDestroy": "Returns Maximum ATK when the card was destroyed in Maximum Mode. Otherwise returns its printed ATK, with a minimum of zero.",
+  "GetBaseDefenseOnDestroy": "Returns zero when the card was destroyed in Maximum Mode. Otherwise returns its printed DEF, with a minimum of zero.",
+  "AnnounceCodes": "Prompts player to announce one card from the array of allowed codes and returns the announced code. An empty array yields nil.",
+  "CheckFusionMaterials": "Returns whether distinct cards from group can fill all material predicates in funcs for fc. Passing sub allows one material to qualify as a substitute.",
+  "CheckFusionMaterialsStep": "Recursive predicate used by CheckFusionMaterials. Tries the candidate for the current material, excludes chosen cards from later slots, and consumes the substitute allowance when that candidate needs it.",
+  "AddTurnFlagCounter": "Records one more occurrence under the player's flag code, starting at one on the first call. The flag expires in the End Phase.",
+  "GetTurnFlagCounter": "Reads the count stored in the player's flag label for code and returns zero if no count has been recorded."
+}

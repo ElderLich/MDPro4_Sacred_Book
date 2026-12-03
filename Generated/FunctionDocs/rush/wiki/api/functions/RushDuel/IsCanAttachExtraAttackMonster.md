@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachExtraAttackMonster`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachExtraAttackMonster(any card, any value) -> any
+RushDuel.IsCanAttachExtraAttackMonster(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the attack ban and existing monster-only extra-attack grants. It returns false when a labeled EFFECT_EXTRA_ATTACK_MONSTER value already allows at least the proposed number.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 多次攻击 (怪兽限定)
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:264`
+[`Rush/Utilities/RDCondition.lua:264`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L264)
 
 ```lua
 function RushDuel.IsCanAttachExtraAttackMonster(card, value)

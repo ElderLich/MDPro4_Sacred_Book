@@ -5,12 +5,12 @@ Alias: `RD.SetFaceupSpSummonOnce`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.SetFaceupSpSummonOnce(any code, any hint) -> any
+RushDuel.SetFaceupSpSummonOnce(code, hint)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Watches both players for a face-up Special Summon of code. For that summoning player it installs an End Phase restriction whose position check requires the proposed mask to include both face-up positions.
 
 ### Upstream source comment
 
@@ -18,18 +18,12 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 这个卡名1回合只能有1次表侧表示的特殊召唤
 ```
 
-## Parameters
-
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:115`
+[`Rush/Utilities/RDBase.lua:115`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L115)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.SetFaceupSpSummonOnce(code, hint)
@@ -53,3 +47,5 @@ function RushDuel.SetFaceupSpSummonOnce(code, hint)
     Duel.RegisterEffect(e,0)
 end
 ```
+
+:::

@@ -5,12 +5,12 @@ Alias: `RD.FusionCheckLocation`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FusionCheckLocation(any e, any self_leave, any extra) -> any
+RushDuel.FusionCheckLocation(e, self_leave, extra)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the material-group check for an available Extra Deck summon zone after the materials leave. self_leave also counts the effect's handler as leaving. An optional extra(tp, group, monster, chkf) must pass even when PLAYER_NONE skips the zone check.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 判断条件: 怪兽区域判断
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
-- `extra` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:512`
+[`Rush/Utilities/RDFusion.lua:512`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L512)
 
 ```lua
 function RushDuel.FusionCheckLocation(e, self_leave, extra)

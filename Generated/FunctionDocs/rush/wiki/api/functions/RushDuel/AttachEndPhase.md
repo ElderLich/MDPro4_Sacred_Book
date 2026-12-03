@@ -5,12 +5,12 @@ Alias: `RD.AttachEndPhase`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AttachEndPhase(any e, any card, any player, any code, any operation, any desc, any once) -> any
+RushDuel.AttachEndPhase(e, card, player, code, operation, desc, once)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an End Phase listener that calls operation once per End Phase while card retains the flag labeled code. Set once to expire it at the first End Phase.
 
 ### Upstream source comment
 
@@ -18,23 +18,12 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 回合结束时特效
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `once` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:140`
+[`Rush/Utilities/RDAttach.lua:140`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L140)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AttachEndPhase(e, card, player, code, operation, desc, once)
@@ -67,3 +56,5 @@ function RushDuel.AttachEndPhase(e, card, player, code, operation, desc, once)
     return e1
 end
 ```
+
+:::

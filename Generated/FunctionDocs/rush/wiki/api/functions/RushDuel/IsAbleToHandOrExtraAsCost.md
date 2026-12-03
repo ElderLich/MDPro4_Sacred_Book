@@ -5,12 +5,12 @@ Alias: `RD.IsAbleToHandOrExtraAsCost`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.IsAbleToHandOrExtraAsCost(any card) -> any
+RushDuel.IsAbleToHandOrExtraAsCost(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts a card that can return to the hand as a cost or can return to the Extra Deck as a cost. This covers Extra Deck monsters that cannot stay in the hand.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可以作为Cost回到手卡或者额外卡组
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:122`
+[`Rush/Utilities/RDCondition.lua:122`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L122)
 
 ```lua
 function RushDuel.IsAbleToHandOrExtraAsCost(card)

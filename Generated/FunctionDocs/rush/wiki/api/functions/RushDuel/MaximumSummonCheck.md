@@ -5,24 +5,17 @@ Alias: `RD.MaximumSummonCheck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.MaximumSummonCheck(any g) -> any
+RushDuel.MaximumSummonCheck(g)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true when every selected piece has a different card code. The procedure selects two from a pool containing only its left and right codes.
 
-## Parameters
-
-- `g` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:89`
+[`Rush/Utilities/RDMaximum.lua:89`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L89)
 
 ```lua
 function RushDuel.MaximumSummonCheck(g)

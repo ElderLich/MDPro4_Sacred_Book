@@ -5,12 +5,12 @@ Alias: `RD.AddTurnFlagCounter`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AddTurnFlagCounter(any player, any code) -> any
+RushDuel.AddTurnFlagCounter(player, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Records one more occurrence under the player's flag code, starting at one on the first call. The flag expires in the End Phase.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 添加以回合为基础的标记计数器
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:251`
+[`Rush/Utilities/RDFunction.lua:251`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L251)
 
 ```lua
 function RushDuel.AddTurnFlagCounter(player, code)

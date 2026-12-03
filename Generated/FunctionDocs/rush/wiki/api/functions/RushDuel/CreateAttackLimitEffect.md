@@ -5,35 +5,37 @@ Alias: `RD.CreateAttackLimitEffect`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.CreateAttackLimitEffect(any e, any target, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateAttackLimitEffect(Effect e, function|nil target, int player, int s_range, int o_range, int reset) -> Effect
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-创建限制: 只能用特定类型的怪兽攻击
-```
+Registers a field effect that prevents attacks by cards in the supplied location masks which match target. With a nil target it covers every card in range. The restriction ignores immunity and lasts until reset.
 
 ## Parameters
 
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
+- `e` `Effect` — Resolving source effect.
+- `target` `function|nil` — Effect target callback receiving the restriction effect and a candidate Card.
+- `player` `int` — Player registering the field effect.
+- `s_range` `int` — Locations on the registering player's side.
+- `o_range` `int` — Locations on the other side.
+- `reset` `int` — Reset mask for the restriction.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `Effect`: Registered EFFECT_CANNOT_ATTACK field effect.
+
+## Example
+
+```lua
+-- Ecliceras Drakon (c120109033.lua) prevents its player's Level 6 or lower Effect Monsters from attacking.
+RD.CreateAttackLimitEffect(e,cm.atktg,tp,LOCATION_MZONE,0,RESET_PHASE+PHASE_END)
+-- cm.atktg(e,c) returns c:IsType(TYPE_EFFECT) and c:IsLevelBelow(6).
+```
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:5`
+[`Rush/Utilities/RDLimit.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L5)
 
 ```lua
 function RushDuel.CreateAttackLimitEffect(e, target, player, s_range, o_range, reset)

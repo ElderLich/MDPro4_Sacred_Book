@@ -5,12 +5,12 @@ Alias: `RD.CreateCannotSelectBattleTargetEffect`. Requires the matching Rush Due
 ## Signature
 
 ```lua
-RushDuel.CreateCannotSelectBattleTargetEffect(any e, any condition, any target, any value, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateCannotSelectBattleTargetEffect(e, condition, target, value, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Restricts which battle targets affected attackers may select. The target callback chooses attackers and value identifies forbidden defenders. The restriction checks condition and the absence of the Rush attack-declaration flag. Returns the field effect.
 
 ### Upstream source comment
 
@@ -18,24 +18,12 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 不能选择攻击目标
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:89`
+[`Rush/Utilities/RDLimit.lua:89`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L89)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateCannotSelectBattleTargetEffect(e, condition, target, value, player, s_range, o_range, reset)
@@ -58,3 +46,5 @@ function RushDuel.CreateCannotSelectBattleTargetEffect(e, condition, target, val
     return e1
 end
 ```
+
+:::

@@ -5,24 +5,17 @@ Alias: `RD.MultiChooseEffectTarget`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.MultiChooseEffectTarget(any target) -> any
+RushDuel.MultiChooseEffectTarget(target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the supplied target callback unchanged. With no callback it supplies one that passes the activation check and shows the chosen option's description to the opponent.
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:265`
+[`Rush/Utilities/RDBase.lua:265`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L265)
 
 ```lua
 function RushDuel.MultiChooseEffectTarget(target)

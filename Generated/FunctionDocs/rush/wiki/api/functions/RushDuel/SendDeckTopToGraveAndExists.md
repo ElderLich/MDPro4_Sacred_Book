@@ -5,34 +5,37 @@ Alias: `RD.SendDeckTopToGraveAndExists`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.SendDeckTopToGraveAndExists(any player, any card_count, any filter, any count, any expect) -> any
+RushDuel.SendDeckTopToGraveAndExists(int player, int card_count, [function filter], [int count], [Card|Group|nil expect]) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-操作: 从卡组上面把卡送去墓地
-```
+Sends the top card_count cards of player's Deck to the GY with Duel.DiscardDeck and REASON_EFFECT. A positive movement count enables the optional check on Duel.GetOperatedGroup(). Include a location test in filter when the follow-up specifically requires arrival in the GY.
 
 ## Parameters
 
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `card_count` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
+- `player` `int` — Player whose Deck supplies the cards.
+- `card_count` `int` — Number of cards to send.
+- `filter` `function` (optional) — Predicate on the operated cards. Omit it when any positive movement count suffices.
+- `count` `int` (optional) — Minimum matching operated cards. Supply this when using filter.
+- `expect` `Card|Group|nil` (optional) — Card or Group excluded from that check.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: Whether any cards were moved and the optional operated-group check passed.
+
+## Example
+
+```lua
+-- Harpie Cielo (c120102003.lua) offers a follow-up if the operated cards contain a listed Harpie.
+if RD.SendDeckTopToGraveAndExists(tp,3,cm.exfilter,1,nil) then
+    -- Offer the card's recovery effect.
+end
+```
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:304`
+[`Rush/Utilities/RDAction.lua:304`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L304)
 
 ```lua
 function RushDuel.SendDeckTopToGraveAndExists(player, card_count, filter, count, expect)

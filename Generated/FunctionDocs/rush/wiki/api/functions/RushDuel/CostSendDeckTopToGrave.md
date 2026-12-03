@@ -14,9 +14,9 @@ Returns a cost callback that checks whether the player can send count cards from
 
 ## Parameters
 
-- `count` `int`: Cards to send from the Deck top.
-- `set_label` `function|nil` (optional): Computes a numeric label from the operated Group.
-- `set_object` `function|nil` (optional): Computes a label object from the operated Group.
+- `count` `int` — Cards to send from the Deck top.
+- `set_label` `function|nil` (optional) — Computes a numeric label from the operated Group.
+- `set_object` `function|nil` (optional) — Computes a label object from the operated Group.
 
 ## Returns
 
@@ -24,7 +24,7 @@ Returns a cost callback that checks whether the player can send count cards from
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:240`
+[`Rush/Utilities/RDCost.lua:240`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L240)
 
 ```lua
 function RushDuel.CostSendDeckTopToGrave(count, set_label, set_object)

@@ -5,12 +5,12 @@ Alias: `RD.IsCanChangeRace`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsCanChangeRace(any card, any race) -> any
+RushDuel.IsCanChangeRace(card, race)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+If no applicable race change is active, compares the card's race with the proposed race. A last applicable untagged change allows another change. For a Rush-labeled change, it instead checks whether the card currently has that existing effect's race and rejects the change if it does.
 
 ### Upstream source comment
 
@@ -18,18 +18,12 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可以被改变种族
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:359`
+[`Rush/Utilities/RDCondition.lua:359`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L359)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.IsCanChangeRace(card, race)
@@ -56,3 +50,5 @@ function RushDuel.IsCanChangeRace(card, race)
     end
 end
 ```
+
+:::

@@ -5,24 +5,17 @@ Alias: `RD.BattleDestroyToGraveOperation`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.BattleDestroyToGraveOperation(any operation) -> any
+RushDuel.BattleDestroyToGraveOperation(operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns an event callback that appends the handler's current battle target to the arguments passed to operation.
 
-## Parameters
-
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDContinuous.lua:103`
+[`Rush/Utilities/RDContinuous.lua:103`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L103)
 
 ```lua
 function RushDuel.BattleDestroyToGraveOperation(operation)

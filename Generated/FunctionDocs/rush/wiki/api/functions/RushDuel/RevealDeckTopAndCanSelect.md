@@ -5,12 +5,12 @@ Alias: `RD.RevealDeckTopAndCanSelect`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.RevealDeckTopAndCanSelect(any player, any count, any desc, any hint, any filter, any min, any max, ... any) -> any
+RushDuel.RevealDeckTopAndCanSelect(player, count, desc, hint, filter, min, max, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reveals count cards, then offers the choice to select matching cards. Returns the selected Group and the unselected revealed cards. Declining leaves the whole revealed Group in the second result.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 翻开卡组并可以选择卡
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:442`
+[`Rush/Utilities/RDAction.lua:442`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L442)
 
 ```lua
 function RushDuel.RevealDeckTopAndCanSelect(player, count, desc, hint, filter, min, max, ...)

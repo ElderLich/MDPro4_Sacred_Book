@@ -5,12 +5,12 @@ Alias: `RD.CostSendSelfToHand`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostSendSelfToHand() -> any
+RushDuel.CostSendSelfToHand()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost callback that checks whether the handler can return to the hand as a cost, then sends it and any Maximum components with REASON_COST.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 让自己场上表侧表示的这张卡返回手卡
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:505`
+[`Rush/Utilities/RDCost.lua:505`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L505)
 
 ```lua
 function RushDuel.CostSendSelfToHand()

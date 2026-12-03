@@ -5,12 +5,12 @@ Alias: `RD.CostChoose`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostChoose(any hit1, any cost1, any hit2, any cost2, any set_label) -> any
+RushDuel.CostChoose(hit1, cost1, hit2, cost2, set_label)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cost that accepts either of two payment callbacks. With both payable it offers a choice and returns to the menu if the chosen callback returns a falsy payment result. With only one payable it runs that callback directly. If requested, it records the chosen option as effect label 1 or 2.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 从2个代价中选择1个(分开选)
 ```
 
-## Parameters
-
-- `hit1` `any`: Type and behavior are not yet reviewed; see the source.
-- `cost1` `any`: Type and behavior are not yet reviewed; see the source.
-- `hit2` `any`: Type and behavior are not yet reviewed; see the source.
-- `cost2` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:541`
+[`Rush/Utilities/RDCost.lua:541`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L541)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CostChoose(hit1, cost1, hit2, cost2, set_label)
@@ -70,3 +61,5 @@ function RushDuel.CostChoose(hit1, cost1, hit2, cost2, set_label)
     end
 end
 ```
+
+:::

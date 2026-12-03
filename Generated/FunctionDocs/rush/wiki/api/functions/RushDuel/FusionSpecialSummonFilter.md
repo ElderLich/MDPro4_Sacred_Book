@@ -5,12 +5,12 @@ Alias: `RD.FusionSpecialSummonFilter`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.FusionSpecialSummonFilter(any c, any e, any tp, any pos, any m, any f, any gc, any chkf, any filter) -> any
+RushDuel.FusionSpecialSummonFilter(c, e, tp, pos, m, f, gc, chkf, filter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Tests a candidate Fusion Monster against the supplied monster predicates, summon position and legal materials, including any required card. Temporarily installs the current effect's material-count limits during the check.
 
 ### Upstream source comment
 
@@ -18,25 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合召唤 - 融合召唤的怪兽过滤
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `any`: Type and behavior are not yet reviewed; see the source.
-- `m` `any`: Type and behavior are not yet reviewed; see the source.
-- `f` `any`: Type and behavior are not yet reviewed; see the source.
-- `gc` `any`: Type and behavior are not yet reviewed; see the source.
-- `chkf` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:400`
+[`Rush/Utilities/RDFusion.lua:400`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L400)
 
 ```lua
 function RushDuel.FusionSpecialSummonFilter(c, e, tp, pos, m, f, gc, chkf, filter)

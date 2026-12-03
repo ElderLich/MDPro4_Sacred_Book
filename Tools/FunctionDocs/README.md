@@ -69,6 +69,14 @@ Run `python -m unittest Tools.FunctionDocs.test_rush_function_docs` to check
 multiline signatures, alias exports, bootstrap shadowing, constants separation,
 factory returns, safe Markdown prose and the native-cache fallback.
 
+The Rush generator tracks an English explanation separately from a typed
+contract. For a helper with an unannotated signature, maintain its explanation
+in `rush_summaries/<module>.json` under the exact Lua name without the
+`RushDuel.` prefix. To add reviewed parameter types, return values and an
+example, move that entry to `rush_doc_overrides.json`. The generator checks
+the module against the active bootstrap definition and rejects duplicate or
+stale entries.
+
 ## Promote To DataEditorX
 
 After spot-checking the generated tooltips, use the

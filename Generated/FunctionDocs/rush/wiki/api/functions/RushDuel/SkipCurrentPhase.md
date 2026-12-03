@@ -5,12 +5,12 @@ Alias: `RD.SkipCurrentPhase`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SkipCurrentPhase() -> any
+RushDuel.SkipCurrentPhase()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Skips the turn player's current phase once. Skipping either Main Phase also sets FLAG_SKIP_MAIN_PHASE until the End Phase so Rush effects can check it.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 结束当前阶段
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:560`
+[`Rush/Utilities/RDAction.lua:560`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L560)
 
 ```lua
 function RushDuel.SkipCurrentPhase()

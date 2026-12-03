@@ -5,12 +5,12 @@ Alias: `RD.ConditionFlipMainPhase`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.ConditionFlipMainPhase(any e) -> any
+RushDuel.ConditionFlipMainPhase(e)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Effect-condition callback that checks FLAG_FLIP_MAIN_PHASE on the effect handler. Register it with SetCondition to require a flip during the current Main Phase.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 通用条件: 这张卡反转的自己主要阶段
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:444`
+[`Rush/Utilities/RDCondition.lua:444`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L444)
 
 ```lua
 function RushDuel.ConditionFlipMainPhase(e)

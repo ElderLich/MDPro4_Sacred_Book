@@ -5,12 +5,12 @@ Alias: `RD.CreateFusionSummonFlag`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.CreateFusionSummonFlag(any card, any flag) -> any
+RushDuel.CreateFusionSummonFlag(card, flag)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Special Summon success listener that flags the card when its summon type includes Fusion. The flag lasts until a standard reset.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 记录融合术召唤的状态
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:308`
+[`Rush/Utilities/RDSummon.lua:308`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L308)
 
 ```lua
 function RushDuel.CreateFusionSummonFlag(card, flag)

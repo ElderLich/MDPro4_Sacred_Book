@@ -5,12 +5,12 @@ Alias: `RD.SendOpponentHandToGrave`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.SendOpponentHandToGrave(any tp, any hint, any min, any max) -> any
+RushDuel.SendOpponentHandToGrave(tp, hint, min, max)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Lets tp choose a legal quantity, then sends that many randomly selected cards from the opponent's hand to the GY by effect. Returns the moved count or zero when the minimum cannot be met.
 
 ### Upstream source comment
 
@@ -18,20 +18,12 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 随机选对方的手卡送去墓地
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:317`
+[`Rush/Utilities/RDAction.lua:317`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L317)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.SendOpponentHandToGrave(tp, hint, min, max)
@@ -58,3 +50,5 @@ function RushDuel.SendOpponentHandToGrave(tp, hint, min, max)
     return 0
 end
 ```
+
+:::

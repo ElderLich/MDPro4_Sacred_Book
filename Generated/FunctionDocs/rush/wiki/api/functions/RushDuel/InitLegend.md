@@ -5,12 +5,12 @@ Alias: `RD.InitLegend`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.InitLegend() -> any
+RushDuel.InitLegend()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Compatibility entry point with an empty body in this snapshot. Calling it does not mark any cards as Legend.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted fr
 初始化传说卡
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:11`
+[`Rush/Utilities/RDLegend.lua:11`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L11)
 
 ```lua
 function RushDuel.InitLegend()

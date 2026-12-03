@@ -1,0 +1,8 @@
+{
+  "InitLegend": "Compatibility entry point with an empty body in this snapshot. Calling it does not mark any cards as Legend.",
+  "InitLegendCard": "Registers an uncopiable Legend marker on c that remains available while Set. Its value is c's original rule code.",
+  "IsLegendCode": "Returns whether card currently has any supplied card code. Call IsLegendCard separately when the effect also requires Legend status.",
+  "IsSameCode": "Returns whether card1 matches the current card code of card2, including name changes.",
+  "IsSameOriginalCode": "Returns whether the two cards share an original rule code, using the codes recognized by the original-name rules.",
+  "EnableFakeLegend": "Registers and returns a Legend marker with value zero in the specified locations. The marker remains available while Set and lets IsLegendCard recognize the card there."
+}

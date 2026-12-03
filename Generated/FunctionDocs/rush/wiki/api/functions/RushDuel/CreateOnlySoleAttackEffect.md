@@ -5,12 +5,12 @@ Alias: `RD.CreateOnlySoleAttackEffect`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.CreateOnlySoleAttackEffect(any e, any code, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateOnlySoleAttackEffect(e, code, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Records the first attacker's field ID under a player flag. While that flag persists, other monsters in the affected location ranges cannot declare attacks.
 
 ### Upstream source comment
 
@@ -18,22 +18,12 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 只能用1只怪兽进行攻击
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:179`
+[`Rush/Utilities/RDLimit.lua:179`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L179)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateOnlySoleAttackEffect(e, code, player, s_range, o_range, reset)
@@ -65,3 +55,5 @@ function RushDuel.CreateOnlySoleAttackEffect(e, code, player, s_range, o_range, 
     e1:SetLabelObject(e2)
 end
 ```
+
+:::

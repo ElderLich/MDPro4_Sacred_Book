@@ -5,12 +5,12 @@ Alias: `RD.GetTurnFlagCounter`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetTurnFlagCounter(any player, any code) -> any
+RushDuel.GetTurnFlagCounter(player, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reads the count stored in the player's flag label for code and returns zero if no count has been recorded.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 获取以回合为基础的标记计数器
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:261`
+[`Rush/Utilities/RDFunction.lua:261`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L261)
 
 ```lua
 function RushDuel.GetTurnFlagCounter(player, code)

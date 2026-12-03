@@ -5,12 +5,12 @@ Alias: `RD.FusionToGrave`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FusionToGrave(any tp, any mat) -> any
+RushDuel.FusionToGrave(tp, mat)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sends the selected group to the GY with the effect, material and Fusion reasons. Pass this as the material-movement callback of a Fusion effect.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 素材去向: 墓地
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:624`
+[`Rush/Utilities/RDFusion.lua:624`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L624)
 
 ```lua
 function RushDuel.FusionToGrave(tp, mat)

@@ -5,12 +5,12 @@ Alias: `RD.FusionToDeck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FusionToDeck(any tp, any mat) -> any
+RushDuel.FusionToDeck(tp, mat)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reveals hand and face-down Monster Zone materials to the opponent, then returns the group using the Deck shuffle sequence with the effect, material and Fusion reasons.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 素材去向: 卡组
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:628`
+[`Rush/Utilities/RDFusion.lua:628`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L628)
 
 ```lua
 function RushDuel.FusionToDeck(tp, mat)

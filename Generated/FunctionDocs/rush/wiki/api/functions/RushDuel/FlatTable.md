@@ -5,12 +5,12 @@ Alias: `RD.FlatTable`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FlatTable(... any) -> any
+RushDuel.FlatTable(...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns one array containing the supplied arguments and all leaves of their nested sequence tables, preserving their order.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 抹平表
 ```
 
-## Parameters
-
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:313`
+[`Rush/Utilities/RDBase.lua:313`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L313)
 
 ```lua
 function RushDuel.FlatTable(...)

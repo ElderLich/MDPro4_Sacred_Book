@@ -5,25 +5,17 @@ Alias: `RD.SummonProcedureConditionThree`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.SummonProcedureConditionThree(any filter, any condition) -> any
+RushDuel.SummonProcedureConditionThree(filter, condition)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a condition requiring a minimum Tribute requirement of at most three, a legal three-Tribute choice under the optional filter and any supplied condition(c, e, tp).
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:132`
+[`Rush/Utilities/RDSummon.lua:132`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L132)
 
 ```lua
 function RushDuel.SummonProcedureConditionThree(filter, condition)

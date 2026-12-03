@@ -14,8 +14,8 @@ Wraps a cost callback with a Rush cost-waiver check. An applicable player effect
 
 ## Parameters
 
-- `cost` `function`: Cost callback to invoke when no waiver applies.
-- `flag_effect` `int`: Player-effect code that can waive this cost.
+- `cost` `function` — Cost callback to invoke when no waiver applies.
+- `flag_effect` `int` — Player-effect code that can waive this cost.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Wraps a cost callback with a Rush cost-waiver check. An applicable player effect
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:124`
+[`Rush/Utilities/RDCost.lua:124`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L124)
 
 ```lua
 function RushDuel.NoCostCheck(cost, flag_effect)

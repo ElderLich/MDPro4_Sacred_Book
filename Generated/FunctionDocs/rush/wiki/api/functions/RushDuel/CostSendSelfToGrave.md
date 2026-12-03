@@ -5,12 +5,12 @@ Alias: `RD.CostSendSelfToGrave`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostSendSelfToGrave() -> any
+RushDuel.CostSendSelfToGrave()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost callback that checks whether the handler can go to the GY as a cost. On payment it expands a Maximum Mode handler to include its components and sends the group with REASON_COST.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 把自己场上表侧表示的这张卡送去墓地
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:289`
+[`Rush/Utilities/RDCost.lua:289`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L289)
 
 ```lua
 function RushDuel.CostSendSelfToGrave()

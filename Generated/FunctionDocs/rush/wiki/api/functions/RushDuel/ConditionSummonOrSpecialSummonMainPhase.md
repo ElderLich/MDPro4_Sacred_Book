@@ -5,30 +5,31 @@ Alias: `RD.ConditionSummonOrSpecialSummonMainPhase`. Requires the matching Rush 
 ## Signature
 
 ```lua
-RushDuel.ConditionSummonOrSpecialSummonMainPhase(any e) -> any
+RushDuel.ConditionSummonOrSpecialSummonMainPhase(Effect e) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-通用条件: 这张卡召唤·特殊召唤的自己主要阶段
-```
+Condition callback for an effect usable in the Main Phase in which its handler was Normal or Special Summoned. The Rush bootstrap records that phase on a successful summon and resets the marker at the end of the Main Phase.
 
 ## Parameters
 
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
+- `e` `Effect` — Effect whose handler is checked.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: Whether its summon reason, turn status and Main Phase marker match.
+
+## Example
+
+```lua
+-- Cyber Search Dragon (c120109022.lua) gates its revival effect on its own summon.
+e1:SetCondition(RD.ConditionSummonOrSpecialSummonMainPhase)
+```
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:440`
+[`Rush/Utilities/RDCondition.lua:440`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L440)
 
 ```lua
 function RushDuel.ConditionSummonOrSpecialSummonMainPhase(e)

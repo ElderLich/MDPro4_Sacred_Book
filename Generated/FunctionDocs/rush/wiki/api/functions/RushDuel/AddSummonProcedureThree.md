@@ -5,12 +5,12 @@ Alias: `RD.AddSummonProcedureThree`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.AddSummonProcedureThree(any card, any desc, any condition, any filter, any operation) -> any
+RushDuel.AddSummonProcedureThree(card, desc, condition, filter, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a three-Tribute procedure with optional condition, Tribute filter and follow-up operation. Marks the card as eligible for triple-Tribute helpers if its script has not already set that flag.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加解放3只的妥协召唤手续
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:116`
+[`Rush/Utilities/RDSummon.lua:116`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L116)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AddSummonProcedureThree(card, desc, condition, filter, operation)
@@ -52,3 +43,5 @@ function RushDuel.AddSummonProcedureThree(card, desc, condition, filter, operati
     return e1
 end
 ```
+
+:::
