@@ -463,15 +463,15 @@ function safeSegment(value: string) {
 
     <div class="explorer-filters" aria-label="Script filters">
       <label>
-        <span>Format</span>
-        <select v-model="format">
+        <span id="script-format-label">Format</span>
+        <select v-model="format" aria-labelledby="script-format-label">
           <option value="standard">Standard</option>
           <option value="rush">Rush Duel</option>
         </select>
       </label>
       <label>
-        <span>Card type</span>
-        <select v-model="typeFilter">
+        <span id="script-type-label">Card type</span>
+        <select v-model="typeFilter" aria-labelledby="script-type-label">
           <option value="all">All card types</option>
           <option v-for="option in typeOptions" :key="option.label" :value="option.label">
             {{ option.label }} ({{ option.count.toLocaleString() }})
@@ -480,8 +480,8 @@ function safeSegment(value: string) {
       </label>
 
       <label>
-        <span>Category</span>
-        <select v-model="categoryFilter">
+        <span id="script-category-label">Category</span>
+        <select v-model="categoryFilter" aria-labelledby="script-category-label">
           <option value="all">All categories</option>
           <option v-for="option in categoryOptions" :key="option.label" :value="option.label">
             {{ option.label }} ({{ option.count.toLocaleString() }})
