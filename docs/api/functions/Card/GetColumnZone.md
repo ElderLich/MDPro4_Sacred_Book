@@ -23,7 +23,8 @@ When player is supplied as the opposing perspective, the core swaps the player/o
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3483`
+- [`libcard.cpp:3483`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3483)
+- [`Define/def.lua:339`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L339)
 
 ## Guided Examples
 
@@ -33,12 +34,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 14 Standard card scripts referencing `Card.GetColumnZone`](/tools/script-explorer?format=standard&mode=code&q=Card.GetColumnZone).
 
-- Detected in **14** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetColumnZone) with `Card.GetColumnZone`.
+::: details Browse 14 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Mekk-Knight Purple Nightfall | `28692962` | [Scripts/c28692962.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28692962.lua) | 2 |
 | Distrust Paranoia | `81965543` | [Scripts/c81965543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81965543.lua) | 1 |
@@ -54,6 +54,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Staring Contest | `97729135` | [Scripts/c97729135.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97729135.lua) | 4 |
 | Iron Dragon Tiamaton | `46247282` | [Scripts/c46247282.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46247282.lua) | 1 |
 | Sour Scheduling - Red Vinegar Vamoose | `65107325` | [Scripts/c65107325.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65107325.lua) | 1 |
+
+:::
 
 ## Script Examples
 

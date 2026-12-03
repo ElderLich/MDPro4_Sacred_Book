@@ -19,16 +19,13 @@ Special Summon condition helper that returns true only when st contains SUMMON_T
 
 ## Source
 
-- `Utilities/procedure.lua:2354`
+- [`Utilities/procedure.lua:2354`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2354)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.xyzlimit`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.xyzlimit).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.xyzlimit) with `Auxiliary.xyzlimit`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Number 22: Zombiestein | `73445448` | [Scripts/c73445448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73445448.lua) | 1 |
 

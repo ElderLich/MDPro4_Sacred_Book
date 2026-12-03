@@ -20,16 +20,13 @@ Returns whether c is a Special Summon procedure monster, used by Phantasm Specia
 
 ## Source
 
-- `Utilities/utility.lua:2049`
+- [`Utilities/utility.lua:2049`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2049)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.PhantasmsSpSummonType`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PhantasmsSpSummonType).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PhantasmsSpSummonType) with `Auxiliary.PhantasmsSpSummonType`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Sacred Beasts Combined Assault | `50147815` | [Scripts/c50147815.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50147815.lua) | 2 |
 | Fallen Paradise of the Sacred Beasts | `65861210` | [Scripts/c65861210.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65861210.lua) | 2 |

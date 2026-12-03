@@ -12,16 +12,16 @@ Clears the target-card group recorded on the current Chain Link, if one exists.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5009`
+- [`libduel.cpp:5009`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5009)
+- [`Define/def.lua:3041`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3041)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 21 Standard card scripts referencing `Duel.ClearTargetCard`](/tools/script-explorer?format=standard&mode=code&q=Duel.ClearTargetCard).
 
-- Detected in **21** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.ClearTargetCard) with `Duel.ClearTargetCard`.
+::: details Browse 21 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Tohushaddoll Grysta](/examples/cards/95072744) | `95072744` | [Scripts/c95072744.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95072744.lua) | 1 |
 | Zebufera, Vaalmonican Hallow Heathen | `2815176` | [Scripts/c2815176.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2815176.lua) | 1 |
@@ -32,8 +32,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Tellarknight Constellar Caduceus | `58858807` | [Scripts/c58858807.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58858807.lua) | 1 |
 | Darklord Tezcatlipoca | `88234365` | [Scripts/c88234365.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88234365.lua) | 1 |
 | Darklord Amdusc | `51728779` | [Scripts/c51728779.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51728779.lua) | 1 |
-| Bait Doll | `7165085` | [Scripts/c7165085.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7165085.lua) | 1 |
 | Darklord Ixchel | `52840267` | [Scripts/c52840267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52840267.lua) | 1 |
+| Bait Doll | `7165085` | [Scripts/c7165085.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7165085.lua) | 1 |
 | Kewl Tune Playlist | `40847034` | [Scripts/c40847034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40847034.lua) | 1 |
 | Darklord Nasten | `25339070` | [Scripts/c25339070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25339070.lua) | 1 |
 | Double Spell | `24096228` | [Scripts/c24096228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24096228.lua) | 1 |
@@ -41,9 +41,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Darklord Nergal | `18168997` | [Scripts/c18168997.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18168997.lua) | 1 |
 | Spellbook of the Master | `56981417` | [Scripts/c56981417.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56981417.lua) | 1 |
 | Fusion Duplication | `43331750` | [Scripts/c43331750.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43331750.lua) | 1 |
-| Trap of Darkness | `79766336` | [Scripts/c79766336.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79766336.lua) | 1 |
 | Transaction Rollback | `6351147` | [Scripts/c6351147.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6351147.lua) | 1 |
+| Trap of Darkness | `79766336` | [Scripts/c79766336.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79766336.lua) | 1 |
 | Fake Feather | `22628574` | [Scripts/c22628574.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22628574.lua) | 1 |
+
+:::
 
 ## Script Examples
 

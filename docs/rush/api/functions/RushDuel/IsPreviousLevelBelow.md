@@ -5,12 +5,12 @@ Alias: `RD.IsPreviousLevelBelow`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsPreviousLevelBelow(any card, any level) -> any
+RushDuel.IsPreviousLevelBelow(card, level)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Requires a positive previous on-field Level no greater than level. The lower bound excludes a previous Level of zero.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 位置变化前的等级小于
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `level` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:222`
+[`Rush/Utilities/RDCondition.lua:222`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L222)
 
 ```lua
 function RushDuel.IsPreviousLevelBelow(card, level)
@@ -39,12 +31,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.IsPreviousLevelBelow`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPreviousLevelBelow).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPreviousLevelBelow) with `RushDuel.IsPreviousLevelBelow`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Stardom Light | `120184003` | [Rush/Scripts/c120184003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120184003.lua) | 1 |
 

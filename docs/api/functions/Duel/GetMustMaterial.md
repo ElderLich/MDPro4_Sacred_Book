@@ -21,16 +21,14 @@ Returns the group of cards that must be used as material.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4991`
+- [`libduel.cpp:4991`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4991)
+- [`Define/def.lua:2915`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2915)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Duel.GetMustMaterial`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetMustMaterial).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetMustMaterial) with `Duel.GetMustMaterial`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 2 |
 | [Azure Ocean Dragon Lord - Neo-Daedalus Rage](/examples/cards/41570943) | `41570943` | [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua) | 2 |

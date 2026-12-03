@@ -5,12 +5,12 @@ Alias: `RD.DecreaseSummonTribute`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.DecreaseSummonTribute(any card, any condition, any value) -> any
+RushDuel.DecreaseSummonTribute(card, condition, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a hand effect that reduces the card's required Tributes. Accepts an optional condition and a reduction value that defaults to one.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 上级召唤所需的解放数量可以减少
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:362`
+[`Rush/Utilities/RDSummon.lua:362`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L362)
 
 ```lua
 function RushDuel.DecreaseSummonTribute(card, condition, value)
@@ -50,12 +41,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.DecreaseSummonTribute`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.DecreaseSummonTribute).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.DecreaseSummonTribute) with `RushDuel.DecreaseSummonTribute`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Ancient Gear Powered Soldier | `120271006` | [Rush/Scripts/c120271006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271006.lua) | 1 |
 | Ancient Gear Tyranno | `120271005` | [Rush/Scripts/c120271005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271005.lua) | 1 |

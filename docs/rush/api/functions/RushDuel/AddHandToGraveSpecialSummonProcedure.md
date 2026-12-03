@@ -15,12 +15,12 @@ The filter must include the intended payment legality. This registers a procedur
 
 ## Parameters
 
-- `card` `Card`: Monster receiving the procedure.
-- `desc` `int`: Summon option description identifier.
-- `filter` `function`: Hand-card predicate; receives candidate, effect, player. The summoning card is excluded.
-- `count` `int`: Exact number of other hand cards to send.
-- `value` `int|function` (optional): Optional summon-procedure value.
-- `position` `int` (optional): Optional summon position; supplied through EFFECT_FLAG_SPSUM_PARAM.
+- `card` `Card` — Monster receiving the procedure.
+- `desc` `int` — Summon option description identifier.
+- `filter` `function` — Hand-card predicate; receives candidate, effect, player. The summoning card is excluded.
+- `count` `int` — Exact number of other hand cards to send.
+- `value` `int|function` (optional) — Optional summon-procedure value.
+- `position` `int` (optional) — Optional summon position; supplied through EFFECT_FLAG_SPSUM_PARAM.
 
 ## Returns
 
@@ -28,7 +28,7 @@ The filter must include the intended payment legality. This registers a procedur
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:448`
+[`Rush/Utilities/RDSummon.lua:448`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L448)
 
 ```lua
 function RushDuel.AddHandToGraveSpecialSummonProcedure(card, desc, filter, count, value, position)
@@ -48,17 +48,18 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.AddHandToGraveSpecialSummonProcedure`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddHandToGraveSpecialSummonProcedure).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddHandToGraveSpecialSummonProcedure) with `RushDuel.AddHandToGraveSpecialSummonProcedure`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Blaze Fiend Overlord Zebulth | `120287033` | [Rush/Scripts/c120287033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287033.lua) | 1 |
 | Lana the Holy Wind of Healing | `120298044` | [Rush/Scripts/c120298044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298044.lua) | 1 |
 | Dimension Riletta | `120309024` | [Rush/Scripts/c120309024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309024.lua) | 1 |
 | The Tricky | `120272033` | [Rush/Scripts/c120272033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272033.lua) | 1 |
+
+:::
 
 ## Script Examples
 

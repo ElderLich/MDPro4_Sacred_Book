@@ -20,16 +20,14 @@ Returns player's current rule draw count for the Draw Phase.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4855`
+- [`libduel.cpp:4855`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4855)
+- [`Define/def.lua:1871`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1871)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Duel.GetDrawCount`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetDrawCount).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetDrawCount) with `Duel.GetDrawCount`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Gravekeeper's Trap | `98715423` | [Scripts/c98715423.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98715423.lua) | 1 |
 | Zexal Field | `95856586` | [Scripts/c95856586.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95856586.lua) | 1 |

@@ -14,7 +14,7 @@ Creates a new Group from a Group, Card or Effect (using the Effect handler). Uns
 
 ## Parameters
 
-- `target` `Group|Card|Effect`: Object to convert.
+- `target` `Group|Card|Effect` — Object to convert.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Creates a new Group from a Group, Card or Effect (using the Effect handler). Uns
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:98`
+[`Rush/Utilities/RDFunction.lua:98`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L98)
 
 ```lua
 function RushDuel.ToGroup(target)
@@ -41,8 +41,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.ToMaximunGroup`](/rush/api/functions/RushDuel/ToMaximunGroup).
 
-No indexed local card script currently calls this function.
+```lua
+local g = RushDuel.ToGroup(target)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFunction.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L113)
+
+Also used by [`RushDuel.ChangePosition`](/rush/api/functions/RushDuel/ChangePosition), [`RushDuel.SendToHandAndExists`](/rush/api/functions/RushDuel/SendToHandAndExists), [`RushDuel.SendToDeckAndExists`](/rush/api/functions/RushDuel/SendToDeckAndExists), [`RushDuel.SendToDeckTop`](/rush/api/functions/RushDuel/SendToDeckTop), [`RushDuel.SendToDeckBottom`](/rush/api/functions/RushDuel/SendToDeckBottom), [`RushDuel.CanRitualSummonWithMaterial`](/rush/api/functions/RushDuel/CanRitualSummonWithMaterial).

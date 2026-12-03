@@ -24,16 +24,14 @@ count defaults to 1; phase resets automatically include both players' turns when
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3625`
+- [`libcard.cpp:3625`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3625)
+- [`Define/def.lua:1215`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1215)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Card.ReplaceEffect`](/tools/script-explorer?format=standard&mode=code&q=Card.ReplaceEffect).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.ReplaceEffect) with `Card.ReplaceEffect`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Arcana Call | `99189322` | [Scripts/c99189322.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99189322.lua) | 1 |
 | Red Supremacy | `50584941` | [Scripts/c50584941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50584941.lua) | 1 |

@@ -5,12 +5,12 @@ Alias: `RD.CostSendHandSubToGrave`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.CostSendHandSubToGrave(any filter, any check, any min, any max, any set_label_before, any set_object_before, any set_label_after, any set_object_after) -> any
+RushDuel.CostSendHandSubToGrave(filter, check, min, max, set_label_before, set_object_before, set_label_after, set_object_after)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cost to send a qualifying subgroup of the player's other hand cards to the GY. RD.NoCostCheck can waive payment when EFFECT_NO_COST_SEND_HAND_TO_GRAVE applies.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 把手卡送去墓地 (子卡片组)
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_after` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_after` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:306`
+[`Rush/Utilities/RDCost.lua:306`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L306)
 
 ```lua
 function RushDuel.CostSendHandSubToGrave(filter, check, min, max, set_label_before, set_object_before, set_label_after,
@@ -48,12 +34,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 7 Rush card scripts referencing `RushDuel.CostSendHandSubToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendHandSubToGrave).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendHandSubToGrave) with `RushDuel.CostSendHandSubToGrave`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Conduction Alchemicalizer Suirai | `120254042` | [Rush/Scripts/c120254042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254042.lua) | 1 |
 | Destructor Wyrm Bakhamut | `120247040` | [Rush/Scripts/c120247040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120247040.lua) | 1 |
@@ -62,6 +47,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Pair Production | `120150018` | [Rush/Scripts/c120150018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120150018.lua) | 1 |
 | Jest of the Cosmos Princess | `120261058` | [Rush/Scripts/c120261058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261058.lua) | 1 |
 | Dosodon | `120199033` | [Rush/Scripts/c120199033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199033.lua) | 1 |
+
+:::
 
 ## Script Examples
 

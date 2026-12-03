@@ -21,7 +21,7 @@ The helper forwards sub and insf unchanged to Auxiliary.AddFusionProcMix.
 
 ## Source
 
-- `Utilities/procedure.lua:1204`
+- [`Utilities/procedure.lua:1204`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1204)
 
 ## Guided Examples
 
@@ -31,12 +31,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 114 Standard card scripts referencing `Auxiliary.AddFusionProcCode2`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCode2).
 
-- Detected in **114** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCode2) with `Auxiliary.AddFusionProcCode2`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | A-to-Z-Dragon Buster Cannon | `65172015` | [Scripts/c65172015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65172015.lua) | 1 |
 | Cyberdark End Dragon | `37542782` | [Scripts/c37542782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37542782.lua) | 1 |
@@ -44,10 +43,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Gate Guardian of Water and Thunder | `97783338` | [Scripts/c97783338.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97783338.lua) | 1 |
 | Destiny End Dragoon | `76263644` | [Scripts/c76263644.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76263644.lua) | 1 |
 | Armed Dragon Catapult Cannon | `75906310` | [Scripts/c75906310.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75906310.lua) | 1 |
-| Thousand-Eyes Restrict | `63519819` | [Scripts/c63519819.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63519819.lua) | 1 |
 | Imperion Magnum the Superconductive Battlebot | `4628897` | [Scripts/c4628897.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4628897.lua) | 1 |
 | Gate Guardian of Wind and Water | `61398234` | [Scripts/c61398234.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61398234.lua) | 1 |
 | Gate Guardian of Thunder and Wind | `34904525` | [Scripts/c34904525.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34904525.lua) | 1 |
+| Thousand-Eyes Restrict | `63519819` | [Scripts/c63519819.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63519819.lua) | 1 |
 | Elemental HERO Glow Neos | `85507811` | [Scripts/c85507811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85507811.lua) | 1 |
 | Elemental HERO Neos Kluger | `90307498` | [Scripts/c90307498.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90307498.lua) | 1 |
 | Elemental HERO Dark Neos | `28677304` | [Scripts/c28677304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28677304.lua) | 1 |
@@ -62,7 +61,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ryu Senshi | `49868263` | [Scripts/c49868263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49868263.lua) | 1 |
 | Elemental HERO Thunder Giant | `61204971` | [Scripts/c61204971.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61204971.lua) | 1 |
 | Super Robolady | `75923050` | [Scripts/c75923050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75923050.lua) | 1 |
-| ...and 90 more |  |  |  |
+
+:::
 
 ## Script Examples
 

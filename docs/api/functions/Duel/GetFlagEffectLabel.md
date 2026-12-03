@@ -39,16 +39,16 @@ If no marker exists, this returns nil. If several matching markers exist, the lo
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4861`
+- [`libduel.cpp:4861`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4861)
+- [`Define/def.lua:1913`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1913)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 7 Standard card scripts referencing `Duel.GetFlagEffectLabel`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetFlagEffectLabel).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetFlagEffectLabel) with `Duel.GetFlagEffectLabel`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Trirealm Rift Verdict | `65195679` | [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua) | 2 |
 | Power of the Duelist | `71599345` | [Scripts/c71599345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71599345.lua) | 2 |
@@ -57,6 +57,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cairngorgon, Antiluminescent Knight | `21501505` | [Scripts/c21501505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21501505.lua) | 1 |
 | New Frontier | `56787189` | [Scripts/c56787189.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56787189.lua) | 1 |
 | Dimensional Barrier | `83326048` | [Scripts/c83326048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83326048.lua) | 2 |
+
+:::
 
 ## Script Examples
 

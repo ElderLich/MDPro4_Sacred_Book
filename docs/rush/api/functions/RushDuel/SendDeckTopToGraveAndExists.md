@@ -5,34 +5,37 @@ Alias: `RD.SendDeckTopToGraveAndExists`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.SendDeckTopToGraveAndExists(any player, any card_count, any filter, any count, any expect) -> any
+RushDuel.SendDeckTopToGraveAndExists(int player, int card_count, [function filter], [int count], [Card|Group|nil expect]) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-操作: 从卡组上面把卡送去墓地
-```
+Sends the top card_count cards of player's Deck to the GY with Duel.DiscardDeck and REASON_EFFECT. A positive movement count enables the optional check on Duel.GetOperatedGroup(). Include a location test in filter when the follow-up specifically requires arrival in the GY.
 
 ## Parameters
 
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `card_count` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
+- `player` `int` — Player whose Deck supplies the cards.
+- `card_count` `int` — Number of cards to send.
+- `filter` `function` (optional) — Predicate on the operated cards. Omit it when any positive movement count suffices.
+- `count` `int` (optional) — Minimum matching operated cards. Supply this when using filter.
+- `expect` `Card|Group|nil` (optional) — Card or Group excluded from that check.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: Whether any cards were moved and the optional operated-group check passed.
+
+## Example
+
+```lua
+-- Harpie Cielo (c120102003.lua) offers a follow-up if the operated cards contain a listed Harpie.
+if RD.SendDeckTopToGraveAndExists(tp,3,cm.exfilter,1,nil) then
+    -- Offer the card's recovery effect.
+end
+```
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:304`
+[`Rush/Utilities/RDAction.lua:304`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L304)
 
 ```lua
 function RushDuel.SendDeckTopToGraveAndExists(player, card_count, filter, count, expect)
@@ -42,12 +45,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 125 Rush card scripts referencing `RushDuel.SendDeckTopToGraveAndExists`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendDeckTopToGraveAndExists).
 
-- Detected in **125** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendDeckTopToGraveAndExists) with `RushDuel.SendDeckTopToGraveAndExists`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Vapor Lancer the Super Graphagas](/examples/rush-cards/120260063) | `120260063` | [Rush/Scripts/c120260063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260063.lua) | 1 |
 | [Shannah the Clad Dragon Researcher](/examples/rush-cards/120304017) | `120304017` | [Rush/Scripts/c120304017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304017.lua) | 1 |
@@ -61,10 +63,10 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Ritche of Hope | `120287072` | [Rush/Scripts/c120287072.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287072.lua) | 1 |
 | Destructor Soldier Bokka | `120285015` | [Rush/Scripts/c120285015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285015.lua) | 1 |
 | Quick Attack Knight | `120293037` | [Rush/Scripts/c120293037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293037.lua) | 1 |
-| Wooly Wonderland Naptime | `120293029` | [Rush/Scripts/c120293029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293029.lua) | 1 |
 | Awakened Stegoceratops | `120277018` | [Rush/Scripts/c120277018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277018.lua) | 1 |
 | Rainbow-Eyes Star Cat | `120264010` | [Rush/Scripts/c120264010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264010.lua) | 1 |
 | Lovely Connect | `120300054` | [Rush/Scripts/c120300054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300054.lua) | 1 |
+| Wooly Wonderland Naptime | `120293029` | [Rush/Scripts/c120293029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293029.lua) | 1 |
 | Slay the Star Protector's Gunslinger | `120306010` | [Rush/Scripts/c120306010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306010.lua) | 1 |
 | RB Dragophone | `120225032` | [Rush/Scripts/c120225032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120225032.lua) | 1 |
 | Koumori Dragon the Magical Dragon | `120309011` | [Rush/Scripts/c120309011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309011.lua) | 1 |
@@ -73,7 +75,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Wroughtwyvern | `120263011` | [Rush/Scripts/c120263011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263011.lua) | 1 |
 | Lovely Dove | `120260047` | [Rush/Scripts/c120260047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260047.lua) | 1 |
 | Constructor Desk Worker Tarasque | `120264014` | [Rush/Scripts/c120264014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264014.lua) | 1 |
-| ...and 101 more |  |  |  |
+
+:::
 
 ## Script Examples
 

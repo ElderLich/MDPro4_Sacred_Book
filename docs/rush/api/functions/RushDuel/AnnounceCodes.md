@@ -5,12 +5,12 @@ Alias: `RD.AnnounceCodes`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AnnounceCodes(any player, any codes) -> any
+RushDuel.AnnounceCodes(player, codes)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Prompts player to announce one card from the array of allowed codes and returns the announced code. An empty array yields nil.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 让玩家从多个卡名中宣言一个
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `codes` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:210`
+[`Rush/Utilities/RDFunction.lua:210`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L210)
 
 ```lua
 function RushDuel.AnnounceCodes(player, codes)
@@ -51,12 +43,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.AnnounceCodes`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AnnounceCodes).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AnnounceCodes) with `RushDuel.AnnounceCodes`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Instant Gift](/examples/rush-cards/120306059) | `120306059` | [Rush/Scripts/c120306059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306059.lua) | 1 |
 | Union Supporter | `120305011` | [Rush/Scripts/c120305011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305011.lua) | 1 |

@@ -28,7 +28,7 @@ The helper also adds code1 to c's code/material list and returns the created pro
 
 ## Source
 
-- `Utilities/procedure.lua:1904`
+- [`Utilities/procedure.lua:1904`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1904)
 
 ## Guided Examples
 
@@ -38,19 +38,18 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 36 Standard card scripts referencing `Auxiliary.AddRitualProcGreaterCode`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcGreaterCode).
 
-- Detected in **36** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcGreaterCode) with `Auxiliary.AddRitualProcGreaterCode`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Armor Dragon Ritual | `58827995` | [Scripts/c58827995.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58827995.lua) | 1 |
 | Primal Cry | `47435107` | [Scripts/c47435107.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47435107.lua) | 1 |
 | Litmus Doom Ritual | `8955148` | [Scripts/c8955148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8955148.lua) | 1 |
 | Good &amp; Evil in the Burning Abyss | `62835876` | [Scripts/c62835876.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62835876.lua) | 1 |
-| Ritual of Grace | `60234913` | [Scripts/c60234913.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60234913.lua) | 1 |
 | Ritual of the Matador | `70105073` | [Scripts/c70105073.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70105073.lua) | 1 |
+| Ritual of Grace | `60234913` | [Scripts/c60234913.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60234913.lua) | 1 |
 | Prediction Ritual | `30392583` | [Scripts/c30392583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30392583.lua) | 1 |
 | Dark Dragon Ritual | `18803791` | [Scripts/c18803791.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18803791.lua) | 1 |
 | Ritual of Destruction | `52913738` | [Scripts/c52913738.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52913738.lua) | 1 |
@@ -69,7 +68,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Commencement Dance | `43417563` | [Scripts/c43417563.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43417563.lua) | 1 |
 | Beastly Mirror Ritual | `81933259` | [Scripts/c81933259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81933259.lua) | 1 |
 | Contract with the Dark Master | `96420087` | [Scripts/c96420087.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96420087.lua) | 1 |
-| ...and 12 more |  |  |  |
+
+:::
 
 ## Script Examples
 

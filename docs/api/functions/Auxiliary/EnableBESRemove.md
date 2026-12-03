@@ -16,16 +16,15 @@ Registers the shared B.E.S. maintenance trigger on c. After c battles, it remove
 
 ## Source
 
-- `Utilities/utility.lua:1796`
+- [`Utilities/utility.lua:1796`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1796)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 6 Standard card scripts referencing `Auxiliary.EnableBESRemove`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableBESRemove).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableBESRemove) with `Auxiliary.EnableBESRemove`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | B.E.S. Big Core MK-3 | `82821760` | [Scripts/c82821760.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82821760.lua) | 1 |
 | B.E.S. Crystal Core | `22790789` | [Scripts/c22790789.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22790789.lua) | 1 |
@@ -33,6 +32,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | B.E.S. Blaster Cannon Core | `84257883` | [Scripts/c84257883.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84257883.lua) | 1 |
 | B.E.S. Big Core MK-2 | `75937826` | [Scripts/c75937826.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75937826.lua) | 1 |
 | B.E.S. Big Core | `14148099` | [Scripts/c14148099.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14148099.lua) | 1 |
+
+:::
 
 ## Script Examples
 

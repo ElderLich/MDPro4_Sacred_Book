@@ -5,12 +5,12 @@ Alias: `RD.CreateAdvanceSummonFlag`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.CreateAdvanceSummonFlag(any card, any flag) -> any
+RushDuel.CreateAdvanceSummonFlag(card, flag)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Normal Summon success listener that flags the card only when it was Tribute Summoned. Later effects can read the flag until a standard reset.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 记录攻击表示上级召唤的状态
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:289`
+[`Rush/Utilities/RDSummon.lua:289`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L289)
 
 ```lua
 function RushDuel.CreateAdvanceSummonFlag(card, flag)
@@ -47,18 +39,19 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 5 Rush card scripts referencing `RushDuel.CreateAdvanceSummonFlag`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateAdvanceSummonFlag).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateAdvanceSummonFlag) with `RushDuel.CreateAdvanceSummonFlag`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Transam Prime Armor Nova | `120257008` | [Rush/Scripts/c120257008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257008.lua) | 1 |
 | God Maju Garzett | `120261043` | [Rush/Scripts/c120261043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261043.lua) | 1 |
 | Volcalize Ifrit | `120272004` | [Rush/Scripts/c120272004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272004.lua) | 1 |
 | Maju Garzett | `120238004` | [Rush/Scripts/c120238004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238004.lua) | 1 |
 | Great Maju Garzett | `120238019` | [Rush/Scripts/c120238019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238019.lua) | 1 |
+
+:::
 
 ## Script Examples
 

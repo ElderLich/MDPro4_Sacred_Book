@@ -22,12 +22,9 @@ Returns the first card in g that satisfies f with any extra arguments, or nil if
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:938`
+- [`libgroup.cpp:938`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L938)
+- [`Define/def.lua:4105`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L4105)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Group.SearchCard`.

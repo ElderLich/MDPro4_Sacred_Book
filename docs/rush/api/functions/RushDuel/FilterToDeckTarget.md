@@ -5,12 +5,12 @@ Alias: `RD.FilterToDeckTarget`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FilterToDeckTarget(any card, any effect, any player, any reason, any hints) -> any
+RushDuel.FilterToDeckTarget(card, effect, player, reason, hints)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks Rush protection against returning a card to the Deck and records a blocking protection's handler in hints. Returns true if the move passes, including when the incoming effect ignores immunity.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 过滤可以加入卡组的卡
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
-- `hints` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:354`
+[`Rush/Utilities/RDAction.lua:354`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L354)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.FilterToDeckTarget(card, effect, player, reason, hints)
@@ -54,10 +45,16 @@ function RushDuel.FilterToDeckTarget(card, effect, player, reason, hints)
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.SendToDeckAndExists`](/rush/api/functions/RushDuel/SendToDeckAndExists).
 
-No indexed local card script currently calls this function.
+```lua
+local group = RushDuel.ToGroup(target):Filter(RushDuel.FilterToDeckTarget, nil, effect, player, reason, hints)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDAction.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L374)
+
+Also used by [`RushDuel.SendToDeckTop`](/rush/api/functions/RushDuel/SendToDeckTop), [`RushDuel.SendToDeckBottom`](/rush/api/functions/RushDuel/SendToDeckBottom).

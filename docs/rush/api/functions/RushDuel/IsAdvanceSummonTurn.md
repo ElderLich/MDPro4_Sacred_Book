@@ -5,12 +5,12 @@ Alias: `RD.IsAdvanceSummonTurn`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsAdvanceSummonTurn(any card) -> any
+RushDuel.IsAdvanceSummonTurn(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Requires a successful RD.IsSummonTurn check and SUMMON_TYPE_ADVANCE on the monster. Use it for an effect available on the turn of its Tribute Summon.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 这张卡攻击表示上级召唤的回合
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:34`
+[`Rush/Utilities/RDCondition.lua:34`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L34)
 
 ```lua
 function RushDuel.IsAdvanceSummonTurn(card)
@@ -38,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 13 Rush card scripts referencing `RushDuel.IsAdvanceSummonTurn`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsAdvanceSummonTurn).
 
-- Detected in **13** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsAdvanceSummonTurn) with `RushDuel.IsAdvanceSummonTurn`.
+::: details Browse 13 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Infernal Flame Emperor | `120109045` | [Rush/Scripts/c120109045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109045.lua) | 1 |
 | Lindorm the Dragon Monarch | `120291003` | [Rush/Scripts/c120291003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120291003.lua) | 1 |
@@ -58,6 +50,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Mobius the Frost Monarch | `120271003` | [Rush/Scripts/c120271003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271003.lua) | 1 |
 | Granmarg the Rock Monarch | `120261033` | [Rush/Scripts/c120261033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261033.lua) | 1 |
 | Zaborg the Thunder Monarch | `120244020` | [Rush/Scripts/c120244020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244020.lua) | 1 |
+
+:::
 
 ## Script Examples
 

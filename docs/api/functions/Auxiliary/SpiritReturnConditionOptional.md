@@ -27,16 +27,13 @@ Condition for the optional Spirit Monster End Phase return effect. It returns tr
 
 ## Source
 
-- `Utilities/utility.lua:208`
+- [`Utilities/utility.lua:208`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L208)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.SpiritReturnConditionOptional`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SpiritReturnConditionOptional).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SpiritReturnConditionOptional) with `Auxiliary.SpiritReturnConditionOptional`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Shinobaroness Peacock | `25415052` | [Scripts/c25415052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25415052.lua) | 1 |
 | Shinobaron Peacock | `52900000` | [Scripts/c52900000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52900000.lua) | 1 |

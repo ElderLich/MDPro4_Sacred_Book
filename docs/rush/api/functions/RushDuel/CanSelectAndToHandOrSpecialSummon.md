@@ -5,12 +5,12 @@ Alias: `RD.CanSelectAndToHandOrSpecialSummon`. Requires the matching Rush Duel L
 ## Signature
 
 ```lua
-RushDuel.CanSelectAndToHandOrSpecialSummon(any desc, any hint, any filter, any tp, any s_range, any o_range, any expect, any e, any pos, any break_effect, any target_player) -> any
+RushDuel.CanSelectAndToHandOrSpecialSummon(desc, hint, filter, tp, s_range, o_range, expect, e, pos, break_effect, target_player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers tp the choice to take one matching card, then to add it to hand or Special Summon it as available. Returns the move's success as a boolean or numeric zero when no card is selected.
 
 ### Upstream source comment
 
@@ -18,27 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 选择怪兽加入手卡或者特殊召唤 (限定 1 只怪兽)
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `target_player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:173`
+[`Rush/Utilities/RDAction.lua:173`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L173)
 
 ```lua
 function RushDuel.CanSelectAndToHandOrSpecialSummon(desc, hint, filter, tp, s_range, o_range, expect, e, pos, break_effect, target_player)
@@ -59,12 +42,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.CanSelectAndToHandOrSpecialSummon`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSelectAndToHandOrSpecialSummon).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSelectAndToHandOrSpecialSummon) with `RushDuel.CanSelectAndToHandOrSpecialSummon`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Hydro Blaster Mini Bluefin | `120253017` | [Rush/Scripts/c120253017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253017.lua) | 1 |
 | Geefor the Defiant Soul | `120298006` | [Rush/Scripts/c120298006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298006.lua) | 1 |

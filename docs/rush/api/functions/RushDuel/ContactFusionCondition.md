@@ -5,12 +5,12 @@ Alias: `RD.ContactFusionCondition`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.ContactFusionCondition(any e, any c) -> any
+RushDuel.ContactFusionCondition(e, c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks a Contact Fusion from the Extra Deck using face-up materials in your Monster Zones. Accounts for the space their departure frees and rejects a face-up Pendulum Monster as the incoming Fusion Monster.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 接触融合术: 条件
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:272`
+[`Rush/Utilities/RDFusion.lua:272`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L272)
 
 ```lua
 function RushDuel.ContactFusionCondition(e, c)
@@ -50,8 +42,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.EnableContactFusion`](/rush/api/functions/RushDuel/EnableContactFusion).
 
-No indexed local card script currently calls this function.
+```lua
+e:SetCondition(RushDuel.ContactFusionCondition)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFusion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L260)

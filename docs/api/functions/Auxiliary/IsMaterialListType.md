@@ -21,16 +21,13 @@ Returns true if c's stored material type mask contains type.
 
 ## Source
 
-- `Utilities/utility.lua:526`
+- [`Utilities/utility.lua:526`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L526)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.IsMaterialListType`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsMaterialListType).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsMaterialListType) with `Auxiliary.IsMaterialListType`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Miracle Synchro Fusion | `36484016` | [Scripts/c36484016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36484016.lua) | 1 |
 | Scrap-Iron Signal | `50947142` | [Scripts/c50947142.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50947142.lua) | 1 |

@@ -14,7 +14,7 @@ Checks that the card is in a Monster Zone, has the Maximum Summon type and still
 
 ## Parameters
 
-- `card` `Card`: Card to inspect.
+- `card` `Card` — Card to inspect.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks that the card is in a Monster Zone, has the Maximum Summon type and still
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:13`
+[`Rush/Utilities/RDCondition.lua:13`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L13)
 
 ```lua
 function RushDuel.IsMaximumMode(card)
@@ -32,12 +32,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 41 Rush card scripts referencing `RushDuel.IsMaximumMode`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsMaximumMode).
 
-- Detected in **41** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsMaximumMode) with `RushDuel.IsMaximumMode`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Volcalizing Salamandeus](/examples/rush-cards/120272039) | `120272039` | [Rush/Scripts/c120272039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272039.lua) | 1 |
 | [Abyssal Dragon Lord Abyss Poseidra \[L\]](/examples/rush-cards/120239013) | `120239013` | [Rush/Scripts/c120239013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239013.lua) | 2 |
@@ -45,25 +44,26 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Super Princess of the Flock - Max Mutton \[L\] | `120293007` | [Rush/Scripts/c120293007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293007.lua) | 2 |
 | Supreme Railartillery Magnum Overlord \[L\] | `120239001` | [Rush/Scripts/c120239001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239001.lua) | 2 |
 | Abyssal Sea Dragon Abyss Kraken \[L\] | `120239016` | [Rush/Scripts/c120239016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239016.lua) | 2 |
+| Reshef the Dark Being | `120306069` | [Rush/Scripts/c120306069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306069.lua) | 1 |
 | Super Galaxy King Lord of Galactica \[L\] | `120254037` | [Rush/Scripts/c120254037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254037.lua) | 1 |
 | Roaring Firestorm Volcalize Phoenix \[L\] | `120249015` | [Rush/Scripts/c120249015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249015.lua) | 2 |
 | Abyssal Sea Dragon Abyss Kraken \[R\] | `120239018` | [Rush/Scripts/c120239018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239018.lua) | 2 |
-| Mega Jointech Fortrex \[L\] | `120249003` | [Rush/Scripts/c120249003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249003.lua) | 1 |
-| Reshef the Dark Being | `120306069` | [Rush/Scripts/c120306069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306069.lua) | 1 |
-| Roaring Firestorm Volcalize Phoenix \[R\] | `120249017` | [Rush/Scripts/c120249017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249017.lua) | 2 |
 | Harpie Lady Sisters | `120247002` | [Rush/Scripts/c120247002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120247002.lua) | 2 |
+| Mega Jointech Fortrex \[L\] | `120249003` | [Rush/Scripts/c120249003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249003.lua) | 1 |
+| Roaring Firestorm Volcalize Phoenix \[R\] | `120249017` | [Rush/Scripts/c120249017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249017.lua) | 2 |
 | Super Princess of the Flock - Max Mutton \[R\] | `120293009` | [Rush/Scripts/c120293009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293009.lua) | 2 |
 | Shinesteel Ultra Dragon Devastar Okeabyss \[L\] | `120239019` | [Rush/Scripts/c120239019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239019.lua) | 2 |
-| Supreme Railartillery Magnum Overlord \[R\] | `120239003` | [Rush/Scripts/c120239003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239003.lua) | 2 |
 | Super Princess of the Flock - Max Mutton | `120293008` | [Rush/Scripts/c120293008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293008.lua) | 1 |
-| Reporter Wars Scoopies \[R\] | `120304009` | [Rush/Scripts/c120304009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304009.lua) | 1 |
 | Doomblaze Fiend Overlord Despairacion | `120231008` | [Rush/Scripts/c120231008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120231008.lua) | 2 |
+| Supreme Railartillery Magnum Overlord \[R\] | `120239003` | [Rush/Scripts/c120239003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239003.lua) | 2 |
 | Mobile Deployment Gear Start | `120272052` | [Rush/Scripts/c120272052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272052.lua) | 1 |
+| Reporter Wars Scoopies \[R\] | `120304009` | [Rush/Scripts/c120304009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304009.lua) | 1 |
 | Volcalize Compound | `120249048` | [Rush/Scripts/c120249048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249048.lua) | 1 |
 | Red-Eyes Maxi-Flare Dragon | `120274002` | [Rush/Scripts/c120274002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274002.lua) | 1 |
-| Freshberry Swimming | `120264063` | [Rush/Scripts/c120264063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264063.lua) | 1 |
-| Dynamail Dino Dynamix \[R\] | `120274033` | [Rush/Scripts/c120274033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274033.lua) | 1 |
-| ...and 17 more |  |  |  |
+| B.B.B. - Beast Brave Brandish | `120239026` | [Rush/Scripts/c120239026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239026.lua) | 1 |
+| Card 120109070 | `120109070` | [Rush/Scripts/c120109070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109070.lua) | 1 |
+
+:::
 
 ## Script Examples
 

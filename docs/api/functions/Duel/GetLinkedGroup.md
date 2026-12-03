@@ -23,7 +23,8 @@ Use the Card.GetLinkedGroup method when checking one Link Monster; use this Duel
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4944`
+- [`libduel.cpp:4944`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4944)
+- [`Define/def.lua:2547`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2547)
 
 ## Guided Examples
 
@@ -33,12 +34,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 6 Standard card scripts referencing `Duel.GetLinkedGroup`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetLinkedGroup).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetLinkedGroup) with `Duel.GetLinkedGroup`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Borrelcode Dragon | `67288539` | [Scripts/c67288539.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67288539.lua) | 2 |
 | Pitknight Filly | `25919316` | [Scripts/c25919316.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25919316.lua) | 2 |
@@ -46,6 +46,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Crusadia Reclusia | `55241609` | [Scripts/c55241609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55241609.lua) | 2 |
 | Voltester | `18585765` | [Scripts/c18585765.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18585765.lua) | 2 |
 | Crusadia Krawler | `55838342` | [Scripts/c55838342.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55838342.lua) | 2 |
+
+:::
 
 ## Script Examples
 

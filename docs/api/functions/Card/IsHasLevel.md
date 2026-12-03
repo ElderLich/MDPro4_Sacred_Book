@@ -20,16 +20,14 @@ Checks whether c has a Level.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3680`
+- [`libcard.cpp:3680`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3680)
+- [`Define/def.lua:1561`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1561)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Card.IsHasLevel`](/tools/script-explorer?format=standard&mode=code&q=Card.IsHasLevel).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsHasLevel) with `Card.IsHasLevel`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Returned of the Tistina | `24892828` | [Scripts/c24892828.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24892828.lua) | 1 |
 | Void Expansion | `34822850` | [Scripts/c34822850.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34822850.lua) | 1 |

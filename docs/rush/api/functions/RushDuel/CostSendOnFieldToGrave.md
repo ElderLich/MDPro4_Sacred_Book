@@ -5,12 +5,12 @@ Alias: `RD.CostSendOnFieldToGrave`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.CostSendOnFieldToGrave(any filter, any min, any max, any except_self, any set_label_before, any set_object_before, any set_label_after, any set_object_after) -> any
+RushDuel.CostSendOnFieldToGrave(filter, min, max, except_self, set_label_before, set_object_before, set_label_after, set_object_after)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost callback that selects cards from the player's Monster and Spell &amp; Trap Zones and sends them to the GY. The filter supplies cost legality and except_self can exclude the handler.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 把场上的卡送去墓地
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `except_self` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_after` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_after` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:325`
+[`Rush/Utilities/RDCost.lua:325`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L325)
 
 ```lua
 function RushDuel.CostSendOnFieldToGrave(filter, min, max, except_self, set_label_before, set_object_before,
@@ -47,23 +33,22 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 24 Rush card scripts referencing `RushDuel.CostSendOnFieldToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendOnFieldToGrave).
 
-- Detected in **24** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendOnFieldToGrave) with `RushDuel.CostSendOnFieldToGrave`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Advance Form | `120261032` | [Rush/Scripts/c120261032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261032.lua) | 1 |
 | Sitarloot | `120283047` | [Rush/Scripts/c120283047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283047.lua) | 1 |
 | Spell Extraction | `120246085` | [Rush/Scripts/c120246085.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246085.lua) | 1 |
 | Guardian Eatos | `120290065` | [Rush/Scripts/c120290065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290065.lua) | 1 |
 | Abysskite Ultimail | `120239048` | [Rush/Scripts/c120239048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239048.lua) | 1 |
-| Cyber Processor | `120244021` | [Rush/Scripts/c120244021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244021.lua) | 1 |
 | Ancient Gear Supplier | `120271010` | [Rush/Scripts/c120271010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271010.lua) | 1 |
+| Cyber Processor | `120244021` | [Rush/Scripts/c120244021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244021.lua) | 1 |
+| Ancient Gear Medic | `120271009` | [Rush/Scripts/c120271009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271009.lua) | 1 |
 | Barrel-Up-Magic Liner's Force | `120305039` | [Rush/Scripts/c120305039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305039.lua) | 1 |
 | Coredrasil the Spirit Tree Bunrei | `120306018` | [Rush/Scripts/c120306018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306018.lua) | 1 |
-| Ancient Gear Medic | `120271009` | [Rush/Scripts/c120271009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271009.lua) | 1 |
 | Sacred War of Arthenée | `120306058` | [Rush/Scripts/c120306058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306058.lua) | 1 |
 | Benevolent Dragon | `120294011` | [Rush/Scripts/c120294011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294011.lua) | 1 |
 | Lostream Gift | `120309042` | [Rush/Scripts/c120309042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309042.lua) | 1 |
@@ -78,6 +63,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Space Yggdrago | `120260009` | [Rush/Scripts/c120260009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260009.lua) | 1 |
 | Don A. Corn of the Verdant Vast | `120244023` | [Rush/Scripts/c120244023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244023.lua) | 1 |
 | Rampaging Machine Headhorn | `120304013` | [Rush/Scripts/c120304013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304013.lua) | 1 |
+
+:::
 
 ## Script Examples
 

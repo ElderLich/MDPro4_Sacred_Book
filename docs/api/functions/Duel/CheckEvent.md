@@ -28,27 +28,27 @@ With get_info true, returns true plus event cards, event player, event value, re
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4898`
+- [`libduel.cpp:4898`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4898)
+- [`Define/def.lua:2236`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2236)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 23 Standard card scripts referencing `Duel.CheckEvent`](/tools/script-explorer?format=standard&mode=code&q=Duel.CheckEvent).
 
-- Detected in **23** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.CheckEvent) with `Duel.CheckEvent`.
+::: details Browse 23 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Eternal Favorite](/examples/cards/87532344) | `87532344` | [Scripts/c87532344.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87532344.lua) | 1 |
 | [Spellbook of the Grand Circle](/examples/cards/11911336) | `11911336` | [Scripts/c11911336.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11911336.lua) | 1 |
 | [Cubic Bodhi](/examples/cards/68272637) | `68272637` | [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua) | 1 |
 | [Dracotail Shaulas](/examples/cards/42125140) | `42125140` | [Scripts/c42125140.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42125140.lua) | 4 |
 | B.L.A.C.K. Parfait | `65276253` | [Scripts/c65276253.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65276253.lua) | 1 |
-| Dracotail Arthalion | `33760966` | [Scripts/c33760966.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33760966.lua) | 4 |
 | Ghostrick Garden | `91488070` | [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua) | 1 |
+| Dracotail Arthalion | `33760966` | [Scripts/c33760966.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33760966.lua) | 4 |
 | Dracotail Gulamel | `79755671` | [Scripts/c79755671.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79755671.lua) | 4 |
-| U.A. Penalty Box | `70043345` | [Scripts/c70043345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70043345.lua) | 1 |
 | Counter Spell "Negate Attack" | `88421252` | [Scripts/c88421252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88421252.lua) | 1 |
+| U.A. Penalty Box | `70043345` | [Scripts/c70043345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70043345.lua) | 1 |
 | Kunai with Chain | `37390589` | [Scripts/c37390589.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37390589.lua) | 1 |
 | Eye of Illusion | `23446369` | [Scripts/c23446369.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23446369.lua) | 1 |
 | Crusadia Testament | `87497553` | [Scripts/c87497553.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87497553.lua) | 1 |
@@ -62,6 +62,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Chow Chow Chan | `99902789` | [Scripts/c99902789.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99902789.lua) | 1 |
 | Zolga | `16268841` | [Scripts/c16268841.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16268841.lua) | 2 |
 | Dust Storm of Gusto | `8414337` | [Scripts/c8414337.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8414337.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -22,7 +22,8 @@ Returns the Xyz Materials attached to cards in player-relative locations s and o
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5019`
+- [`libduel.cpp:5019`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5019)
+- [`Define/def.lua:3128`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3128)
 
 ## Guided Examples
 
@@ -32,18 +33,19 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 5 Standard card scripts referencing `Duel.GetOverlayGroup`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOverlayGroup).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOverlayGroup) with `Duel.GetOverlayGroup`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Rank-Up-Magic Barian's Force | `47660516` | [Scripts/c47660516.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47660516.lua) | 1 |
 | Heroic Call | `32175429` | [Scripts/c32175429.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32175429.lua) | 2 |
 | Neo Galaxy-Eyes Photon Dragon | `39272762` | [Scripts/c39272762.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39272762.lua) | 1 |
 | Xyz Revenge | `10275411` | [Scripts/c10275411.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10275411.lua) | 1 |
 | Overlay Eater | `81816475` | [Scripts/c81816475.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81816475.lua) | 1 |
+
+:::
 
 ## Script Examples
 

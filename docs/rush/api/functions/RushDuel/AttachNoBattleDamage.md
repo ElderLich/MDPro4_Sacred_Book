@@ -5,12 +5,12 @@ Alias: `RD.AttachNoBattleDamage`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AttachNoBattleDamage(any e, any card, any desc, any reset, any forced) -> any
+RushDuel.AttachNoBattleDamage(e, card, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Prevents battle damage to both players in card's battles. Returns the effect protecting its controller and the effect preventing it from inflicting battle damage.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 战斗不会让双方受到伤害
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:104`
+[`Rush/Utilities/RDAttach.lua:104`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L104)
 
 ```lua
 function RushDuel.AttachNoBattleDamage(e, card, desc, reset, forced)
@@ -44,12 +33,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.AttachNoBattleDamage`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachNoBattleDamage).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachNoBattleDamage) with `RushDuel.AttachNoBattleDamage`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Brassdes of the Diabolic Duds | `120301073` | [Rush/Scripts/c120301073.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301073.lua) | 1 |
 | The Disciple of Sacred Silence | `120306066` | [Rush/Scripts/c120306066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306066.lua) | 1 |

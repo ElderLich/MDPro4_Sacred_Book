@@ -5,12 +5,12 @@ Alias: `RD.SelectAndSet`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SelectAndSet(any filter, any tp, any s_range, any o_range, any min, any max, any expect, any e, any break_effect) -> any
+RushDuel.SelectAndSet(filter, tp, s_range, o_range, min, max, expect, e, break_effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sets selected Spells or Traps up to tp's available Spell &amp; Trap Zones. A selection entirely from hand stays hidden. Returns the number Set.
 
 ### Upstream source comment
 
@@ -18,25 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 选择魔法, 陷阱卡盖放
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:188`
+[`Rush/Utilities/RDAction.lua:188`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L188)
 
 ```lua
 function RushDuel.SelectAndSet(filter, tp, s_range, o_range, min, max, expect, e, break_effect)
@@ -50,12 +35,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 31 Rush card scripts referencing `RushDuel.SelectAndSet`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectAndSet).
 
-- Detected in **31** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectAndSet) with `RushDuel.SelectAndSet`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Magician's Sense](/examples/rush-cards/120246088) | `120246088` | [Rush/Scripts/c120246088.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246088.lua) | 1 |
 | Fusionic Defense | `120257064` | [Rush/Scripts/c120257064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257064.lua) | 1 |
@@ -64,13 +48,13 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Looter Force | `120228064` | [Rush/Scripts/c120228064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228064.lua) | 1 |
 | Voidvelg Logisticos | `120244007` | [Rush/Scripts/c120244007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244007.lua) | 1 |
 | Zuse the Wisdom Vassal | `120244014` | [Rush/Scripts/c120244014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244014.lua) | 1 |
-| Light-Calling Griffore | `120280008` | [Rush/Scripts/c120280008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120280008.lua) | 1 |
 | Shariel, the Novice Sushi Fairy | `120228028` | [Rush/Scripts/c120228028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228028.lua) | 1 |
 | Purple-Eyes Star Cat | `120235014` | [Rush/Scripts/c120235014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235014.lua) | 1 |
 | The Black Witch Facing the Temple | `120309048` | [Rush/Scripts/c120309048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309048.lua) | 1 |
 | Shield in the Right Hand | `120246048` | [Rush/Scripts/c120246048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246048.lua) | 1 |
 | Yabume the Frost-Purifying Purebreed | `120298045` | [Rush/Scripts/c120298045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298045.lua) | 1 |
 | Strong-Armed Hitotsu-Me Giant | `120310027` | [Rush/Scripts/c120310027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310027.lua) | 1 |
+| Light-Calling Griffore | `120280008` | [Rush/Scripts/c120280008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120280008.lua) | 1 |
 | Necromaid Doctor | `120294015` | [Rush/Scripts/c120294015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294015.lua) | 1 |
 | Astrobio Drake | `120235026` | [Rush/Scripts/c120235026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235026.lua) | 1 |
 | Wooly Wonderland Planewe | `120208020` | [Rush/Scripts/c120208020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208020.lua) | 1 |
@@ -81,7 +65,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Winged Dragon of Chaos | `120280006` | [Rush/Scripts/c120280006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120280006.lua) | 1 |
 | Trap Mole | `120238039` | [Rush/Scripts/c120238039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238039.lua) | 1 |
 | Charging Remora | `120253018` | [Rush/Scripts/c120253018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253018.lua) | 1 |
-| ...and 7 more |  |  |  |
+
+:::
 
 ## Script Examples
 

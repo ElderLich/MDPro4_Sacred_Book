@@ -22,7 +22,8 @@ Face-down cards in the Monster Zone are omitted unless facedown is true.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4996`
+- [`libduel.cpp:4996`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4996)
+- [`Define/def.lua:2947`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2947)
 
 ## Guided Examples
 
@@ -32,16 +33,15 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 18 Standard card scripts referencing `Duel.GetSynchroMaterial`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetSynchroMaterial).
 
-- Detected in **18** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetSynchroMaterial) with `Duel.GetSynchroMaterial`.
+::: details Browse 18 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Accel Synchro Stardust Dragon](/examples/cards/30983281) | `30983281` | [Scripts/c30983281.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30983281.lua) | 1 |
 | [Flower Cardian Peony with Butterfly](/examples/cards/57261568) | `57261568` | [Scripts/c57261568.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57261568.lua) | 2 |
-| Yummy★Snatchy | `30581601` | [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua) | 2 |
+| [Yummy★Snatchy](/examples/cards/30581601) | `30581601` | [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua) | 2 |
 | Flower Cardian Willow with Calligrapher | `89818984` | [Scripts/c89818984.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89818984.lua) | 2 |
 | Saiba the Soldier Swordsmith | `36608728` | [Scripts/c36608728.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36608728.lua) | 2 |
 | Flower Cardian Moonflowerviewing | `33541430` | [Scripts/c33541430.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33541430.lua) | 2 |
@@ -57,6 +57,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Tatsunoko | `55863245` | [Scripts/c55863245.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55863245.lua) | 2 |
 | Tatsunecro | `3096468` | [Scripts/c3096468.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3096468.lua) | 2 |
 | Yang Zing Unleashed | `77783947` | [Scripts/c77783947.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77783947.lua) | 2 |
+
+:::
 
 ## Script Examples
 

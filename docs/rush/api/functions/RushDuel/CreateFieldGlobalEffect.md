@@ -5,12 +5,12 @@ Alias: `RD.CreateFieldGlobalEffect`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.CreateFieldGlobalEffect(any is_continuous, any code, any operation, any limit) -> any
+RushDuel.CreateFieldGlobalEffect(is_continuous, code, operation, limit)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a global field effect for code with the supplied operation. Set is_continuous for an event listener and pass limit to cap its uses.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 影响全场的全局效果
 ```
 
-## Parameters
-
-- `is_continuous` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-- `limit` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:149`
+[`Rush/Utilities/RDBase.lua:149`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L149)
 
 ```lua
 function RushDuel.CreateFieldGlobalEffect(is_continuous, code, operation, limit)
@@ -53,8 +43,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.Init`](/rush/api/functions/RushDuel/Init).
 
-No indexed local card script currently calls this function.
+```lua
+RushDuel.CreateFieldGlobalEffect(true, EVENT_PHASE_START + PHASE_DRAW, function(e)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRule.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRule.lua#L15)
+
+Also used by [`RushDuel.InitRule`](/rush/api/functions/RushDuel/InitRule), [`RushDuel.InitFlag`](/rush/api/functions/RushDuel/InitFlag).

@@ -22,12 +22,8 @@ Returns whether c's global field coordinate is directly adjacent to (i, j), shar
 
 ## Source
 
-- `Utilities/utility.lua:684`
+- [`Utilities/utility.lua:684`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L684)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.AdjacentFilter`.

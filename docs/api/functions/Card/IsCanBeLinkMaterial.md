@@ -22,7 +22,8 @@ Standard Link procedures call this before applying their own material filters.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3701`
+- [`libcard.cpp:3701`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3701)
+- [`Define/def.lua:1707`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1707)
 
 ## Guided Examples
 
@@ -32,12 +33,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 7 Standard card scripts referencing `Card.IsCanBeLinkMaterial`](/tools/script-explorer?format=standard&mode=code&q=Card.IsCanBeLinkMaterial).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsCanBeLinkMaterial) with `Card.IsCanBeLinkMaterial`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 2 |
 | [Azure Ocean Dragon Lord - Neo-Daedalus Rage](/examples/cards/41570943) | `41570943` | [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua) | 2 |
@@ -46,6 +46,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Salamangreat Shrine | `19832229` | [Scripts/c19832229.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19832229.lua) | 1 |
 | Code of Soul | `74652966` | [Scripts/c74652966.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74652966.lua) | 1 |
 | Salamangreat Transcendence | `54529134` | [Scripts/c54529134.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54529134.lua) | 1 |
+
+:::
 
 ## Script Examples
 

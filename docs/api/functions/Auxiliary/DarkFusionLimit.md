@@ -23,16 +23,15 @@ Special Summon restriction value for Evil HERO/Dark Fusion effects; allows Dark 
 
 ## Source
 
-- `Utilities/procedure.lua:2374`
+- [`Utilities/procedure.lua:2374`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2374)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 10 Standard card scripts referencing `Auxiliary.DarkFusionLimit`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DarkFusionLimit).
 
-- Detected in **10** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DarkFusionLimit) with `Auxiliary.DarkFusionLimit`.
+::: details Browse 10 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Evil HERO Inferno Wing - Backfire | `59893882` | [Scripts/c59893882.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59893882.lua) | 1 |
 | Evil HERO Darkest Knight | `86282581` | [Scripts/c86282581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86282581.lua) | 1 |
@@ -44,6 +43,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Evil HERO Wild Cyclone | `13293158` | [Scripts/c13293158.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13293158.lua) | 1 |
 | Evil HERO Infernal Sniper | `50282757` | [Scripts/c50282757.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50282757.lua) | 1 |
 | Evil HERO Malicious Fiend | `86676862` | [Scripts/c86676862.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86676862.lua) | 1 |
+
+:::
 
 ## Script Examples
 

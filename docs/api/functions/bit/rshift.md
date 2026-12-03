@@ -21,16 +21,15 @@ Returns a shifted right by b bits.
 
 ## Source
 
-- `Utilities/utility.lua:27`
+- [`Utilities/utility.lua:27`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L27)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `bit.rshift`](/tools/script-explorer?format=standard&mode=code&q=bit.rshift).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=bit.rshift) with `bit.rshift`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Nekroz Kaleidoscope](/examples/cards/51124303) | `51124303` | [Scripts/c51124303.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51124303.lua) | 1 |
 | Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |
@@ -41,6 +40,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Wattkinetic Puppeteer | `88392300` | [Scripts/c88392300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88392300.lua) | 1 |
 | Dai Dance | `50696588` | [Scripts/c50696588.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50696588.lua) | 1 |
 | Dice Re-Roll | `83241722` | [Scripts/c83241722.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83241722.lua) | 1 |
+
+:::
 
 ## Script Examples
 

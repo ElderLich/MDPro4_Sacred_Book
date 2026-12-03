@@ -5,12 +5,12 @@ Alias: `RD.CheckFusionMaterials`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CheckFusionMaterials(any group, any fc, any sub, any funcs) -> any
+RushDuel.CheckFusionMaterials(group, fc, sub, funcs)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns whether distinct cards from group can fill all material predicates in funcs for fc. Passing sub allows one material to qualify as a substitute.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 检查融合素材 (多组素材使用)
 ```
 
-## Parameters
-
-- `group` `any`: Type and behavior are not yet reviewed; see the source.
-- `fc` `any`: Type and behavior are not yet reviewed; see the source.
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `funcs` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:227`
+[`Rush/Utilities/RDFunction.lua:227`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L227)
 
 ```lua
 function RushDuel.CheckFusionMaterials(group, fc, sub, funcs)
@@ -45,12 +35,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.CheckFusionMaterials`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CheckFusionMaterials).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CheckFusionMaterials) with `RushDuel.CheckFusionMaterials`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [YXZ-Cannon Dragon](/examples/rush-cards/120305004) | `120305004` | [Rush/Scripts/c120305004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305004.lua) | 4 |
 | XYZ-Dragon Cannon | `120305003` | [Rush/Scripts/c120305003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305003.lua) | 4 |

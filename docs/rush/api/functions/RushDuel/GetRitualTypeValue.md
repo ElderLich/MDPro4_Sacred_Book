@@ -5,12 +5,12 @@ Alias: `RD.GetRitualTypeValue`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetRitualTypeValue(any c, any type) -> any
+RushDuel.GetRitualTypeValue(c, type)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the Ritual Monster's required total for the chosen mode. The threshold comes from its original Level, current Level, base ATK or current ATK. The equal-or-greater comparison is applied by the group checker.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 数值合计参考
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:71`
+[`Rush/Utilities/RDRitual.lua:71`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L71)
 
 ```lua
 function RushDuel.GetRitualTypeValue(c, type)
@@ -47,8 +39,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.RitualSpecialSummonFilter`](/rush/api/functions/RushDuel/RitualSpecialSummonFilter).
 
-No indexed local card script currently calls this function.
+```lua
+and RushDuel.GetRitualTypeValue(c, type) > 0
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L140)
+
+Also used by [`RushDuel.GetRitualMaterial`](/rush/api/functions/RushDuel/GetRitualMaterial), [`RushDuel.RitualCheckAdditional`](/rush/api/functions/RushDuel/RitualCheckAdditional), [`RushDuel.RitualChecker`](/rush/api/functions/RushDuel/RitualChecker).

@@ -5,12 +5,12 @@ Alias: `RD.SendDeckBottomToTop`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SendDeckBottomToTop(any player, any count) -> any
+RushDuel.SendDeckBottomToTop(player, count)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Moves the lowest-sequence card in player's Deck to the top count times, looking up the current bottom card on each move.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 将玩家卡组最下面的N张卡移到卡组最上面
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:145`
+[`Rush/Utilities/RDFunction.lua:145`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L145)
 
 ```lua
 function RushDuel.SendDeckBottomToTop(player, count)
@@ -42,17 +34,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.SendDeckBottomToTop`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendDeckBottomToTop).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendDeckBottomToTop) with `RushDuel.SendDeckBottomToTop`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Card 120312001 | `120312001` | [Rush/Scripts/c120312001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120312001.lua) | 1 |
 | Extra! Extra! Hot Off the Press | `120304049` | [Rush/Scripts/c120304049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304049.lua) | 1 |
 | Hot Off the Press | `120199048` | [Rush/Scripts/c120199048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199048.lua) | 1 |
 | Searching Union | `120305012` | [Rush/Scripts/c120305012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305012.lua) | 1 |
+
+:::
 
 ## Script Examples
 

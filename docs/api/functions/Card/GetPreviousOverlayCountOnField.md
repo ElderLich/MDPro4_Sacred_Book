@@ -20,16 +20,16 @@ Returns the number of cards that were overlaid on c while it was previously on t
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3509`
+- [`libcard.cpp:3509`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3509)
+- [`Define/def.lua:474`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L474)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `Card.GetPreviousOverlayCountOnField`](/tools/script-explorer?format=standard&mode=code&q=Card.GetPreviousOverlayCountOnField).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetPreviousOverlayCountOnField) with `Card.GetPreviousOverlayCountOnField`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Number 4: Stealth Kragen | `67557908` | [Scripts/c67557908.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67557908.lua) | 1 |
 | Stealth Kragen Spawn | `94942656` | [Scripts/c94942656.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94942656.lua) | 1 |
@@ -40,6 +40,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Number 53: Heart-eartH | `23998625` | [Scripts/c23998625.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23998625.lua) | 1 |
 | Number C103: Ragnafinity | `20785975` | [Scripts/c20785975.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20785975.lua) | 1 |
 | Cipher Spectrum | `98905` | [Scripts/c98905.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98905.lua) | 1 |
+
+:::
 
 ## Script Examples
 

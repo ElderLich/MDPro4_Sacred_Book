@@ -19,16 +19,16 @@ new_attack is optional and is passed to the damage-step processor. If attacker a
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4925`
+- [`libduel.cpp:4925`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4925)
+- [`Define/def.lua:2425`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2425)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 28 Standard card scripts referencing `Duel.CalculateDamage`](/tools/script-explorer?format=standard&mode=code&q=Duel.CalculateDamage).
 
-- Detected in **28** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.CalculateDamage) with `Duel.CalculateDamage`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Number 38: Hope Harbinger Dragon Titanic Galaxy | `63767246` | [Scripts/c63767246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63767246.lua) | 1 |
 | Dice Roll Battle | `88482761` | [Scripts/c88482761.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88482761.lua) | 1 |
@@ -47,14 +47,15 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Double Dragon Descent | `13166648` | [Scripts/c13166648.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13166648.lua) | 1 |
 | Dispatchparazzi | `64966519` | [Scripts/c64966519.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64966519.lua) | 1 |
 | Equip Shot | `62878208` | [Scripts/c62878208.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62878208.lua) | 1 |
-| Heroic Advance | `21924381` | [Scripts/c21924381.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21924381.lua) | 1 |
 | Performapal Kuribohble | `69181753` | [Scripts/c69181753.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69181753.lua) | 1 |
+| Heroic Advance | `21924381` | [Scripts/c21924381.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21924381.lua) | 1 |
 | Decoy Dragon | `2732323` | [Scripts/c2732323.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2732323.lua) | 1 |
 | Magical Arm Shield | `96008713` | [Scripts/c96008713.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96008713.lua) | 1 |
 | Evolutionary Bridge | `93504463` | [Scripts/c93504463.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93504463.lua) | 1 |
 | Attack Guidance Armor | `3103067` | [Scripts/c3103067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3103067.lua) | 1 |
 | Construction Train Signal Red | `34475451` | [Scripts/c34475451.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34475451.lua) | 1 |
-| ...and 4 more |  |  |  |
+
+:::
 
 ## Script Examples
 

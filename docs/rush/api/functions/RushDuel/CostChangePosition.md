@@ -5,12 +5,12 @@ Alias: `RD.CostChangePosition`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostChangePosition(any filter, any min, any max, any position, any except_self, any set_label_before, any set_object_before, any set_label_after, any set_object_after) -> any
+RushDuel.CostChangePosition(filter, min, max, position, except_self, set_label_before, set_object_before, set_label_after, set_object_after)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cost that selects min to max matching cards in the player's Monster Zone and calls RD.ChangePosition with REASON_COST. The legality check counts candidates passing filter, so include any required starting position and ability to change it.
 
 ### Upstream source comment
 
@@ -18,25 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 改变怪兽的表示形式
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `position` `any`: Type and behavior are not yet reviewed; see the source.
-- `except_self` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_after` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_after` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:497`
+[`Rush/Utilities/RDCost.lua:497`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L497)
 
 ```lua
 function RushDuel.CostChangePosition(filter, min, max, position, except_self, set_label_before, set_object_before,
@@ -50,12 +35,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 9 Rush card scripts referencing `RushDuel.CostChangePosition`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostChangePosition).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostChangePosition) with `RushDuel.CostChangePosition`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Moonforce Ziggy](/examples/rush-cards/120300014) | `120300014` | [Rush/Scripts/c120300014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300014.lua) | 1 |
 | Super Soldier Radiance | `120293042` | [Rush/Scripts/c120293042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293042.lua) | 1 |
@@ -66,6 +50,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Asbolus the Star Knight | `120190002` | [Rush/Scripts/c120190002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120190002.lua) | 1 |
 | Draco the Doctor | `120294003` | [Rush/Scripts/c120294003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294003.lua) | 1 |
 | Bonded Bowing | `120140010` | [Rush/Scripts/c120140010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140010.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -27,7 +27,7 @@ Registers an exact-Level Ritual Summon procedure using Card.GetLevel and returns
 
 ## Source
 
-- `Utilities/procedure.lua:1917`
+- [`Utilities/procedure.lua:1917`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1917)
 
 ## Guided Examples
 
@@ -37,12 +37,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 12 Standard card scripts referencing `Auxiliary.AddRitualProcEqual2`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcEqual2).
 
-- Detected in **12** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcEqual2) with `Auxiliary.AddRitualProcEqual2`.
+::: details Browse 12 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Forbidden Ritual Art | `12157563` | [Scripts/c12157563.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12157563.lua) | 1 |
 | Recette de Personnel (Staff Recipe) | `40551410` | [Scripts/c40551410.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40551410.lua) | 1 |
@@ -56,6 +55,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Sprite's Blessing | `37626500` | [Scripts/c37626500.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37626500.lua) | 1 |
 | Breath of Acclamation | `44221928` | [Scripts/c44221928.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44221928.lua) | 1 |
 | Contract with the Abyss | `69035382` | [Scripts/c69035382.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69035382.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.CreateCannotActivateTrapTurn`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.CreateCannotActivateTrapTurn(any e, any desc, any player, any s_range, any o_range) -> any
+RushDuel.CreateCannotActivateTrapTurn(e, desc, player, s_range, o_range)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Prevents the selected players from activating Trap Cards for the rest of the turn. Returns the activation restriction and the player marker checked by other Rush scripts.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 整个回合, 不能发动陷阱卡
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:314`
+[`Rush/Utilities/RDLimit.lua:314`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L314)
 
 ```lua
 function RushDuel.CreateCannotActivateTrapTurn(e, desc, player, s_range, o_range)
@@ -53,12 +42,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.CreateCannotActivateTrapTurn`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateCannotActivateTrapTurn).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateCannotActivateTrapTurn) with `RushDuel.CreateCannotActivateTrapTurn`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Triangle Ecstasy Spark | `120247013` | [Rush/Scripts/c120247013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120247013.lua) | 1 |
 

@@ -5,12 +5,12 @@ Alias: `RD.IsPreviousControler`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsPreviousControler(any card, any player) -> any
+RushDuel.IsPreviousControler(card, player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Compares GetPreviousControler() with the requested player. Use the spelling Controler when looking up this Rush helper.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 位置变化前的控制者
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:194`
+[`Rush/Utilities/RDCondition.lua:194`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L194)
 
 ```lua
 function RushDuel.IsPreviousControler(card, player)
@@ -39,18 +31,17 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 36 Rush card scripts referencing `RushDuel.IsPreviousControler`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPreviousControler).
 
-- Detected in **36** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPreviousControler) with `RushDuel.IsPreviousControler`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Heavenly Bliss](/examples/rush-cards/120203033) | `120203033` | [Rush/Scripts/c120203033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203033.lua) | 2 |
 | [Sunset Rebirth](/examples/rush-cards/120257066) | `120257066` | [Rush/Scripts/c120257066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257066.lua) | 1 |
-| Hysteric Party | `120279035` | [Rush/Scripts/c120279035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120279035.lua) | 1 |
 | Critical Service | `120260022` | [Rush/Scripts/c120260022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260022.lua) | 1 |
 | Executie Emergency! | `120231040` | [Rush/Scripts/c120231040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120231040.lua) | 1 |
+| Hysteric Party | `120279035` | [Rush/Scripts/c120279035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120279035.lua) | 1 |
 | Earth Pressure Explosion | `120155058` | [Rush/Scripts/c120155058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155058.lua) | 1 |
 | Looter Force | `120228064` | [Rush/Scripts/c120228064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228064.lua) | 1 |
 | Phantom Roar | `120235065` | [Rush/Scripts/c120235065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235065.lua) | 1 |
@@ -70,7 +61,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Maid's Baneful Gift | `120205065` | [Rush/Scripts/c120205065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120205065.lua) | 1 |
 | Requesting 9 | `120199061` | [Rush/Scripts/c120199061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199061.lua) | 1 |
 | Counter Back | `120203031` | [Rush/Scripts/c120203031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203031.lua) | 1 |
-| ...and 12 more |  |  |  |
+
+:::
 
 ## Script Examples
 
@@ -98,9 +90,9 @@ function cm.confilter(c,tp)
 end
 ```
 
-### Hysteric Party (`120279035`)
+### Critical Service (`120260022`)
 
-Source: [Rush/Scripts/c120279035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120279035.lua)
+Source: [Rush/Scripts/c120260022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260022.lua)
 
 ```lua
 --Activate

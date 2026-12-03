@@ -20,7 +20,8 @@ Returns the Group of cards that can be Tributed for a Normal Summon/Set of targe
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4984`
+- [`libduel.cpp:4984`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4984)
+- [`Define/def.lua:2846`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2846)
 
 ## Guided Examples
 
@@ -30,8 +31,4 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Duel.GetTributeGroup`.

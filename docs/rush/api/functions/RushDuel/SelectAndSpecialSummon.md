@@ -15,17 +15,17 @@ Unlike the general SelectAndDoAction wrapper, this helper passes e,tp,pos,break_
 
 ## Parameters
 
-- `filter` `function`: Candidate predicate; receives card,e,tp,pos,break_effect,target_player. Include per-card summon legality.
-- `tp` `int`: Selecting and summoning player.
-- `s_range` `int`: Source locations on tp side.
-- `o_range` `int`: Source locations on the opponent side.
-- `min` `int`: Minimum selected count.
-- `max` `int`: Maximum count, capped by the destination zone count.
-- `expect` `Card|Group|nil`: Excluded Card(s), or nil.
-- `e` `Effect`: Source effect passed to the filter.
-- `pos` `int`: Required summon position mask.
-- `break_effect` `bool` (optional): Call Duel.BreakEffect immediately before summoning; default false.
-- `target_player` `int` (optional): Destination player; defaults to tp. Does not change which player makes the choice.
+- `filter` `function` — Candidate predicate; receives card,e,tp,pos,break_effect,target_player. Include per-card summon legality.
+- `tp` `int` — Selecting and summoning player.
+- `s_range` `int` — Source locations on tp side.
+- `o_range` `int` — Source locations on the opponent side.
+- `min` `int` — Minimum selected count.
+- `max` `int` — Maximum count, capped by the destination zone count.
+- `expect` `Card|Group|nil` — Excluded Card(s), or nil.
+- `e` `Effect` — Source effect passed to the filter.
+- `pos` `int` — Required summon position mask.
+- `break_effect` `bool` (optional) — Call Duel.BreakEffect immediately before summoning; default false.
+- `target_player` `int` (optional) — Destination player; defaults to tp. Does not change which player makes the choice.
 
 ## Returns
 
@@ -33,7 +33,7 @@ Unlike the general SelectAndDoAction wrapper, this helper passes e,tp,pos,break_
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:123`
+[`Rush/Utilities/RDAction.lua:123`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L123)
 
 ```lua
 function RushDuel.SelectAndSpecialSummon(filter, tp, s_range, o_range, min, max, expect, e, pos, break_effect, target_player)
@@ -53,12 +53,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 275 Rush card scripts referencing `RushDuel.SelectAndSpecialSummon`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectAndSpecialSummon).
 
-- Detected in **275** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectAndSpecialSummon) with `RushDuel.SelectAndSpecialSummon`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Nativity of the Monarchs](/examples/rush-cards/120244063) | `120244063` | [Rush/Scripts/c120244063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244063.lua) | 1 |
 | [Instant Gift](/examples/rush-cards/120306059) | `120306059` | [Rush/Scripts/c120306059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306059.lua) | 1 |
@@ -68,8 +67,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | [YXZ-Cannon Dragon](/examples/rush-cards/120305004) | `120305004` | [Rush/Scripts/c120305004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305004.lua) | 1 |
 | [Evolution Result Flash](/examples/rush-cards/120290063) | `120290063` | [Rush/Scripts/c120290063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290063.lua) | 1 |
 | [Devil Foolish](/examples/rush-cards/120244026) | `120244026` | [Rush/Scripts/c120244026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244026.lua) | 1 |
-| [Sunset Rebirth](/examples/rush-cards/120257066) | `120257066` | [Rush/Scripts/c120257066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257066.lua) | 1 |
 | [Necromaid Timer](/examples/rush-cards/120294014) | `120294014` | [Rush/Scripts/c120294014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294014.lua) | 1 |
+| [Sunset Rebirth](/examples/rush-cards/120257066) | `120257066` | [Rush/Scripts/c120257066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257066.lua) | 1 |
 | Road Servant Flare | `120109050` | [Rush/Scripts/c120109050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109050.lua) | 1 |
 | Blaze Fiend Overlord Zebulth | `120287033` | [Rush/Scripts/c120287033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287033.lua) | 1 |
 | Shadow Flower Clone | `120228049` | [Rush/Scripts/c120228049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228049.lua) | 1 |
@@ -77,14 +76,15 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Plasmatic Model Tool Ceto | `120301069` | [Rush/Scripts/c120301069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301069.lua) | 1 |
 | Speed Carrier | `120301059` | [Rush/Scripts/c120301059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301059.lua) | 1 |
 | Etraynze the Shadow Flower Ninja | `120170029` | [Rush/Scripts/c120170029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170029.lua) | 1 |
-| Excutie Riding! | `120249064` | [Rush/Scripts/c120249064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249064.lua) | 1 |
 | Soul Drake | `120252007` | [Rush/Scripts/c120252007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120252007.lua) | 1 |
 | Pholus the Star Knight | `120203020` | [Rush/Scripts/c120203020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203020.lua) | 1 |
 | Reborn Pattern | `120294064` | [Rush/Scripts/c120294064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294064.lua) | 1 |
 | Despair and Desire | `120301034` | [Rush/Scripts/c120301034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301034.lua) | 1 |
 | Ice Age Pounder | `120304027` | [Rush/Scripts/c120304027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304027.lua) | 1 |
 | Transam Road Linac | `120235030` | [Rush/Scripts/c120235030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235030.lua) | 1 |
-| ...and 251 more |  |  |  |
+| Critical Service | `120260022` | [Rush/Scripts/c120260022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260022.lua) | 1 |
+
+:::
 
 ## Script Examples
 

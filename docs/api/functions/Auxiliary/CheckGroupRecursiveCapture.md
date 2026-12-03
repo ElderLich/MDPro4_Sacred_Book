@@ -22,12 +22,8 @@ Internal recursive helper for Group.SelectSubGroup. It searches like Auxiliary.C
 
 ## Source
 
-- `Utilities/utility.lua:1210`
+- [`Utilities/utility.lua:1210`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1210)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.CheckGroupRecursiveCapture`.

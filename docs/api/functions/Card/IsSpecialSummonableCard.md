@@ -21,7 +21,8 @@ c must have an available Special Summon procedure. This is useful for cards that
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3631`
+- [`libcard.cpp:3631`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3631)
+- [`Define/def.lua:1247`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1247)
 
 ## Guided Examples
 
@@ -31,12 +32,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Card.IsSpecialSummonableCard`](/tools/script-explorer?format=standard&mode=code&q=Card.IsSpecialSummonableCard).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsSpecialSummonableCard) with `Card.IsSpecialSummonableCard`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | The Deep Grave | `17688543` | [Scripts/c17688543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17688543.lua) | 3 |
 | Reanimation Wave | `60312997` | [Scripts/c60312997.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60312997.lua) | 1 |

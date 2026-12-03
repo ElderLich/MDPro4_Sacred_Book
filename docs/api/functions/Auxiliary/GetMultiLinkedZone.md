@@ -20,16 +20,13 @@ Returns the zone mask of tp's Monster Zones that are linked by at least two face
 
 ## Source
 
-- `Utilities/utility.lua:1184`
+- [`Utilities/utility.lua:1184`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1184)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.GetMultiLinkedZone`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GetMultiLinkedZone).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GetMultiLinkedZone) with `Auxiliary.GetMultiLinkedZone`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Guardragon Pisty | `13143275` | [Scripts/c13143275.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13143275.lua) | 2 |
 | Guardragon Agarpain | `59537380` | [Scripts/c59537380.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59537380.lua) | 2 |

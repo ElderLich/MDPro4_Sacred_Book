@@ -8,8 +8,17 @@ Duel.GetSZoneCount(int player, [Card|Group|nil targets], [int use_player], [int 
 
 ## Description
 
-Returns the number of available Spell & Trap Zones for player after targets leave, optionally restricted by zone. The Field Zone is not included.
+Counts the five ordinary Spell & Trap Zones available to player as if targets had left. The second return value sets a bit for each blocked position.
 The additional use_player and reason parameters are used by effects that restrict zones, such as Kaiser Colosseum.
+
+## How To Use It
+
+Parametalfoes Melcaster destroys a face-up card before setting a card from the Deck. Its selection filter tests `Duel.GetSZoneCount(tp,c)>0`. With all five ordinary Spell & Trap Zones occupied, destroying a card in one of those slots can free space. Destroying a monster in a Monster Zone leaves all five occupied. [Parametalfoes Melcaster](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c10024317.lua#L29-L36)
+
+## Related Functions
+
+- [Duel.GetLocationCount](/api/functions/Duel/GetLocationCount)
+- [Duel.CheckLocation](/api/functions/Duel/CheckLocation)
 
 ## Parameters
 
@@ -22,11 +31,12 @@ The additional use_player and reason parameters are used by effects that restric
 ## Returns
 
 - `int` - Usable Spell & Trap Zone count after targets are ignored.
-- `int` - Usable Spell & Trap Zone mask.
+- `int` - Blocked Spell & Trap Zone positions, using bits 0 through 4.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4941`
+- [`libduel.cpp:4941`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4941)
+- [`Define/def.lua:2524`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2524)
 
 ## Guided Examples
 
@@ -36,22 +46,21 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 19 Standard card scripts referencing `Duel.GetSZoneCount`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetSZoneCount).
 
-- Detected in **19** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetSZoneCount) with `Duel.GetSZoneCount`.
+::: details Browse 19 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Hrimnir the Divine Follower | `49904658` | [Scripts/c49904658.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49904658.lua) | 1 |
 | Paleozoic Cambroraster | `36346532` | [Scripts/c36346532.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36346532.lua) | 1 |
 | Parametalfoes Melcaster | `10024317` | [Scripts/c10024317.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10024317.lua) | 1 |
 | Mart, Knight of the Winter Raven | `79980427` | [Scripts/c79980427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79980427.lua) | 1 |
 | Zenet-Mose Nekhbet | `10884847` | [Scripts/c10884847.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10884847.lua) | 1 |
+| That's 10! | `97223101` | [Scripts/c97223101.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97223101.lua) | 1 |
 | Amazement Precious Park | `33773528` | [Scripts/c33773528.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33773528.lua) | 1 |
 | The Weather Painter Sun | `54895237` | [Scripts/c54895237.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54895237.lua) | 1 |
 | Sunvine Shrine | `27946124` | [Scripts/c27946124.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27946124.lua) | 1 |
-| That's 10! | `97223101` | [Scripts/c97223101.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97223101.lua) | 1 |
 | Raremetalfoes Bismugear | `18716735` | [Scripts/c18716735.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18716735.lua) | 1 |
 | The Weather Painter Thunder | `91299846` | [Scripts/c91299846.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91299846.lua) | 1 |
 | Crystal Tree | `47408488` | [Scripts/c47408488.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47408488.lua) | 1 |
@@ -62,6 +71,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Metalfoes Steelen | `60473572` | [Scripts/c60473572.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60473572.lua) | 1 |
 | Metalfoes Goldriver | `33256280` | [Scripts/c33256280.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33256280.lua) | 1 |
 | Terrors of the Overroot | `63086455` | [Scripts/c63086455.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63086455.lua) | 1 |
+
+:::
 
 ## Script Examples
 

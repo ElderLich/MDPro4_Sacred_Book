@@ -27,16 +27,15 @@ Battle-destroying condition helper for a handler whose battle target is a monste
 
 ## Source
 
-- `Utilities/utility.lua:777`
+- [`Utilities/utility.lua:777`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L777)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 12 Standard card scripts referencing `Auxiliary.bdgcon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.bdgcon).
 
-- Detected in **12** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.bdgcon) with `Auxiliary.bdgcon`.
+::: details Browse 12 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Alien Mother | `24104865` | [Scripts/c24104865.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24104865.lua) | 1 |
 | Toy Parade | `92607427` | [Scripts/c92607427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92607427.lua) | 1 |
@@ -50,6 +49,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cyber Angel Benten | `77235086` | [Scripts/c77235086.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77235086.lua) | 1 |
 | Evil HERO Inferno Wing | `22160245` | [Scripts/c22160245.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22160245.lua) | 1 |
 | Windaar, Sage of Gusto | `27944249` | [Scripts/c27944249.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27944249.lua) | 1 |
+
+:::
 
 ## Script Examples
 

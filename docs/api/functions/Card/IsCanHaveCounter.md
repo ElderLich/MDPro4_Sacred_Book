@@ -21,7 +21,8 @@ Checks whether c can hold counters of countertype.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3695`
+- [`libcard.cpp:3695`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3695)
+- [`Define/def.lua:1669`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1669)
 
 ## Guided Examples
 
@@ -31,12 +32,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 10 Standard card scripts referencing `Card.IsCanHaveCounter`](/tools/script-explorer?format=standard&mode=code&q=Card.IsCanHaveCounter).
 
-- Detected in **10** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsCanHaveCounter) with `Card.IsCanHaveCounter`.
+::: details Browse 10 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Endymion, the Mighty Master of Magic | `3611830` | [Scripts/c3611830.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3611830.lua) | 1 |
 | Reflection of Endymion | `39000945` | [Scripts/c39000945.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39000945.lua) | 1 |
@@ -48,6 +48,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Autumn | `6771402` | [Scripts/c6771402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6771402.lua) | 1 |
 | Spring | `60600821` | [Scripts/c60600821.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60600821.lua) | 1 |
 | Mythical Bestiary | `38325384` | [Scripts/c38325384.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38325384.lua) | 1 |
+
+:::
 
 ## Script Examples
 

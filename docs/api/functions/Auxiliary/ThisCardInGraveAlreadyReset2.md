@@ -16,12 +16,8 @@ Clears the stored responsible effect through the paired reset effect, then reset
 
 ## Source
 
-- `Utilities/utility.lua:1597`
+- [`Utilities/utility.lua:1597`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1597)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.ThisCardInGraveAlreadyReset2`.

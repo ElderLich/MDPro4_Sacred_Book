@@ -5,12 +5,12 @@ Alias: `RD.IsCanChangeDef`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsCanChangeDef(any card) -> any
+RushDuel.IsCanChangeDef(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts a monster with current DEF of at least zero outside Maximum Mode. RD.AttachAtkDef uses this to decide whether to register the DEF modifier.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否改变守备力
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:107`
+[`Rush/Utilities/RDCondition.lua:107`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L107)
 
 ```lua
 function RushDuel.IsCanChangeDef(card)
@@ -38,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 6 Rush card scripts referencing `RushDuel.IsCanChangeDef`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanChangeDef).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanChangeDef) with `RushDuel.IsCanChangeDef`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Lightning Braver | `120213018` | [Rush/Scripts/c120213018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120213018.lua) | 1 |
 | Painful Choice | `120109062` | [Rush/Scripts/c120109062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109062.lua) | 1 |
@@ -51,6 +43,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Smashing Ground | `120203017` | [Rush/Scripts/c120203017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203017.lua) | 1 |
 | Fire Golem | `120120019` | [Rush/Scripts/c120120019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120120019.lua) | 1 |
 | Shield &amp; Sword | `120140009` | [Rush/Scripts/c120140009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140009.lua) | 1 |
+
+:::
 
 ## Script Examples
 

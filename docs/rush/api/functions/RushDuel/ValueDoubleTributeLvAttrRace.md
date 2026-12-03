@@ -5,12 +5,12 @@ Alias: `RD.ValueDoubleTributeLvAttrRace`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.ValueDoubleTributeLvAttrRace(any level, any attribute, any race, any ignore) -> any
+RushDuel.ValueDoubleTributeLvAttrRace(level, attribute, race, ignore)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a double-Tribute value callback that checks exact Level, Attribute and race on the monster to be Summoned. Double Twin Dragon passes (7, nil, RACE_DRAGON), so any Attribute qualifies for a Level 7 Dragon.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted fro
 效果值: 双重解放 等级/属性/种族
 ```
 
-## Parameters
-
-- `level` `any`: Type and behavior are not yet reviewed; see the source.
-- `attribute` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-- `ignore` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDValue.lua:73`
+[`Rush/Utilities/RDValue.lua:73`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDValue.lua#L73)
 
 ```lua
 function RushDuel.ValueDoubleTributeLvAttrRace(level, attribute, race, ignore)
@@ -41,12 +31,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.ValueDoubleTributeLvAttrRace`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ValueDoubleTributeLvAttrRace).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ValueDoubleTributeLvAttrRace) with `RushDuel.ValueDoubleTributeLvAttrRace`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Darkness Doom Giant | `120253035` | [Rush/Scripts/c120253035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253035.lua) | 1 |
 | Double Twin Dragon | `120231051` | [Rush/Scripts/c120231051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120231051.lua) | 1 |

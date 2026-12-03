@@ -21,16 +21,16 @@ Checks whether c1 currently has a relation to c2.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3622`
+- [`libcard.cpp:3622`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3622)
+- [`Define/def.lua:1191`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1191)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `Card.IsRelateToCard`](/tools/script-explorer?format=standard&mode=code&q=Card.IsRelateToCard).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsRelateToCard) with `Card.IsRelateToCard`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Smile Action | `47870325` | [Scripts/c47870325.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47870325.lua) | 1 |
 | Alien Mother | `24104865` | [Scripts/c24104865.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24104865.lua) | 1 |
@@ -41,6 +41,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Future Visions | `87902575` | [Scripts/c87902575.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87902575.lua) | 2 |
 | Elder Entity Norden | `17412721` | [Scripts/c17412721.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17412721.lua) | 2 |
 | Kinka-byo | `45452224` | [Scripts/c45452224.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45452224.lua) | 2 |
+
+:::
 
 ## Script Examples
 

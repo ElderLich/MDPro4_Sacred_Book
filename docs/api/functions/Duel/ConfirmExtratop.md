@@ -17,16 +17,14 @@ Reveals count cards from the top of player's Extra Deck to the client, skipping 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4895`
+- [`libduel.cpp:4895`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4895)
+- [`Define/def.lua:2210`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2210)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Duel.ConfirmExtratop`](/tools/script-explorer?format=standard&mode=code&q=Duel.ConfirmExtratop).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.ConfirmExtratop) with `Duel.ConfirmExtratop`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Cynet Storm | `42461852` | [Scripts/c42461852.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42461852.lua) | 1 |
 

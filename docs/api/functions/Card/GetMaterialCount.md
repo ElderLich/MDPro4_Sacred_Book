@@ -20,29 +20,29 @@ Returns the number of cards currently recorded as c's materials.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3574`
+- [`libcard.cpp:3574`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3574)
+- [`Define/def.lua:874`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L874)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 25 Standard card scripts referencing `Card.GetMaterialCount`](/tools/script-explorer?format=standard&mode=code&q=Card.GetMaterialCount).
 
-- Detected in **25** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetMaterialCount) with `Card.GetMaterialCount`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Ashened to Endlessness](/examples/cards/34813443) | `34813443` | [Scripts/c34813443.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34813443.lua) | 1 |
 | Saryuja Skull Dread | `74997493` | [Scripts/c74997493.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74997493.lua) | 3 |
 | Dark Alligator | `34479658` | [Scripts/c34479658.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34479658.lua) | 1 |
-| Gold Pride - Pin Baller | `28497830` | [Scripts/c28497830.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28497830.lua) | 2 |
 | Cosmic Quasar Dragon | `37442336` | [Scripts/c37442336.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37442336.lua) | 1 |
+| Gold Pride - Pin Baller | `28497830` | [Scripts/c28497830.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28497830.lua) | 2 |
 | Ravenous Crocodragon Archethys | `87188910` | [Scripts/c87188910.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87188910.lua) | 1 |
-| Alba-Lenatus the Abyss Dragon | `3410461` | [Scripts/c3410461.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3410461.lua) | 1 |
 | Clorless, Chaos King of Dark World | `22723778` | [Scripts/c22723778.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22723778.lua) | 1 |
 | Wake Up Your Elemental HERO | `32828466` | [Scripts/c32828466.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32828466.lua) | 1 |
-| The Arrival Cyberse @Ignister | `11738489` | [Scripts/c11738489.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11738489.lua) | 1 |
+| Alba-Lenatus the Abyss Dragon | `3410461` | [Scripts/c3410461.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3410461.lua) | 1 |
 | Yubel - The Loving Defender Forever | `47172959` | [Scripts/c47172959.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47172959.lua) | 1 |
 | Diabolantis the Menacing Mantis | `24634594` | [Scripts/c24634594.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24634594.lua) | 1 |
+| The Arrival Cyberse @Ignister | `11738489` | [Scripts/c11738489.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11738489.lua) | 1 |
 | Apollousa, Bow of the Goddess | `4280258` | [Scripts/c4280258.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4280258.lua) | 1 |
 | Frightfur Sabre-Tooth | `80889750` | [Scripts/c80889750.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80889750.lua) | 1 |
 | Tlakalel, His Malevolent Majesty | `82319644` | [Scripts/c82319644.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82319644.lua) | 1 |
@@ -51,11 +51,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Chimera the Illusion Beast | `38264974` | [Scripts/c38264974.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38264974.lua) | 1 |
 | Evolution End Burst | `78217065` | [Scripts/c78217065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78217065.lua) | 2 |
 | Divine Grace - Northwemko | `61757117` | [Scripts/c61757117.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61757117.lua) | 1 |
-| Chimeratech Overdragon | `64599569` | [Scripts/c64599569.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64599569.lua) | 2 |
 | Synchro Strike | `30123142` | [Scripts/c30123142.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30123142.lua) | 2 |
 | Intercept | `59695933` | [Scripts/c59695933.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59695933.lua) | 1 |
+| Chimeratech Overdragon | `64599569` | [Scripts/c64599569.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64599569.lua) | 2 |
 | Giganticastle | `63422098` | [Scripts/c63422098.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63422098.lua) | 1 |
-| ...and 1 more |  |  |  |
+
+:::
 
 ## Script Examples
 

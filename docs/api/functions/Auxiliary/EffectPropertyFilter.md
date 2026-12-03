@@ -20,16 +20,15 @@ Returns a predicate that checks whether an Effect has property flag.
 
 ## Source
 
-- `Utilities/utility.lua:2032`
+- [`Utilities/utility.lua:2032`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2032)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 12 Standard card scripts referencing `Auxiliary.EffectPropertyFilter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EffectPropertyFilter).
 
-- Detected in **12** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EffectPropertyFilter) with `Auxiliary.EffectPropertyFilter`.
+::: details Browse 12 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Arcana Force EX - The Chaos Ruler | `12686296` | [Scripts/c12686296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12686296.lua) | 1 |
 | Desperado Barrel Dragon | `76728962` | [Scripts/c76728962.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76728962.lua) | 1 |
@@ -43,6 +42,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Arcana Reading | `11819473` | [Scripts/c11819473.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11819473.lua) | 1 |
 | Dimension Dice | `47292920` | [Scripts/c47292920.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47292920.lua) | 1 |
 | Diced Dice | `93078761` | [Scripts/c93078761.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93078761.lua) | 1 |
+
+:::
 
 ## Script Examples
 

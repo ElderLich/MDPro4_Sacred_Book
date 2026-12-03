@@ -5,12 +5,12 @@ Alias: `RD.FusionToDeck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FusionToDeck(any tp, any mat) -> any
+RushDuel.FusionToDeck(tp, mat)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reveals hand and face-down Monster Zone materials to the opponent, then returns the group using the Deck shuffle sequence with the effect, material and Fusion reasons.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 素材去向: 卡组
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:628`
+[`Rush/Utilities/RDFusion.lua:628`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L628)
 
 ```lua
 function RushDuel.FusionToDeck(tp, mat)
@@ -43,12 +35,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 35 Rush card scripts referencing `RushDuel.FusionToDeck`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.FusionToDeck).
 
-- Detected in **35** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.FusionToDeck) with `RushDuel.FusionToDeck`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Hybridrive Back Fusion](/examples/rush-cards/120261052) | `120261052` | [Rush/Scripts/c120261052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261052.lua) | 1 |
 | Rising HERO Argent O | `120304042` | [Rush/Scripts/c120304042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304042.lua) | 1 |
@@ -62,19 +53,20 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Destructor Integration Scrap Gate | `120264053` | [Rush/Scripts/c120264053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264053.lua) | 1 |
 | Void Dust Fusion | `120277052` | [Rush/Scripts/c120277052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277052.lua) | 1 |
 | Flash Memory Fusion | `120285062` | [Rush/Scripts/c120285062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285062.lua) | 1 |
-| Rising Equip | `120304062` | [Rush/Scripts/c120304062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304062.lua) | 1 |
 | Dragon Tribe Fusion | `120238024` | [Rush/Scripts/c120238024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238024.lua) | 1 |
 | Pulsating Cocoon of Evolution | `120298036` | [Rush/Scripts/c120298036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298036.lua) | 1 |
 | Transam Nebula Fusion | `120272048` | [Rush/Scripts/c120272048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272048.lua) | 1 |
 | Skullcrag Incursion | `120298015` | [Rush/Scripts/c120298015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298015.lua) | 1 |
 | Speed Sniper | `120301060` | [Rush/Scripts/c120301060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301060.lua) | 2 |
 | Road Apostle Slinger | `120285032` | [Rush/Scripts/c120285032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285032.lua) | 1 |
-| Imaginary Arc Surge | `120271040` | [Rush/Scripts/c120271040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271040.lua) | 1 |
 | Gateway to the Wooly Wunderworld | `120293025` | [Rush/Scripts/c120293025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293025.lua) | 1 |
 | Princess Cosmos Stirs | `120293054` | [Rush/Scripts/c120293054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293054.lua) | 1 |
+| Rising Equip | `120304062` | [Rush/Scripts/c120304062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304062.lua) | 1 |
 | Cyber Rush Fusion | `120278029` | [Rush/Scripts/c120278029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120278029.lua) | 1 |
+| Imaginary Arc Surge | `120271040` | [Rush/Scripts/c120271040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271040.lua) | 1 |
 | Elemental HERO Voltic Wingman | `120277065` | [Rush/Scripts/c120277065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277065.lua) | 1 |
-| ...and 11 more |  |  |  |
+
+:::
 
 ## Script Examples
 

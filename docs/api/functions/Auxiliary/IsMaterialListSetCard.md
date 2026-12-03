@@ -21,7 +21,7 @@ Checks whether c lists setcode in its material_setcode metadata, including packe
 
 ## Source
 
-- `Utilities/utility.lua:515`
+- [`Utilities/utility.lua:515`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L515)
 
 ## Guided Examples
 
@@ -31,12 +31,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `Auxiliary.IsMaterialListSetCard`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsMaterialListSetCard).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsMaterialListSetCard) with `Auxiliary.IsMaterialListSetCard`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Fusion Destiny | `52947044` | [Scripts/c52947044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52947044.lua) | 1 |
 | Cyberload Fusion | `55704856` | [Scripts/c55704856.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55704856.lua) | 1 |
@@ -47,6 +46,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Scrap Synchron | `16449363` | [Scripts/c16449363.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16449363.lua) | 1 |
 | Legacy of a HERO | `25614410` | [Scripts/c25614410.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25614410.lua) | 1 |
 | Quickdraw Synchron | `20932152` | [Scripts/c20932152.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20932152.lua) | 1 |
+
+:::
 
 ## Script Examples
 

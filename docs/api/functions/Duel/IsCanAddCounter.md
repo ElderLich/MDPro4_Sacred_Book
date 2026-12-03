@@ -24,7 +24,8 @@ With countertype, count, and c, checks player-wide counter placement restriction
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4880`
+- [`libduel.cpp:4880`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4880)
+- [`Define/def.lua:2093`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2093)
 
 ## Guided Examples
 
@@ -34,21 +35,20 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 24 Standard card scripts referencing `Duel.IsCanAddCounter`](/tools/script-explorer?format=standard&mode=code&q=Duel.IsCanAddCounter).
 
-- Detected in **24** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsCanAddCounter) with `Duel.IsCanAddCounter`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Endymion, the Mighty Master of Magic | `3611830` | [Scripts/c3611830.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3611830.lua) | 1 |
 | Reflection of Endymion | `39000945` | [Scripts/c39000945.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39000945.lua) | 2 |
 | Magister of Endymion | `66104644` | [Scripts/c66104644.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66104644.lua) | 2 |
+| Servant of Endymion | `92559258` | [Scripts/c92559258.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92559258.lua) | 2 |
 | Cubic Rebirth | `71442223` | [Scripts/c71442223.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71442223.lua) | 1 |
 | Limit Code | `86607583` | [Scripts/c86607583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86607583.lua) | 1 |
-| Servant of Endymion | `92559258` | [Scripts/c92559258.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92559258.lua) | 2 |
-| Cubic Mandala | `8837932` | [Scripts/c8837932.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8837932.lua) | 1 |
 | Mythical Beast Medusa | `54965929` | [Scripts/c54965929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54965929.lua) | 1 |
+| Cubic Mandala | `8837932` | [Scripts/c8837932.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8837932.lua) | 1 |
 | Forge a New Future | `27104921` | [Scripts/c27104921.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27104921.lua) | 1 |
 | Summer Schoolwork Successful! | `77751766` | [Scripts/c77751766.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77751766.lua) | 1 |
 | Link Turret | `55034079` | [Scripts/c55034079.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55034079.lua) | 1 |
@@ -65,6 +65,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Double Payback | `5914184` | [Scripts/c5914184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5914184.lua) | 1 |
 | Cauldron of the Old Man | `91740879` | [Scripts/c91740879.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91740879.lua) | 1 |
 | Gadget Box | `8025950` | [Scripts/c8025950.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8025950.lua) | 1 |
+
+:::
 
 ## Script Examples
 

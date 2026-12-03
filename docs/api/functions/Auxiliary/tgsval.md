@@ -22,7 +22,7 @@ Value helper for self-targeting protection; it returns true when the reason play
 
 ## Source
 
-- `Utilities/utility.lua:835`
+- [`Utilities/utility.lua:835`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L835)
 
 ## Guided Examples
 
@@ -32,12 +32,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.tgsval`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.tgsval).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.tgsval) with `Auxiliary.tgsval`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Magical Mid-Breaker Field | `71650854` | [Scripts/c71650854.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71650854.lua) | 1 |
 | Defense Zone | `59687381` | [Scripts/c59687381.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59687381.lua) | 1 |

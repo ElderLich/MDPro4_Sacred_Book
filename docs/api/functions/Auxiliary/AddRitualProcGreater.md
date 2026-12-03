@@ -23,7 +23,7 @@ Creates a Ritual Summon activation effect whose selected materials' Ritual Level
 
 ## Source
 
-- `Utilities/procedure.lua:1901`
+- [`Utilities/procedure.lua:1901`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1901)
 
 ## Guided Examples
 
@@ -33,8 +33,4 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.AddRitualProcGreater`.

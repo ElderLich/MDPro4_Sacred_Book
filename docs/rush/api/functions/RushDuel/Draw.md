@@ -14,8 +14,8 @@ Draws with REASON_EFFECT using the supplied player/count, or the current chain's
 
 ## Parameters
 
-- `player` `int` (optional): Player; defaults to CHAININFO_TARGET_PLAYER.
-- `count` `int` (optional): Count; defaults to CHAININFO_TARGET_PARAM.
+- `player` `int` (optional) — Player; defaults to CHAININFO_TARGET_PLAYER.
+- `count` `int` (optional) — Count; defaults to CHAININFO_TARGET_PARAM.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Draws with REASON_EFFECT using the supplied player/count, or the current chain's
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:34`
+[`Rush/Utilities/RDTarget.lua:34`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L34)
 
 ```lua
 function RushDuel.Draw(player, count)
@@ -40,12 +40,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 153 Rush card scripts referencing `RushDuel.Draw`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.Draw).
 
-- Detected in **153** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.Draw) with `RushDuel.Draw`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Elemental Circulation](/examples/rush-cards/120263030) | `120263030` | [Rush/Scripts/c120263030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263030.lua) | 1 |
 | [Ember the Ultra Assistant](/examples/rush-cards/120283035) | `120283035` | [Rush/Scripts/c120283035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283035.lua) | 1 |
@@ -71,7 +70,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Moonforce Piyopi | `120300011` | [Rush/Scripts/c120300011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300011.lua) | 1 |
 | The Secret of Manifestation | `120257051` | [Rush/Scripts/c120257051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257051.lua) | 1 |
 | Legendary Scout | `120271047` | [Rush/Scripts/c120271047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271047.lua) | 1 |
-| ...and 129 more |  |  |  |
+
+:::
 
 ## Script Examples
 

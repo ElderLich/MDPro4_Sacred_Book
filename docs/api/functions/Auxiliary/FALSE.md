@@ -12,16 +12,15 @@ Returns false.
 
 ## Source
 
-- `Utilities/utility.lua:94`
+- [`Utilities/utility.lua:94`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L94)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 126 Standard card scripts referencing `Auxiliary.FALSE`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.FALSE).
 
-- Detected in **126** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.FALSE) with `Auxiliary.FALSE`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 1 |
 | [Eternal Favorite](/examples/cards/87532344) | `87532344` | [Scripts/c87532344.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87532344.lua) | 2 |
@@ -36,18 +35,19 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Blackwing - Aurora the Northern Lights | `4068622` | [Scripts/c4068622.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4068622.lua) | 1 |
 | King's Resonance | `17269895` | [Scripts/c17269895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17269895.lua) | 1 |
 | Royal Straight Slasher | `11020863` | [Scripts/c11020863.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11020863.lua) | 1 |
-| Destiny HERO - Plasma | `83965310` | [Scripts/c83965310.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83965310.lua) | 1 |
-| Myutant Fusion | `42577802` | [Scripts/c42577802.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42577802.lua) | 1 |
-| Super Polymerization | `48130397` | [Scripts/c48130397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48130397.lua) | 1 |
 | Chaos End Ruler - Master of the Beginning and End | `41424250` | [Scripts/c41424250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41424250.lua) | 1 |
 | Knight Armed Dragon, the Armored Knight Dragon | `98007437` | [Scripts/c98007437.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98007437.lua) | 1 |
+| Myutant Fusion | `42577802` | [Scripts/c42577802.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42577802.lua) | 1 |
+| Super Polymerization | `48130397` | [Scripts/c48130397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48130397.lua) | 1 |
+| Lunalight Scarlet Tiger | `11876803` | [Scripts/c11876803.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11876803.lua) | 1 |
+| Raviel, Lord of Phantasms | `69890967` | [Scripts/c69890967.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69890967.lua) | 1 |
+| Destiny HERO - Plasma | `83965310` | [Scripts/c83965310.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83965310.lua) | 1 |
 | Uria, Lord of Searing Flames | `6007213` | [Scripts/c6007213.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6007213.lua) | 1 |
 | The Winged Dragon of Ra - Immortal Phoenix | `10000090` | [Scripts/c10000090.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000090.lua) | 1 |
-| Raviel, Lord of Phantasms | `69890967` | [Scripts/c69890967.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69890967.lua) | 1 |
-| Lunalight Scarlet Tiger | `11876803` | [Scripts/c11876803.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11876803.lua) | 1 |
-| Slifer the Sky Dragon | `10000020` | [Scripts/c10000020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000020.lua) | 1 |
 | Malefic Truth Dragon | `37115575` | [Scripts/c37115575.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37115575.lua) | 1 |
-| ...and 102 more |  |  |  |
+| Inferno of the Sacred Beasts - Uria, Lord of Searing Flames | `23856331` | [Scripts/c23856331.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23856331.lua) | 1 |
+
+:::
 
 ## Script Examples
 

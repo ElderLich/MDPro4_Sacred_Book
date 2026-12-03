@@ -5,12 +5,12 @@ Alias: `RD.OverrideFunction`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.OverrideFunction() -> any
+RushDuel.OverrideFunction()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRule.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Replaces Duel.BreakEffect with an empty function for this Rush environment. A call to Duel.BreakEffect inside a card's operation therefore produces no timing break once the Rush bootstrap has run.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDRule.lua`. Its argument names are extracted from
 重载函数
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRule.lua:141`
+[`Rush/Utilities/RDRule.lua:141`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRule.lua#L141)
 
 ```lua
 function RushDuel.OverrideFunction()
@@ -36,8 +33,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.Init`](/rush/api/functions/RushDuel/Init).
 
-No indexed local card script currently calls this function.
+```lua
+RushDuel.OverrideFunction()
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRule.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRule.lua#L13)

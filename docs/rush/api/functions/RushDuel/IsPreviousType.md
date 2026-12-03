@@ -5,12 +5,12 @@ Alias: `RD.IsPreviousType`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsPreviousType(any card, any type) -> any
+RushDuel.IsPreviousType(card, type)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true if the previous on-field type and the supplied type mask share any bit. A combined mask accepts any matching type.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 位置变化前的类型
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:202`
+[`Rush/Utilities/RDCondition.lua:202`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L202)
 
 ```lua
 function RushDuel.IsPreviousType(card, type)
@@ -39,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 11 Rush card scripts referencing `RushDuel.IsPreviousType`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPreviousType).
 
-- Detected in **11** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPreviousType) with `RushDuel.IsPreviousType`.
+::: details Browse 11 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Revenge MAX](/examples/rush-cards/120228065) | `120228065` | [Rush/Scripts/c120228065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228065.lua) | 1 |
 | [Star Protector Recapture](/examples/rush-cards/120306063) | `120306063` | [Rush/Scripts/c120306063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306063.lua) | 1 |
@@ -57,6 +48,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Gust | `120120048` | [Rush/Scripts/c120120048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120120048.lua) | 1 |
 | Brutal Retribution | `120120049` | [Rush/Scripts/c120120049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120120049.lua) | 1 |
 | Hunting Strawberries | `120208064` | [Rush/Scripts/c120208064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208064.lua) | 1 |
+
+:::
 
 ## Script Examples
 

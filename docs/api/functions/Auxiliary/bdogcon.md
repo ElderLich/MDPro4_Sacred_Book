@@ -27,21 +27,20 @@ Condition helper for a battle-destroying monster: the handler is still related t
 
 ## Source
 
-- `Utilities/utility.lua:783`
+- [`Utilities/utility.lua:783`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L783)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 29 Standard card scripts referencing `Auxiliary.bdogcon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.bdogcon).
 
-- Detected in **29** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.bdogcon) with `Auxiliary.bdogcon`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Sunvine Thrasher | `91557476` | [Scripts/c91557476.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91557476.lua) | 1 |
 | Ancient Warriors - Ambitious Cao De | `33545259` | [Scripts/c33545259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33545259.lua) | 1 |
-| Beginning Knight | `6628343` | [Scripts/c6628343.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6628343.lua) | 1 |
 | Blackwing - Boreastorm the Wicked Wind | `10602628` | [Scripts/c10602628.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10602628.lua) | 1 |
+| Beginning Knight | `6628343` | [Scripts/c6628343.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6628343.lua) | 1 |
 | Goyo King | `84305651` | [Scripts/c84305651.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84305651.lua) | 1 |
 | Dragon Knight of Creation | `87835759` | [Scripts/c87835759.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87835759.lua) | 1 |
 | Vector Scare Archfiend | `13452889` | [Scripts/c13452889.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13452889.lua) | 1 |
@@ -55,14 +54,15 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Sylvan Bladefender | `11682713` | [Scripts/c11682713.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11682713.lua) | 1 |
 | Mermail Abyssnose | `282886` | [Scripts/c282886.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c282886.lua) | 1 |
 | Heroic Challenger - War Hammer | `26885836` | [Scripts/c26885836.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26885836.lua) | 1 |
-| Crimson Blader | `80321197` | [Scripts/c80321197.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80321197.lua) | 1 |
 | Inferno Hammer | `17185260` | [Scripts/c17185260.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17185260.lua) | 1 |
+| Crimson Blader | `80321197` | [Scripts/c80321197.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80321197.lua) | 1 |
 | Blackwing - Shura the Blue Flame | `58820853` | [Scripts/c58820853.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58820853.lua) | 1 |
 | Goyo Guardian | `7391448` | [Scripts/c7391448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7391448.lua) | 1 |
 | The Fabled Kokkator | `26704411` | [Scripts/c26704411.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26704411.lua) | 1 |
 | Performapal Handsamuraiger | `55997110` | [Scripts/c55997110.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55997110.lua) | 1 |
 | Flamvell Firedog | `23297235` | [Scripts/c23297235.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23297235.lua) | 1 |
-| ...and 5 more |  |  |  |
+
+:::
 
 ## Script Examples
 
@@ -90,14 +90,14 @@ Source: [Scripts/c33545259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	e4:SetOperation(c33545259.spop2)
 ```
 
-### Beginning Knight (`6628343`)
+### Blackwing - Boreastorm the Wicked Wind (`10602628`)
 
-Source: [Scripts/c6628343.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6628343.lua)
+Source: [Scripts/c10602628.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10602628.lua)
 
 ```lua
-end
-function c6628343.atcon(e,tp,eg,ep,ev,re,r,rp)
-	return aux.bdogcon(e,tp,eg,ep,ev,re,r,rp) and e:GetHandler():IsChainAttackable()
-end
-function c6628343.atop(e,tp,eg,ep,ev,re,r,rp)
+	e2:SetType(EFFECT_TYPE_SINGLE+EFFECT_TYPE_TRIGGER_O)
+	e2:SetCountLimit(1,10602629)
+	e2:SetCondition(aux.bdogcon)
+	e2:SetCost(c10602628.spcost)
+	e2:SetTarget(c10602628.sptg)
 ```

@@ -21,16 +21,13 @@ Checks c.mentioned_counter\[counter\], returning that entry when present and fal
 
 ## Source
 
-- `Utilities/utility.lua:581`
+- [`Utilities/utility.lua:581`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L581)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.HasMentionedCounter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.HasMentionedCounter).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.HasMentionedCounter) with `Auxiliary.HasMentionedCounter`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Spell Power Attainment | `39123673` | [Scripts/c39123673.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39123673.lua) | 2 |
 

@@ -5,12 +5,12 @@ Alias: `RD.RitualOperation`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualOperation(any card, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any mat_move, any including_self, any self_leave, any pos, any action, any limit) -> any
+RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, including_self, self_leave, pos, action, limit)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the resolution callback that reapplies the card's material restrictions and selects a legal Ritual route. After a summon it gives action the materials followed by the monster. Clears the active checks and runs limit even if no route was available.
 
 ### Upstream source comment
 
@@ -18,30 +18,12 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 处理
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-- `matfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `spfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `exfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat_check` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat_move` `any`: Type and behavior are not yet reviewed; see the source.
-- `including_self` `any`: Type and behavior are not yet reviewed; see the source.
-- `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `any`: Type and behavior are not yet reviewed; see the source.
-- `action` `any`: Type and behavior are not yet reviewed; see the source.
-- `limit` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:369`
+[`Rush/Utilities/RDRitual.lua:369`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L369)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, including_self, self_leave, pos, action, limit)
@@ -71,10 +53,14 @@ function RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, s_r
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.CreateRitualEffect`](/rush/api/functions/RushDuel/CreateRitualEffect).
 
-No indexed local card script currently calls this function.
+```lua
+e:SetOperation(RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, self_range, opponent_range, mat_check, move, include, leave, pos, operation_action, limit_action))
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L55)

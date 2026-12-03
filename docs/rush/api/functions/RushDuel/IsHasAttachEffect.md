@@ -5,12 +5,12 @@ Alias: `RD.IsHasAttachEffect`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsHasAttachEffect(any card, any code) -> any
+RushDuel.IsHasAttachEffect(card, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true if RD.GetAttachEffects finds an effect with the supplied code and the FLAG_ATTACH_EFFECT label on the card.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 被赋予了效果
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:239`
+[`Rush/Utilities/RDCondition.lua:239`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L239)
 
 ```lua
 function RushDuel.IsHasAttachEffect(card, code)
@@ -39,8 +31,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.IsCanAttachDirectAttack`](/rush/api/functions/RushDuel/IsCanAttachDirectAttack).
 
-No indexed local card script currently calls this function.
+```lua
+return RushDuel.IsCanAttack(card) and not card:IsHasEffect(EFFECT_CANNOT_DIRECT_ATTACK) and not RushDuel.IsHasAttachEffect(card, EFFECT_DIRECT_ATTACK)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDCondition.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L244)
+
+Also used by [`RushDuel.IsCanAttachPierce`](/rush/api/functions/RushDuel/IsCanAttachPierce), [`RushDuel.IsCanAttachAttackAll`](/rush/api/functions/RushDuel/IsCanAttachAttackAll), [`RushDuel.IsCanAttachAttackNotChainTrap`](/rush/api/functions/RushDuel/IsCanAttachAttackNotChainTrap).

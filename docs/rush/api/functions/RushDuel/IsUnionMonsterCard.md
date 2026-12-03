@@ -5,12 +5,12 @@ Alias: `RD.IsUnionMonsterCard`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsUnionMonsterCard(any card) -> any
+RushDuel.IsUnionMonsterCard(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the Union bit in the card's original type. Use this when the requirement refers to a printed Union monster card even if its current type has changed.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 卡片是同盟怪兽卡
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:9`
+[`Rush/Utilities/RDCondition.lua:9`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L9)
 
 ```lua
 function RushDuel.IsUnionMonsterCard(card)
@@ -38,17 +31,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.IsUnionMonsterCard`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsUnionMonsterCard).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsUnionMonsterCard) with `RushDuel.IsUnionMonsterCard`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Lostream Reading | `120309043` | [Rush/Scripts/c120309043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309043.lua) | 1 |
 | Lostream Stream | `120309046` | [Rush/Scripts/c120309046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309046.lua) | 1 |
 | Cross Lostream Melutine | `120309036` | [Rush/Scripts/c120309036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309036.lua) | 1 |
 | Cross Lostream Verdias | `120309035` | [Rush/Scripts/c120309035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309035.lua) | 1 |
+
+:::
 
 ## Script Examples
 

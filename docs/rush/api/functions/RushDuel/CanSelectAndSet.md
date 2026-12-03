@@ -5,12 +5,12 @@ Alias: `RD.CanSelectAndSet`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CanSelectAndSet(any desc, any filter, any tp, any s_range, any o_range, any min, any max, any expect, any e, any break_effect) -> any
+RushDuel.CanSelectAndSet(desc, filter, tp, s_range, o_range, min, max, expect, e, break_effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers an optional Set of matching Spells or Traps up to tp's available Spell &amp; Trap Zones. Returns the number Set or zero if declined.
 
 ### Upstream source comment
 
@@ -18,26 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 选择魔法, 陷阱卡盖放
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:196`
+[`Rush/Utilities/RDAction.lua:196`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L196)
 
 ```lua
 function RushDuel.CanSelectAndSet(desc, filter, tp, s_range, o_range, min, max, expect, e, break_effect)
@@ -51,23 +35,22 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 31 Rush card scripts referencing `RushDuel.CanSelectAndSet`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSelectAndSet).
 
-- Detected in **31** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSelectAndSet) with `RushDuel.CanSelectAndSet`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Wish of the Skysavior](/examples/rush-cards/120253064) | `120253064` | [Rush/Scripts/c120253064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253064.lua) | 1 |
 | [Insect Taurus](/examples/rush-cards/120300060) | `120300060` | [Rush/Scripts/c120300060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300060.lua) | 1 |
 | [Grace Princess Hina](/examples/rush-cards/120287020) | `120287020` | [Rush/Scripts/c120287020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287020.lua) | 1 |
 | Plasmatic Model Smart Owl | `120285019` | [Rush/Scripts/c120285019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285019.lua) | 1 |
-| Skysavior Defense | `120301054` | [Rush/Scripts/c120301054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301054.lua) | 1 |
 | Goe Goe the Rumored Ninja | `120306029` | [Rush/Scripts/c120306029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306029.lua) | 1 |
 | Grace Princess Emaki | `120300021` | [Rush/Scripts/c120300021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300021.lua) | 1 |
 | Mad Rare Rappid | `120310013` | [Rush/Scripts/c120310013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310013.lua) | 1 |
-| Etraynze the Shadow Flower Restricter | `120254041` | [Rush/Scripts/c120254041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254041.lua) | 1 |
+| Skysavior Defense | `120301054` | [Rush/Scripts/c120301054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301054.lua) | 1 |
 | Condurglar the Assisting Anthem | `120293064` | [Rush/Scripts/c120293064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293064.lua) | 1 |
+| Etraynze the Shadow Flower Restricter | `120254041` | [Rush/Scripts/c120254041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254041.lua) | 1 |
 | Celeb Rose Sorcerer | `120244010` | [Rush/Scripts/c120244010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244010.lua) | 1 |
 | Cat Claw Girl | `120235016` | [Rush/Scripts/c120235016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235016.lua) | 1 |
 | Marron Cat of Minori | `120310033` | [Rush/Scripts/c120310033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310033.lua) | 1 |
@@ -82,7 +65,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Fortitude Dragon | `120170017` | [Rush/Scripts/c120170017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170017.lua) | 1 |
 | Straynge Cat Signal | `120246020` | [Rush/Scripts/c120246020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246020.lua) | 1 |
 | Shrine Rhynchus | `120300027` | [Rush/Scripts/c120300027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300027.lua) | 1 |
-| ...and 7 more |  |  |  |
+
+:::
 
 ## Script Examples
 

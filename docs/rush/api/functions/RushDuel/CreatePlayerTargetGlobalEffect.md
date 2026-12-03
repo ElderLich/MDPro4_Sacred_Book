@@ -5,12 +5,12 @@ Alias: `RD.CreatePlayerTargetGlobalEffect`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.CreatePlayerTargetGlobalEffect(any code, any value) -> any
+RushDuel.CreatePlayerTargetGlobalEffect(code, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a global field effect of the supplied code targeting both players. Supply value when the effect code needs one.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 玩家对象的全局效果
 ```
 
-## Parameters
-
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:136`
+[`Rush/Utilities/RDBase.lua:136`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L136)
 
 ```lua
 function RushDuel.CreatePlayerTargetGlobalEffect(code, value)
@@ -48,8 +40,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.InitRule`](/rush/api/functions/RushDuel/InitRule).
 
-No indexed local card script currently calls this function.
+```lua
+RushDuel.CreatePlayerTargetGlobalEffect(EFFECT_DRAW_COUNT, function()
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRule.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRule.lua#L32)

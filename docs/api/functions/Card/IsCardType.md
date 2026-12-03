@@ -21,7 +21,8 @@ Returns true if at least one bit in type is present in c:GetCardType(). Use IsAl
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3536`
+- [`libcard.cpp:3536`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3536)
+- [`Define/def.lua:657`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L657)
 
 ## Guided Examples
 
@@ -31,22 +32,23 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `Card.IsCardType`](/tools/script-explorer?format=standard&mode=code&q=Card.IsCardType).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsCardType) with `Card.IsCardType`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Angelechy Verdict | `48340269` | [Scripts/c48340269.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48340269.lua) | 1 |
 | Sinful Spoils of the Winter Raven's Forest | `42373771` | [Scripts/c42373771.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42373771.lua) | 1 |
-| Angelechy Strategy Score | `13068112` | [Scripts/c13068112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13068112.lua) | 1 |
 | Mart, Knight of the Winter Raven | `79980427` | [Scripts/c79980427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79980427.lua) | 1 |
+| Angelechy Strategy Score | `13068112` | [Scripts/c13068112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13068112.lua) | 1 |
 | Angelechy Endgame Problem | `12845564` | [Scripts/c12845564.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12845564.lua) | 1 |
 | Aqua Leviathan @Marincess | `93545757` | [Scripts/c93545757.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93545757.lua) | 1 |
 | Purifire of the Winter Raven's Forest | `43596329` | [Scripts/c43596329.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43596329.lua) | 1 |
 | Angelechy Brilliant Move | `59062857` | [Scripts/c59062857.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59062857.lua) | 1 |
 | Deep Forest of the Winter Raven | `19954877` | [Scripts/c19954877.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19954877.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -74,14 +76,14 @@ function s.spfilter(c,tp)
 		and (c:IsType(TYPE_MONSTER) and c:IsLevel(1) and c:IsAttribute(ATTRIBUTE_FIRE)
 ```
 
-### Angelechy Strategy Score (`13068112`)
+### Mart, Knight of the Winter Raven (`79980427`)
 
-Source: [Scripts/c13068112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13068112.lua)
+Source: [Scripts/c79980427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79980427.lua)
 
 ```lua
 end
-function s.tefilter(c,tp)
-	return c:IsSetCard(0x1e2) and c:IsCardType(TYPE_MONSTER)
-		and c:IsAbleToExtra() and c:IsFaceup() and c:GetOwner()==tp
-end
+function s.sfilter(c,e,tp)
+	return c:IsCardType(TYPE_MONSTER)
+		and c:IsSetCard(0x1f1)
+		and c:IsFaceup() and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 ```

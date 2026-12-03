@@ -20,21 +20,23 @@ Returns the location c would be redirected to by leave-field effects for REASON_
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3530`
+- [`libcard.cpp:3530`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3530)
+- [`Define/def.lua:600`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L600)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Card.GetLeaveFieldDest`](/tools/script-explorer?format=standard&mode=code&q=Card.GetLeaveFieldDest).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetLeaveFieldDest) with `Card.GetLeaveFieldDest`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Tiki Soul | `49514333` | [Scripts/c49514333.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49514333.lua) | 1 |
 | Old Mind | `54239282` | [Scripts/c54239282.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54239282.lua) | 1 |
 | Storm Caller | `15935204` | [Scripts/c15935204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15935204.lua) | 1 |
 | Evigishki Merrowgeist | `76372778` | [Scripts/c76372778.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76372778.lua) | 1 |
+
+:::
 
 ## Script Examples
 

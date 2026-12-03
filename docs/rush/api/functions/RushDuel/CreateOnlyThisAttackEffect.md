@@ -5,12 +5,12 @@ Alias: `RD.CreateOnlyThisAttackEffect`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.CreateOnlyThisAttackEffect(any e, any code, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateOnlyThisAttackEffect(e, code, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Uses the source effect's handler as the only monster allowed to declare attacks among monsters in the specified location ranges until reset.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 只能用这张卡进行攻击
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:248`
+[`Rush/Utilities/RDLimit.lua:248`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L248)
 
 ```lua
 function RushDuel.CreateOnlyThisAttackEffect(e, code, player, s_range, o_range, reset)
@@ -43,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 6 Rush card scripts referencing `RushDuel.CreateOnlyThisAttackEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateOnlyThisAttackEffect).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateOnlyThisAttackEffect) with `RushDuel.CreateOnlyThisAttackEffect`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Beast Gear King Convoy Liogon | `120145031` | [Rush/Scripts/c120145031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120145031.lua) | 1 |
 | Executie Flame | `120235019` | [Rush/Scripts/c120235019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235019.lua) | 1 |
@@ -56,6 +43,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Player #39: Home Run Hitter | `120199028` | [Rush/Scripts/c120199028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199028.lua) | 1 |
 | Gingangel, the Deluxe Sushi Fairy | `120155030` | [Rush/Scripts/c120155030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155030.lua) | 1 |
 | Galactica Rising Oblivion | `120304038` | [Rush/Scripts/c120304038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304038.lua) | 1 |
+
+:::
 
 ## Script Examples
 

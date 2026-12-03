@@ -5,12 +5,12 @@ Alias: `RD.GetEffectValues`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetEffectValues(any card, any code) -> any
+RushDuel.GetEffectValues(card, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns an array of the values stored on matching effects created through the Rush attachment helper. Function-valued effects are returned as callbacks.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 获取效果值列表
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:303`
+[`Rush/Utilities/RDBase.lua:303`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L303)
 
 ```lua
 function RushDuel.GetEffectValues(card, code)
@@ -44,8 +36,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.IsCanAttachExtraAttack`](/rush/api/functions/RushDuel/IsCanAttachExtraAttack).
 
-No indexed local card script currently calls this function.
+```lua
+local values = RushDuel.GetEffectValues(card, EFFECT_EXTRA_ATTACK)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDCondition.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L255)
+
+Also used by [`RushDuel.IsCanAttachExtraAttackMonster`](/rush/api/functions/RushDuel/IsCanAttachExtraAttackMonster), [`RushDuel.IsCanAttachDoubleTribute`](/rush/api/functions/RushDuel/IsCanAttachDoubleTribute), [`RushDuel.IsCanAttachTripleTribute`](/rush/api/functions/RushDuel/IsCanAttachTripleTribute), [`RushDuel.IsCanAttachBattleIndes`](/rush/api/functions/RushDuel/IsCanAttachBattleIndes), [`RushDuel.IsCanAttachCannotToHandEffect`](/rush/api/functions/RushDuel/IsCanAttachCannotToHandEffect), [`RushDuel.IsCanAttachCannotToDeckEffect`](/rush/api/functions/RushDuel/IsCanAttachCannotToDeckEffect).

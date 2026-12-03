@@ -18,16 +18,16 @@ The core raises move events for the swapped cards when the swap occurs.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4889`
+- [`libduel.cpp:4889`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4889)
+- [`Define/def.lua:2180`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2180)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 7 Standard card scripts referencing `Duel.SwapSequence`](/tools/script-explorer?format=standard&mode=code&q=Duel.SwapSequence).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SwapSequence) with `Duel.SwapSequence`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Arktos XII - Chronochasm Vaylantz | `50687050` | [Scripts/c50687050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50687050.lua) | 1 |
 | Elfnote Tinia | `59581480` | [Scripts/c59581480.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59581480.lua) | 1 |
@@ -36,6 +36,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Appliancer Dryer Drake | `3507053` | [Scripts/c3507053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3507053.lua) | 1 |
 | World Legacy's Nightmare | `25163979` | [Scripts/c25163979.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25163979.lua) | 1 |
 | Castle Link | `22198672` | [Scripts/c22198672.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22198672.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.SelectGroupAndSet`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SelectGroupAndSet(any filter, any check, any tp, any s_range, any o_range, any min, any max, any expect, any e, any break_effect) -> any
+RushDuel.SelectGroupAndSet(filter, check, tp, s_range, o_range, min, max, expect, e, break_effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sets a subgroup of matching Spells or Traps that meets check and fits tp's available Spell &amp; Trap Zones. Returns the number Set.
 
 ### Upstream source comment
 
@@ -18,26 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 选择魔法, 陷阱卡盖放 (子卡片组)
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:204`
+[`Rush/Utilities/RDAction.lua:204`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L204)
 
 ```lua
 function RushDuel.SelectGroupAndSet(filter, check, tp, s_range, o_range, min, max, expect, e, break_effect)
@@ -51,18 +35,19 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 5 Rush card scripts referencing `RushDuel.SelectGroupAndSet`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectGroupAndSet).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectGroupAndSet) with `RushDuel.SelectGroupAndSet`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Secret Service Shine Guard | `120183023` | [Rush/Scripts/c120183023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120183023.lua) | 1 |
 | Worker Warrior - Sinister CEO | `120183024` | [Rush/Scripts/c120183024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120183024.lua) | 1 |
 | Alpha the Magnet Cavalry | `120260026` | [Rush/Scripts/c120260026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260026.lua) | 1 |
 | Fiend's Mirage | `120304031` | [Rush/Scripts/c120304031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304031.lua) | 1 |
 | Bat of the Twin Blaze Fiends | `120290025` | [Rush/Scripts/c120290025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290025.lua) | 1 |
+
+:::
 
 ## Script Examples
 

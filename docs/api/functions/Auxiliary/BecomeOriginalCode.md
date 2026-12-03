@@ -22,16 +22,13 @@ Registers an EFFECT_CHANGE_CODE effect on c so its code becomes tc's original ru
 
 ## Source
 
-- `Utilities/utility.lua:2010`
+- [`Utilities/utility.lua:2010`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2010)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.BecomeOriginalCode`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.BecomeOriginalCode).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.BecomeOriginalCode) with `Auxiliary.BecomeOriginalCode`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Phantom of Chaos | `30312361` | [Scripts/c30312361.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30312361.lua) | 1 |
 

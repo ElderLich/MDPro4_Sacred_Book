@@ -5,24 +5,17 @@ Alias: `RD.UnionTarget`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.UnionTarget(any target) -> any
+RushDuel.UnionTarget(target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the activation check for an open Spell &amp; Trap Zone and a matching monster you control other than the handler. Announces an equip at activation and leaves monster selection to resolution.
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDUnion.lua:39`
+[`Rush/Utilities/RDUnion.lua:39`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L39)
 
 ```lua
 function RushDuel.UnionTarget(target)
@@ -37,8 +30,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.RegisterUnionEffect`](/rush/api/functions/RushDuel/RegisterUnionEffect).
 
-No indexed local card script currently calls this function.
+```lua
+e1:SetTarget(RushDuel.UnionTarget(filter))
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDUnion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L21)

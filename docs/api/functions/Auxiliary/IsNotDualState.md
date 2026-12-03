@@ -16,12 +16,8 @@ Gemini helper condition that returns true when the effect is disabled or its han
 
 ## Source
 
-- `Utilities/procedure.lua:14`
+- [`Utilities/procedure.lua:14`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L14)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.IsNotDualState`.

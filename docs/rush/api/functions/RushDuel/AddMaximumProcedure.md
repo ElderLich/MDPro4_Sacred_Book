@@ -14,10 +14,10 @@ Registers the center monster's Maximum Summon procedure, Maximum ATK and zone-li
 
 ## Parameters
 
-- `card` `Card`: Center Maximum monster.
-- `max_atk` `int`: ATK while in Maximum mode.
-- `left_code` `int`: Left component passcode.
-- `right_code` `int`: Right component passcode.
+- `card` `Card` — Center Maximum monster.
+- `max_atk` `int` — ATK while in Maximum mode.
+- `left_code` `int` — Left component passcode.
+- `right_code` `int` — Right component passcode.
 
 ## Returns
 
@@ -32,7 +32,9 @@ RD.AddMaximumProcedure(c, 4000, 120150001, 120150003)
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:37`
+[`Rush/Utilities/RDMaximum.lua:37`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L37)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AddMaximumProcedure(card, max_atk, left_code, right_code)
@@ -85,6 +87,8 @@ function RushDuel.AddMaximumProcedure(card, max_atk, left_code, right_code)
 end
 ```
 
+:::
+
 ## Guided Examples
 
 Learn how to use this function in context:
@@ -93,12 +97,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 23 Rush card scripts referencing `RushDuel.AddMaximumProcedure`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddMaximumProcedure).
 
-- Detected in **23** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddMaximumProcedure) with `RushDuel.AddMaximumProcedure`.
+::: details Browse 23 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Supreme Machine Magnum Overlord](/examples/rush-cards/120150002) | `120150002` | [Rush/Scripts/c120150002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120150002.lua) | 1 |
 | Roaring Firestorm Volcalize Phoenix | `120249016` | [Rush/Scripts/c120249016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249016.lua) | 1 |
@@ -123,6 +126,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Supreme Beasteam Magnum Overlord | `120217002` | [Rush/Scripts/c120217002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217002.lua) | 1 |
 | Hyper Engine Vast Vulcan | `120170015` | [Rush/Scripts/c120170015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170015.lua) | 1 |
 | Yggdrago the Sky Emperor | `120150011` | [Rush/Scripts/c120150011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120150011.lua) | 1 |
+
+:::
 
 ## Script Examples
 

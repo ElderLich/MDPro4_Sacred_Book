@@ -27,16 +27,15 @@ Special Summon condition helper for Evolsaur-style effects and set 0x304e monste
 
 ## Source
 
-- `Utilities/utility.lua:917`
+- [`Utilities/utility.lua:917`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L917)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 7 Standard card scripts referencing `Auxiliary.evospcon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.evospcon).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.evospcon) with `Auxiliary.evospcon`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Evolsaur Cerato | `80651316` | [Scripts/c80651316.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80651316.lua) | 1 |
 | Evolsaur Pelta | `16480084` | [Scripts/c16480084.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16480084.lua) | 1 |
@@ -45,6 +44,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Evolsaur Elias | `23234094` | [Scripts/c23234094.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23234094.lua) | 1 |
 | Evolsaur Diplo | `17045014` | [Scripts/c17045014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17045014.lua) | 1 |
 | Evolsaur Terias | `69633792` | [Scripts/c69633792.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69633792.lua) | 1 |
+
+:::
 
 ## Script Examples
 

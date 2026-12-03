@@ -5,12 +5,12 @@ Alias: `RD.IsMainPhase`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsMainPhase() -> any
+RushDuel.IsMainPhase()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true in Main Phase 1 or 2 unless the turn player has FLAG_SKIP_MAIN_PHASE. Rush summon and flip trackers use this when recording the phase.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 玩家的主要阶段
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:21`
+[`Rush/Utilities/RDCondition.lua:21`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L21)
 
 ```lua
 function RushDuel.IsMainPhase()
@@ -39,17 +36,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.IsMainPhase`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsMainPhase).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsMainPhase) with `RushDuel.IsMainPhase`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Major Breaking News!](/examples/rush-cards/120304060) | `120304060` | [Rush/Scripts/c120304060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304060.lua) | 1 |
 | Amusi Annoyance | `120249063` | [Rush/Scripts/c120249063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249063.lua) | 1 |
 | It's Right Behind You! | `120217084` | [Rush/Scripts/c120217084.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217084.lua) | 1 |
 | Traditional Tax | `120235063` | [Rush/Scripts/c120235063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235063.lua) | 1 |
+
+:::
 
 ## Script Examples
 

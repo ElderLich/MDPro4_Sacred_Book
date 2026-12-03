@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachCannotToHandEffect`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachCannotToHandEffect(any card, any value) -> any
+RushDuel.IsCanAttachCannotToHandEffect(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Rejects a new grant if a labeled EFFECT_CANNOT_TO_HAND_EFFECT already has the blanket value 1. Existing callback protections and the proposed value are not evaluated here.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 不会因效果回到手卡
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:325`
+[`Rush/Utilities/RDCondition.lua:325`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L325)
 
 ```lua
 function RushDuel.IsCanAttachCannotToHandEffect(card, value)
@@ -45,12 +37,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.IsCanAttachCannotToHandEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachCannotToHandEffect).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachCannotToHandEffect) with `RushDuel.IsCanAttachCannotToHandEffect`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Lufer the Symbol of the Devils](/examples/rush-cards/120309059) | `120309059` | [Rush/Scripts/c120309059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309059.lua) | 1 |
 

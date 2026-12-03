@@ -14,9 +14,9 @@ Returns a cost callback that checks whether the player can send count cards from
 
 ## Parameters
 
-- `count` `int`: Cards to send from the Deck top.
-- `set_label` `function|nil` (optional): Computes a numeric label from the operated Group.
-- `set_object` `function|nil` (optional): Computes a label object from the operated Group.
+- `count` `int` — Cards to send from the Deck top.
+- `set_label` `function|nil` (optional) — Computes a numeric label from the operated Group.
+- `set_object` `function|nil` (optional) — Computes a label object from the operated Group.
 
 ## Returns
 
@@ -24,7 +24,7 @@ Returns a cost callback that checks whether the player can send count cards from
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:240`
+[`Rush/Utilities/RDCost.lua:240`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L240)
 
 ```lua
 function RushDuel.CostSendDeckTopToGrave(count, set_label, set_object)
@@ -49,12 +49,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 319 Rush card scripts referencing `RushDuel.CostSendDeckTopToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendDeckTopToGrave).
 
-- Detected in **319** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendDeckTopToGrave) with `RushDuel.CostSendDeckTopToGrave`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Dark-Guiding Kuriboh](/examples/rush-cards/120280009) | `120280009` | [Rush/Scripts/c120280009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120280009.lua) | 1 |
 | [Planet Aegis](/examples/rush-cards/120297006) | `120297006` | [Rush/Scripts/c120297006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120297006.lua) | 1 |
@@ -72,7 +71,6 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Sevens Road Charmy Witch | `120260062` | [Rush/Scripts/c120260062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260062.lua) | 1 |
 | Peit the Ally Spark | `120298024` | [Rush/Scripts/c120298024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298024.lua) | 1 |
 | Wooly Wonderland - Graveyard Grudge | `120208055` | [Rush/Scripts/c120208055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208055.lua) | 1 |
-| Super Galaxy King Lord of Galactica \[L\] | `120254037` | [Rush/Scripts/c120254037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254037.lua) | 1 |
 | Imaginary Leading Actor | `120271029` | [Rush/Scripts/c120271029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271029.lua) | 1 |
 | Cosmostar the Hypernova Polairy | `120311013` | [Rush/Scripts/c120311013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311013.lua) | 1 |
 | Royal Rebel's Extreme | `120306006` | [Rush/Scripts/c120306006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306006.lua) | 1 |
@@ -80,7 +78,9 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | UMP Sky Forbia | `120306017` | [Rush/Scripts/c120306017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306017.lua) | 1 |
 | Mad Rare Amy | `120310014` | [Rush/Scripts/c120310014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310014.lua) | 1 |
 | Mad Rare Beeko | `120310015` | [Rush/Scripts/c120310015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310015.lua) | 1 |
-| ...and 295 more |  |  |  |
+| Super Galaxy King Lord of Galactica \[L\] | `120254037` | [Rush/Scripts/c120254037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254037.lua) | 1 |
+
+:::
 
 ## Script Examples
 

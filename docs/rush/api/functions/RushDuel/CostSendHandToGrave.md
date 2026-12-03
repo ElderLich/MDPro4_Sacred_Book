@@ -15,13 +15,13 @@ The callback honors EFFECT_NO_COST_SEND_HAND_TO_GRAVE through RD.NoCostCheck. mi
 
 ## Parameters
 
-- `filter` `function`: Card filter receiving card, effect, player and remaining cost callback arguments.
-- `min` `int|function`: Minimum count or callback computing it.
-- `max` `int|function`: Maximum count or callback computing it.
-- `set_label_before` `function|nil` (optional): Computes the effect label from the selected Group before sending.
-- `set_object_before` `function|nil` (optional): Computes the label object from the selected Group before sending.
-- `set_label_after` `function|nil` (optional): Computes the effect label from the operated Group after a successful send.
-- `set_object_after` `function|nil` (optional): Computes the label object from the operated Group after a successful send.
+- `filter` `function` — Card filter receiving card, effect, player and remaining cost callback arguments.
+- `min` `int|function` — Minimum count or callback computing it.
+- `max` `int|function` — Maximum count or callback computing it.
+- `set_label_before` `function|nil` (optional) — Computes the effect label from the selected Group before sending.
+- `set_object_before` `function|nil` (optional) — Computes the label object from the selected Group before sending.
+- `set_label_after` `function|nil` (optional) — Computes the effect label from the operated Group after a successful send.
+- `set_object_after` `function|nil` (optional) — Computes the label object from the operated Group after a successful send.
 
 ## Returns
 
@@ -35,7 +35,7 @@ e1:SetCost(RD.CostSendHandToGrave(Card.IsAbleToGraveAsCost, 1, 1))
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:299`
+[`Rush/Utilities/RDCost.lua:299`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L299)
 
 ```lua
 function RushDuel.CostSendHandToGrave(filter, min, max, set_label_before, set_object_before, set_label_after,
@@ -48,12 +48,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 324 Rush card scripts referencing `RushDuel.CostSendHandToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendHandToGrave).
 
-- Detected in **324** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendHandToGrave) with `RushDuel.CostSendHandToGrave`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Analyze Phlogiston](/examples/rush-cards/120226001) | `120226001` | [Rush/Scripts/c120226001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120226001.lua) | 1 |
 | [Saintick Linker](/examples/rush-cards/120310044) | `120310044` | [Rush/Scripts/c120310044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310044.lua) | 1 |
@@ -70,16 +69,17 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Abysskite Liem | `120249025` | [Rush/Scripts/c120249025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249025.lua) | 1 |
 | Jointech Digup | `120249047` | [Rush/Scripts/c120249047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249047.lua) | 1 |
 | Early Access Burn Drake | `120310039` | [Rush/Scripts/c120310039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310039.lua) | 1 |
-| Dark Hole Device | `120249050` | [Rush/Scripts/c120249050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249050.lua) | 1 |
-| Shiny Shady | `120260079` | [Rush/Scripts/c120260079.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260079.lua) | 1 |
 | Under Dealer | `120290015` | [Rush/Scripts/c120290015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290015.lua) | 1 |
 | Lostream Shell | `120309039` | [Rush/Scripts/c120309039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309039.lua) | 1 |
-| Super Princess of the Flock - Max Mutton \[L\] | `120293007` | [Rush/Scripts/c120293007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293007.lua) | 1 |
 | The Player Returning Alive | `120305036` | [Rush/Scripts/c120305036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305036.lua) | 1 |
 | The Trinity Dragiastar | `120109031` | [Rush/Scripts/c120109031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109031.lua) | 1 |
 | Lana the Holy Wind of Healing | `120298044` | [Rush/Scripts/c120298044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298044.lua) | 1 |
 | The Dragiastar | `120235035` | [Rush/Scripts/c120235035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235035.lua) | 1 |
-| ...and 300 more |  |  |  |
+| Destructor Emperor Bakhakaiser | `120264045` | [Rush/Scripts/c120264045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264045.lua) | 1 |
+| Grace Princess Emaki | `120300021` | [Rush/Scripts/c120300021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300021.lua) | 1 |
+| Dark Hole Device | `120249050` | [Rush/Scripts/c120249050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249050.lua) | 1 |
+
+:::
 
 ## Script Examples
 

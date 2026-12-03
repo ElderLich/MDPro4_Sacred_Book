@@ -5,12 +5,12 @@ Alias: `RD.IsPlayerNoActivateInThisTurn`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.IsPlayerNoActivateInThisTurn(any player, any code) -> any
+RushDuel.IsPlayerNoActivateInThisTurn(player, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true when the player's Rush activation table has no entry for the given passcode. The rule module records the handler's current code during chain solving and clears the table at the start of the Draw Phase.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 玩家在这个回合没有发动过特定卡名的效果
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:81`
+[`Rush/Utilities/RDCondition.lua:81`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L81)
 
 ```lua
 function RushDuel.IsPlayerNoActivateInThisTurn(player, code)
@@ -40,12 +32,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 32 Rush card scripts referencing `RushDuel.IsPlayerNoActivateInThisTurn`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPlayerNoActivateInThisTurn).
 
-- Detected in **32** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPlayerNoActivateInThisTurn) with `RushDuel.IsPlayerNoActivateInThisTurn`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [The Eye of Timaeus](/examples/rush-cards/120285065) | `120285065` | [Rush/Scripts/c120285065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285065.lua) | 1 |
 | [Light of Bewitchment](/examples/rush-cards/120301074) | `120301074` | [Rush/Scripts/c120301074.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301074.lua) | 1 |
@@ -71,7 +62,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | The Allied Dark Magicians | `120309015` | [Rush/Scripts/c120309015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309015.lua) | 1 |
 | Happy Journal | `120304048` | [Rush/Scripts/c120304048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304048.lua) | 1 |
 | Beacon of Dragon Destroyer | `120301066` | [Rush/Scripts/c120301066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301066.lua) | 1 |
-| ...and 8 more |  |  |  |
+
+:::
 
 ## Script Examples
 

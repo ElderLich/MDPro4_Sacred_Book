@@ -5,12 +5,12 @@ Alias: `RD.RitualTypeFilter`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualTypeFilter(any c, any type) -> any
+RushDuel.RitualTypeFilter(c, type)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the candidate material's current Level or ATK, depending on the Ritual mode. Both original and current Level modes require Level 1 or higher, and both ATK modes require at least 1 ATK.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 类型素材过滤
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:59`
+[`Rush/Utilities/RDRitual.lua:59`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L59)
 
 ```lua
 function RushDuel.RitualTypeFilter(c, type)
@@ -47,8 +39,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.RitualMaterialFilter`](/rush/api/functions/RushDuel/RitualMaterialFilter).
 
-No indexed local card script currently calls this function.
+```lua
+return RushDuel.RitualTypeFilter(c, type) and (not filter or filter(c)) and (not e or not c:IsImmuneToEffect(e))
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L130)

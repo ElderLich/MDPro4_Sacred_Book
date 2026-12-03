@@ -5,12 +5,12 @@ Alias: `RD.FusionToGrave`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FusionToGrave(any tp, any mat) -> any
+RushDuel.FusionToGrave(tp, mat)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sends the selected group to the GY with the effect, material and Fusion reasons. Pass this as the material-movement callback of a Fusion effect.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 素材去向: 墓地
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:624`
+[`Rush/Utilities/RDFusion.lua:624`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L624)
 
 ```lua
 function RushDuel.FusionToGrave(tp, mat)
@@ -39,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 38 Rush card scripts referencing `RushDuel.FusionToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.FusionToGrave).
 
-- Detected in **38** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.FusionToGrave) with `RushDuel.FusionToGrave`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Handy Girl](/examples/rush-cards/120290012) | `120290012` | [Rush/Scripts/c120290012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290012.lua) | 1 |
 | Jointech Joint | `120257058` | [Rush/Scripts/c120257058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257058.lua) | 1 |
@@ -55,10 +46,10 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | OuTerverSe Rainpale | `120290004` | [Rush/Scripts/c120290004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290004.lua) | 1 |
 | Fist the Star Protector's Roaring Gauntlet | `120306011` | [Rush/Scripts/c120306011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306011.lua) | 1 |
 | Pupating Larvae Moth | `120298033` | [Rush/Scripts/c120298033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298033.lua) | 1 |
-| Tama Bond | `120285053` | [Rush/Scripts/c120285053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285053.lua) | 1 |
 | Riel the Dimensional Sworn Ally | `120310067` | [Rush/Scripts/c120310067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310067.lua) | 1 |
 | Magnet Speeder | `120285024` | [Rush/Scripts/c120285024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285024.lua) | 1 |
 | Galaxy Chaos Fusion | `120277051` | [Rush/Scripts/c120277051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277051.lua) | 1 |
+| Tama Bond | `120285053` | [Rush/Scripts/c120285053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285053.lua) | 1 |
 | Towline Cattle Healer | `120290026` | [Rush/Scripts/c120290026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290026.lua) | 1 |
 | Infinite Heavy Cavalry Buildragoon | `120264015` | [Rush/Scripts/c120264015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264015.lua) | 1 |
 | Protorion the Magna Warrior | `120260028` | [Rush/Scripts/c120260028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260028.lua) | 1 |
@@ -70,7 +61,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Alpha The Eternal Magnet Warrior | `120260032` | [Rush/Scripts/c120260032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260032.lua) | 1 |
 | Gamma The Eternal Magnet Warrior | `120260034` | [Rush/Scripts/c120260034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260034.lua) | 1 |
 | Beta The Eternal Magnet Warrior | `120260033` | [Rush/Scripts/c120260033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260033.lua) | 1 |
-| ...and 14 more |  |  |  |
+
+:::
 
 ## Script Examples
 

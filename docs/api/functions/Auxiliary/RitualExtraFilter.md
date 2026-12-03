@@ -21,16 +21,13 @@ Graveyard Ritual Material filter; c must be a Level monster accepted by f and ab
 
 ## Source
 
-- `Utilities/procedure.lua:1837`
+- [`Utilities/procedure.lua:1837`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1837)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.RitualExtraFilter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualExtraFilter).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualExtraFilter) with `Auxiliary.RitualExtraFilter`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | A.I.'s Ritual | `85327820` | [Scripts/c85327820.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85327820.lua) | 2 |
 

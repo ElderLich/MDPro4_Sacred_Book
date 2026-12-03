@@ -22,16 +22,13 @@ Returns an effect target-value function that calls f on the target card and extr
 
 ## Source
 
-- `Utilities/utility.lua:448`
+- [`Utilities/utility.lua:448`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L448)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.TargetEqualFunction`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.TargetEqualFunction).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.TargetEqualFunction) with `Auxiliary.TargetEqualFunction`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Goyo Emperor](/examples/cards/59255742) | `59255742` | [Scripts/c59255742.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59255742.lua) | 1 |
 | Owner's Seal | `9720537` | [Scripts/c9720537.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9720537.lua) | 1 |

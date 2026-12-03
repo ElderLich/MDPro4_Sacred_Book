@@ -5,12 +5,12 @@ Alias: `RD.IsAbleToHandOrSpecialSummon`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.IsAbleToHandOrSpecialSummon(any card, any effect, any player, any position) -> any
+RushDuel.IsAbleToHandOrSpecialSummon(card, effect, player, position)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts a card that can enter the hand, or one the given player can Special Summon with effect in position while a Monster Zone is free.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否加入手卡或特殊召唤
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `position` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:130`
+[`Rush/Utilities/RDCondition.lua:130`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L130)
 
 ```lua
 function RushDuel.IsAbleToHandOrSpecialSummon(card, effect, player, position)
@@ -41,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 6 Rush card scripts referencing `RushDuel.IsAbleToHandOrSpecialSummon`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsAbleToHandOrSpecialSummon).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsAbleToHandOrSpecialSummon) with `RushDuel.IsAbleToHandOrSpecialSummon`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Bone Spine Whip | `120277064` | [Rush/Scripts/c120277064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277064.lua) | 1 |
 | Hydro Blaster Mini Bluefin | `120253017` | [Rush/Scripts/c120253017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253017.lua) | 1 |
@@ -54,6 +43,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Hack for the Intel | `120290059` | [Rush/Scripts/c120290059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290059.lua) | 1 |
 | Blaze Fiend Overlord Luciless | `120254036` | [Rush/Scripts/c120254036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254036.lua) | 1 |
 | Wooly Wonderland Fluffy | `120293018` | [Rush/Scripts/c120293018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293018.lua) | 1 |
+
+:::
 
 ## Script Examples
 

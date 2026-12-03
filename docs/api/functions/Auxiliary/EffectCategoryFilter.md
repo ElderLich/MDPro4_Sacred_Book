@@ -20,16 +20,13 @@ Returns a predicate that checks whether an Effect has category.
 
 ## Source
 
-- `Utilities/utility.lua:2024`
+- [`Utilities/utility.lua:2024`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2024)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.EffectCategoryFilter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EffectCategoryFilter).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EffectCategoryFilter) with `Auxiliary.EffectCategoryFilter`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Argostars - Giantslaying | `30964246` | [Scripts/c30964246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30964246.lua) | 1 |
 | Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |

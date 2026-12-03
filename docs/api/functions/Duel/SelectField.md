@@ -26,16 +26,16 @@ When desc is supplied, the core shows it as a selection hint. The return value i
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5031`
+- [`libduel.cpp:5031`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5031)
+- [`Define/def.lua:3213`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3213)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 10 Standard card scripts referencing `Duel.SelectField`](/tools/script-explorer?format=standard&mode=code&q=Duel.SelectField).
 
-- Detected in **10** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SelectField) with `Duel.SelectField`.
+::: details Browse 10 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | The Winged Dragon of Ra, Sun God of Darkness | `10000100` | [Scripts/c10000100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000100.lua) | 1 |
 | Cynet Circuit | `82886276` | [Scripts/c82886276.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82886276.lua) | 1 |
@@ -43,10 +43,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Zenet Cataract | `12555008` | [Scripts/c12555008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12555008.lua) | 1 |
 | Springans Ship - Exblowrer | `62941499` | [Scripts/c62941499.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62941499.lua) | 1 |
 | Codebreaker Virus Berserker | `48736598` | [Scripts/c48736598.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48736598.lua) | 1 |
+| Vaylantz Wakening - Solo Activation | `60095092` | [Scripts/c60095092.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60095092.lua) | 1 |
 | Vaylantz Buster Baron | `14418464` | [Scripts/c14418464.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14418464.lua) | 1 |
 | Nazuki the Vaylantz Ninja | `41525660` | [Scripts/c41525660.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41525660.lua) | 1 |
-| Vaylantz Wakening - Solo Activation | `60095092` | [Scripts/c60095092.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60095092.lua) | 1 |
 | Springans Blast! | `10584050` | [Scripts/c10584050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10584050.lua) | 2 |
+
+:::
 
 ## Script Examples
 

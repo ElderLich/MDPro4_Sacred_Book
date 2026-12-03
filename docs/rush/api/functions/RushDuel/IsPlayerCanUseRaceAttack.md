@@ -5,12 +5,12 @@ Alias: `RD.IsPlayerCanUseRaceAttack`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.IsPlayerCanUseRaceAttack(any player, any race) -> any
+RushDuel.IsPlayerCanUseRaceAttack(player, race)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Rejects a player with the Rush general attack-ban marker. A race-specific restriction also rejects the requested race when its value mask covers every bit in the requested mask.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 玩家是否能够使用特定种族进行攻击
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:404`
+[`Rush/Utilities/RDCondition.lua:404`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L404)
 
 ```lua
 function RushDuel.IsPlayerCanUseRaceAttack(player, race)
@@ -48,12 +40,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.IsPlayerCanUseRaceAttack`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPlayerCanUseRaceAttack).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPlayerCanUseRaceAttack) with `RushDuel.IsPlayerCanUseRaceAttack`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Ensembullfighter the Music Fiend | `120155028` | [Rush/Scripts/c120155028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155028.lua) | 1 |
 | Constructor Blockade | `120155054` | [Rush/Scripts/c120155054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155054.lua) | 1 |

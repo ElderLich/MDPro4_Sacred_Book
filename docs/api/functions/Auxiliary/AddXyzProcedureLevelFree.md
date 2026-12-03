@@ -25,7 +25,7 @@ The local helper still checks Card.IsCanBeXyzMaterial, zone availability, and EF
 
 ## Source
 
-- `Utilities/procedure.lua:695`
+- [`Utilities/procedure.lua:695`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L695)
 
 ## Guided Examples
 
@@ -35,26 +35,27 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 13 Standard card scripts referencing `Auxiliary.AddXyzProcedureLevelFree`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddXyzProcedureLevelFree).
 
-- Detected in **13** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddXyzProcedureLevelFree) with `Auxiliary.AddXyzProcedureLevelFree`.
+::: details Browse 13 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Exosisters Magnifica | `59242457` | [Scripts/c59242457.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59242457.lua) | 1 |
 | Number 93: Utopia Kaiser | `23187256` | [Scripts/c23187256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23187256.lua) | 1 |
 | Disaster, Dragon Ruler of All Apocalypses | `67359907` | [Scripts/c67359907.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67359907.lua) | 1 |
 | Number 100: Numeron Dragon | `57314798` | [Scripts/c57314798.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57314798.lua) | 1 |
-| Rilliona, the Wondrous Magistus Witch Wardrobe | `74689476` | [Scripts/c74689476.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74689476.lua) | 1 |
 | Eclipse Twins | `45852939` | [Scripts/c45852939.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45852939.lua) | 1 |
+| Rilliona, the Wondrous Magistus Witch Wardrobe | `74689476` | [Scripts/c74689476.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74689476.lua) | 1 |
 | Number F0: Utopic Future Zexal | `41522092` | [Scripts/c41522092.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41522092.lua) | 1 |
-| Number S0: Utopic ZEXAL | `52653092` | [Scripts/c52653092.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52653092.lua) | 1 |
 | Gigantic Spright | `54498517` | [Scripts/c54498517.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54498517.lua) | 1 |
 | Virtual World Dragon - Longlong | `61641818` | [Scripts/c61641818.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61641818.lua) | 1 |
+| Number S0: Utopic ZEXAL | `52653092` | [Scripts/c52653092.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52653092.lua) | 1 |
 | Number F0: Utopic Draco Future | `26973555` | [Scripts/c26973555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26973555.lua) | 1 |
 | Number F0: Utopic Future | `65305468` | [Scripts/c65305468.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65305468.lua) | 1 |
 | Number F0: Utopic Future Slash | `43490025` | [Scripts/c43490025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43490025.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.IsLegendCode`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsLegendCode(any card, ... any) -> any
+RushDuel.IsLegendCode(card, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns whether card currently has any supplied card code. Call IsLegendCard separately when the effect also requires Legend status.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted fr
 条件: 是否为传说卡的卡名
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:31`
+[`Rush/Utilities/RDLegend.lua:31`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L31)
 
 ```lua
 function RushDuel.IsLegendCode(card, ...)
@@ -39,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 54 Rush card scripts referencing `RushDuel.IsLegendCode`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsLegendCode).
 
-- Detected in **54** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsLegendCode) with `RushDuel.IsLegendCode`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [The Eye of Timaeus](/examples/rush-cards/120285065) | `120285065` | [Rush/Scripts/c120285065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285065.lua) | 2 |
 | [Jinzo the Machine Menace](/examples/rush-cards/120257028) | `120257028` | [Rush/Scripts/c120257028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257028.lua) | 1 |
@@ -52,8 +43,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Treasure of Eyes of Blue | `120252035` | [Rush/Scripts/c120252035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120252035.lua) | 1 |
 | Masenkou, the Lashing Light | `120238044` | [Rush/Scripts/c120238044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238044.lua) | 1 |
 | The Swordsman Who Doles Out Victory | `120290023` | [Rush/Scripts/c120290023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290023.lua) | 1 |
-| Maraimei, the Igniting Inferno | `120170063` | [Rush/Scripts/c120170063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170063.lua) | 1 |
 | Jointech Arcscorpio | `120249006` | [Rush/Scripts/c120249006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249006.lua) | 1 |
+| Maraimei, the Igniting Inferno | `120170063` | [Rush/Scripts/c120170063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170063.lua) | 1 |
 | Unfulfilled Goblin | `120203039` | [Rush/Scripts/c120203039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203039.lua) | 1 |
 | Imaginary Reactor | `120271025` | [Rush/Scripts/c120271025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271025.lua) | 1 |
 | Voidvelg Apocalypse | `120231047` | [Rush/Scripts/c120231047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120231047.lua) | 1 |
@@ -70,7 +61,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Engine of Destruction | `120254021` | [Rush/Scripts/c120254021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254021.lua) | 1 |
 | Voidvelg Protostar | `120235033` | [Rush/Scripts/c120235033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235033.lua) | 1 |
 | Wizened Dark Magician | `120246082` | [Rush/Scripts/c120246082.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246082.lua) | 1 |
-| ...and 30 more |  |  |  |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.CanDiscardDeck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CanDiscardDeck(any desc, any player, any min, any max, any break_effect, any target_player) -> any
+RushDuel.CanDiscardDeck(desc, player, min, max, break_effect, target_player)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers player a choice of legal quantities between min and max to send from the top of target_player's Deck by effect. Defaults to the choosing player's Deck and to min cards. Returns the moved count.
 
 ### Upstream source comment
 
@@ -18,22 +18,12 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 盲堆
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `target_player` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:580`
+[`Rush/Utilities/RDAction.lua:580`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L580)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CanDiscardDeck(desc, player, min, max, break_effect, target_player)
@@ -63,14 +53,15 @@ function RushDuel.CanDiscardDeck(desc, player, min, max, break_effect, target_pl
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 9 Rush card scripts referencing `RushDuel.CanDiscardDeck`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanDiscardDeck).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanDiscardDeck) with `RushDuel.CanDiscardDeck`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Sea Star Trooper | `120199022` | [Rush/Scripts/c120199022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199022.lua) | 1 |
 | Psychicomposition | `120246069` | [Rush/Scripts/c120246069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246069.lua) | 1 |
@@ -78,9 +69,11 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Flash Voltchick | `120246005` | [Rush/Scripts/c120246005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246005.lua) | 1 |
 | Baron Wight | `120271057` | [Rush/Scripts/c120271057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271057.lua) | 1 |
 | Dragons Boost Fusion | `120244049` | [Rush/Scripts/c120244049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244049.lua) | 1 |
-| Endless Partner | `120300050` | [Rush/Scripts/c120300050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300050.lua) | 1 |
 | Psychic Burial | `120160004` | [Rush/Scripts/c120160004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120160004.lua) | 1 |
+| Endless Partner | `120300050` | [Rush/Scripts/c120300050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300050.lua) | 1 |
 | Root of Despair | `120301033` | [Rush/Scripts/c120301033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301033.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.TargetRecover`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.TargetRecover(any player, any recover) -> any
+RushDuel.TargetRecover(player, recover)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Stores the recipient and LP amount on the current chain link, and declares CATEGORY_RECOVER in the operation information. Call RD.Recover() during resolution to use those values.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted fr
 对玩家效果: 恢复 - 对象
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `recover` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:11`
+[`Rush/Utilities/RDTarget.lua:11`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L11)
 
 ```lua
 function RushDuel.TargetRecover(player, recover)
@@ -41,12 +33,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 36 Rush card scripts referencing `RushDuel.TargetRecover`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.TargetRecover).
 
-- Detected in **36** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.TargetRecover) with `RushDuel.TargetRecover`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Grace Princess Kaori | `120287018` | [Rush/Scripts/c120287018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287018.lua) | 1 |
 | Prime Dian Keto | `120257007` | [Rush/Scripts/c120257007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257007.lua) | 1 |
@@ -56,12 +47,12 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lifeline Linac | `120244058` | [Rush/Scripts/c120244058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244058.lua) | 1 |
 | Healthie Elizalamilla | `120306041` | [Rush/Scripts/c120306041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306041.lua) | 1 |
 | Cosmic Sucker | `120294021` | [Rush/Scripts/c120294021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294021.lua) | 1 |
-| Master's Cure | `120217068` | [Rush/Scripts/c120217068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217068.lua) | 1 |
 | Phoenix Dragoon | `120252008` | [Rush/Scripts/c120252008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120252008.lua) | 1 |
 | Requesting 9 | `120199061` | [Rush/Scripts/c120199061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199061.lua) | 1 |
 | Towline Cattle Healer | `120290026` | [Rush/Scripts/c120290026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290026.lua) | 1 |
 | Abysskite Mapping | `120257052` | [Rush/Scripts/c120257052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257052.lua) | 1 |
 | Chemical Cure Red | `120196031` | [Rush/Scripts/c120196031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120196031.lua) | 1 |
+| Master's Cure | `120217068` | [Rush/Scripts/c120217068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217068.lua) | 1 |
 | Dian Keto the Cleaning Prodigy | `120260065` | [Rush/Scripts/c120260065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260065.lua) | 1 |
 | Chemipet Purr | `120249009` | [Rush/Scripts/c120249009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249009.lua) | 1 |
 | Offering to Isyria | `120300047` | [Rush/Scripts/c120300047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300047.lua) | 1 |
@@ -72,7 +63,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Excutie Plawtie | `120231037` | [Rush/Scripts/c120231037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120231037.lua) | 1 |
 | Party Up | `120217067` | [Rush/Scripts/c120217067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217067.lua) | 1 |
 | Hydration | `120170047` | [Rush/Scripts/c120170047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170047.lua) | 1 |
-| ...and 12 more |  |  |  |
+
+:::
 
 ## Script Examples
 

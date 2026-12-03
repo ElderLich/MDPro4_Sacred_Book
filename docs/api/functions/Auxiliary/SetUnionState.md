@@ -17,7 +17,7 @@ If c has an EFFECT_UNION_LIMIT effect, this registers the matching EFFECT_EQUIP_
 
 ## Source
 
-- `Utilities/utility.lua:312`
+- [`Utilities/utility.lua:312`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L312)
 
 ## Guided Examples
 
@@ -27,16 +27,15 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 27 Standard card scripts referencing `Auxiliary.SetUnionState`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SetUnionState).
 
-- Detected in **27** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SetUnionState) with `Auxiliary.SetUnionState`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Union Hangar | `66399653` | [Scripts/c66399653.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66399653.lua) | 1 |
-| Buster Blaster | `63676256` | [Scripts/c63676256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63676256.lua) | 1 |
 | Burning Beast | `59364406` | [Scripts/c59364406.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59364406.lua) | 1 |
+| Buster Blaster | `63676256` | [Scripts/c63676256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63676256.lua) | 1 |
 | Delta Tri | `12079734` | [Scripts/c12079734.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12079734.lua) | 1 |
 | Kiryu | `84814897` | [Scripts/c84814897.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84814897.lua) | 1 |
 | Zombie Tiger | `47693640` | [Scripts/c47693640.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47693640.lua) | 1 |
@@ -49,16 +48,17 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Second Goblin | `19086954` | [Scripts/c19086954.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19086954.lua) | 1 |
 | Union Driver | `99249638` | [Scripts/c99249638.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99249638.lua) | 1 |
 | Vylon Pentachloro | `47228077` | [Scripts/c47228077.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47228077.lua) | 1 |
+| X-Cross Cannon | `70860415` | [Scripts/c70860415.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70860415.lua) | 1 |
 | Protective Soul Ailin | `11678191` | [Scripts/c11678191.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11678191.lua) | 1 |
 | Vylon Tesseract | `84313685` | [Scripts/c84313685.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84313685.lua) | 1 |
-| X-Cross Cannon | `70860415` | [Scripts/c70860415.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70860415.lua) | 1 |
-| Pitch-Dark Dragon | `47415292` | [Scripts/c47415292.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47415292.lua) | 1 |
 | Metallizing Parasite - Lunatite | `7369217` | [Scripts/c7369217.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7369217.lua) | 1 |
-| Metallizing Parasite - Soltite | `87564935` | [Scripts/c87564935.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87564935.lua) | 1 |
 | Union Pilot | `89357740` | [Scripts/c89357740.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89357740.lua) | 1 |
+| Metallizing Parasite - Soltite | `87564935` | [Scripts/c87564935.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87564935.lua) | 1 |
+| Pitch-Dark Dragon | `47415292` | [Scripts/c47415292.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47415292.lua) | 1 |
 | Formation Union | `26931058` | [Scripts/c26931058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26931058.lua) | 1 |
 | Koitsu | `69456283` | [Scripts/c69456283.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69456283.lua) | 1 |
-| ...and 3 more |  |  |  |
+
+:::
 
 ## Script Examples
 
@@ -74,18 +74,6 @@ Source: [Scripts/c66399653.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 			e1:SetType(EFFECT_TYPE_SINGLE)
 ```
 
-### Buster Blaster (`63676256`)
-
-Source: [Scripts/c63676256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63676256.lua)
-
-```lua
-	end
-	if not Duel.Equip(tp,c,tc,false) then return end
-	aux.SetUnionState(c)
-end
-function c63676256.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
-```
-
 ### Burning Beast (`59364406`)
 
 Source: [Scripts/c59364406.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59364406.lua)
@@ -96,4 +84,16 @@ Source: [Scripts/c59364406.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	aux.SetUnionState(c)
 end
 function c59364406.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
+```
+
+### Buster Blaster (`63676256`)
+
+Source: [Scripts/c63676256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63676256.lua)
+
+```lua
+	end
+	if not Duel.Equip(tp,c,tc,false) then return end
+	aux.SetUnionState(c)
+end
+function c63676256.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 ```

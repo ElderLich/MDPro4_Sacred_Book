@@ -23,16 +23,15 @@ For each card in eg whose original code equals e's label, registers a same-code 
 
 ## Source
 
-- `Utilities/utility.lua:851`
+- [`Utilities/utility.lua:851`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L851)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 20 Standard card scripts referencing `Auxiliary.sumreg`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.sumreg).
 
-- Detected in **20** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.sumreg) with `Auxiliary.sumreg`.
+::: details Browse 20 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Performapal Celestial Magician | `58092907` | [Scripts/c58092907.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58092907.lua) | 1 |
 | Angello Vaalmonica | `3048768` | [Scripts/c3048768.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3048768.lua) | 1 |
@@ -50,10 +49,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Raidraptor - Mimicry Lanius | `96345188` | [Scripts/c96345188.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96345188.lua) | 1 |
 | Raidraptor - Tribute Lanius | `83236601` | [Scripts/c83236601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83236601.lua) | 1 |
 | Raidraptor - Sharp Lanius | `60950180` | [Scripts/c60950180.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60950180.lua) | 1 |
-| Raidraptor - Wild Vulture | `8785161` | [Scripts/c8785161.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8785161.lua) | 1 |
 | Yosenju Misak | `39853199` | [Scripts/c39853199.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39853199.lua) | 1 |
+| Raidraptor - Wild Vulture | `8785161` | [Scripts/c8785161.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8785161.lua) | 1 |
 | Yosenju Magat | `49249907` | [Scripts/c49249907.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49249907.lua) | 1 |
 | Raidraptor - Vanishing Lanius | `53251824` | [Scripts/c53251824.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53251824.lua) | 1 |
+
+:::
 
 ## Script Examples
 

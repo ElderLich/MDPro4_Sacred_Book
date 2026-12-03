@@ -5,12 +5,12 @@ Alias: `RD.CreateLimitAttackCountEffect`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.CreateLimitAttackCountEffect(any e, any desc, any count, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateLimitAttackCountEffect(e, desc, count, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Counts attack declarations after registration. Once count is reached, the selected players cannot declare another attack until reset. Returns the restriction and its counting listener.
 
 ### Upstream source comment
 
@@ -18,23 +18,12 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 只能攻击宣言X次
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:269`
+[`Rush/Utilities/RDLimit.lua:269`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L269)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateLimitAttackCountEffect(e, desc, count, player, s_range, o_range, reset)
@@ -66,19 +55,22 @@ function RushDuel.CreateLimitAttackCountEffect(e, desc, count, player, s_range, 
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.CreateLimitAttackCountEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateLimitAttackCountEffect).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateLimitAttackCountEffect) with `RushDuel.CreateLimitAttackCountEffect`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Qadi of the Monumenthes | `120300009` | [Rush/Scripts/c120300009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300009.lua) | 1 |
 | OuTerverSe Direct Driver | `120109056` | [Rush/Scripts/c120109056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109056.lua) | 1 |
 | Harpie Lady 3 &amp; 1 | `120285044` | [Rush/Scripts/c120285044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285044.lua) | 1 |
 | SW - Asura Bat | `120305032` | [Rush/Scripts/c120305032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305032.lua) | 1 |
+
+:::
 
 ## Script Examples
 

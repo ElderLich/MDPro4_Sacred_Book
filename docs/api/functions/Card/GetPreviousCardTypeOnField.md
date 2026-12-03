@@ -20,7 +20,7 @@ Returns the card-type bitmask saved in the previous on-field state, before the c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3501`
+- [`libcard.cpp:3501`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3501)
 
 ## Guided Examples
 
@@ -30,8 +30,4 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Card.GetPreviousCardTypeOnField`.

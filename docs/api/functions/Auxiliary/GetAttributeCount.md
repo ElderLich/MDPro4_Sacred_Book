@@ -16,26 +16,27 @@ Returns how many different Attributes are represented among the cards in g; an e
 
 ## Source
 
-- `Utilities/utility.lua:587`
+- [`Utilities/utility.lua:587`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L587)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `Auxiliary.GetAttributeCount`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GetAttributeCount).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GetAttributeCount) with `Auxiliary.GetAttributeCount`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Elemental HERO Sunrise | `22908820` | [Scripts/c22908820.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22908820.lua) | 1 |
 | Possessed Partnerships | `65046521` | [Scripts/c65046521.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65046521.lua) | 1 |
 | Charmer Quartet in Bloom | `27519978` | [Scripts/c27519978.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27519978.lua) | 1 |
-| Ancient Warriors Saga - Borrowing of Arrows | `33609093` | [Scripts/c33609093.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33609093.lua) | 1 |
 | Pressured Planet Wraitsoth | `71832012` | [Scripts/c71832012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71832012.lua) | 1 |
 | Elemental HERO Shining Neos Wingman | `56733747` | [Scripts/c56733747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56733747.lua) | 1 |
+| Ancient Warriors Saga - Borrowing of Arrows | `33609093` | [Scripts/c33609093.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33609093.lua) | 1 |
 | Ancient Warriors Saga - Sun-Liu Alliance | `58116537` | [Scripts/c58116537.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58116537.lua) | 1 |
 | Dark Doriado | `62312469` | [Scripts/c62312469.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62312469.lua) | 1 |
 | Awakening of the Possessed | `62256492` | [Scripts/c62256492.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62256492.lua) | 1 |
+
+:::
 
 ## Script Examples
 

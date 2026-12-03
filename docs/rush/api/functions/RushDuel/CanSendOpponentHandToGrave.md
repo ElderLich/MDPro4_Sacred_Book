@@ -5,12 +5,12 @@ Alias: `RD.CanSendOpponentHandToGrave`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.CanSendOpponentHandToGrave(any desc, any tp, any hint, any min, any max, any break_effect) -> any
+RushDuel.CanSendOpponentHandToGrave(desc, tp, hint, min, max, break_effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers tp the option to send random cards from the opponent's hand to the GY. If accepted, delegates the quantity choice and optionally breaks the effect first. Returns the moved count or zero.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 随机选对方的手卡送去墓地
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:341`
+[`Rush/Utilities/RDAction.lua:341`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L341)
 
 ```lua
 function RushDuel.CanSendOpponentHandToGrave(desc, tp, hint, min, max, break_effect)
@@ -51,17 +39,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.CanSendOpponentHandToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSendOpponentHandToGrave).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSendOpponentHandToGrave) with `RushDuel.CanSendOpponentHandToGrave`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Confronting the Black Dragon | `120274030` | [Rush/Scripts/c120274030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274030.lua) | 1 |
 | Mazera, Devil of the Den | `120290036` | [Rush/Scripts/c120290036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290036.lua) | 1 |
 | Hack for the Intel | `120290059` | [Rush/Scripts/c120290059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290059.lua) | 1 |
 | Auspicious Arrival of Divine Doubt | `120261065` | [Rush/Scripts/c120261065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261065.lua) | 1 |
+
+:::
 
 ## Script Examples
 

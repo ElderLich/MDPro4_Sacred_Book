@@ -5,12 +5,12 @@ Alias: `RD.CreateCannotDirectAttackEffect`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.CreateCannotDirectAttackEffect(any e, any target, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateCannotDirectAttackEffect(e, target, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Blocks direct attacks by monsters in the supplied location ranges until reset, regardless of immunity. Use target to narrow the affected monsters. Returns the registered effect.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 不能直接攻击
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:75`
+[`Rush/Utilities/RDLimit.lua:75`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L75)
 
 ```lua
 function RushDuel.CreateCannotDirectAttackEffect(e, target, player, s_range, o_range, reset)
@@ -53,17 +41,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.CreateCannotDirectAttackEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateCannotDirectAttackEffect).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateCannotDirectAttackEffect) with `RushDuel.CreateCannotDirectAttackEffect`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Joining Chairs | `120151028` | [Rush/Scripts/c120151028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120151028.lua) | 1 |
 | King's Reward | `120140024` | [Rush/Scripts/c120140024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140024.lua) | 1 |
 | Astrobio Drake | `120235026` | [Rush/Scripts/c120235026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235026.lua) | 1 |
 | Royal Rebel's Rocker | `120140017` | [Rush/Scripts/c120140017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140017.lua) | 1 |
+
+:::
 
 ## Script Examples
 

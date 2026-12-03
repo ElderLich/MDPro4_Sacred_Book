@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachBattleIndes`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachBattleIndes(any card, any value) -> any
+RushDuel.IsCanAttachBattleIndes(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Looks for a Rush-labeled battle-destruction protection whose value is exactly 1. Such a blanket grant prevents another attachment. The supplied value is unused.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 战斗破坏抗性
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:310`
+[`Rush/Utilities/RDCondition.lua:310`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L310)
 
 ```lua
 function RushDuel.IsCanAttachBattleIndes(card, value)
@@ -45,12 +37,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 9 Rush card scripts referencing `RushDuel.IsCanAttachBattleIndes`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachBattleIndes).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachBattleIndes) with `RushDuel.IsCanAttachBattleIndes`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Fusionic Defense | `120257064` | [Rush/Scripts/c120257064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257064.lua) | 1 |
 | Skysavior Defense | `120301054` | [Rush/Scripts/c120301054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301054.lua) | 1 |
@@ -61,6 +52,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Rolled Sticky Save | `120151046` | [Rush/Scripts/c120151046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120151046.lua) | 1 |
 | Transam Lightning | `120235056` | [Rush/Scripts/c120235056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235056.lua) | 1 |
 | Spectral Swords of the Everloyal Guard | `120196047` | [Rush/Scripts/c120196047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120196047.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -22,16 +22,16 @@ Lets player declare count Races from available and returns the selected RACE_* b
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5033`
+- [`libduel.cpp:5033`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5033)
+- [`Define/def.lua:3237`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3237)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 28 Standard card scripts referencing `Duel.AnnounceRace`](/tools/script-explorer?format=standard&mode=code&q=Duel.AnnounceRace).
 
-- Detected in **28** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.AnnounceRace) with `Duel.AnnounceRace`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Surprise Fusion](/examples/cards/35167375) | `35167375` | [Scripts/c35167375.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35167375.lua) | 2 |
 | [Yomagna the Fire Phantom](/examples/cards/17350692) | `17350692` | [Scripts/c17350692.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17350692.lua) | 1 |
@@ -43,10 +43,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Herald of the Abyss | `94016752` | [Scripts/c94016752.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94016752.lua) | 1 |
 | Mimesis Elephant | `10632284` | [Scripts/c10632284.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10632284.lua) | 1 |
 | Propa Gandake | `61681816` | [Scripts/c61681816.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61681816.lua) | 1 |
-| Genomix Fighter | `42155488` | [Scripts/c42155488.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42155488.lua) | 1 |
 | Specimen Inspection | `12292422` | [Scripts/c12292422.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12292422.lua) | 1 |
-| Reprodocus | `34989413` | [Scripts/c34989413.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34989413.lua) | 1 |
+| Genomix Fighter | `42155488` | [Scripts/c42155488.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42155488.lua) | 1 |
 | Sword Breaker | `64689404` | [Scripts/c64689404.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64689404.lua) | 1 |
+| Reprodocus | `34989413` | [Scripts/c34989413.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34989413.lua) | 1 |
 | Baby Mudragon | `40380686` | [Scripts/c40380686.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40380686.lua) | 1 |
 | Symphonic Warrior Piaano | `31826057` | [Scripts/c31826057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31826057.lua) | 2 |
 | Tribe-Infecting Virus | `33184167` | [Scripts/c33184167.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33184167.lua) | 1 |
@@ -57,7 +57,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Shien's Advisor | `98126725` | [Scripts/c98126725.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98126725.lua) | 1 |
 | Quantum Cat | `87772572` | [Scripts/c87772572.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87772572.lua) | 1 |
 | Swamp Mirrorer | `50277973` | [Scripts/c50277973.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50277973.lua) | 1 |
-| ...and 4 more |  |  |  |
+
+:::
 
 ## Script Examples
 

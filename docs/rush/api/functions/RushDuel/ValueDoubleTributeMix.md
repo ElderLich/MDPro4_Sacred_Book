@@ -5,12 +5,12 @@ Alias: `RD.ValueDoubleTributeMix`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.ValueDoubleTributeMix(any ignore, any code, any attribute, any type, any level, any race, any attack, any defense) -> any
+RushDuel.ValueDoubleTributeMix(ignore, code, attribute, type, level, race, attack, defense)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a value callback that lets a card count as two Tributes for a summon candidate matching every supplied criterion. Nil skips that criterion. Calling the callback with nil for its effect returns the ignore flag and a table describing the filter for duplicate-grant checks.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted fro
 效果值: 双重解放
 ```
 
-## Parameters
-
-- `ignore` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `attribute` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-- `level` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-- `attack` `any`: Type and behavior are not yet reviewed; see the source.
-- `defense` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDValue.lua:37`
+[`Rush/Utilities/RDValue.lua:37`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDValue.lua#L37)
 
 ```lua
 function RushDuel.ValueDoubleTributeMix(ignore, code, attribute, type, level, race, attack, defense)
@@ -56,12 +42,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.ValueDoubleTributeMix`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ValueDoubleTributeMix).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ValueDoubleTributeMix) with `RushDuel.ValueDoubleTributeMix`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Multiply Skull | `120261041` | [Rush/Scripts/c120261041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261041.lua) | 1 |
 

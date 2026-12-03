@@ -24,16 +24,14 @@ Lets player select a subset of g whose f-value sum reaches or exceeds sum accord
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:928`
+- [`libgroup.cpp:928`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L928)
+- [`Define/def.lua:4032`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L4032)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Group.SelectWithSumGreater`](/tools/script-explorer?format=standard&mode=code&q=Group.SelectWithSumGreater).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.SelectWithSumGreater) with `Group.SelectWithSumGreater`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Ferret Flames | `31044787` | [Scripts/c31044787.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31044787.lua) | 1 |
 

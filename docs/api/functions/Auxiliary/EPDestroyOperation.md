@@ -23,22 +23,23 @@ Operation for delayed End Phase destruction effects. It destroys the Card or Gro
 
 ## Source
 
-- `Utilities/utility.lua:1829`
+- [`Utilities/utility.lua:1829`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1829)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 5 Standard card scripts referencing `Auxiliary.EPDestroyOperation`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EPDestroyOperation).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EPDestroyOperation) with `Auxiliary.EPDestroyOperation`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Salamandra with Chain](/examples/cards/62091148) | `62091148` | [Scripts/c62091148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62091148.lua) | 1 |
 | R.B. Lambda Blade | `17188206` | [Scripts/c17188206.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17188206.lua) | 1 |
 | Instant Fusion | `1845204` | [Scripts/c1845204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1845204.lua) | 1 |
-| Ritual Foregone | `65450690` | [Scripts/c65450690.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65450690.lua) | 1 |
 | Onslaught of the Fire Kings | `22993208` | [Scripts/c22993208.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22993208.lua) | 1 |
+| Ritual Foregone | `65450690` | [Scripts/c65450690.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65450690.lua) | 1 |
+
+:::
 
 ## Script Examples
 

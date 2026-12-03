@@ -20,22 +20,22 @@ Checks whether c can be returned to the Extra Deck as a cost.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3649`
+- [`libcard.cpp:3649`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3649)
+- [`Define/def.lua:1378`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1378)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 20 Standard card scripts referencing `Card.IsAbleToExtraAsCost`](/tools/script-explorer?format=standard&mode=code&q=Card.IsAbleToExtraAsCost).
 
-- Detected in **20** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsAbleToExtraAsCost) with `Card.IsAbleToExtraAsCost`.
+::: details Browse 20 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Yomagna the Fire Phantom](/examples/cards/17350692) | `17350692` | [Scripts/c17350692.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17350692.lua) | 1 |
 | [Vidolium the Unstable Power Patron of Unity](/examples/cards/70488851) | `70488851` | [Scripts/c70488851.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70488851.lua) | 1 |
 | Gladiator Beast Gaiodiaz | `90957527` | [Scripts/c90957527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90957527.lua) | 1 |
-| Ritual Beast Ulti-Kimunfalcos | `58811192` | [Scripts/c58811192.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58811192.lua) | 1 |
 | Gladiator Beast Gyzarus | `48156348` | [Scripts/c48156348.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48156348.lua) | 1 |
+| Ritual Beast Ulti-Kimunfalcos | `58811192` | [Scripts/c58811192.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58811192.lua) | 1 |
 | Yoa the Plague Ashtra | `1710647` | [Scripts/c1710647.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1710647.lua) | 1 |
 | Palm Ryzeal | `61116514` | [Scripts/c61116514.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61116514.lua) | 1 |
 | Gladiator Beast Andabata | `3779662` | [Scripts/c3779662.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3779662.lua) | 1 |
@@ -51,6 +51,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Dimension Explosion | `1896112` | [Scripts/c1896112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1896112.lua) | 1 |
 | Limit Overdrive | `35014241` | [Scripts/c35014241.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35014241.lua) | 2 |
 | Legacy of a HERO | `25614410` | [Scripts/c25614410.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25614410.lua) | 1 |
+
+:::
 
 ## Script Examples
 

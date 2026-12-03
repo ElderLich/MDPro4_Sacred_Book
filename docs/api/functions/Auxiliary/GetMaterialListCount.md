@@ -21,16 +21,13 @@ Returns c's stored minimum and maximum material counts. If c has no material_cou
 
 ## Source
 
-- `Utilities/utility.lua:529`
+- [`Utilities/utility.lua:529`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L529)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.GetMaterialListCount`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GetMaterialListCount).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GetMaterialListCount) with `Auxiliary.GetMaterialListCount`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Neos Fusion | `14088859` | [Scripts/c14088859.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14088859.lua) | 1 |
 

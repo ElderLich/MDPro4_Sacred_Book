@@ -21,16 +21,14 @@ Checks whether c has Link Marker direction dir.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3472`
+- [`libcard.cpp:3472`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3472)
+- [`Define/def.lua:272`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L272)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Card.IsLinkMarker`](/tools/script-explorer?format=standard&mode=code&q=Card.IsLinkMarker).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsLinkMarker) with `Card.IsLinkMarker`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Cynet Circuit | `82886276` | [Scripts/c82886276.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82886276.lua) | 8 |
 | Firewall eXceed Dragon | `21065189` | [Scripts/c21065189.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21065189.lua) | 8 |

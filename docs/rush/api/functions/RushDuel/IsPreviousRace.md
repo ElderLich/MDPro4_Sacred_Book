@@ -5,12 +5,12 @@ Alias: `RD.IsPreviousRace`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsPreviousRace(any card, any race) -> any
+RushDuel.IsPreviousRace(card, race)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Tests for any overlap between the card's previous on-field race and the requested race mask.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 位置变化前的种族
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:210`
+[`Rush/Utilities/RDCondition.lua:210`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L210)
 
 ```lua
 function RushDuel.IsPreviousRace(card, race)
@@ -39,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 14 Rush card scripts referencing `RushDuel.IsPreviousRace`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPreviousRace).
 
-- Detected in **14** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPreviousRace) with `RushDuel.IsPreviousRace`.
+::: details Browse 14 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Earth Pressure Explosion | `120155058` | [Rush/Scripts/c120155058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155058.lua) | 1 |
 | Last Day of the Pretty☆Witch | `120170046` | [Rush/Scripts/c120170046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170046.lua) | 1 |
@@ -60,6 +51,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Vengeful Dragon's Counterattack | `120110014` | [Rush/Scripts/c120110014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120110014.lua) | 1 |
 | Trumpet Charge | `120184005` | [Rush/Scripts/c120184005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120184005.lua) | 1 |
 | Psychicounter | `120183059` | [Rush/Scripts/c120183059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120183059.lua) | 1 |
+
+:::
 
 ## Script Examples
 

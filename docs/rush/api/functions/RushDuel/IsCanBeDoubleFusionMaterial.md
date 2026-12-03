@@ -5,12 +5,12 @@ Alias: `RD.IsCanBeDoubleFusionMaterial`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.IsCanBeDoubleFusionMaterial(any card, any code) -> any
+RushDuel.IsCanBeDoubleFusionMaterial(card, code)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Looks for EFFECT_DOUBLE_FUSION_MATERIAL with value equal to code. On the first match it returns the optional target callback's result for this card, or true if there is no callback.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 是否可以作为2只数量的融合术素材
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:151`
+[`Rush/Utilities/RDCondition.lua:151`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L151)
 
 ```lua
 function RushDuel.IsCanBeDoubleFusionMaterial(card, code)
@@ -50,12 +42,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 3 Rush card scripts referencing `RushDuel.IsCanBeDoubleFusionMaterial`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanBeDoubleFusionMaterial).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanBeDoubleFusionMaterial) with `RushDuel.IsCanBeDoubleFusionMaterial`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Tamabot King Golem | `120285039` | [Rush/Scripts/c120285039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285039.lua) | 1 |
 | Deep Space Yggdrago | `120260007` | [Rush/Scripts/c120260007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260007.lua) | 1 |

@@ -5,12 +5,12 @@ Alias: `RD.ContinuousSummonNotChainTrap`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.ContinuousSummonNotChainTrap(any card, any flag, any filter) -> any
+RushDuel.ContinuousSummonNotChainTrap(card, flag, filter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers three field effects that watch Normal and Special Summons matching filter. They block the opponent from activating Trap Cards in the response chain and use flag to carry a qualifying Summon across the end of a resolving chain. Returns the three effects.
 
 ### Upstream source comment
 
@@ -18,19 +18,12 @@ Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracte
 永续效果: 召唤·特殊召唤时, 对方不能把陷阱卡发动
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDContinuous.lua:20`
+[`Rush/Utilities/RDContinuous.lua:20`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L20)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.ContinuousSummonNotChainTrap(card, flag, filter)
@@ -77,14 +70,13 @@ function RushDuel.ContinuousSummonNotChainTrap(card, flag, filter)
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 3 Rush card scripts referencing `RushDuel.ContinuousSummonNotChainTrap`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ContinuousSummonNotChainTrap).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ContinuousSummonNotChainTrap) with `RushDuel.ContinuousSummonNotChainTrap`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Isyria, Deity of the Monumenthes | `120300037` | [Rush/Scripts/c120300037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300037.lua) | 1 |
 | Animagica Double Saber | `120277030` | [Rush/Scripts/c120277030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277030.lua) | 1 |

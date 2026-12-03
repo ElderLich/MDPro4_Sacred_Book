@@ -5,12 +5,12 @@ Alias: `RD.AddSummonProcedureZero`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.AddSummonProcedureZero(any card, any desc, any condition, any operation) -> any
+RushDuel.AddSummonProcedureZero(card, desc, condition, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Normal Summon procedure that lets a Level 5 or higher monster enter an open Monster Zone without Tributes. Accepts an extra condition and an optional summon operation.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加不用解放的妥协召唤手续
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:19`
+[`Rush/Utilities/RDSummon.lua:19`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L19)
 
 ```lua
 function RushDuel.AddSummonProcedureZero(card, desc, condition, operation)
@@ -52,12 +42,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 14 Rush card scripts referencing `RushDuel.AddSummonProcedureZero`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddSummonProcedureZero).
 
-- Detected in **14** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddSummonProcedureZero) with `RushDuel.AddSummonProcedureZero`.
+::: details Browse 14 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Preferlyre](/examples/rush-cards/120283046) | `120283046` | [Rush/Scripts/c120283046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283046.lua) | 1 |
 | OuTerverSe Byugyuwazzo | `120290006` | [Rush/Scripts/c120290006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290006.lua) | 1 |
@@ -73,6 +62,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | All Lovely Goddess | `120260039` | [Rush/Scripts/c120260039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260039.lua) | 1 |
 | Cyber Shark | `120253021` | [Rush/Scripts/c120253021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253021.lua) | 1 |
 | Swift Gaia the Fierce Knight | `120102005` | [Rush/Scripts/c120102005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120102005.lua) | 1 |
+
+:::
 
 ## Script Examples
 

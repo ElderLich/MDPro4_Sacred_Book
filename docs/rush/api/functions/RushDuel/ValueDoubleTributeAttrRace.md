@@ -5,12 +5,12 @@ Alias: `RD.ValueDoubleTributeAttrRace`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.ValueDoubleTributeAttrRace(any attribute, any race, any ignore) -> any
+RushDuel.ValueDoubleTributeAttrRace(attribute, race, ignore)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a double-Tribute value callback that checks the summon candidate's Attribute and race. Both supplied criteria must match, and nil leaves a criterion unrestricted.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDValue.lua`. Its argument names are extracted fro
 效果值: 双重解放 属性/种族
 ```
 
-## Parameters
-
-- `attribute` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-- `ignore` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDValue.lua:65`
+[`Rush/Utilities/RDValue.lua:65`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDValue.lua#L65)
 
 ```lua
 function RushDuel.ValueDoubleTributeAttrRace(attribute, race, ignore)
@@ -40,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 21 Rush card scripts referencing `RushDuel.ValueDoubleTributeAttrRace`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ValueDoubleTributeAttrRace).
 
-- Detected in **21** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ValueDoubleTributeAttrRace) with `RushDuel.ValueDoubleTributeAttrRace`.
+::: details Browse 21 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Voidalfr Antromeda | `120300005` | [Rush/Scripts/c120300005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300005.lua) | 1 |
 | Spark Voltegg | `120246006` | [Rush/Scripts/c120246006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246006.lua) | 1 |
@@ -68,6 +58,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Card 120135002 | `120135002` | [Rush/Scripts/c120135002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120135002.lua) | 1 |
 | Necromaid Guard | `120294012` | [Rush/Scripts/c120294012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294012.lua) | 1 |
 | Flame Ruler | `120223103` | [Rush/Scripts/c120223103.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120223103.lua) | 1 |
+
+:::
 
 ## Script Examples
 

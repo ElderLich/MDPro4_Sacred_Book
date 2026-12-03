@@ -17,7 +17,8 @@ Changes target parameter data for Chain Link count to param.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4930`
+- [`libduel.cpp:4930`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4930)
+- [`Define/def.lua:2451`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2451)
 
 ## Guided Examples
 
@@ -27,12 +28,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Duel.ChangeTargetParam`](/tools/script-explorer?format=standard&mode=code&q=Duel.ChangeTargetParam).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.ChangeTargetParam) with `Duel.ChangeTargetParam`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Engraver of the Mark | `50078320` | [Scripts/c50078320.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50078320.lua) | 1 |
 

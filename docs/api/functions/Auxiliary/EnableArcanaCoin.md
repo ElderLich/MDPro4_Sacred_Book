@@ -19,16 +19,15 @@ The shared operation records the coin result as FLAG_ID_ARCANA_COIN; Reversal of
 
 ## Source
 
-- `Utilities/utility.lua:266`
+- [`Utilities/utility.lua:266`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L266)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 11 Standard card scripts referencing `Auxiliary.EnableArcanaCoin`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableArcanaCoin).
 
-- Detected in **11** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableArcanaCoin) with `Auxiliary.EnableArcanaCoin`.
+::: details Browse 11 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Arcana Force EX - The Light Ruler | `5861892` | [Scripts/c5861892.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5861892.lua) | 1 |
 | Arcana Force XV - The Fiend | `59712426` | [Scripts/c59712426.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59712426.lua) | 1 |
@@ -38,9 +37,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Arcana Force III - The Empress | `35781051` | [Scripts/c35781051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35781051.lua) | 1 |
 | Arcana Force 0 - The Fool | `62892347` | [Scripts/c62892347.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62892347.lua) | 1 |
 | Arcana Force XIV - Temperance | `60953118` | [Scripts/c60953118.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60953118.lua) | 1 |
-| Arcana Force VI - The Lovers | `97574404` | [Scripts/c97574404.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97574404.lua) | 1 |
 | Arcana Force I - The Magician | `8396952` | [Scripts/c8396952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8396952.lua) | 1 |
+| Arcana Force VI - The Lovers | `97574404` | [Scripts/c97574404.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97574404.lua) | 1 |
 | Arcana Force IV - The Emperor | `61175706` | [Scripts/c61175706.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61175706.lua) | 1 |
+
+:::
 
 ## Script Examples
 

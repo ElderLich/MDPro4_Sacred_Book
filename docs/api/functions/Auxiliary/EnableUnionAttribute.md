@@ -18,7 +18,7 @@ The helper adds equipped-card destruction substitution, an EFFECT_UNION_LIMIT us
 
 ## Source
 
-- `Utilities/utility.lua:348`
+- [`Utilities/utility.lua:348`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L348)
 
 ## Guided Examples
 
@@ -28,12 +28,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 21 Standard card scripts referencing `Auxiliary.EnableUnionAttribute`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableUnionAttribute).
 
-- Detected in **21** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableUnionAttribute) with `Auxiliary.EnableUnionAttribute`.
+::: details Browse 21 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Union Driver | `99249638` | [Scripts/c99249638.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99249638.lua) | 1 |
 | Y-Yare Head | `6355563` | [Scripts/c6355563.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6355563.lua) | 1 |
@@ -56,6 +55,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Heavy Mech Support Platform | `23265594` | [Scripts/c23265594.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23265594.lua) | 1 |
 | Y-Dragon Head | `65622692` | [Scripts/c65622692.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65622692.lua) | 1 |
 | W-Wing Catapult | `96300057` | [Scripts/c96300057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96300057.lua) | 1 |
+
+:::
 
 ## Script Examples
 

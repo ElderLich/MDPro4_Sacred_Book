@@ -24,19 +24,18 @@ Target helper for effects that negate an activation and banish the activating ca
 
 ## Source
 
-- `Utilities/utility.lua:1472`
+- [`Utilities/utility.lua:1472`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1472)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 18 Standard card scripts referencing `Auxiliary.nbtg`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.nbtg).
 
-- Detected in **18** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.nbtg) with `Auxiliary.nbtg`.
+::: details Browse 18 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
-| Eclipse, Dragon Ruler of Catastrophes | `30350202` | [Scripts/c30350202.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30350202.lua) | 1 |
 | Allied Code Talker @Ignister | `39138610` | [Scripts/c39138610.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39138610.lua) | 1 |
+| Eclipse, Dragon Ruler of Catastrophes | `30350202` | [Scripts/c30350202.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30350202.lua) | 1 |
 | Infernoid Onuncu | `14799437` | [Scripts/c14799437.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14799437.lua) | 1 |
 | Infernoid Devyaty | `23440231` | [Scripts/c23440231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23440231.lua) | 1 |
 | Dragunity Knight - Areadbhair | `88234821` | [Scripts/c88234821.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88234821.lua) | 1 |
@@ -54,19 +53,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Unwavering Bond | `72648810` | [Scripts/c72648810.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72648810.lua) | 1 |
 | Debunk | `65703851` | [Scripts/c65703851.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65703851.lua) | 1 |
 
+:::
+
 ## Script Examples
-
-### Eclipse, Dragon Ruler of Catastrophes (`30350202`)
-
-Source: [Scripts/c30350202.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30350202.lua)
-
-```lua
-	e2:SetCondition(s.negcon)
-	e2:SetCost(s.negcost)
-	e2:SetTarget(aux.nbtg)
-	e2:SetOperation(s.negop)
-	c:RegisterEffect(e2)
-```
 
 ### Allied Code Talker @Ignister (`39138610`)
 
@@ -77,6 +66,18 @@ Source: [Scripts/c39138610.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	e2:SetCost(s.discost)
 	e2:SetTarget(aux.nbtg)
 	e2:SetOperation(s.disop)
+	c:RegisterEffect(e2)
+```
+
+### Eclipse, Dragon Ruler of Catastrophes (`30350202`)
+
+Source: [Scripts/c30350202.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30350202.lua)
+
+```lua
+	e2:SetCondition(s.negcon)
+	e2:SetCost(s.negcost)
+	e2:SetTarget(aux.nbtg)
+	e2:SetOperation(s.negop)
 	c:RegisterEffect(e2)
 ```
 

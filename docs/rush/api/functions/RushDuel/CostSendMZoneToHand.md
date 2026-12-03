@@ -5,12 +5,12 @@ Alias: `RD.CostSendMZoneToHand`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostSendMZoneToHand(any filter, any min, any max, any except_self, any set_label_before, any set_object_before, any set_label_after, any set_object_after) -> any
+RushDuel.CostSendMZoneToHand(filter, min, max, except_self, set_label_before, set_object_before, set_label_after, set_object_after)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cost to return selected monsters from the player's Monster Zone to their owners' hands. A successful move confirms the operated group to the opponent and can populate the effect's label data.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 让怪兽返回手卡
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `except_self` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_after` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_after` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:491`
+[`Rush/Utilities/RDCost.lua:491`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L491)
 
 ```lua
 function RushDuel.CostSendMZoneToHand(filter, min, max, except_self, set_label_before, set_object_before,
@@ -47,17 +33,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.CostSendMZoneToHand`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendMZoneToHand).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendMZoneToHand) with `RushDuel.CostSendMZoneToHand`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | CAN - Melo:D | `120203010` | [Rush/Scripts/c120203010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203010.lua) | 1 |
 | Jointech Spike Centipede | `120249007` | [Rush/Scripts/c120249007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249007.lua) | 1 |
 | Harpie Cielo | `120102003` | [Rush/Scripts/c120102003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120102003.lua) | 1 |
 | Giant Tiger Strike | `120247037` | [Rush/Scripts/c120247037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120247037.lua) | 1 |
+
+:::
 
 ## Script Examples
 

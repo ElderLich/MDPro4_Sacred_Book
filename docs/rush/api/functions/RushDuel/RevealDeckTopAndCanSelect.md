@@ -5,12 +5,12 @@ Alias: `RD.RevealDeckTopAndCanSelect`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.RevealDeckTopAndCanSelect(any player, any count, any desc, any hint, any filter, any min, any max, ... any) -> any
+RushDuel.RevealDeckTopAndCanSelect(player, count, desc, hint, filter, min, max, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reveals count cards, then offers the choice to select matching cards. Returns the selected Group and the unselected revealed cards. Declining leaves the whole revealed Group in the second result.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 翻开卡组并可以选择卡
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:442`
+[`Rush/Utilities/RDAction.lua:442`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L442)
 
 ```lua
 function RushDuel.RevealDeckTopAndCanSelect(player, count, desc, hint, filter, min, max, ...)
@@ -55,14 +41,13 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 53 Rush card scripts referencing `RushDuel.RevealDeckTopAndCanSelect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RevealDeckTopAndCanSelect).
 
-- Detected in **53** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RevealDeckTopAndCanSelect) with `RushDuel.RevealDeckTopAndCanSelect`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
-| Soleil, the Fairy of Skysavior | `120235020` | [Rush/Scripts/c120235020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235020.lua) | 1 |
+| [Soleil, the Fairy of Skysavior](/examples/rush-cards/120235020) | `120235020` | [Rush/Scripts/c120235020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235020.lua) | 1 |
 | Abysslayer Quintiamat | `120257021` | [Rush/Scripts/c120257021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257021.lua) | 1 |
 | Rurigra the Eternal | `120285028` | [Rush/Scripts/c120285028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285028.lua) | 1 |
 | Cornetlass the Music Princess | `120287066` | [Rush/Scripts/c120287066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287066.lua) | 1 |
@@ -86,7 +71,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Dark Magician's Curtain | `120238012` | [Rush/Scripts/c120238012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238012.lua) | 1 |
 | Meteor Drake | `120253028` | [Rush/Scripts/c120253028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253028.lua) | 1 |
 | Necromaid Order | `120294051` | [Rush/Scripts/c120294051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294051.lua) | 1 |
-| ...and 29 more |  |  |  |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.ChangeRace`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.ChangeRace(any e, any card, any race, any reset, any forced) -> any
+RushDuel.ChangeRace(e, card, race, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a change to card's monster Type using the supplied race constant and reset.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 改变种族
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `race` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:230`
+[`Rush/Utilities/RDAttach.lua:230`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L230)
 
 ```lua
 function RushDuel.ChangeRace(e, card, race, reset, forced)
@@ -42,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 27 Rush card scripts referencing `RushDuel.ChangeRace`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ChangeRace).
 
-- Detected in **27** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ChangeRace) with `RushDuel.ChangeRace`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | OuTerverSe Direct Driver | `120109056` | [Rush/Scripts/c120109056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109056.lua) | 1 |
 | Card 120312001 | `120312001` | [Rush/Scripts/c120312001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120312001.lua) | 1 |
@@ -73,7 +61,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Accel Wonder Flare | `120186010` | [Rush/Scripts/c120186010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120186010.lua) | 1 |
 | Bio Mechmantis | `120208030` | [Rush/Scripts/c120208030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208030.lua) | 1 |
 | Delirium Teega | `120300025` | [Rush/Scripts/c120300025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300025.lua) | 1 |
-| ...and 3 more |  |  |  |
+
+:::
 
 ## Script Examples
 

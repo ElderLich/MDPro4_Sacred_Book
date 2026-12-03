@@ -22,7 +22,8 @@ Besides TYPE_TUNER, this also checks effects that can make c be treated as a Tun
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3564`
+- [`libcard.cpp:3564`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3564)
+- [`Define/def.lua:821`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L821)
 
 ## Guided Examples
 
@@ -32,12 +33,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 15 Standard card scripts referencing `Card.IsTuner`](/tools/script-explorer?format=standard&mode=code&q=Card.IsTuner).
 
-- Detected in **15** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsTuner) with `Card.IsTuner`.
+::: details Browse 15 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Nirvana High Paladin | `80896940` | [Scripts/c80896940.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80896940.lua) | 1 |
 | Cupid Pitch | `21915012` | [Scripts/c21915012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21915012.lua) | 1 |
@@ -45,15 +45,17 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Majestic Star Dragon | `7841112` | [Scripts/c7841112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7841112.lua) | 2 |
 | Crystal Clear Wing Over Synchro Dragon | `84343351` | [Scripts/c84343351.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84343351.lua) | 1 |
 | Chaos Angel | `22850702` | [Scripts/c22850702.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22850702.lua) | 1 |
-| Lollipo★Yummy Way | `93192592` | [Scripts/c93192592.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93192592.lua) | 1 |
 | Ghoti of the Deep Beyond | `72309040` | [Scripts/c72309040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72309040.lua) | 1 |
-| Majestic Red Dragon | `67030233` | [Scripts/c67030233.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67030233.lua) | 2 |
 | Cupsy★Yummy Way | `31603289` | [Scripts/c31603289.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31603289.lua) | 1 |
+| Majestic Red Dragon | `67030233` | [Scripts/c67030233.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67030233.lua) | 2 |
 | Cooky★Yummy Way | `67098897` | [Scripts/c67098897.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67098897.lua) | 1 |
+| Lollipo★Yummy Way | `93192592` | [Scripts/c93192592.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93192592.lua) | 1 |
 | Junora the Power Patron of Tuning | `5914858` | [Scripts/c5914858.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5914858.lua) | 1 |
 | Vagnawa the Moon-Eating Dragon | `9839115` | [Scripts/c9839115.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9839115.lua) | 1 |
 | Ib the World Chalice Justiciar | `94677445` | [Scripts/c94677445.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94677445.lua) | 1 |
 | Cyber Slash Harpie Lady | `63261835` | [Scripts/c63261835.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63261835.lua) | 1 |
+
+:::
 
 ## Script Examples
 

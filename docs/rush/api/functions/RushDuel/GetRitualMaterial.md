@@ -5,12 +5,12 @@ Alias: `RD.GetRitualMaterial`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetRitualMaterial(any tp, any rc, any type, any mat) -> any
+RushDuel.GetRitualMaterial(tp, rc, type, mat)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a filtered material Group and its default maximum size. Excludes the Ritual Monster itself, checks material legality and its mat_filter, and caps the size at the smaller of the pool size and the required Level or ATK.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 获取可用的仪式素材
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `rc` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:147`
+[`Rush/Utilities/RDRitual.lua:147`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L147)
 
 ```lua
 function RushDuel.GetRitualMaterial(tp, rc, type, mat)
@@ -46,8 +36,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.CheckRitualMaterial`](/rush/api/functions/RushDuel/CheckRitualMaterial).
 
-No indexed local card script currently calls this function.
+```lua
+local mg, max = RushDuel.GetRitualMaterial(tp, rc, type, mat)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L157)
+
+Also used by [`RushDuel.SelectRitualMaterial`](/rush/api/functions/RushDuel/SelectRitualMaterial).

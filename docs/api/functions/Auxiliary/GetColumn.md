@@ -22,7 +22,7 @@ The local helper maps ordinary Monster Zones and Spell & Trap Zones to columns 0
 
 ## Source
 
-- `Utilities/utility.lua:705`
+- [`Utilities/utility.lua:705`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L705)
 
 ## Guided Examples
 
@@ -32,17 +32,18 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Auxiliary.GetColumn`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GetColumn).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GetColumn) with `Auxiliary.GetColumn`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Infinite Impermanence | `10045474` | [Scripts/c10045474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10045474.lua) | 1 |
 | Red Hared Hasty Horse | `19636995` | [Scripts/c19636995.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19636995.lua) | 2 |
 | Broken Line | `88086137` | [Scripts/c88086137.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88086137.lua) | 1 |
 | Blasting Fuse | `99788587` | [Scripts/c99788587.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99788587.lua) | 2 |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.CheckUnionEquip`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CheckUnionEquip(any e, any c, any ec) -> any
+RushDuel.CheckUnionEquip(e, c, ec)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true if any EFFECT_UNION_TARGET on the proposed Union card ec accepts monster c. Its predicate receives the monster, the registered Union effect and the requesting effect.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted fro
 检查是否可以同盟装备
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `ec` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDUnion.lua:72`
+[`Rush/Utilities/RDUnion.lua:72`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L72)
 
 ```lua
 function RushDuel.CheckUnionEquip(e, c, ec)
@@ -47,12 +38,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 3 Rush card scripts referencing `RushDuel.CheckUnionEquip`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CheckUnionEquip).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CheckUnionEquip) with `RushDuel.CheckUnionEquip`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Lostream Shell | `120309039` | [Rush/Scripts/c120309039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309039.lua) | 1 |
 | UMP Sky Forbia | `120306017` | [Rush/Scripts/c120306017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306017.lua) | 1 |

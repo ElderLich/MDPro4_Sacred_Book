@@ -23,16 +23,15 @@ Returns r with width bits starting at field replaced by the low width bits of v.
 
 ## Source
 
-- `Utilities/utility.lua:45`
+- [`Utilities/utility.lua:45`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L45)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 6 Standard card scripts referencing `bit.replace`](/tools/script-explorer?format=standard&mode=code&q=bit.replace).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=bit.replace) with `bit.replace`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Cynet Circuit | `82886276` | [Scripts/c82886276.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82886276.lua) | 8 |
 | Firewall eXceed Dragon | `21065189` | [Scripts/c21065189.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21065189.lua) | 8 |
@@ -40,6 +39,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Procession of the Tea Jar | `12612470` | [Scripts/c12612470.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12612470.lua) | 2 |
 | Knightmare Corruptor Iblee | `10158145` | [Scripts/c10158145.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10158145.lua) | 2 |
 | Yajiro Invader | `10852583` | [Scripts/c10852583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10852583.lua) | 2 |
+
+:::
 
 ## Script Examples
 

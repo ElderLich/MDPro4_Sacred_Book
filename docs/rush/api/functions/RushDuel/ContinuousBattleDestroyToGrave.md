@@ -5,12 +5,12 @@ Alias: `RD.ContinuousBattleDestroyToGrave`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.ContinuousBattleDestroyToGrave(any card, any condition, any operation, any register) -> any
+RushDuel.ContinuousBattleDestroyToGrave(card, condition, operation, register)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a continuous battle-destruction effect that calls operation with the destroyed monster as its last argument. Returns the effect and registers it unless register is false.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracte
 永续效果: 战斗破坏怪兽送去墓地时的处理
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-- `register` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDContinuous.lua:85`
+[`Rush/Utilities/RDContinuous.lua:85`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L85)
 
 ```lua
 function RushDuel.ContinuousBattleDestroyToGrave(card, condition, operation, register)
@@ -49,12 +39,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 7 Rush card scripts referencing `RushDuel.ContinuousBattleDestroyToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ContinuousBattleDestroyToGrave).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ContinuousBattleDestroyToGrave) with `RushDuel.ContinuousBattleDestroyToGrave`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Executie Prouty Frontiere | `120283033` | [Rush/Scripts/c120283033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283033.lua) | 1 |
 | Elemental HERO Shining Flare Wingman | `120264000` | [Rush/Scripts/c120264000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264000.lua) | 1 |
@@ -63,6 +52,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Elemental HERO Flame Wingman | `120263001` | [Rush/Scripts/c120263001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263001.lua) | 1 |
 | Goblin Attack Force | `120307025` | [Rush/Scripts/c120307025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120307025.lua) | 1 |
 | Chainsaw Insect | `120300029` | [Rush/Scripts/c120300029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300029.lua) | 1 |
+
+:::
 
 ## Script Examples
 

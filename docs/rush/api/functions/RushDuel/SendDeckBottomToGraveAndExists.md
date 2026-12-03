@@ -5,12 +5,12 @@ Alias: `RD.SendDeckBottomToGraveAndExists`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.SendDeckBottomToGraveAndExists(any player, any card_count, any filter, any count, any expect) -> any
+RushDuel.SendDeckBottomToGraveAndExists(player, card_count, filter, count, expect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sends up to card_count cards from the bottom of player's Deck to the GY by effect without a shuffle check. Returns whether cards moved and the operated Group passes the optional filter and count.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 从卡组下面把卡送去墓地
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `card_count` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:308`
+[`Rush/Utilities/RDAction.lua:308`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L308)
 
 ```lua
 function RushDuel.SendDeckBottomToGraveAndExists(player, card_count, filter, count, expect)
@@ -47,12 +36,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.SendDeckBottomToGraveAndExists`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendDeckBottomToGraveAndExists).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendDeckBottomToGraveAndExists) with `RushDuel.SendDeckBottomToGraveAndExists`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Iris the Rare Shadow Flower | `120228018` | [Rush/Scripts/c120228018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228018.lua) | 1 |
 | Necromaid Carriage | `120294018` | [Rush/Scripts/c120294018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294018.lua) | 1 |

@@ -13,29 +13,13 @@ RushDuel.IsCanRitualSummon(any e, any tp, any pos, any type, any matfilter, any 
 Checks whether a Ritual candidate and legal material selection exist, including the material-group and zone restriction. This predicate does not open the monster/material selection prompts.
 Advanced helper used by CreateRitualEffect: pass explicit location masks and the remaining builder arguments. The factory normalizes optional inputs for ordinary card scripts; calling this lower-level function with omitted location arguments is not equivalent.
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-- `matfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `spfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `exfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat_check` `any`: Type and behavior are not yet reviewed; see the source.
-- `including_self` `any`: Type and behavior are not yet reviewed; see the source.
-- `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
-- `except` `any`: Type and behavior are not yet reviewed; see the source.
-
 ## Returns
 
 - `bool`: Whether at least one supported summon route exists.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:340`
+[`Rush/Utilities/RDRitual.lua:340`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L340)
 
 ```lua
 function RushDuel.IsCanRitualSummon(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, including_self, self_leave, except)
@@ -54,8 +38,10 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.RitualTarget`](/rush/api/functions/RushDuel/RitualTarget).
 
-No indexed local card script currently calls this function.
+```lua
+local res = RushDuel.IsCanRitualSummon(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, including_self, self_leave, nil)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L356)

@@ -5,24 +5,17 @@ Alias: `RD.MultiChooseEffectTarget`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.MultiChooseEffectTarget(any target) -> any
+RushDuel.MultiChooseEffectTarget(target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the supplied target callback unchanged. With no callback it supplies one that passes the activation check and shows the chosen option's description to the opponent.
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:265`
+[`Rush/Utilities/RDBase.lua:265`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L265)
 
 ```lua
 function RushDuel.MultiChooseEffectTarget(target)
@@ -41,8 +34,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.CreateMultiChooseEffect`](/rush/api/functions/RushDuel/CreateMultiChooseEffect).
 
-No indexed local card script currently calls this function.
+```lua
+e1:SetTarget(RushDuel.MultiChooseEffectTarget(target1))
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDBase.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L208)
+
+Also used by [`RushDuel.CreateMultiChooseEffect3`](/rush/api/functions/RushDuel/CreateMultiChooseEffect3), [`RushDuel.CreateMultiChooseEffectSpell`](/rush/api/functions/RushDuel/CreateMultiChooseEffectSpell).

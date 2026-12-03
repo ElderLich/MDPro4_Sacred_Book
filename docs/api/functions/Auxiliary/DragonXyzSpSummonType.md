@@ -20,21 +20,22 @@ Returns true only for Soul Drain Dragon, used as a Special Summon procedure-type
 
 ## Source
 
-- `Utilities/utility.lua:1089`
+- [`Utilities/utility.lua:1089`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1089)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Auxiliary.DragonXyzSpSummonType`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DragonXyzSpSummonType).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DragonXyzSpSummonType) with `Auxiliary.DragonXyzSpSummonType`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Number 46: Dragluon | `2978414` | [Scripts/c2978414.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2978414.lua) | 3 |
 | Queen Dragun Djinn | `90726340` | [Scripts/c90726340.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90726340.lua) | 3 |
 | Galaxy Stealth Dragon | `54358015` | [Scripts/c54358015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54358015.lua) | 3 |
 | Hieratic Dragon King of Atum | `27337596` | [Scripts/c27337596.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27337596.lua) | 3 |
+
+:::
 
 ## Script Examples
 

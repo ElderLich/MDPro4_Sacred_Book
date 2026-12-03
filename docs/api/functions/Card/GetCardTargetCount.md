@@ -20,21 +20,21 @@ Returns the number of persistent card targets currently recorded on c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3597`
+- [`libcard.cpp:3597`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3597)
+- [`Define/def.lua:1004`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1004)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 17 Standard card scripts referencing `Card.GetCardTargetCount`](/tools/script-explorer?format=standard&mode=code&q=Card.GetCardTargetCount).
 
-- Detected in **17** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetCardTargetCount) with `Card.GetCardTargetCount`.
+::: details Browse 17 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dark General Freed | `70676581` | [Scripts/c70676581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70676581.lua) | 1 |
 | Miracle Fertilizer | `44887817` | [Scripts/c44887817.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44887817.lua) | 1 |
-| Ancient Gear Engineer | `1953925` | [Scripts/c1953925.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1953925.lua) | 1 |
 | Freed the Matchless General | `49681811` | [Scripts/c49681811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49681811.lua) | 1 |
+| Ancient Gear Engineer | `1953925` | [Scripts/c1953925.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1953925.lua) | 1 |
 | Brainwashing Beam | `59258334` | [Scripts/c59258334.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59258334.lua) | 1 |
 | Cyber Phoenix | `3370104` | [Scripts/c3370104.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3370104.lua) | 1 |
 | Doom Shaman | `94944637` | [Scripts/c94944637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94944637.lua) | 1 |
@@ -48,6 +48,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Frontier Wiseman | `38742075` | [Scripts/c38742075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38742075.lua) | 1 |
 | Fiend Skull Dragon | `66235877` | [Scripts/c66235877.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66235877.lua) | 1 |
 | Chaos Command Magician | `72630549` | [Scripts/c72630549.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72630549.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -75,14 +77,14 @@ function c44887817.descon(e,tp,eg,ep,ev,re,r,rp)
 end
 ```
 
-### Ancient Gear Engineer (`1953925`)
+### Freed the Matchless General (`49681811`)
 
-Source: [Scripts/c1953925.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1953925.lua)
+Source: [Scripts/c49681811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49681811.lua)
 
 ```lua
 end
-function c1953925.distg(e,c)
-	if not c:IsType(TYPE_TRAP) or c:GetCardTargetCount()==0 then return false end
+function c49681811.distg(e,c)
+	if not c:IsType(TYPE_SPELL) or c:GetCardTargetCount()==0 then return false end
 	return c:GetCardTarget():IsContains(e:GetHandler())
 end
 ```

@@ -12,24 +12,13 @@ RushDuel.CanSelect(any desc, any hint, any player, any group, any check, any min
 
 Asks the player whether to select. Declining returns nil; canceling the card selection returns to the yes/no prompt. A completed selection returns its Group.
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `group` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
 ## Returns
 
 - `Group|nil`: Selected Group, or nil when the player declines.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:45`
+[`Rush/Utilities/RDFunction.lua:45`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L45)
 
 ```lua
 function RushDuel.CanSelect(desc, hint, player, group, check, min, max, ...)
@@ -49,12 +38,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.CanSelect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSelect).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSelect) with `RushDuel.CanSelect`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Machine Inspector | `120257057` | [Rush/Scripts/c120257057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257057.lua) | 1 |
 

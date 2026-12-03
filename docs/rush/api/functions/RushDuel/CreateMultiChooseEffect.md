@@ -5,12 +5,12 @@ Alias: `RD.CreateMultiChooseEffect`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.CreateMultiChooseEffect(any card, any condition, any cost, any hint1, any target1, any operation1, any hint2, any target2, any operation2) -> any
+RushDuel.CreateMultiChooseEffect(card, condition, cost, hint1, target1, operation1, hint2, target2, operation2)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns two Monster Zone Ignition Effects that share condition and cost. Give each option its own description, target, and operation.
 
 ### Upstream source comment
 
@@ -18,25 +18,12 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 选择效果
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `cost` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint1` `any`: Type and behavior are not yet reviewed; see the source.
-- `target1` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation1` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint2` `any`: Type and behavior are not yet reviewed; see the source.
-- `target2` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation2` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:195`
+[`Rush/Utilities/RDBase.lua:195`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L195)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateMultiChooseEffect(card, condition, cost, hint1, target1, operation1, hint2, target2, operation2)
@@ -62,14 +49,15 @@ function RushDuel.CreateMultiChooseEffect(card, condition, cost, hint1, target1,
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 41 Rush card scripts referencing `RushDuel.CreateMultiChooseEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateMultiChooseEffect).
 
-- Detected in **41** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateMultiChooseEffect) with `RushDuel.CreateMultiChooseEffect`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Yamiterasu the Divine Ruler | `120199036` | [Rush/Scripts/c120199036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199036.lua) | 1 |
 | The Trinity Dragiastar | `120109031` | [Rush/Scripts/c120109031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109031.lua) | 1 |
@@ -77,9 +65,9 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Metarion King Cobrastar | `120205039` | [Rush/Scripts/c120205039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120205039.lua) | 1 |
 | Roadstar Gladimagia | `120272042` | [Rush/Scripts/c120272042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272042.lua) | 1 |
 | CAN:D LIVE | `120199035` | [Rush/Scripts/c120199035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199035.lua) | 1 |
-| Chartres the Skysavior Shining Light | `120301037` | [Rush/Scripts/c120301037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301037.lua) | 1 |
 | Gulflare, the Skysavior | `120253049` | [Rush/Scripts/c120253049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253049.lua) | 1 |
 | Sevens Paladin | `120196015` | [Rush/Scripts/c120196015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120196015.lua) | 1 |
+| Chartres the Skysavior Shining Light | `120301037` | [Rush/Scripts/c120301037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301037.lua) | 1 |
 | Void Strike Dragon Zerogaigias | `120211001` | [Rush/Scripts/c120211001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120211001.lua) | 1 |
 | Fullmetarion Ashurastar | `120271016` | [Rush/Scripts/c120271016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271016.lua) | 1 |
 | Princess Omega the Shining Megastar | `120217025` | [Rush/Scripts/c120217025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217025.lua) | 1 |
@@ -95,7 +83,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Omega Guitarna the Shining Megastar | `120217024` | [Rush/Scripts/c120217024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217024.lua) | 1 |
 | Hyperstrike Dragon Dragiastar IF | `120294040` | [Rush/Scripts/c120294040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294040.lua) | 1 |
 | Metarion Medustar | `120271018` | [Rush/Scripts/c120271018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271018.lua) | 1 |
-| ...and 17 more |  |  |  |
+
+:::
 
 ## Script Examples
 

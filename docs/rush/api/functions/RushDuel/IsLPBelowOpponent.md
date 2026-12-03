@@ -5,12 +5,12 @@ Alias: `RD.IsLPBelowOpponent`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsLPBelowOpponent(any player, any lp) -> any
+RushDuel.IsLPBelowOpponent(player, lp)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks whether the player's LP is at least lp points below the opponent's. The default margin is zero, so a tie qualifies when lp is omitted.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 玩家的LP比对方少 lp 以上
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `lp` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:69`
+[`Rush/Utilities/RDCondition.lua:69`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L69)
 
 ```lua
 function RushDuel.IsLPBelowOpponent(player, lp)
@@ -39,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 19 Rush card scripts referencing `RushDuel.IsLPBelowOpponent`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsLPBelowOpponent).
 
-- Detected in **19** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsLPBelowOpponent) with `RushDuel.IsLPBelowOpponent`.
+::: details Browse 19 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Supreme Machine Magnum Overlord \[L\]](/examples/rush-cards/120150001) | `120150001` | [Rush/Scripts/c120150001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120150001.lua) | 1 |
 | CAN - Melo:D | `120203010` | [Rush/Scripts/c120203010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203010.lua) | 1 |
@@ -65,6 +56,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | My Patience Has Run Out! | `120246067` | [Rush/Scripts/c120246067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246067.lua) | 1 |
 | Supreme Marine Fortress Magnum Overbase | `120199042` | [Rush/Scripts/c120199042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199042.lua) | 1 |
 | Folder Blitz the Infinite Dream | `120140028` | [Rush/Scripts/c120140028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140028.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -25,23 +25,23 @@ ignore_count skips the Normal Summon/Set count check. e checks Set legality for 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3638`
+- [`libcard.cpp:3638`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3638)
+- [`Define/def.lua:1308`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1308)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 17 Standard card scripts referencing `Card.IsMSetable`](/tools/script-explorer?format=standard&mode=code&q=Card.IsMSetable).
 
-- Detected in **17** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsMSetable) with `Card.IsMSetable`.
+::: details Browse 17 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Ehther the Heavenly Monarch](/examples/cards/96570609) | `96570609` | [Scripts/c96570609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96570609.lua) | 2 |
 | Quick Summon | `10086952` | [Scripts/c10086952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10086952.lua) | 5 |
 | Clown Crew Biancaviso | `82159583` | [Scripts/c82159583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82159583.lua) | 2 |
 | Doodle Beast - Tyranno | `67725394` | [Scripts/c67725394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67725394.lua) | 2 |
-| Bahalutiya, the Grand Radiance | `53318263` | [Scripts/c53318263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53318263.lua) | 2 |
 | Spell Card "Enemy Controller" | `49122098` | [Scripts/c49122098.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49122098.lua) | 2 |
+| Bahalutiya, the Grand Radiance | `53318263` | [Scripts/c53318263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53318263.lua) | 2 |
 | Fairy Tale Tails | `91957038` | [Scripts/c91957038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91957038.lua) | 1 |
 | Tessera the Primal Squire | `67584223` | [Scripts/c67584223.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67584223.lua) | 2 |
 | Samsara Dragon | `33750025` | [Scripts/c33750025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33750025.lua) | 2 |
@@ -53,6 +53,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ultimate Offering | `80604091` | [Scripts/c80604091.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80604091.lua) | 2 |
 | Escalation of the Monarchs | `18235309` | [Scripts/c18235309.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18235309.lua) | 2 |
 | Free-Range Monsters | `75025112` | [Scripts/c75025112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75025112.lua) | 2 |
+
+:::
 
 ## Script Examples
 

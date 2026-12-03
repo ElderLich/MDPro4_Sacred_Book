@@ -5,12 +5,12 @@ Alias: `RD.CreateFusionSummonFlag`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.CreateFusionSummonFlag(any card, any flag) -> any
+RushDuel.CreateFusionSummonFlag(card, flag)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Special Summon success listener that flags the card when its summon type includes Fusion. The flag lasts until a standard reset.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 记录融合术召唤的状态
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:308`
+[`Rush/Utilities/RDSummon.lua:308`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L308)
 
 ```lua
 function RushDuel.CreateFusionSummonFlag(card, flag)
@@ -47,18 +39,19 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 5 Rush card scripts referencing `RushDuel.CreateFusionSummonFlag`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateFusionSummonFlag).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateFusionSummonFlag) with `RushDuel.CreateFusionSummonFlag`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Princess Cosmos the Cosmic Trickster | `120293043` | [Rush/Scripts/c120293043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293043.lua) | 1 |
 | Ancient Gear Megaton Golem | `120283030` | [Rush/Scripts/c120283030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283030.lua) | 1 |
 | Dark Matter Enigmata | `120261048` | [Rush/Scripts/c120261048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261048.lua) | 1 |
 | Chimeratech Crush Dragon | `120283031` | [Rush/Scripts/c120283031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283031.lua) | 1 |
 | Chimeratech Overdragon | `120278001` | [Rush/Scripts/c120278001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120278001.lua) | 1 |
+
+:::
 
 ## Script Examples
 

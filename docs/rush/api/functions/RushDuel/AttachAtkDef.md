@@ -16,12 +16,12 @@ This helper returns no values and does not report whether the card's final stats
 
 ## Parameters
 
-- `e` `Effect`: Resolving source effect; its handler owns the modifiers.
-- `card` `Card`: Card receiving the modifiers.
-- `atk` `int|function|nil`: ATK delta or value callback; nil and numeric 0 skip this branch.
-- `def` `int|function|nil`: DEF delta or value callback; nil and numeric 0 skip this branch, and RD.IsCanChangeDef must pass.
-- `reset` `int` (optional): Explicit reset mask shared by both modifiers. Omitting it adds no reset policy.
-- `forced` `bool` (optional): Passed to Card.RegisterEffect. Normally omit it rather than bypassing immunity.
+- `e` `Effect` — Resolving source effect; its handler owns the modifiers.
+- `card` `Card` — Card receiving the modifiers.
+- `atk` `int|function|nil` — ATK delta or value callback; nil and numeric 0 skip this branch.
+- `def` `int|function|nil` — DEF delta or value callback; nil and numeric 0 skip this branch, and RD.IsCanChangeDef must pass.
+- `reset` `int` (optional) — Explicit reset mask shared by both modifiers. Omitting it adds no reset policy.
+- `forced` `bool` (optional) — Passed to Card.RegisterEffect. Normally omit it rather than bypassing immunity.
 
 ## Returns
 
@@ -36,7 +36,7 @@ RD.AttachAtkDef(e, tc, 1000, 0,
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:5`
+[`Rush/Utilities/RDAttach.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L5)
 
 ```lua
 function RushDuel.AttachAtkDef(e, card, atk, def, reset, forced)
@@ -57,22 +57,21 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 572 Rush card scripts referencing `RushDuel.AttachAtkDef`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachAtkDef).
 
-- Detected in **572** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachAtkDef) with `RushDuel.AttachAtkDef`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Moonforce Ziggy](/examples/rush-cards/120300014) | `120300014` | [Rush/Scripts/c120300014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300014.lua) | 1 |
 | [Volcalizing Salamandeus](/examples/rush-cards/120272039) | `120272039` | [Rush/Scripts/c120272039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272039.lua) | 1 |
 | [Super Galaxy King Lord of Galactica \[R\]](/examples/rush-cards/120254039) | `120254039` | [Rush/Scripts/c120254039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254039.lua) | 1 |
 | [Wako Gozen Riletta](/examples/rush-cards/120309021) | `120309021` | [Rush/Scripts/c120309021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309021.lua) | 1 |
-| [Mega Jointech Fortrex \[R\]](/examples/rush-cards/120249005) | `120249005` | [Rush/Scripts/c120249005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249005.lua) | 1 |
-| [Insect Taurus](/examples/rush-cards/120300060) | `120300060` | [Rush/Scripts/c120300060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300060.lua) | 1 |
 | [Galactica Lost Oblivion](/examples/rush-cards/120277042) | `120277042` | [Rush/Scripts/c120277042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277042.lua) | 1 |
+| [Mega Jointech Fortrex \[R\]](/examples/rush-cards/120249005) | `120249005` | [Rush/Scripts/c120249005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249005.lua) | 1 |
 | [Bluetech Burst Rex](/examples/rush-cards/120261044) | `120261044` | [Rush/Scripts/c120261044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261044.lua) | 2 |
 | [Red-Reboot Enhanced Boost Dragon](/examples/rush-cards/120253037) | `120253037` | [Rush/Scripts/c120253037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253037.lua) | 1 |
+| [Insect Taurus](/examples/rush-cards/120300060) | `120300060` | [Rush/Scripts/c120300060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300060.lua) | 1 |
 | [Grave Shadow](/examples/rush-cards/120310100) | `120310100` | [Rush/Scripts/c120310100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310100.lua) | 1 |
 | [Transfer Maintenance](/examples/rush-cards/120310050) | `120310050` | [Rush/Scripts/c120310050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310050.lua) | 1 |
 | [Lovely Rabbit](/examples/rush-cards/120300018) | `120300018` | [Rush/Scripts/c120300018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300018.lua) | 1 |
@@ -84,11 +83,12 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Micha the Cheerful Angel | `120310035` | [Rush/Scripts/c120310035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310035.lua) | 1 |
 | Galactica Supreme Oblivion | `120245003` | [Rush/Scripts/c120245003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120245003.lua) | 1 |
 | Yamiterasu the Divine Ruler | `120199036` | [Rush/Scripts/c120199036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199036.lua) | 1 |
-| Excutie Riding! | `120249064` | [Rush/Scripts/c120249064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249064.lua) | 1 |
-| Super Princess of the Flock - Max Mutton \[L\] | `120293007` | [Rush/Scripts/c120293007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293007.lua) | 1 |
 | Dicemite Gyame Double-Up Chirori | `120272040` | [Rush/Scripts/c120272040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272040.lua) | 1 |
 | Celeb Rose Influencers | `120257044` | [Rush/Scripts/c120257044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257044.lua) | 1 |
-| ...and 548 more |  |  |  |
+| Destructor Emperor Bakhakaiser | `120264045` | [Rush/Scripts/c120264045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264045.lua) | 1 |
+| Transam Road Linac | `120235030` | [Rush/Scripts/c120235030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235030.lua) | 1 |
+
+:::
 
 ## Script Examples
 

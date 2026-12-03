@@ -5,12 +5,12 @@ Alias: `RD.AttachAttackAll`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AttachAttackAll(any e, any card, any value, any desc, any reset, any forced) -> any
+RushDuel.AttachAttackAll(e, card, value, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Lets card attack each opposing monster up to the number allowed by value. Passing 1 grants one attack per monster. Returns the registered effect.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 全体攻击
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:34`
+[`Rush/Utilities/RDAttach.lua:34`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L34)
 
 ```lua
 function RushDuel.AttachAttackAll(e, card, value, desc, reset, forced)
@@ -43,17 +31,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.AttachAttackAll`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachAttackAll).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachAttackAll) with `RushDuel.AttachAttackAll`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Beast Gear King Convoy Liogon | `120145031` | [Rush/Scripts/c120145031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120145031.lua) | 1 |
 | Supreme Skystream Magnum Overlord \[R\] | `120151003` | [Rush/Scripts/c120151003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120151003.lua) | 1 |
 | OuTerverSe Endless Doom Oblivion | `120290029` | [Rush/Scripts/c120290029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290029.lua) | 1 |
 | The Perfect Dragiastar | `120283026` | [Rush/Scripts/c120283026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283026.lua) | 1 |
+
+:::
 
 ## Script Examples
 

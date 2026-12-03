@@ -21,12 +21,8 @@ Returns the smaller usable Ritual Level value for c when its Ritual Level packs 
 
 ## Source
 
-- `Utilities/procedure.lua:1795`
+- [`Utilities/procedure.lua:1795`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1795)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.RitualCheckAdditionalLevel`.

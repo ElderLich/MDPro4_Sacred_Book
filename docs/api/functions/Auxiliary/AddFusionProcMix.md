@@ -20,7 +20,7 @@ Each extra argument is a required material slot and may be a card code, filter f
 
 ## Source
 
-- `Utilities/procedure.lua:857`
+- [`Utilities/procedure.lua:857`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L857)
 
 ## Guided Examples
 
@@ -30,12 +30,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Auxiliary.AddFusionProcMix`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcMix).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcMix) with `Auxiliary.AddFusionProcMix`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [D/D/D/D Dimensional King Arc Crisis](/examples/cards/71398055) | `71398055` | [Scripts/c71398055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71398055.lua) | 1 |
 | [Odd-Eyes Arcray Dragon](/examples/cards/6218704) | `6218704` | [Scripts/c6218704.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6218704.lua) | 1 |
@@ -45,6 +44,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Coordius the Triphasic Dealmon | `70219023` | [Scripts/c70219023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70219023.lua) | 1 |
 | The Dragon that Devours the Dogma | `76666602` | [Scripts/c76666602.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76666602.lua) | 1 |
 | Ritual Beast Ulti-Gaiapelio | `56655675` | [Scripts/c56655675.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56655675.lua) | 1 |
+
+:::
 
 ## Script Examples
 

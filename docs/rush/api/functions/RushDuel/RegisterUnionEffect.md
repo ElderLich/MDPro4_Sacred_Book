@@ -5,12 +5,12 @@ Alias: `RD.RegisterUnionEffect`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RegisterUnionEffect(any card, any target, any condition, any cost, any operation, any limit) -> any
+RushDuel.RegisterUnionEffect(card, target, condition, cost, operation, limit)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns the monster's ignition effect for equipping itself to another face-up monster you control. Also registers its equip limit and stores the eligibility predicate so other effects can check the same pairing.
 
 ### Upstream source comment
 
@@ -18,22 +18,12 @@ Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted fro
 注册效果: 同盟怪兽的同盟效果
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `cost` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-- `limit` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDUnion.lua:5`
+[`Rush/Utilities/RDUnion.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L5)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.RegisterUnionEffect(card, target, condition, cost, operation, limit)
@@ -72,14 +62,15 @@ function RushDuel.RegisterUnionEffect(card, target, condition, cost, operation, 
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 24 Rush card scripts referencing `RushDuel.RegisterUnionEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RegisterUnionEffect).
 
-- Detected in **24** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RegisterUnionEffect) with `RushDuel.RegisterUnionEffect`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Lostream Polka | `120309040` | [Rush/Scripts/c120309040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309040.lua) | 1 |
 | Arthenée the Defender of Sacred Silence | `120306033` | [Rush/Scripts/c120306033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306033.lua) | 1 |
@@ -90,11 +81,11 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lostream Nereides | `120109068` | [Rush/Scripts/c120109068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109068.lua) | 1 |
 | Attrac Charm Sowaru | `120309055` | [Rush/Scripts/c120309055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309055.lua) | 1 |
 | Jointech Brave Racer | `120310005` | [Rush/Scripts/c120310005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310005.lua) | 1 |
-| Lostream Myura | `120309041` | [Rush/Scripts/c120309041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309041.lua) | 1 |
 | Powerful Machine Clockwork Walker | `120306030` | [Rush/Scripts/c120306030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306030.lua) | 1 |
+| Lostream Myura | `120309041` | [Rush/Scripts/c120309041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309041.lua) | 1 |
+| SW - Asura Bat | `120305032` | [Rush/Scripts/c120305032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305032.lua) | 1 |
 | The Royal Crown of Zeil | `120310021` | [Rush/Scripts/c120310021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310021.lua) | 1 |
 | The Sacred Shield of Arthenée | `120306032` | [Rush/Scripts/c120306032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306032.lua) | 1 |
-| SW - Asura Bat | `120305032` | [Rush/Scripts/c120305032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305032.lua) | 1 |
 | Lauan Macho Dex | `120306014` | [Rush/Scripts/c120306014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306014.lua) | 1 |
 | The Royal Sword of Zeil | `120310022` | [Rush/Scripts/c120310022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310022.lua) | 1 |
 | Z-Metal Tank | `120305058` | [Rush/Scripts/c120305058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305058.lua) | 1 |
@@ -105,6 +96,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Attrac Charm Midi | `120309056` | [Rush/Scripts/c120309056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309056.lua) | 1 |
 | The Sacred Spear of Arthenée | `120306031` | [Rush/Scripts/c120306031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306031.lua) | 1 |
 | Leng Ling | `120308005` | [Rush/Scripts/c120308005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120308005.lua) | 1 |
+
+:::
 
 ## Script Examples
 

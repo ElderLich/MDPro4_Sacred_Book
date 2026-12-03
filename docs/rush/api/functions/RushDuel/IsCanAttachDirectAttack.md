@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachDirectAttack`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachDirectAttack(any card) -> any
+RushDuel.IsCanAttachDirectAttack(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks that the card has neither an attack ban nor a direct-attack ban and has no Rush-labeled EFFECT_DIRECT_ATTACK grant already.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 直接攻击
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:243`
+[`Rush/Utilities/RDCondition.lua:243`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L243)
 
 ```lua
 function RushDuel.IsCanAttachDirectAttack(card)
@@ -38,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 17 Rush card scripts referencing `RushDuel.IsCanAttachDirectAttack`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachDirectAttack).
 
-- Detected in **17** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachDirectAttack) with `RushDuel.IsCanAttachDirectAttack`.
+::: details Browse 17 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | OuTerverSe Direct Driver | `120109056` | [Rush/Scripts/c120109056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109056.lua) | 1 |
 | UMP Sky Forbia | `120306017` | [Rush/Scripts/c120306017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306017.lua) | 1 |
@@ -62,6 +54,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Alligator's Sword Dragon | `120206001` | [Rush/Scripts/c120206001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120206001.lua) | 1 |
 | Cyber Tutu | `120102004` | [Rush/Scripts/c120102004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120102004.lua) | 1 |
 | Kimeterasu the Divine Ruler | `120246040` | [Rush/Scripts/c120246040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246040.lua) | 1 |
+
+:::
 
 ## Script Examples
 

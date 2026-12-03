@@ -17,21 +17,23 @@ Sets e's cost-check flag to b.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:660`
+- [`libeffect.cpp:660`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L660)
+- [`Define/def.lua:3816`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3816)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Effect.SetCostCheck`](/tools/script-explorer?format=standard&mode=code&q=Effect.SetCostCheck).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.SetCostCheck) with `Effect.SetCostCheck`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Kewl Tune Playlist | `40847034` | [Scripts/c40847034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40847034.lua) | 2 |
 | Kewl Tune Loudness War | `41069676` | [Scripts/c41069676.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41069676.lua) | 2 |
 | Destiny HERO - Diamond Dude | `13093792` | [Scripts/c13093792.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13093792.lua) | 2 |
 | Serial Spell | `49398568` | [Scripts/c49398568.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49398568.lua) | 2 |
+
+:::
 
 ## Script Examples
 

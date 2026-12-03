@@ -21,21 +21,22 @@ Condition helper for effects that negate an activation and return the activating
 
 ## Source
 
-- `Utilities/utility.lua:1485`
+- [`Utilities/utility.lua:1485`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1485)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Auxiliary.ndcon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.ndcon).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.ndcon) with `Auxiliary.ndcon`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Rebirth of Parshath | `42444868` | [Scripts/c42444868.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42444868.lua) | 1 |
 | Nine Pillars of Yang Zing | `57831349` | [Scripts/c57831349.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57831349.lua) | 1 |
 | Stall Turn | `86060749` | [Scripts/c86060749.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86060749.lua) | 1 |
 | Cash Back | `59957503` | [Scripts/c59957503.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59957503.lua) | 1 |
+
+:::
 
 ## Script Examples
 

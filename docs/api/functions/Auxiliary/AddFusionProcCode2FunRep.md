@@ -23,16 +23,13 @@ Registers a Fusion Material procedure requiring code1, code2, and between minc a
 
 ## Source
 
-- `Utilities/procedure.lua:1331`
+- [`Utilities/procedure.lua:1331`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1331)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.AddFusionProcCode2FunRep`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCode2FunRep).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCode2FunRep) with `Auxiliary.AddFusionProcCode2FunRep`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Infernoid Tierra | `82734805` | [Scripts/c82734805.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82734805.lua) | 1 |
 

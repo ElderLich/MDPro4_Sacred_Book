@@ -23,7 +23,7 @@ The returned function counts selected Extra Deck cards separately from non-Extra
 
 ## Source
 
-- `Utilities/procedure.lua:2021`
+- [`Utilities/procedure.lua:2021`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2021)
 
 ## Guided Examples
 
@@ -33,12 +33,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.PendOperationCheck`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PendOperationCheck).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PendOperationCheck) with `Auxiliary.PendOperationCheck`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Pendulum Evolution](/examples/cards/55795155) | `55795155` | [Scripts/c55795155.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55795155.lua) | 1 |
 

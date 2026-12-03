@@ -21,16 +21,14 @@ Returns the Attribute c is treated as having in the GY for player, defaulting to
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3489`
+- [`libcard.cpp:3489`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3489)
+- [`Define/def.lua:374`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L374)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Card.GetAttributeInGrave`](/tools/script-explorer?format=standard&mode=code&q=Card.GetAttributeInGrave).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetAttributeInGrave) with `Card.GetAttributeInGrave`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Aerial Eater | `28143384` | [Scripts/c28143384.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28143384.lua) | 1 |
 | Transmodify | `5288597` | [Scripts/c5288597.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5288597.lua) | 1 |

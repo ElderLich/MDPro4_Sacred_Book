@@ -5,12 +5,12 @@ Alias: `RD.AddSummonProcedureOne`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.AddSummonProcedureOne(any card, any desc, any condition, any filter, any operation) -> any
+RushDuel.AddSummonProcedureOne(card, desc, condition, filter, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a one-Tribute alternative for a Level 7 or higher monster. The optional condition gates the summon, filter restricts the Tribute pool and operation receives the released materials.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加解放1只的妥协召唤手续
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:45`
+[`Rush/Utilities/RDSummon.lua:45`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L45)
 
 ```lua
 function RushDuel.AddSummonProcedureOne(card, desc, condition, filter, operation)
@@ -51,12 +40,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 34 Rush card scripts referencing `RushDuel.AddSummonProcedureOne`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddSummonProcedureOne).
 
-- Detected in **34** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddSummonProcedureOne) with `RushDuel.AddSummonProcedureOne`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Plasmatic Model Tool Ceto | `120301069` | [Rush/Scripts/c120301069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301069.lua) | 1 |
 | Darklord Zerato | `120228000` | [Rush/Scripts/c120228000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228000.lua) | 1 |
@@ -82,7 +70,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lostream Nereides | `120109068` | [Rush/Scripts/c120109068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109068.lua) | 1 |
 | Mordorne the Skullcrag Knight | `120298004` | [Rush/Scripts/c120298004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298004.lua) | 1 |
 | Mega Star Monarch Estrome | `120244019` | [Rush/Scripts/c120244019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244019.lua) | 1 |
-| ...and 10 more |  |  |  |
+
+:::
 
 ## Script Examples
 

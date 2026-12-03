@@ -26,36 +26,25 @@ except is removed from both groups before selection. The result can be nil if mi
 
 ## Source
 
-- `Utilities/utility.lua:1424`
+- [`Utilities/utility.lua:1424`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1424)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 5 Standard card scripts referencing `Auxiliary.SelectSameCount`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SelectSameCount).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SelectSameCount) with `Auxiliary.SelectSameCount`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
-| Melffys' Joyful Surprise | `79561872` | [Scripts/c79561872.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79561872.lua) | 1 |
 | Dark Rebellion Xyz Dragon, Four Heavenly Dragons | `90091224` | [Scripts/c90091224.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90091224.lua) | 1 |
+| Melffys' Joyful Surprise | `79561872` | [Scripts/c79561872.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79561872.lua) | 1 |
 | Mementomictlan Tecuhtlica - Creation King | `14529511` | [Scripts/c14529511.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14529511.lua) | 1 |
 | Sky Striker Special Maneuver - Lemnisgate! | `34433770` | [Scripts/c34433770.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34433770.lua) | 1 |
 | Fire King Sky Burn | `91703676` | [Scripts/c91703676.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91703676.lua) | 1 |
 
+:::
+
 ## Script Examples
-
-### Melffys' Joyful Surprise (`79561872`)
-
-Source: [Scripts/c79561872.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79561872.lua)
-
-```lua
-	if chk==0 then return #g1>0 and #g2>0 end
-	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_RTOHAND)
-	local sg=aux.SelectSameCount(tp,g1,g2)
-	Duel.SetTargetCard(sg)
-	Duel.SetOperationInfo(0,CATEGORY_TOHAND,sg,sg:GetCount(),0,0)
-```
 
 ### Dark Rebellion Xyz Dragon, Four Heavenly Dragons (`90091224`)
 
@@ -67,6 +56,18 @@ Source: [Scripts/c90091224.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	local sg=aux.SelectSameCount(tp,g1,g2)
 	Duel.SetTargetCard(sg)
 	Duel.SetOperationInfo(0,CATEGORY_DESTROY,sg,sg:GetCount(),0,0)
+```
+
+### Melffys' Joyful Surprise (`79561872`)
+
+Source: [Scripts/c79561872.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79561872.lua)
+
+```lua
+	if chk==0 then return #g1>0 and #g2>0 end
+	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_RTOHAND)
+	local sg=aux.SelectSameCount(tp,g1,g2)
+	Duel.SetTargetCard(sg)
+	Duel.SetOperationInfo(0,CATEGORY_TOHAND,sg,sg:GetCount(),0,0)
 ```
 
 ### Mementomictlan Tecuhtlica - Creation King (`14529511`)

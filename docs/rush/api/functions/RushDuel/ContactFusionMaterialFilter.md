@@ -5,12 +5,12 @@ Alias: `RD.ContactFusionMaterialFilter`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.ContactFusionMaterialFilter(any c, any fc) -> any
+RushDuel.ContactFusionMaterialFilter(c, fc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts a face-up card that can be used as material for fc and can return to the Deck or Extra Deck as a cost.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 接触融合术: 素材过滤
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `fc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:268`
+[`Rush/Utilities/RDFusion.lua:268`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L268)
 
 ```lua
 function RushDuel.ContactFusionMaterialFilter(c, fc)
@@ -39,8 +31,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.ContactFusionCondition`](/rush/api/functions/RushDuel/ContactFusionCondition).
 
-No indexed local card script currently calls this function.
+```lua
+local mg = Duel.GetMatchingGroup(RushDuel.ContactFusionMaterialFilter, tp, LOCATION_MZONE, 0, c, c)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFusion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L281)
+
+Also used by [`RushDuel.ContactFusionTarget`](/rush/api/functions/RushDuel/ContactFusionTarget).

@@ -20,16 +20,14 @@ Returns the five stored dice-result slots for the current dice event.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5044`
+- [`libduel.cpp:5044`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5044)
+- [`Define/def.lua:3317`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3317)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Duel.GetDiceResult`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetDiceResult).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetDiceResult) with `Duel.GetDiceResult`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |
 | Number 67: Pair-a-Dice Smasher | `35772782` | [Scripts/c35772782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35772782.lua) | 1 |

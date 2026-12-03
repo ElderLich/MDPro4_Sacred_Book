@@ -21,16 +21,15 @@ Returns true if tp controls a Token on the field. If tp is omitted and e is prov
 
 ## Source
 
-- `Utilities/utility.lua:877`
+- [`Utilities/utility.lua:877`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L877)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 20 Standard card scripts referencing `Auxiliary.tkfcon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.tkfcon).
 
-- Detected in **20** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.tkfcon) with `Auxiliary.tkfcon`.
+::: details Browse 20 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Lost World | `17228908` | [Scripts/c17228908.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17228908.lua) | 1 |
 | Mecha Phantom Beast Coltwing | `94973028` | [Scripts/c94973028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94973028.lua) | 1 |
@@ -52,6 +51,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Generaider Boss Loot | `1942635` | [Scripts/c1942635.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1942635.lua) | 1 |
 | Mecha Phantom Beast Blue Impala | `67489919` | [Scripts/c67489919.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67489919.lua) | 1 |
 | Mecha Phantom Beast Turtletracer | `76902476` | [Scripts/c76902476.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76902476.lua) | 1 |
+
+:::
 
 ## Script Examples
 

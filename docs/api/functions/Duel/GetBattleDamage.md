@@ -20,25 +20,25 @@ Returns the battle damage currently recorded for player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4926`
+- [`libduel.cpp:4926`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4926)
+- [`Define/def.lua:2430`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2430)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 22 Standard card scripts referencing `Duel.GetBattleDamage`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetBattleDamage).
 
-- Detected in **22** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetBattleDamage) with `Duel.GetBattleDamage`.
+::: details Browse 22 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
-| Dinomorphia Reversion | `28292031` | [Scripts/c28292031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28292031.lua) | 1 |
 | Giant Ballpark | `58012707` | [Scripts/c58012707.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58012707.lua) | 2 |
 | Heavy Metal Raiders | `3113667` | [Scripts/c3113667.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3113667.lua) | 1 |
+| Dinomorphia Reversion | `28292031` | [Scripts/c28292031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28292031.lua) | 1 |
 | Marincess Crown Tail | `54569495` | [Scripts/c54569495.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54569495.lua) | 1 |
 | Gouki Octostretch | `85008676` | [Scripts/c85008676.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85008676.lua) | 1 |
 | Boo-Boo Game | `27923575` | [Scripts/c27923575.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27923575.lua) | 1 |
-| Advanced Dark | `12644061` | [Scripts/c12644061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12644061.lua) | 1 |
 | Smoke Mosquito | `28427869` | [Scripts/c28427869.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28427869.lua) | 1 |
+| Advanced Dark | `12644061` | [Scripts/c12644061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12644061.lua) | 1 |
 | Dinomorphia Sonic | `52807032` | [Scripts/c52807032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52807032.lua) | 1 |
 | Destiny HERO - Dynatag | `37780349` | [Scripts/c37780349.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37780349.lua) | 1 |
 | Dinomorphia Intact | `7336745` | [Scripts/c7336745.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7336745.lua) | 1 |
@@ -54,19 +54,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Defense Draw | `24268052` | [Scripts/c24268052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24268052.lua) | 1 |
 | Nutrient Z | `29389368` | [Scripts/c29389368.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29389368.lua) | 1 |
 
+:::
+
 ## Script Examples
-
-### Dinomorphia Reversion (`28292031`)
-
-Source: [Scripts/c28292031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28292031.lua)
-
-```lua
-end
-function c28292031.damcon(e,tp,eg,ep,ev,re,r,rp)
-	return Duel.GetLP(tp)<=2000 and Duel.GetBattleDamage(tp)>0
-end
-function c28292031.damop(e,tp,eg,ep,ev,re,r,rp)
-```
 
 ### Giant Ballpark (`58012707`)
 
@@ -90,4 +80,16 @@ Source: [Scripts/c3113667.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/b
 	local dam=Duel.GetBattleDamage(tp)
 	if not tc or dam<=0 then return 1 end
 	local e1=Effect.CreateEffect(e:GetHandler())
+```
+
+### Dinomorphia Reversion (`28292031`)
+
+Source: [Scripts/c28292031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28292031.lua)
+
+```lua
+end
+function c28292031.damcon(e,tp,eg,ep,ev,re,r,rp)
+	return Duel.GetLP(tp)<=2000 and Duel.GetBattleDamage(tp)>0
+end
+function c28292031.damop(e,tp,eg,ep,ev,re,r,rp)
 ```

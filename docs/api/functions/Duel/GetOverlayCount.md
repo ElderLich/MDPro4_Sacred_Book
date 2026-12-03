@@ -22,7 +22,8 @@ Returns the number of Xyz Materials attached to cards in player-relative locatio
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5020`
+- [`libduel.cpp:5020`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5020)
+- [`Define/def.lua:3136`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3136)
 
 ## Guided Examples
 
@@ -32,23 +33,24 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 10 Standard card scripts referencing `Duel.GetOverlayCount`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOverlayCount).
 
-- Detected in **10** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOverlayCount) with `Duel.GetOverlayCount`.
+::: details Browse 10 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Rank-Up-Magic Barian's Force | `47660516` | [Scripts/c47660516.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47660516.lua) | 1 |
 | Xyz Lay | `43150717` | [Scripts/c43150717.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43150717.lua) | 1 |
 | Neo Galaxy-Eyes Photon Dragon | `39272762` | [Scripts/c39272762.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39272762.lua) | 1 |
-| Goblin Biker Troika Griare | `44241999` | [Scripts/c44241999.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44241999.lua) | 1 |
 | Prima Materiactor | `57448410` | [Scripts/c57448410.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57448410.lua) | 1 |
+| Goblin Biker Troika Griare | `44241999` | [Scripts/c44241999.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44241999.lua) | 1 |
 | Empress of Prophecy | `770365` | [Scripts/c770365.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c770365.lua) | 1 |
 | Stoic Challenge | `37364101` | [Scripts/c37364101.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37364101.lua) | 1 |
 | Overlay Sentinel | `39229392` | [Scripts/c39229392.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39229392.lua) | 1 |
 | Overlay Eater | `81816475` | [Scripts/c81816475.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81816475.lua) | 1 |
 | Night Papilloperative | `2191144` | [Scripts/c2191144.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2191144.lua) | 2 |
+
+:::
 
 ## Script Examples
 

@@ -26,7 +26,8 @@ This is the boolean check used by Xyz procedure targets. It does not select or m
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5016`
+- [`libduel.cpp:5016`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5016)
+- [`Define/def.lua:3103`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3103)
 
 ## Guided Examples
 
@@ -36,8 +37,4 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Duel.CheckXyzMaterial`.

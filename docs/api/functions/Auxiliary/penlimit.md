@@ -23,16 +23,13 @@ Special Summon condition helper that returns true only when st contains SUMMON_T
 
 ## Source
 
-- `Utilities/procedure.lua:2358`
+- [`Utilities/procedure.lua:2358`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2358)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.penlimit`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.penlimit).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.penlimit) with `Auxiliary.penlimit`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Mayosenju Hitot | `21364070` | [Scripts/c21364070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21364070.lua) | 1 |
 | Mayosenju Daibak | `93368494` | [Scripts/c93368494.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93368494.lua) | 1 |

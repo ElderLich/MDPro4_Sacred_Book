@@ -21,7 +21,8 @@ Returns the zone mask of c's mutually linked zones, swapped to player viewpoint 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3478`
+- [`libcard.cpp:3478`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3478)
+- [`Define/def.lua:304`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L304)
 
 ## Guided Examples
 
@@ -31,8 +32,4 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Card.GetMutualLinkedZone`.

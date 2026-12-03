@@ -5,12 +5,12 @@ Alias: `RD.IsCanBeUnionFusionMaterial2`. Requires the matching Rush Duel Lua boo
 ## Signature
 
 ```lua
-RushDuel.IsCanBeUnionFusionMaterial2(any card, any code1, any code2) -> any
+RushDuel.IsCanBeUnionFusionMaterial2(card, code1, code2)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true if one Union Fusion Material effect has code1 and code2 as its two labels, in either order. Both names must belong to the same effect.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 是否可以作为2只不同卡名的融合术素材
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `code1` `any`: Type and behavior are not yet reviewed; see the source.
-- `code2` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:177`
+[`Rush/Utilities/RDCondition.lua:177`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L177)
 
 ```lua
 function RushDuel.IsCanBeUnionFusionMaterial2(card, code1, code2)
@@ -47,12 +38,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.IsCanBeUnionFusionMaterial2`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanBeUnionFusionMaterial2).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanBeUnionFusionMaterial2) with `RushDuel.IsCanBeUnionFusionMaterial2`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [YXZ-Cannon Dragon](/examples/rush-cards/120305004) | `120305004` | [Rush/Scripts/c120305004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305004.lua) | 3 |
 | XYZ-Dragon Cannon | `120305003` | [Rush/Scripts/c120305003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305003.lua) | 3 |

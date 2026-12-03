@@ -46,7 +46,8 @@ The first return value is false when that category was not recorded. The remaini
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5013`
+- [`libduel.cpp:5013`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5013)
+- [`Define/def.lua:3084`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3084)
 
 ## Guided Examples
 
@@ -58,12 +59,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 73 Standard card scripts referencing `Duel.GetOperationInfo`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOperationInfo).
 
-- Detected in **73** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOperationInfo) with `Duel.GetOperationInfo`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Enneacraft - Archa.TAIL](/examples/cards/81237046) | `81237046` | [Scripts/c81237046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81237046.lua) | 1 |
 | Final Journey of the Soul | `85121747` | [Scripts/c85121747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85121747.lua) | 1 |
@@ -72,24 +72,25 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Raiza the Mega Monarch | `69327790` | [Scripts/c69327790.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69327790.lua) | 2 |
 | Meklord Emperor Wisel - Synchro Absorption | `30221870` | [Scripts/c30221870.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30221870.lua) | 1 |
 | Underworld Goddess of the Closed World | `98127546` | [Scripts/c98127546.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98127546.lua) | 1 |
-| Shield Handler | `93655221` | [Scripts/c93655221.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93655221.lua) | 1 |
 | Shooting Star Dragon | `24696097` | [Scripts/c24696097.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24696097.lua) | 1 |
+| Karin the Celestial Sage of the Highest Heights | `23956724` | [Scripts/c23956724.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23956724.lua) | 1 |
 | Evil★Twin GG EZ | `34365442` | [Scripts/c34365442.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34365442.lua) | 1 |
 | Stardust Dragon | `44508094` | [Scripts/c44508094.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44508094.lua) | 1 |
-| Mind Mirror Force | `66247039` | [Scripts/c66247039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66247039.lua) | 1 |
-| Karin the Celestial Sage of the Highest Heights | `23956724` | [Scripts/c23956724.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23956724.lua) | 1 |
 | Baxia, Brightness of the Yang Zing | `83755611` | [Scripts/c83755611.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83755611.lua) | 2 |
-| Salamangreat Charge | `83533296` | [Scripts/c83533296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83533296.lua) | 2 |
-| Cyber Angel Vrash | `78316184` | [Scripts/c78316184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78316184.lua) | 1 |
+| Shield Handler | `93655221` | [Scripts/c93655221.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93655221.lua) | 1 |
+| Mind Mirror Force | `66247039` | [Scripts/c66247039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66247039.lua) | 1 |
 | Van'Dalgyon the Dark Dragon Lord | `24857466` | [Scripts/c24857466.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24857466.lua) | 2 |
+| Salamangreat Charge | `83533296` | [Scripts/c83533296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83533296.lua) | 2 |
 | Meklord Astro Dragon Asterisk | `38522377` | [Scripts/c38522377.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38522377.lua) | 1 |
+| Cyber Angel Vrash | `78316184` | [Scripts/c78316184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78316184.lua) | 1 |
 | Atomic Scrap Dragon | `92361635` | [Scripts/c92361635.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92361635.lua) | 2 |
-| Scrap Twin Dragon | `50278554` | [Scripts/c50278554.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50278554.lua) | 2 |
 | Tip of the Tinying Tongue | `85640370` | [Scripts/c85640370.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85640370.lua) | 1 |
-| Vendread Chimera | `13482075` | [Scripts/c13482075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13482075.lua) | 1 |
+| Scrap Twin Dragon | `50278554` | [Scripts/c50278554.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50278554.lua) | 2 |
 | Reptilianne Recoil | `17000165` | [Scripts/c17000165.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17000165.lua) | 2 |
-| Engraver of the Mark | `50078320` | [Scripts/c50078320.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50078320.lua) | 1 |
-| ...and 49 more |  |  |  |
+| Vendread Chimera | `13482075` | [Scripts/c13482075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13482075.lua) | 1 |
+| Number 39: Utopia Beyond | `21521304` | [Scripts/c21521304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21521304.lua) | 2 |
+
+:::
 
 ## Script Examples
 

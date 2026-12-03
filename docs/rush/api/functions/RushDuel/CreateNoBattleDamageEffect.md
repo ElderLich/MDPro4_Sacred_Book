@@ -5,12 +5,12 @@ Alias: `RD.CreateNoBattleDamageEffect`. Requires the matching Rush Duel Lua boot
 ## Signature
 
 ```lua
-RushDuel.CreateNoBattleDamageEffect(any e, any desc, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateNoBattleDamageEffect(e, desc, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Prevents the selected players from taking battle damage until reset. Returns the player-targeting effect with the supplied client hint.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 不会受到战斗伤害
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:398`
+[`Rush/Utilities/RDLimit.lua:398`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L398)
 
 ```lua
 function RushDuel.CreateNoBattleDamageEffect(e, desc, player, s_range, o_range, reset)
@@ -52,17 +40,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.CreateNoBattleDamageEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateNoBattleDamageEffect).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateNoBattleDamageEffect) with `RushDuel.CreateNoBattleDamageEffect`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Peace &amp; Rock n' Roll | `120253061` | [Rush/Scripts/c120253061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253061.lua) | 1 |
 | Reporting from the Scene! | `120199062` | [Rush/Scripts/c120199062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199062.lua) | 1 |
 | Buffered Slime | `120235064` | [Rush/Scripts/c120235064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235064.lua) | 1 |
 | Cheater's Hidden Ball Trick | `120259005` | [Rush/Scripts/c120259005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120259005.lua) | 1 |
+
+:::
 
 ## Script Examples
 

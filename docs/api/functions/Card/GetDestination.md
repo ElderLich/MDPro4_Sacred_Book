@@ -20,16 +20,16 @@ Returns the destination location currently stored in c's send-to parameters.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3529`
+- [`libcard.cpp:3529`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3529)
+- [`Define/def.lua:595`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L595)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 7 Standard card scripts referencing `Card.GetDestination`](/tools/script-explorer?format=standard&mode=code&q=Card.GetDestination).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetDestination) with `Card.GetDestination`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Neos Fusion | `14088859` | [Scripts/c14088859.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14088859.lua) | 1 |
 | Madolche Chateau | `14001430` | [Scripts/c14001430.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14001430.lua) | 1 |
@@ -38,6 +38,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Storm Caller | `15935204` | [Scripts/c15935204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15935204.lua) | 2 |
 | Evigishki Merrowgeist | `76372778` | [Scripts/c76372778.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76372778.lua) | 2 |
 | Spirit Elimination | `69832741` | [Scripts/c69832741.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69832741.lua) | 1 |
+
+:::
 
 ## Script Examples
 

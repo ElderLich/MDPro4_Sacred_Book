@@ -5,12 +5,12 @@ Alias: `RD.AddHandSpecialSummonProcedure`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.AddHandSpecialSummonProcedure(any card, any desc, any condition, any target, any operation, any value, any position) -> any
+RushDuel.AddHandSpecialSummonProcedure(card, desc, condition, target, operation, value, position)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a hand Special Summon procedure with the supplied condition, selection and operation callbacks. An optional position sets the allowed summon positions, and value supplies the procedure's summon value.
 
 ### Upstream source comment
 
@@ -18,23 +18,12 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加手卡特殊召唤手续
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `position` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:382`
+[`Rush/Utilities/RDSummon.lua:382`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L382)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AddHandSpecialSummonProcedure(card, desc, condition, target, operation, value, position)
@@ -66,14 +55,15 @@ function RushDuel.AddHandSpecialSummonProcedure(card, desc, condition, target, o
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 34 Rush card scripts referencing `RushDuel.AddHandSpecialSummonProcedure`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddHandSpecialSummonProcedure).
 
-- Detected in **34** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddHandSpecialSummonProcedure) with `RushDuel.AddHandSpecialSummonProcedure`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Chaos Emperor Dragon - Envoy of the End](/examples/rush-cards/120305001) | `120305001` | [Rush/Scripts/c120305001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305001.lua) | 1 |
 | [Jinzo the Machine Menace](/examples/rush-cards/120257028) | `120257028` | [Rush/Scripts/c120257028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257028.lua) | 1 |
@@ -95,11 +85,12 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Executie Flame | `120235019` | [Rush/Scripts/c120235019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235019.lua) | 1 |
 | Deity of Seven Treasures - Beidai | `120261042` | [Rush/Scripts/c120261042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261042.lua) | 1 |
 | Deity of Seven Treasures - Bika | `120283037` | [Rush/Scripts/c120283037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283037.lua) | 1 |
-| Exalted Celestial Custodian of the Sacred Summit | `120304100` | [Rush/Scripts/c120304100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304100.lua) | 1 |
 | Contact Dark Matter Omega Voyager | `120264002` | [Rush/Scripts/c120264002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264002.lua) | 1 |
 | Yamiluna the Dark Devotee | `120246046` | [Rush/Scripts/c120246046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246046.lua) | 1 |
 | Jointech Guardian | `120310007` | [Rush/Scripts/c120310007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310007.lua) | 1 |
-| ...and 10 more |  |  |  |
+| Exalted Celestial Custodian of the Sacred Summit | `120304100` | [Rush/Scripts/c120304100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304100.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -20,77 +20,64 @@ Returns e's effect code.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:635`
+- [`libeffect.cpp:635`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L635)
+- [`Define/def.lua:3678`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3678)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+Shared method names are attributed using the namespace or evidence of the receiver's type in the Lua source. [Search all uses of `GetCode`, including unresolved receivers](/tools/script-explorer?format=standard&mode=code&q=GetCode).
 
-- Detected in **373** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.GetCode) with `Effect.GetCode`.
+[Explore 8 Standard card scripts referencing `Effect.GetCode`](/tools/script-explorer?format=standard&mode=code&q=Effect.GetCode).
 
-| Card | ID | Script | Detected Calls |
+::: details Browse 8 matching cards
+
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
-| [Pendulum Evolution](/examples/cards/55795155) | `55795155` | [Scripts/c55795155.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55795155.lua) | 2 |
-| [Astrograph Sorcerer](/examples/cards/76794549) | `76794549` | [Scripts/c76794549.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76794549.lua) | 2 |
-| [Ghostrick Renovation](/examples/cards/61818176) | `61818176` | [Scripts/c61818176.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61818176.lua) | 2 |
-| [Graydle Split](/examples/cards/75361204) | `75361204` | [Scripts/c75361204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75361204.lua) | 2 |
-| [Shining Draw](/examples/cards/35906693) | `35906693` | [Scripts/c35906693.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35906693.lua) | 1 |
-| [The Gaze of Timaeus](/examples/cards/22283204) | `22283204` | [Scripts/c22283204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22283204.lua) | 2 |
-| [Rescue Hamster](/examples/cards/50485594) | `50485594` | [Scripts/c50485594.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50485594.lua) | 5 |
-| [Transonic Bird](/examples/cards/34072799) | `34072799` | [Scripts/c34072799.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34072799.lua) | 1 |
-| Necromancer of Dragon Magic | `22011594` | [Scripts/c22011594.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22011594.lua) | 3 |
-| Frightfur Meister | `77522571` | [Scripts/c77522571.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77522571.lua) | 2 |
-| Isolde, Two Tales of the Noble Knights | `59934749` | [Scripts/c59934749.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59934749.lua) | 1 |
-| Ojamassimilation | `2390019` | [Scripts/c2390019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2390019.lua) | 1 |
-| Relinquished Fusion | `78063197` | [Scripts/c78063197.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78063197.lua) | 2 |
-| Magical Hats | `81210420` | [Scripts/c81210420.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81210420.lua) | 1 |
-| Trickstar Fusion | `88693151` | [Scripts/c88693151.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88693151.lua) | 1 |
-| Rank-Up-Magic Astral Force | `45950291` | [Scripts/c45950291.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45950291.lua) | 2 |
-| Number 101: Silent Honor ARK - Soul Asylum | `2419596` | [Scripts/c2419596.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2419596.lua) | 1 |
-| Overload Future Fusion | `33099732` | [Scripts/c33099732.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33099732.lua) | 2 |
-| XYZ-Hyper Dragon Cannon | `75748977` | [Scripts/c75748977.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75748977.lua) | 1 |
-| K9-X Forced Release | `53792930` | [Scripts/c53792930.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53792930.lua) | 2 |
-| Flashforce Sword | `50849686` | [Scripts/c50849686.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50849686.lua) | 3 |
-| Seven Stars Slash - Army Annihilator Hagun | `65114115` | [Scripts/c65114115.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65114115.lua) | 2 |
-| Artmage Power Patron | `23829452` | [Scripts/c23829452.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23829452.lua) | 1 |
-| Purrely | `25550531` | [Scripts/c25550531.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25550531.lua) | 2 |
-| ...and 349 more |  |  |  |
+| Wattkingdom | `41790641` | [Scripts/c41790641.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41790641.lua) | 2 |
+| Bait Doll | `7165085` | [Scripts/c7165085.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7165085.lua) | 1 |
+| Play the Diabell | `39881252` | [Scripts/c39881252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39881252.lua) | 1 |
+| Liberator Eto | `24643913` | [Scripts/c24643913.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24643913.lua) | 2 |
+| Guiding Ariadne | `98301564` | [Scripts/c98301564.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98301564.lua) | 2 |
+| By Order of the Emperor | `35011819` | [Scripts/c35011819.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35011819.lua) | 1 |
+| Pulling the Rug | `34717238` | [Scripts/c34717238.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34717238.lua) | 1 |
+| Swallow Flip | `10651797` | [Scripts/c10651797.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10651797.lua) | 1 |
+
+:::
 
 ## Script Examples
 
-### Pendulum Evolution (`55795155`)
+### Wattkingdom (`41790641`)
 
-Source: [Scripts/c55795155.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55795155.lua)
+Source: [Scripts/c41790641.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41790641.lua)
 
 ```lua
-function c55795155.cfilter(c,tp)
-	return c:IsType(TYPE_PENDULUM) and c:IsAbleToDeckAsCost()
-		and Duel.IsExistingMatchingCard(c55795155.thfilter,tp,LOCATION_DECK,0,1,nil,c:GetCode())
 end
-function c55795155.thfilter(c,code)
+function s.actlim(e,re,tp)
+	if not re:IsActivated() or re:GetCode()~=EVENT_SUMMON_SUCCESS
+		and re:GetCode()~=EVENT_SPSUMMON_SUCCESS then return end
+	local rc=re:GetHandler()
 ```
 
-### Astrograph Sorcerer (`76794549`)
+### Bait Doll (`7165085`)
 
-Source: [Scripts/c76794549.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76794549.lua)
+Source: [Scripts/c7165085.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7165085.lua)
 
 ```lua
-	return c:IsType(TYPE_MONSTER) and c:GetFlagEffect(76794549)~=0
-		and (c:IsLocation(LOCATION_GRAVE) or c:IsFaceup())
-		and Duel.IsExistingMatchingCard(c76794549.thfilter2,tp,LOCATION_DECK,0,1,nil,c:GetCode())
-end
-function c76794549.thfilter2(c,code)
+			local target=te:GetTarget()
+			local operation=te:GetOperation()
+			if te:GetCode()==EVENT_FREE_CHAIN and te:IsActivatable(tep)
+				and (not condition or condition(te,tep,eg,ep,ev,re,r,rp))
+				and (not cost or cost(te,tep,eg,ep,ev,re,r,rp,0))
 ```
 
-### Ghostrick Renovation (`61818176`)
+### Play the Diabell (`39881252`)
 
-Source: [Scripts/c61818176.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61818176.lua)
+Source: [Scripts/c39881252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39881252.lua)
 
 ```lua
-function c61818176.filter1(c,e,tp)
-	return c:IsFaceup() and c:IsType(TYPE_XYZ) and c:IsSetCard(0x8d)
-		and Duel.IsExistingMatchingCard(c61818176.filter2,tp,LOCATION_EXTRA,0,1,nil,e,tp,c,c:GetCode())
-		and aux.MustMaterialCheck(c,tp,EFFECT_MUST_BE_XMATERIAL)
-end
+function s.cfilter(c,re)
+	if c:GetOriginalType()&(TYPE_SPELL+TYPE_TRAP)==0 or not re then return false end
+	local recode=re:GetCode()
+	return re:IsActivated()
+		or recode==EFFECT_TRAP_ACT_IN_HAND
 ```

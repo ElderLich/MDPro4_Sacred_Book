@@ -22,16 +22,13 @@ Checks whether g's Ritual Levels exactly equal lv for c.
 
 ## Source
 
-- `Utilities/procedure.lua:1770`
+- [`Utilities/procedure.lua:1770`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1770)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.RitualCheckEqual`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualCheckEqual).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualCheckEqual) with `Auxiliary.RitualCheckEqual`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Advanced Ritual Art | `46052429` | [Scripts/c46052429.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46052429.lua) | 1 |
 | Emperor Tanuki's Critter Count | `20560620` | [Scripts/c20560620.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20560620.lua) | 1 |

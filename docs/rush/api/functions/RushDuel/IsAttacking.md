@@ -5,12 +5,12 @@ Alias: `RD.IsAttacking`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsAttacking(any effect) -> any
+RushDuel.IsAttacking(effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the turn player's FLAG_ATTACK_ANNOUNCED marker. The bootstrap sets this on attack declaration and gives it a Damage Step reset. The effect argument is unused.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 处于攻击中
 ```
 
-## Parameters
-
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:56`
+[`Rush/Utilities/RDCondition.lua:56`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L56)
 
 ```lua
 function RushDuel.IsAttacking(effect)
@@ -39,12 +32,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 7 Rush card scripts referencing `RushDuel.IsAttacking`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsAttacking).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsAttacking) with `RushDuel.IsAttacking`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Lostream Polka | `120309040` | [Rush/Scripts/c120309040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309040.lua) | 1 |
 | Lovely Blessing | `120260051` | [Rush/Scripts/c120260051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260051.lua) | 1 |
@@ -53,6 +45,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Command Knight | `120109065` | [Rush/Scripts/c120109065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109065.lua) | 1 |
 | Raging Waves | `120253055` | [Rush/Scripts/c120253055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253055.lua) | 1 |
 | Magician's Valkyria | `120229002` | [Rush/Scripts/c120229002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120229002.lua) | 1 |
+
+:::
 
 ## Script Examples
 

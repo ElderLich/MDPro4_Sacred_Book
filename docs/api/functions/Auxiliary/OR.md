@@ -20,16 +20,13 @@ Returns a composed predicate that calls each function with the same arguments an
 
 ## Source
 
-- `Utilities/utility.lua:108`
+- [`Utilities/utility.lua:108`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L108)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.OR`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.OR).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.OR) with `Auxiliary.OR`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dominus Spiral | `42091632` | [Scripts/c42091632.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42091632.lua) | 2 |
 

@@ -16,16 +16,15 @@ Returns true if every card in g has a different Attribute.
 
 ## Source
 
-- `Utilities/utility.lua:1145`
+- [`Utilities/utility.lua:1145`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1145)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 14 Standard card scripts referencing `Auxiliary.dabcheck`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.dabcheck).
 
-- Detected in **14** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.dabcheck) with `Auxiliary.dabcheck`.
+::: details Browse 14 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Spellbook of the Grand Circle](/examples/cards/11911336) | `11911336` | [Scripts/c11911336.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11911336.lua) | 1 |
 | Arms of Genex Return Zero | `61775475` | [Scripts/c61775475.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61775475.lua) | 1 |
@@ -41,6 +40,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Mental Tuner | `30291086` | [Scripts/c30291086.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30291086.lua) | 2 |
 | Simorgh Onslaught | `28617139` | [Scripts/c28617139.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28617139.lua) | 1 |
 | Super Soldier Synthesis | `45948430` | [Scripts/c45948430.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45948430.lua) | 1 |
+
+:::
 
 ## Script Examples
 

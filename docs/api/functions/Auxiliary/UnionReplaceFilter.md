@@ -23,16 +23,15 @@ Destroy-substitute value function for modern Union monsters; returns true for de
 
 ## Source
 
-- `Utilities/utility.lua:342`
+- [`Utilities/utility.lua:342`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L342)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 6 Standard card scripts referencing `Auxiliary.UnionReplaceFilter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.UnionReplaceFilter).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.UnionReplaceFilter) with `Auxiliary.UnionReplaceFilter`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Buster Blaster | `63676256` | [Scripts/c63676256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63676256.lua) | 1 |
 | Spirit of the Six Samurai | `65685470` | [Scripts/c65685470.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65685470.lua) | 1 |
@@ -40,6 +39,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Trigon | `48568432` | [Scripts/c48568432.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48568432.lua) | 1 |
 | Vylon Pentachloro | `47228077` | [Scripts/c47228077.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47228077.lua) | 1 |
 | Vylon Tesseract | `84313685` | [Scripts/c84313685.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84313685.lua) | 1 |
+
+:::
 
 ## Script Examples
 

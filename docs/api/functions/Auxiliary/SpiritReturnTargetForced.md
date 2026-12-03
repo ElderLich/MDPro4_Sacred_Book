@@ -28,16 +28,13 @@ Target function for the mandatory Spirit Monster End Phase return effect. During
 
 ## Source
 
-- `Utilities/utility.lua:204`
+- [`Utilities/utility.lua:204`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L204)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.SpiritReturnTargetForced`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SpiritReturnTargetForced).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SpiritReturnTargetForced) with `Auxiliary.SpiritReturnTargetForced`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Sacred Spirit of the Ice Barrier | `44877690` | [Scripts/c44877690.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44877690.lua) | 1 |
 

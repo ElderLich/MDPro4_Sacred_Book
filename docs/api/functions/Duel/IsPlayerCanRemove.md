@@ -23,16 +23,16 @@ With c, checks whether player can banish c for reason; reason defaults to REASON
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5059`
+- [`libduel.cpp:5059`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5059)
+- [`Define/def.lua:3431`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3431)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 33 Standard card scripts referencing `Duel.IsPlayerCanRemove`](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanRemove).
 
-- Detected in **33** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanRemove) with `Duel.IsPlayerCanRemove`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 1 |
 | Clock Lizard | `51476410` | [Scripts/c51476410.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51476410.lua) | 2 |
@@ -41,12 +41,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Super Koi Koi | `66171432` | [Scripts/c66171432.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66171432.lua) | 2 |
 | Gandora-G the Dragon of Destruction | `2333466` | [Scripts/c2333466.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2333466.lua) | 2 |
 | Solemn Accusation | `78114463` | [Scripts/c78114463.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78114463.lua) | 2 |
+| Kewl Tune Cue | `16387555` | [Scripts/c16387555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16387555.lua) | 1 |
 | Kashtira Big Bang | `33925864` | [Scripts/c33925864.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33925864.lua) | 4 |
 | Ragnaraika the Evil Seed | `99153051` | [Scripts/c99153051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99153051.lua) | 1 |
-| Kewl Tune Cue | `16387555` | [Scripts/c16387555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16387555.lua) | 1 |
-| Sacred Scrolls of the Gizmek Legend | `24793135` | [Scripts/c24793135.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24793135.lua) | 2 |
-| Axon Kicker Oracle | `33171768` | [Scripts/c33171768.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33171768.lua) | 1 |
 | Infernoid Flood | `34446231` | [Scripts/c34446231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34446231.lua) | 1 |
+| Axon Kicker Oracle | `33171768` | [Scripts/c33171768.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33171768.lua) | 1 |
+| Sacred Scrolls of the Gizmek Legend | `24793135` | [Scripts/c24793135.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24793135.lua) | 2 |
 | Underworld Circle | `73443672` | [Scripts/c73443672.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73443672.lua) | 1 |
 | Votis | `75311421` | [Scripts/c75311421.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75311421.lua) | 1 |
 | Sacrifice Level-Up | `94185340` | [Scripts/c94185340.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94185340.lua) | 1 |
@@ -58,7 +58,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Primite Scream | `27556460` | [Scripts/c27556460.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27556460.lua) | 1 |
 | Sauravis, the Ancient and Ascended | `4810828` | [Scripts/c4810828.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4810828.lua) | 1 |
 | Ghost Reaper &amp; Winter Cherries | `62015408` | [Scripts/c62015408.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62015408.lua) | 1 |
-| ...and 9 more |  |  |  |
+
+:::
 
 ## Script Examples
 

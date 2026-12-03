@@ -5,12 +5,12 @@ Alias: `RD.IsCanChangeAttackTarget`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.IsCanChangeAttackTarget(any card) -> any
+RushDuel.IsCanChangeAttackTarget(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true when GetAttackableTarget() contains more than one card, allowing a different attack target to be chosen.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可以改变攻击对象
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:398`
+[`Rush/Utilities/RDCondition.lua:398`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L398)
 
 ```lua
 function RushDuel.IsCanChangeAttackTarget(card)
@@ -39,12 +32,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 3 Rush card scripts referencing `RushDuel.IsCanChangeAttackTarget`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanChangeAttackTarget).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanChangeAttackTarget) with `RushDuel.IsCanChangeAttackTarget`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dragon Double-Doom | `120235060` | [Rush/Scripts/c120235060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235060.lua) | 1 |
 | Burning Wind | `120264061` | [Rush/Scripts/c120264061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264061.lua) | 1 |

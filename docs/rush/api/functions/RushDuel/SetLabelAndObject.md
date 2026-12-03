@@ -5,12 +5,12 @@ Alias: `RD.SetLabelAndObject`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SetLabelAndObject(any effect, any target, any set_label, any set_object) -> any
+RushDuel.SetLabelAndObject(effect, target, set_label, set_object)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Calls set_label and set_object on target when supplied and writes their results into effect's label and label object respectively. Skips the update when either effect or target is absent.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 为效果设置标签
 ```
 
-## Parameters
-
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:5`
+[`Rush/Utilities/RDFunction.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L5)
 
 ```lua
 function RushDuel.SetLabelAndObject(effect, target, set_label, set_object)
@@ -48,8 +38,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.CostShowHand`](/rush/api/functions/RushDuel/CostShowHand).
 
-No indexed local card script currently calls this function.
+```lua
+RushDuel.SetLabelAndObject(e, g, set_label, set_object)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDCost.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L209)
+
+Also used by [`RushDuel.CostShowGroupHand`](/rush/api/functions/RushDuel/CostShowGroupHand), [`RushDuel.CostShowExtra`](/rush/api/functions/RushDuel/CostShowExtra), [`RushDuel.CostShowGroupExtra`](/rush/api/functions/RushDuel/CostShowGroupExtra), [`RushDuel.CostSendDeckTopToGrave`](/rush/api/functions/RushDuel/CostSendDeckTopToGrave), [`RushDuel.CostSendDeckTopAnyToGrave`](/rush/api/functions/RushDuel/CostSendDeckTopAnyToGrave), [`RushDuel.CostSendDeckBottomToGrave`](/rush/api/functions/RushDuel/CostSendDeckBottomToGrave).

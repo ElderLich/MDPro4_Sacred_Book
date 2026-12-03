@@ -18,22 +18,23 @@ The effect uses the common Drytron release cost, target, operation wrapper, and 
 
 ## Source
 
-- `Utilities/utility.lua:1002`
+- [`Utilities/utility.lua:1002`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1002)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 5 Standard card scripts referencing `Auxiliary.AddDrytronSpSummonEffect`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddDrytronSpSummonEffect).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddDrytronSpSummonEffect) with `Auxiliary.AddDrytronSpSummonEffect`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Drytron Gamma Eltanin | `60037599` | [Scripts/c60037599.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60037599.lua) | 1 |
 | Drytron Delta Altais | `22420202` | [Scripts/c22420202.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22420202.lua) | 1 |
 | Drytron Beta Rastaban | `33543890` | [Scripts/c33543890.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33543890.lua) | 1 |
 | Drytron Alpha Thuban | `97148796` | [Scripts/c97148796.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97148796.lua) | 1 |
 | Drytron Zeta Aldhibah | `96026108` | [Scripts/c96026108.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96026108.lua) | 1 |
+
+:::
 
 ## Script Examples
 

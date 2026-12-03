@@ -21,7 +21,8 @@ While c is in a Pendulum Zone, the core applies EFFECT_UPDATE_LSCALE and EFFECT_
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3467`
+- [`libcard.cpp:3467`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3467)
+- [`Define/def.lua:246`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L246)
 
 ## Guided Examples
 
@@ -31,12 +32,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 26 Standard card scripts referencing `Card.GetLeftScale`](/tools/script-explorer?format=standard&mode=code&q=Card.GetLeftScale).
 
-- Detected in **26** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetLeftScale) with `Card.GetLeftScale`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Astrograph Sorcerer, the Starfrost Magician](/examples/cards/48171151) | `48171151` | [Scripts/c48171151.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48171151.lua) | 1 |
 | [Pendulum Evolution](/examples/cards/55795155) | `55795155` | [Scripts/c55795155.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55795155.lua) | 2 |
@@ -44,25 +44,26 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Performage Ball Balancer | `92530005` | [Scripts/c92530005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92530005.lua) | 2 |
 | Zefraath | `29432356` | [Scripts/c29432356.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29432356.lua) | 3 |
 | PenduLuMoon | `66150724` | [Scripts/c66150724.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66150724.lua) | 2 |
-| Speedroid Passinglider | `26420373` | [Scripts/c26420373.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26420373.lua) | 2 |
 | Performage Wind Drainer | `70417076` | [Scripts/c70417076.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70417076.lua) | 3 |
-| D/D Savant Kepler | `11609969` | [Scripts/c11609969.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11609969.lua) | 5 |
+| Speedroid Passinglider | `26420373` | [Scripts/c26420373.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26420373.lua) | 2 |
 | Solving for Pendulum | `5208118` | [Scripts/c5208118.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5208118.lua) | 1 |
-| Harmonic Oscillation | `31531170` | [Scripts/c31531170.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31531170.lua) | 2 |
-| D/D Savant Galilei | `74605254` | [Scripts/c74605254.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74605254.lua) | 5 |
+| D/D Savant Kepler | `11609969` | [Scripts/c11609969.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11609969.lua) | 5 |
 | Performapal Popperup | `11481610` | [Scripts/c11481610.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11481610.lua) | 1 |
+| D/D Savant Galilei | `74605254` | [Scripts/c74605254.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74605254.lua) | 5 |
+| Harmonic Oscillation | `31531170` | [Scripts/c31531170.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31531170.lua) | 2 |
 | D/D Scale Surveyor | `42382265` | [Scripts/c42382265.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42382265.lua) | 1 |
-| Dharma-Eye Magician | `88757791` | [Scripts/c88757791.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88757791.lua) | 3 |
 | Soul Pendulum | `34884015` | [Scripts/c34884015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34884015.lua) | 1 |
+| Dharma-Eye Magician | `88757791` | [Scripts/c88757791.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88757791.lua) | 3 |
 | Wisdom-Eye Magician | `72714461` | [Scripts/c72714461.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72714461.lua) | 1 |
-| Metrognome | `26638543` | [Scripts/c26638543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26638543.lua) | 5 |
 | Pendulum Scale | `17885118` | [Scripts/c17885118.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17885118.lua) | 2 |
+| Metrognome | `26638543` | [Scripts/c26638543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26638543.lua) | 5 |
 | Performapal Parrotrio | `56675280` | [Scripts/c56675280.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56675280.lua) | 2 |
 | Zefra Path | `5255013` | [Scripts/c5255013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5255013.lua) | 1 |
 | Performapal Trumpanda | `32787239` | [Scripts/c32787239.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32787239.lua) | 2 |
 | Pendulum Shift | `69982329` | [Scripts/c69982329.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69982329.lua) | 1 |
 | Mild Turkey | `47558785` | [Scripts/c47558785.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47558785.lua) | 3 |
-| ...and 2 more |  |  |  |
+
+:::
 
 ## Script Examples
 

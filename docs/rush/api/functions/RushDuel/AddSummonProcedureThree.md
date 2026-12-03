@@ -5,12 +5,12 @@ Alias: `RD.AddSummonProcedureThree`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.AddSummonProcedureThree(any card, any desc, any condition, any filter, any operation) -> any
+RushDuel.AddSummonProcedureThree(card, desc, condition, filter, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a three-Tribute procedure with optional condition, Tribute filter and follow-up operation. Marks the card as eligible for triple-Tribute helpers if its script has not already set that flag.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加解放3只的妥协召唤手续
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:116`
+[`Rush/Utilities/RDSummon.lua:116`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L116)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AddSummonProcedureThree(card, desc, condition, filter, operation)
@@ -53,14 +44,15 @@ function RushDuel.AddSummonProcedureThree(card, desc, condition, filter, operati
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 8 Rush card scripts referencing `RushDuel.AddSummonProcedureThree`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddSummonProcedureThree).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddSummonProcedureThree) with `RushDuel.AddSummonProcedureThree`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Galactica Supreme Oblivion | `120245003` | [Rush/Scripts/c120245003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120245003.lua) | 1 |
 | Voidvelg Divine Requiem | `120109037` | [Rush/Scripts/c120109037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109037.lua) | 1 |
@@ -70,6 +62,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Magnet Citadel Jar | `120260027` | [Rush/Scripts/c120260027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260027.lua) | 1 |
 | Beast King Barbaros | `120300000` | [Rush/Scripts/c120300000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300000.lua) | 1 |
 | Gilford the Lightning | `120235000` | [Rush/Scripts/c120235000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235000.lua) | 1 |
+
+:::
 
 ## Script Examples
 

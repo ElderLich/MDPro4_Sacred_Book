@@ -5,12 +5,12 @@ Alias: `RD.SendToDeckTopOrBottom`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.SendToDeckTopOrBottom(any target, any effect, any player, any reason, any top_desc, any bottom_desc) -> any
+RushDuel.SendToDeckTopOrBottom(target, effect, player, reason, top_desc, bottom_desc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Lets player choose top or bottom placement using the two supplied option descriptions and returns the number moved. Choosing the top also sets that player's pending hand-shuffle flag.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 返回卡组上面或下面 (排序)
 ```
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reason` `any`: Type and behavior are not yet reviewed; see the source.
-- `top_desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `bottom_desc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:416`
+[`Rush/Utilities/RDAction.lua:416`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L416)
 
 ```lua
 function RushDuel.SendToDeckTopOrBottom(target, effect, player, reason, top_desc, bottom_desc)
@@ -49,18 +37,19 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 5 Rush card scripts referencing `RushDuel.SendToDeckTopOrBottom`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendToDeckTopOrBottom).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendToDeckTopOrBottom) with `RushDuel.SendToDeckTopOrBottom`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Spice Cross Secret Recipe](/examples/rush-cards/120261060) | `120261060` | [Rush/Scripts/c120261060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261060.lua) | 1 |
 | Piercing Dragon Bunker Strike | `120130022` | [Rush/Scripts/c120130022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120130022.lua) | 1 |
 | Cybersepice Nutmeg | `120261018` | [Rush/Scripts/c120261018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261018.lua) | 1 |
 | Psyquip da Capo | `120264052` | [Rush/Scripts/c120264052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264052.lua) | 1 |
 | Spice Cross Mix | `120261055` | [Rush/Scripts/c120261055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261055.lua) | 1 |
+
+:::
 
 ## Script Examples
 

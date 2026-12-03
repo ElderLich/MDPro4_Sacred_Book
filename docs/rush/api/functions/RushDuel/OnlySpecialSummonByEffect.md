@@ -5,12 +5,12 @@ Alias: `RD.OnlySpecialSummonByEffect`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.OnlySpecialSummonByEffect(any card, any filter) -> any
+RushDuel.OnlySpecialSummonByEffect(card, filter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Special Summon condition requiring a summoning effect. The filter receives the restriction effect, summoning effect, summoning player, and Summon type.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 这张卡不用某个效果不能特殊召唤
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:103`
+[`Rush/Utilities/RDBase.lua:103`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L103)
 
 ```lua
 function RushDuel.OnlySpecialSummonByEffect(card, filter)
@@ -47,12 +39,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 8 Rush card scripts referencing `RushDuel.OnlySpecialSummonByEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.OnlySpecialSummonByEffect).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.OnlySpecialSummonByEffect) with `RushDuel.OnlySpecialSummonByEffect`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Evil HERO Dark Gaia | `120311002` | [Rush/Scripts/c120311002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311002.lua) | 1 |
 | Rising HERO Argent F | `120304043` | [Rush/Scripts/c120304043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304043.lua) | 1 |
@@ -60,8 +51,10 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Chaos Sentinel | `120277041` | [Rush/Scripts/c120277041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277041.lua) | 1 |
 | Evil HERO Lightning Golem | `120311023` | [Rush/Scripts/c120311023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311023.lua) | 1 |
 | Evil HERO Malicious Fiend | `120311024` | [Rush/Scripts/c120311024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311024.lua) | 1 |
-| What Little the Blightblaze Leaves Behind | `120310046` | [Rush/Scripts/c120310046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310046.lua) | 1 |
 | Evil HERO Inferno Wing | `120311022` | [Rush/Scripts/c120311022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311022.lua) | 1 |
+| What Little the Blightblaze Leaves Behind | `120310046` | [Rush/Scripts/c120310046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310046.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.GetTributeCount`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetTributeCount(any card) -> any
+RushDuel.GetTributeCount(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the procedure's required Tribute count using its zero-, one-, two- or three-Tribute marker. Without a marker, uses the monster's current Level to return zero through Level 4, one through Level 6, or two above Level 6.
 
 ### Upstream source comment
 
@@ -18,17 +18,12 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 获取召唤的解放数量
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:214`
+[`Rush/Utilities/RDSummon.lua:214`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L214)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.GetTributeCount(card)
@@ -50,14 +45,13 @@ function RushDuel.GetTributeCount(card)
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.GetTributeCount`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.GetTributeCount).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.GetTributeCount) with `RushDuel.GetTributeCount`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Behemoth the King of All Animals | `120238002` | [Rush/Scripts/c120238002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238002.lua) | 1 |
 

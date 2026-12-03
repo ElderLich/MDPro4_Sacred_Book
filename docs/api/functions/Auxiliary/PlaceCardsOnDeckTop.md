@@ -22,16 +22,13 @@ Sends g to the top of the Deck by reason, lets p order cards that reached either
 
 ## Source
 
-- `Utilities/utility.lua:1604`
+- [`Utilities/utility.lua:1604`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1604)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.PlaceCardsOnDeckTop`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PlaceCardsOnDeckTop).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PlaceCardsOnDeckTop) with `Auxiliary.PlaceCardsOnDeckTop`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dimension Conjurer | `77683371` | [Scripts/c77683371.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77683371.lua) | 1 |
 | Sylvan Charity | `82016179` | [Scripts/c82016179.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82016179.lua) | 2 |

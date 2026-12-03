@@ -14,8 +14,8 @@ Returns the available Spell &amp; Trap Zone count capped by max.
 
 ## Parameters
 
-- `player` `int`: Player, 0 or 1.
-- `max` `int`: Upper bound; required by math.min.
+- `player` `int` — Player, 0 or 1.
+- `max` `int` — Upper bound; required by math.min.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Returns the available Spell &amp; Trap Zone count capped by max.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:133`
+[`Rush/Utilities/RDFunction.lua:133`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L133)
 
 ```lua
 function RushDuel.GetSZoneCount(player, max)
@@ -34,8 +34,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.SelectAndSet`](/rush/api/functions/RushDuel/SelectAndSet).
 
-No indexed local card script currently calls this function.
+```lua
+local ct = RushDuel.GetSZoneCount(tp, max)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDAction.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L189)
+
+Also used by [`RushDuel.CanSelectAndSet`](/rush/api/functions/RushDuel/CanSelectAndSet), [`RushDuel.SelectGroupAndSet`](/rush/api/functions/RushDuel/SelectGroupAndSet), [`RushDuel.CanSelectGroupAndSet`](/rush/api/functions/RushDuel/CanSelectGroupAndSet).

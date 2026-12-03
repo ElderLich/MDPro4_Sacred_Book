@@ -20,12 +20,9 @@ Returns the last HINT_SELECTMSG hint sent to player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5024`
+- [`libduel.cpp:5024`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5024)
+- [`Define/def.lua:3168`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3168)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Duel.GetLastSelectHint`.

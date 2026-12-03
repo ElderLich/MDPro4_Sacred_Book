@@ -40,7 +40,8 @@ Ordinary activated effects usually let the engine manage the count limit. Reach 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:663`
+- [`libeffect.cpp:663`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L663)
+- [`Define/def.lua:3832`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3832)
 
 ## Guided Examples
 
@@ -50,12 +51,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Effect.CheckCountLimit`](/tools/script-explorer?format=standard&mode=code&q=Effect.CheckCountLimit).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.CheckCountLimit) with `Effect.CheckCountLimit`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Xyz Block | `44487250` | [Scripts/c44487250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44487250.lua) | 1 |
 

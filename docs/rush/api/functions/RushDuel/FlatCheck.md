@@ -5,12 +5,12 @@ Alias: `RD.FlatCheck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FlatCheck(any check, ... any) -> any
+RushDuel.FlatCheck(check, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Recursively visits the supplied arguments and nested sequence tables and returns true as soon as check accepts a leaf. Returns false if none qualifies.
 
 ### Upstream source comment
 
@@ -18,18 +18,12 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 递归检查表
 ```
 
-## Parameters
-
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:328`
+[`Rush/Utilities/RDBase.lua:328`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L328)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.FlatCheck(check, ...)
@@ -57,10 +51,8 @@ if not Group.ForEach then
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Rush card-script index contains no direct reference to `RushDuel.FlatCheck`.

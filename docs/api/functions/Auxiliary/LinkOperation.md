@@ -24,7 +24,7 @@ The returned function reads the selected group from the effect label object, rec
 
 ## Source
 
-- `Utilities/procedure.lua:2258`
+- [`Utilities/procedure.lua:2258`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2258)
 
 ## Guided Examples
 
@@ -34,8 +34,4 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.LinkOperation`.

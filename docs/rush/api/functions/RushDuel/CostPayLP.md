@@ -14,7 +14,7 @@ Returns a cost callback that checks Duel.CheckLPCost during chk==0, then pays th
 
 ## Parameters
 
-- `lp` `int`: LP to pay.
+- `lp` `int` — LP to pay.
 
 ## Returns
 
@@ -28,7 +28,7 @@ e1:SetCost(RD.CostPayLP(1000))
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:196`
+[`Rush/Utilities/RDCost.lua:196`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L196)
 
 ```lua
 function RushDuel.CostPayLP(lp)
@@ -44,12 +44,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 98 Rush card scripts referencing `RushDuel.CostPayLP`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostPayLP).
 
-- Detected in **98** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostPayLP) with `RushDuel.CostPayLP`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Chaos Emperor Dragon - Envoy of the End](/examples/rush-cards/120305001) | `120305001` | [Rush/Scripts/c120305001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305001.lua) | 1 |
 | [Magical Retribution](/examples/rush-cards/120254028) | `120254028` | [Rush/Scripts/c120254028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254028.lua) | 1 |
@@ -59,9 +58,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lovely Ange | `120272026` | [Rush/Scripts/c120272026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272026.lua) | 1 |
 | Pirate of the Apport Winds | `120228025` | [Rush/Scripts/c120228025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228025.lua) | 1 |
 | Beast Gear Sage Roller Stag | `120222033` | [Rush/Scripts/c120222033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120222033.lua) | 1 |
-| Back Jersey | `120228063` | [Rush/Scripts/c120228063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228063.lua) | 1 |
 | Bandijo the Battle Ballad | `120228026` | [Rush/Scripts/c120228026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228026.lua) | 1 |
-| CAN - Eb:D | `120283034` | [Rush/Scripts/c120283034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283034.lua) | 1 |
 | Vic Viper Beginning | `120294026` | [Rush/Scripts/c120294026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294026.lua) | 1 |
 | Worker Warrior - Sinister Chairman | `120196038` | [Rush/Scripts/c120196038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120196038.lua) | 1 |
 | Dragon Knight of Dark | `120294009` | [Rush/Scripts/c120294009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294009.lua) | 1 |
@@ -70,12 +67,15 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Prime Bandijo | `120257006` | [Rush/Scripts/c120257006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257006.lua) | 1 |
 | Prime Bandijo | `120273003` | [Rush/Scripts/c120273003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120273003.lua) | 1 |
 | Supreme Dog Ropero | `120239022` | [Rush/Scripts/c120239022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239022.lua) | 1 |
+| Back Jersey | `120228063` | [Rush/Scripts/c120228063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228063.lua) | 1 |
 | Awakened Stegoceratops | `120277018` | [Rush/Scripts/c120277018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277018.lua) | 1 |
+| CAN - Eb:D | `120283034` | [Rush/Scripts/c120283034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283034.lua) | 1 |
 | Seraph of Darkness | `120228030` | [Rush/Scripts/c120228030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228030.lua) | 1 |
-| Shinesteel Ultra Dragon Devastar Okeabyss \[L\] | `120239019` | [Rush/Scripts/c120239019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239019.lua) | 1 |
 | Animal Doctor Lily | `120272022` | [Rush/Scripts/c120272022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272022.lua) | 1 |
+| Shinesteel Ultra Dragon Devastar Okeabyss \[L\] | `120239019` | [Rush/Scripts/c120239019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239019.lua) | 1 |
 | Agent Mislead | `120249021` | [Rush/Scripts/c120249021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249021.lua) | 1 |
-| ...and 74 more |  |  |  |
+
+:::
 
 ## Script Examples
 

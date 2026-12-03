@@ -5,12 +5,12 @@ Alias: `RD.CostShowGroupExtra`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostShowGroupExtra(any filter, any check, any min, any max, any set_label, any set_object) -> any
+RushDuel.CostShowGroupExtra(filter, check, min, max, set_label, set_object)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost callback that reveals a legal subgroup from the player's Extra Deck. Ciela, the Knight of Skysavior passes Group.GetCount as set_label to remember how many cards it revealed.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 把额外卡组给对方观看 (子卡片组)
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:232`
+[`Rush/Utilities/RDCost.lua:232`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L232)
 
 ```lua
 function RushDuel.CostShowGroupExtra(filter, check, min, max, set_label, set_object)
@@ -47,12 +35,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.CostShowGroupExtra`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostShowGroupExtra).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostShowGroupExtra) with `RushDuel.CostShowGroupExtra`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Ciela, the Knight of Skysavior | `120235024` | [Rush/Scripts/c120235024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235024.lua) | 1 |
 | Dankus, the Knight of Skysavior | `120235025` | [Rush/Scripts/c120235025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235025.lua) | 1 |

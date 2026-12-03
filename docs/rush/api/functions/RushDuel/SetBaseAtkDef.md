@@ -5,12 +5,12 @@ Alias: `RD.SetBaseAtkDef`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.SetBaseAtkDef(any e, any card, any atk, any def, any reset, any forced) -> any
+RushDuel.SetBaseAtkDef(e, card, atk, def, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sets the supplied base ATK and DEF values independently. Omit a stat to leave it alone. The DEF change also requires a card whose DEF can change.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 变更原本攻守
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `atk` `any`: Type and behavior are not yet reviewed; see the source.
-- `def` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:202`
+[`Rush/Utilities/RDAttach.lua:202`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L202)
 
 ```lua
 function RushDuel.SetBaseAtkDef(e, card, atk, def, reset, forced)
@@ -48,12 +36,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 7 Rush card scripts referencing `RushDuel.SetBaseAtkDef`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SetBaseAtkDef).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SetBaseAtkDef) with `RushDuel.SetBaseAtkDef`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Sevens Road Wiz | `120183014` | [Rush/Scripts/c120183014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120183014.lua) | 1 |
 | Drilling Mandrill | `120155031` | [Rush/Scripts/c120155031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155031.lua) | 1 |
@@ -62,6 +49,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Gajumaru the Shadow Flower Lion | `120170030` | [Rush/Scripts/c120170030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170030.lua) | 1 |
 | Mask of Volos | `120120034` | [Rush/Scripts/c120120034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120120034.lua) | 1 |
 | Triple Threat Thunder | `120145047` | [Rush/Scripts/c120145047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120145047.lua) | 1 |
+
+:::
 
 ## Script Examples
 

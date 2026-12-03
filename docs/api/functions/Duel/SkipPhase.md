@@ -21,16 +21,16 @@ The phase must be one of PHASE_DRAW, PHASE_STANDBY, PHASE_MAIN1, PHASE_BATTLE, P
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4959`
+- [`libduel.cpp:4959`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4959)
+- [`Define/def.lua:2653`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2653)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 57 Standard card scripts referencing `Duel.SkipPhase`](/tools/script-explorer?format=standard&mode=code&q=Duel.SkipPhase).
 
-- Detected in **57** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SkipPhase) with `Duel.SkipPhase`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Veda Kalarcanum | `40785230` | [Scripts/c40785230.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40785230.lua) | 5 |
 | PSY-Framegear Beta | `2810642` | [Scripts/c2810642.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2810642.lua) | 1 |
@@ -39,8 +39,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Red Nova Dragon/Assault Mode | `82323997` | [Scripts/c82323997.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82323997.lua) | 1 |
 | Melffy Footsteps | `25687946` | [Scripts/c25687946.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25687946.lua) | 3 |
 | Counter Spell "Negate Attack" | `88421252` | [Scripts/c88421252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88421252.lua) | 1 |
-| Cosmic Blazar Dragon | `21123811` | [Scripts/c21123811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21123811.lua) | 1 |
 | Sangen Kaiho | `25388971` | [Scripts/c25388971.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25388971.lua) | 1 |
+| Cosmic Blazar Dragon | `21123811` | [Scripts/c21123811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21123811.lua) | 1 |
 | Champion's Pulse | `46001505` | [Scripts/c46001505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46001505.lua) | 1 |
 | Gatling Ogre | `88931417` | [Scripts/c88931417.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88931417.lua) | 1 |
 | Sunvine Gardna | `28168762` | [Scripts/c28168762.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28168762.lua) | 1 |
@@ -50,13 +50,14 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Photon Timestop | `8653757` | [Scripts/c8653757.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8653757.lua) | 5 |
 | Light Wing Shield | `83880087` | [Scripts/c83880087.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83880087.lua) | 3 |
 | A.I.'s Show | `54374642` | [Scripts/c54374642.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54374642.lua) | 1 |
-| Performapal Classikuriboh | `55554175` | [Scripts/c55554175.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55554175.lua) | 1 |
 | Shinobird Salvation | `276357` | [Scripts/c276357.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c276357.lua) | 1 |
 | Cyber Valley | `3657444` | [Scripts/c3657444.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3657444.lua) | 1 |
 | Photon Jumper | `97639441` | [Scripts/c97639441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97639441.lua) | 1 |
+| Performapal Classikuriboh | `55554175` | [Scripts/c55554175.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55554175.lua) | 1 |
 | Smoke Mosquito | `28427869` | [Scripts/c28427869.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28427869.lua) | 1 |
 | Dragonox, the Empowered Warrior | `92870717` | [Scripts/c92870717.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92870717.lua) | 1 |
-| ...and 33 more |  |  |  |
+
+:::
 
 ## Script Examples
 

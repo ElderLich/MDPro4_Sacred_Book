@@ -20,16 +20,13 @@ Returns whether c is a Special Summon procedure monster, used by Triamid Special
 
 ## Source
 
-- `Utilities/utility.lua:1095`
+- [`Utilities/utility.lua:1095`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1095)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.TriamidSpSummonType`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.TriamidSpSummonType).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.TriamidSpSummonType) with `Auxiliary.TriamidSpSummonType`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Triamid Pulse | `96100333` | [Scripts/c96100333.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96100333.lua) | 3 |
 | Triamid Loading | `64576557` | [Scripts/c64576557.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64576557.lua) | 3 |

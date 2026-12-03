@@ -5,12 +5,12 @@ Alias: `RD.AttachCannotDirectAttack`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.AttachCannotDirectAttack(any e, any card, any desc, any reset, any forced) -> any
+RushDuel.AttachCannotDirectAttack(e, card, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an effect preventing card from attacking directly until reset. It can still attack eligible monsters.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 不能直接攻击
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:174`
+[`Rush/Utilities/RDAttach.lua:174`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L174)
 
 ```lua
 function RushDuel.AttachCannotDirectAttack(e, card, desc, reset, forced)
@@ -42,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 13 Rush card scripts referencing `RushDuel.AttachCannotDirectAttack`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachCannotDirectAttack).
 
-- Detected in **13** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachCannotDirectAttack) with `RushDuel.AttachCannotDirectAttack`.
+::: details Browse 13 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Etraynze the Shadow Flower Ninja | `120170029` | [Rush/Scripts/c120170029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170029.lua) | 1 |
 | Black Luster Soljersey - Envoy of the Drying | `120228017` | [Rush/Scripts/c120228017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228017.lua) | 1 |
@@ -62,6 +50,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Reprinter | `120199049` | [Rush/Scripts/c120199049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199049.lua) | 1 |
 | Music Princess's Breath | `120155045` | [Rush/Scripts/c120155045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155045.lua) | 1 |
 | Dual Coratlus | `120225008` | [Rush/Scripts/c120225008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120225008.lua) | 1 |
+
+:::
 
 ## Script Examples
 

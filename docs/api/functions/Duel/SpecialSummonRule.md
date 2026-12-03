@@ -19,7 +19,8 @@ Most ordinary card scripts register an EFFECT_SPSUMMON_PROC instead of calling t
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4870`
+- [`libduel.cpp:4870`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4870)
+- [`Define/def.lua:1999`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1999)
 
 ## Guided Examples
 
@@ -29,8 +30,4 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Duel.SpecialSummonRule`.

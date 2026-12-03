@@ -17,7 +17,8 @@ Changes the target player recorded for Chain Link count.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4929`
+- [`libduel.cpp:4929`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4929)
+- [`Define/def.lua:2446`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2446)
 
 ## Guided Examples
 
@@ -27,12 +28,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Duel.ChangeTargetPlayer`](/tools/script-explorer?format=standard&mode=code&q=Duel.ChangeTargetPlayer).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.ChangeTargetPlayer) with `Duel.ChangeTargetPlayer`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Mystical Refpanel | `35563539` | [Scripts/c35563539.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35563539.lua) | 1 |
 

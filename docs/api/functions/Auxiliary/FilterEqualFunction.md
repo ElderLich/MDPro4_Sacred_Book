@@ -22,16 +22,13 @@ Returns a card filter that calls f on the card and extra arguments, then checks 
 
 ## Source
 
-- `Utilities/utility.lua:460`
+- [`Utilities/utility.lua:460`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L460)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.FilterEqualFunction`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.FilterEqualFunction).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.FilterEqualFunction) with `Auxiliary.FilterEqualFunction`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Starry Dragon's Cycle | `6278008` | [Scripts/c6278008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6278008.lua) | 2 |
 | Sextet Summon | `99162753` | [Scripts/c99162753.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99162753.lua) | 1 |

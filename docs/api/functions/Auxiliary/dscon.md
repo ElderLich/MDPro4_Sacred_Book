@@ -23,7 +23,7 @@ Condition for Quick Effects that change ATK/DEF; true outside the Damage Phase, 
 
 ## Source
 
-- `Utilities/utility.lua:813`
+- [`Utilities/utility.lua:813`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L813)
 
 ## Guided Examples
 
@@ -33,12 +33,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 271 Standard card scripts referencing `Auxiliary.dscon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.dscon).
 
-- Detected in **271** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.dscon) with `Auxiliary.dscon`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Salamandra with Chain](/examples/cards/62091148) | `62091148` | [Scripts/c62091148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62091148.lua) | 1 |
 | [Resurgam Xyz](/examples/cards/49082032) | `49082032` | [Scripts/c49082032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49082032.lua) | 1 |
@@ -46,25 +45,26 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [Penetration Fusion](/examples/cards/8778267) | `8778267` | [Scripts/c8778267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8778267.lua) | 1 |
 | Amazoness Swordmaster | `90139089` | [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua) | 1 |
 | Kuribeh | `34419588` | [Scripts/c34419588.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34419588.lua) | 1 |
-| Amaze Attraction Wonder Wheel | `93473606` | [Scripts/c93473606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93473606.lua) | 1 |
-| Nemleria Louve | `57296396` | [Scripts/c57296396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57296396.lua) | 1 |
 | Clear Wing Fast Dragon | `90036274` | [Scripts/c90036274.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90036274.lua) | 1 |
 | World Legacy Collapse | `36197902` | [Scripts/c36197902.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36197902.lua) | 1 |
+| Nemleria Louve | `57296396` | [Scripts/c57296396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57296396.lua) | 1 |
 | Marincess Cascade | `27012990` | [Scripts/c27012990.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27012990.lua) | 1 |
 | Shura the Combat Star | `32615065` | [Scripts/c32615065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32615065.lua) | 1 |
 | Bunnillin Soft | `4104784` | [Scripts/c4104784.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4104784.lua) | 1 |
+| Amaze Attraction Wonder Wheel | `93473606` | [Scripts/c93473606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93473606.lua) | 1 |
 | Altergeist Memorygant | `23790299` | [Scripts/c23790299.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23790299.lua) | 1 |
 | Raviel, Lord of Phantasms - Shimmering Scraper | `28651380` | [Scripts/c28651380.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28651380.lua) | 1 |
+| Dinomorphia Rexterm | `92798873` | [Scripts/c92798873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92798873.lua) | 1 |
+| Amazement Abomination Arlekino | `31600845` | [Scripts/c31600845.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31600845.lua) | 1 |
 | Borreload Dragon | `31833038` | [Scripts/c31833038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31833038.lua) | 1 |
 | Firewall Dragon Singularity | `21637210` | [Scripts/c21637210.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21637210.lua) | 1 |
-| Amazement Abomination Arlekino | `31600845` | [Scripts/c31600845.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31600845.lua) | 1 |
+| Spell Shattering Sword | `77456448` | [Scripts/c77456448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77456448.lua) | 1 |
+| Materiactor Exareptor | `37426272` | [Scripts/c37426272.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37426272.lua) | 1 |
 | Mythical Beast Medusa | `54965929` | [Scripts/c54965929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54965929.lua) | 1 |
 | Combat Wheel | `12501230` | [Scripts/c12501230.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12501230.lua) | 1 |
-| Dinomorphia Rexterm | `92798873` | [Scripts/c92798873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92798873.lua) | 1 |
-| Envoy of Chaos | `38695361` | [Scripts/c38695361.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38695361.lua) | 1 |
-| Blitzclique Alternator | `59921227` | [Scripts/c59921227.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59921227.lua) | 1 |
-| Spell Shattering Sword | `77456448` | [Scripts/c77456448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77456448.lua) | 1 |
-| ...and 247 more |  |  |  |
+| Attribute Rejection | `87465873` | [Scripts/c87465873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87465873.lua) | 1 |
+
+:::
 
 ## Script Examples
 

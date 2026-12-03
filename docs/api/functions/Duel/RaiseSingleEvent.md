@@ -22,28 +22,28 @@ Raises a single-card event for ec with code, re, r, rp, ep, and ev, then process
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4900`
+- [`libduel.cpp:4900`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4900)
+- [`Define/def.lua:2256`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2256)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 37 Standard card scripts referencing `Duel.RaiseSingleEvent`](/tools/script-explorer?format=standard&mode=code&q=Duel.RaiseSingleEvent).
 
-- Detected in **37** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.RaiseSingleEvent) with `Duel.RaiseSingleEvent`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Performage Cup Tricker](/examples/cards/6812770) | `6812770` | [Scripts/c6812770.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6812770.lua) | 1 |
 | Squeeze, the Full Moon of Raise Moon - JACKPOT! | `9484285` | [Scripts/c9484285.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9484285.lua) | 2 |
 | Time Thief Redoer | `55285840` | [Scripts/c55285840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55285840.lua) | 1 |
-| Firewall Dragon Singularity | `21637210` | [Scripts/c21637210.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21637210.lua) | 1 |
+| LeVirtue Dragon | `33113958` | [Scripts/c33113958.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33113958.lua) | 1 |
 | Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 2 |
 | Angelechy Bastion | `28904860` | [Scripts/c28904860.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28904860.lua) | 2 |
-| LeVirtue Dragon | `33113958` | [Scripts/c33113958.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33113958.lua) | 1 |
-| Rank-Up-Magic Barian's Force | `47660516` | [Scripts/c47660516.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47660516.lua) | 1 |
+| Firewall Dragon Singularity | `21637210` | [Scripts/c21637210.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21637210.lua) | 1 |
 | Transcendosaurus Exaraptor | `56818742` | [Scripts/c56818742.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56818742.lua) | 1 |
-| World of Prophecy | `29146185` | [Scripts/c29146185.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29146185.lua) | 1 |
+| Rank-Up-Magic Barian's Force | `47660516` | [Scripts/c47660516.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47660516.lua) | 1 |
 | Goblin Biker Grand Breakout | `29111045` | [Scripts/c29111045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29111045.lua) | 1 |
+| World of Prophecy | `29146185` | [Scripts/c29146185.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29146185.lua) | 1 |
 | Angelechy Castellan | `50284408` | [Scripts/c50284408.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50284408.lua) | 2 |
 | Angelechy Shatranga | `42410161` | [Scripts/c42410161.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42410161.lua) | 2 |
 | Firewall Dragon | `5043010` | [Scripts/c5043010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5043010.lua) | 1 |
@@ -54,10 +54,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Number 71: Rebarian Shark | `59479050` | [Scripts/c59479050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59479050.lua) | 1 |
 | Sacred Tree Beast, Hyperyton | `9349094` | [Scripts/c9349094.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9349094.lua) | 1 |
 | Heroic Challenger - Ambush Soldier | `92609670` | [Scripts/c92609670.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92609670.lua) | 1 |
-| Power-Up Adapter | `78586116` | [Scripts/c78586116.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78586116.lua) | 1 |
-| Gagagaga Girl | `88917691` | [Scripts/c88917691.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88917691.lua) | 1 |
 | Dragon Gate | `9567495` | [Scripts/c9567495.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9567495.lua) | 1 |
-| ...and 13 more |  |  |  |
+| Gagagaga Girl | `88917691` | [Scripts/c88917691.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88917691.lua) | 1 |
+| Xyz Revenge | `10275411` | [Scripts/c10275411.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10275411.lua) | 1 |
+
+:::
 
 ## Script Examples
 

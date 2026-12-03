@@ -23,16 +23,15 @@ Condition for EVENT_DAMAGE_STEP_END effects; true if the handler is still relate
 
 ## Source
 
-- `Utilities/utility.lua:789`
+- [`Utilities/utility.lua:789`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L789)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 34 Standard card scripts referencing `Auxiliary.dsercon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.dsercon).
 
-- Detected in **34** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.dsercon) with `Auxiliary.dsercon`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Geira Guile the Cubic King | `40392714` | [Scripts/c40392714.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40392714.lua) | 1 |
 | Blue-Eyes Tyrant Dragon | `11443677` | [Scripts/c11443677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11443677.lua) | 1 |
@@ -47,18 +46,19 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ancient Gear Hydra | `81269231` | [Scripts/c81269231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81269231.lua) | 1 |
 | Elemental HERO Neo Bubbleman | `5285665` | [Scripts/c5285665.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5285665.lua) | 1 |
 | Ancient Gear Engineer | `1953925` | [Scripts/c1953925.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1953925.lua) | 1 |
-| Dragonecro Nethersoul Dragon | `8198620` | [Scripts/c8198620.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8198620.lua) | 1 |
 | Blackwing Armor Master | `69031175` | [Scripts/c69031175.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69031175.lua) | 1 |
 | The Six Samurai - Zanji | `95519486` | [Scripts/c95519486.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95519486.lua) | 1 |
-| Lunalight Leo Dancer | `24550676` | [Scripts/c24550676.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24550676.lua) | 1 |
+| Dragonecro Nethersoul Dragon | `8198620` | [Scripts/c8198620.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8198620.lua) | 1 |
 | Chimera the Illusion Beast | `38264974` | [Scripts/c38264974.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38264974.lua) | 1 |
+| Lunalight Leo Dancer | `24550676` | [Scripts/c24550676.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24550676.lua) | 1 |
 | Worm Solid | `3204467` | [Scripts/c3204467.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3204467.lua) | 1 |
 | Blue-Eyes Twin Burst Dragon | `2129638` | [Scripts/c2129638.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2129638.lua) | 1 |
 | Hyper Psychic Blaster | `95526884` | [Scripts/c95526884.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95526884.lua) | 1 |
 | Number F0: Utopic Future | `65305468` | [Scripts/c65305468.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65305468.lua) | 1 |
-| Yubel - The Ultimate Nightmare | `31764700` | [Scripts/c31764700.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31764700.lua) | 1 |
 | Nightmare Magician | `40221691` | [Scripts/c40221691.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40221691.lua) | 1 |
-| ...and 10 more |  |  |  |
+| Yubel - The Ultimate Nightmare | `31764700` | [Scripts/c31764700.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31764700.lua) | 1 |
+
+:::
 
 ## Script Examples
 

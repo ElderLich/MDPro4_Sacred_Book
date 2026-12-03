@@ -22,7 +22,8 @@ The core also enforces new/old Union count compatibility between c and target.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3580`
+- [`libcard.cpp:3580`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3580)
+- [`Define/def.lua:907`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L907)
 
 ## Guided Examples
 
@@ -32,12 +33,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Card.CheckUnionTarget`](/tools/script-explorer?format=standard&mode=code&q=Card.CheckUnionTarget).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.CheckUnionTarget) with `Card.CheckUnionTarget`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Union Hangar | `66399653` | [Scripts/c66399653.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66399653.lua) | 1 |
 | Delta Tri | `12079734` | [Scripts/c12079734.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12079734.lua) | 1 |
@@ -47,6 +47,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Formation Union | `26931058` | [Scripts/c26931058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26931058.lua) | 1 |
 | Unauthorized Reactivation | `12524259` | [Scripts/c12524259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12524259.lua) | 1 |
 | Roll Out! | `91597389` | [Scripts/c91597389.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91597389.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -14,8 +14,8 @@ Registers an EFFECT_MAXIMUM_MODE marker with the supplied reset. It does not cre
 
 ## Parameters
 
-- `card` `Card`: Card receiving the marker.
-- `reset` `int`: Reset flags for the marker effect.
+- `card` `Card` — Card receiving the marker.
+- `reset` `int` — Reset flags for the marker effect.
 
 ## Returns
 
@@ -23,7 +23,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:173`
+[`Rush/Utilities/RDMaximum.lua:173`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L173)
 
 ```lua
 function RushDuel.EnableMaximumMode(card, reset)
@@ -39,12 +39,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.EnableMaximumMode`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableMaximumMode).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableMaximumMode) with `RushDuel.EnableMaximumMode`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Time Machine | `120272058` | [Rush/Scripts/c120272058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272058.lua) | 1 |
 

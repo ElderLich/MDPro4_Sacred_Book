@@ -21,16 +21,16 @@ Checks whether c has a nonzero Link Rating that is less than or equal to link.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3674`
+- [`libcard.cpp:3674`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3674)
+- [`Define/def.lua:1526`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1526)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 15 Standard card scripts referencing `Card.IsLinkBelow`](/tools/script-explorer?format=standard&mode=code&q=Card.IsLinkBelow).
 
-- Detected in **15** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsLinkBelow) with `Card.IsLinkBelow`.
+::: details Browse 15 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [W:P Fancy Ball](/examples/cards/4993187) | `4993187` | [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua) | 2 |
 | Borrelshroud Dragon | `66452432` | [Scripts/c66452432.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66452432.lua) | 1 |
@@ -47,6 +47,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Primite Dragon Nether Berzelius | `26462013` | [Scripts/c26462013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26462013.lua) | 1 |
 | Miniborrel Dragon | `73341839` | [Scripts/c73341839.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73341839.lua) | 1 |
 | Trickstar Foxglove Witch | `86750474` | [Scripts/c86750474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86750474.lua) | 1 |
+
+:::
 
 ## Script Examples
 

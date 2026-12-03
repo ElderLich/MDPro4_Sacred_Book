@@ -21,21 +21,22 @@ Checks whether c has an equipped card carrying flag effect id, which marks equip
 
 ## Source
 
-- `Utilities/utility.lua:1958`
+- [`Utilities/utility.lua:1958`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1958)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Auxiliary.IsSelfEquip`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsSelfEquip).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsSelfEquip) with `Auxiliary.IsSelfEquip`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Allure Queen LV5 | `23756165` | [Scripts/c23756165.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23756165.lua) | 3 |
 | Allure Queen LV3 | `87257460` | [Scripts/c87257460.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87257460.lua) | 3 |
 | Allure Palace | `31322640` | [Scripts/c31322640.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31322640.lua) | 1 |
 | Allure Queen LV7 | `50140163` | [Scripts/c50140163.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50140163.lua) | 2 |
+
+:::
 
 ## Script Examples
 

@@ -5,24 +5,17 @@ Alias: `RD.HandConfirmSpecialSummonTarget`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.HandConfirmSpecialSummonTarget(any filter) -> any
+RushDuel.HandConfirmSpecialSummonTarget(filter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cancelable choice of one matching hand card to reveal. Stores that Card on the effect and returns true for a selection or false on cancellation.
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:428`
+[`Rush/Utilities/RDSummon.lua:428`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L428)
 
 ```lua
 function RushDuel.HandConfirmSpecialSummonTarget(filter)
@@ -42,8 +35,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.AddHandConfirmSpecialSummonProcedure`](/rush/api/functions/RushDuel/AddHandConfirmSpecialSummonProcedure).
 
-No indexed local card script currently calls this function.
+```lua
+local tg = RushDuel.HandConfirmSpecialSummonTarget(filter)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDSummon.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L413)

@@ -14,10 +14,10 @@ Registers a Rush Fusion material procedure using fixed material slots. Each slot
 
 ## Parameters
 
-- `card` `Card`: Fusion monster.
-- `sub` `bool|any`: Substitute permission; non-booleans are interpreted as the first material slot.
-- `insf` `bool|any`: Non-Fusion summon allowance; non-booleans are interpreted as a material slot.
-- `...` `int|function|table`: Material slots.
+- `card` `Card` — Fusion monster.
+- `sub` `bool|any` — Substitute permission; non-booleans are interpreted as the first material slot.
+- `insf` `bool|any` — Non-Fusion summon allowance; non-booleans are interpreted as a material slot.
+- `...` `int|function|table` — Material slots.
 
 ## Returns
 
@@ -25,7 +25,9 @@ Registers a Rush Fusion material procedure using fixed material slots. Each slot
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:15`
+[`Rush/Utilities/RDFusion.lua:15`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L15)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AddFusionProcedure(card, sub, insf, ...)
@@ -50,6 +52,8 @@ function RushDuel.AddFusionProcedure(card, sub, insf, ...)
 end
 ```
 
+:::
+
 ## Guided Examples
 
 Learn how to use this function in context:
@@ -58,20 +62,19 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 326 Rush card scripts referencing `RushDuel.AddFusionProcedure`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddFusionProcedure).
 
-- Detected in **326** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddFusionProcedure) with `RushDuel.AddFusionProcedure`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Volcalizing Salamandeus](/examples/rush-cards/120272039) | `120272039` | [Rush/Scripts/c120272039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272039.lua) | 1 |
 | [Voidalfr Star Mayfly](/examples/rush-cards/120300034) | `120300034` | [Rush/Scripts/c120300034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300034.lua) | 1 |
 | [Saintick Linker](/examples/rush-cards/120310044) | `120310044` | [Rush/Scripts/c120310044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310044.lua) | 1 |
 | [Vapor Lancer the Super Graphagas](/examples/rush-cards/120260063) | `120260063` | [Rush/Scripts/c120260063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260063.lua) | 1 |
 | [Cosmostar the Luminous Polairy](/examples/rush-cards/120311011) | `120311011` | [Rush/Scripts/c120311011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311011.lua) | 1 |
-| [Fairy of the Stars](/examples/rush-cards/120305016) | `120305016` | [Rush/Scripts/c120305016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305016.lua) | 1 |
 | [Galactica Lost Oblivion](/examples/rush-cards/120277042) | `120277042` | [Rush/Scripts/c120277042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277042.lua) | 1 |
+| [Fairy of the Stars](/examples/rush-cards/120305016) | `120305016` | [Rush/Scripts/c120305016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305016.lua) | 1 |
 | [Bluetech Burst Rex](/examples/rush-cards/120261044) | `120261044` | [Rush/Scripts/c120261044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261044.lua) | 1 |
 | [Red-Reboot Enhanced Boost Dragon](/examples/rush-cards/120253037) | `120253037` | [Rush/Scripts/c120253037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253037.lua) | 1 |
 | [Voidvelg Gehennamagia](/examples/rush-cards/120109048) | `120109048` | [Rush/Scripts/c120109048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109048.lua) | 1 |
@@ -89,7 +92,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Magical Weapoknight Xeno One | `120306038` | [Rush/Scripts/c120306038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306038.lua) | 1 |
 | Evil HERO Dark Gaia | `120311002` | [Rush/Scripts/c120311002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311002.lua) | 1 |
 | Rising HERO Argent O | `120304042` | [Rush/Scripts/c120304042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304042.lua) | 1 |
-| ...and 302 more |  |  |  |
+
+:::
 
 ## Script Examples
 

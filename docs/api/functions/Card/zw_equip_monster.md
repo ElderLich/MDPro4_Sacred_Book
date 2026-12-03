@@ -18,12 +18,8 @@ Equips this card as an Equip Card for ZW - monsters.
 
 ## Source
 
-- `Define/def.lua:83`
+- [`Define/def.lua:83`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L83)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Card.zw_equip_monster`.

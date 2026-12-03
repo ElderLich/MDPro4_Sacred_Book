@@ -5,12 +5,12 @@ Alias: `RD.AddFieldToGraveSpecialSummonProcedure`. Requires the matching Rush Du
 ## Signature
 
 ```lua
-RushDuel.AddFieldToGraveSpecialSummonProcedure(any card, any desc, any filter, any location, any count, any value, any position) -> any
+RushDuel.AddFieldToGraveSpecialSummonProcedure(card, desc, filter, location, count, value, position)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Special Summon procedure from the hand that sends exactly count matching cards from your specified location to the GY. The selection must leave room for the incoming monster.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加手卡特殊召唤手续: 把场上的卡送去墓地
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `location` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `position` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:485`
+[`Rush/Utilities/RDSummon.lua:485`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L485)
 
 ```lua
 function RushDuel.AddFieldToGraveSpecialSummonProcedure(card, desc, filter, location, count, value, position)
@@ -48,12 +35,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 6 Rush card scripts referencing `RushDuel.AddFieldToGraveSpecialSummonProcedure`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddFieldToGraveSpecialSummonProcedure).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddFieldToGraveSpecialSummonProcedure) with `RushDuel.AddFieldToGraveSpecialSummonProcedure`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Card 120313021 | `120313021` | [Rush/Scripts/c120313021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120313021.lua) | 1 |
 | Player #C39: Home Run Smasher V | `120305028` | [Rush/Scripts/c120305028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305028.lua) | 1 |
@@ -61,6 +47,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | The Black Witch Facing the Temple | `120309048` | [Rush/Scripts/c120309048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309048.lua) | 1 |
 | The Flame Dragon Haunting the Temple | `120309047` | [Rush/Scripts/c120309047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309047.lua) | 1 |
 | Great Moth | `120298035` | [Rush/Scripts/c120298035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298035.lua) | 1 |
+
+:::
 
 ## Script Examples
 

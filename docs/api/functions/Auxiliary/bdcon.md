@@ -27,16 +27,15 @@ Battle-destroying condition helper that returns true while the handler is still 
 
 ## Source
 
-- `Utilities/utility.lua:767`
+- [`Utilities/utility.lua:767`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L767)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 18 Standard card scripts referencing `Auxiliary.bdcon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.bdcon).
 
-- Detected in **18** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.bdcon) with `Auxiliary.bdcon`.
+::: details Browse 18 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Altergeist Memorygant | `23790299` | [Scripts/c23790299.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23790299.lua) | 1 |
 | Commander Souza, Swordmaster | `72867001` | [Scripts/c72867001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72867001.lua) | 1 |
@@ -56,6 +55,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Horus the Black Flame Dragon LV6 | `11224103` | [Scripts/c11224103.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11224103.lua) | 1 |
 | Brain Golem | `17313545` | [Scripts/c17313545.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17313545.lua) | 1 |
 | Alien Hunter | `62315111` | [Scripts/c62315111.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62315111.lua) | 1 |
+
+:::
 
 ## Script Examples
 

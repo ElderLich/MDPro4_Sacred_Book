@@ -23,28 +23,28 @@ Results are 0 or 1. Normal script use passes a positive count up to MAX_COIN_COU
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5040`
+- [`libduel.cpp:5040`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5040)
+- [`Define/def.lua:3288`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3288)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 52 Standard card scripts referencing `Duel.TossCoin`](/tools/script-explorer?format=standard&mode=code&q=Duel.TossCoin).
 
-- Detected in **52** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.TossCoin) with `Duel.TossCoin`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Reversal Box | `2606417` | [Scripts/c2606417.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2606417.lua) | 1 |
 | Arcana Force EX - The Chaos Ruler | `12686296` | [Scripts/c12686296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12686296.lua) | 1 |
 | Desperado Barrel Dragon | `76728962` | [Scripts/c76728962.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76728962.lua) | 1 |
-| Arcana Force V - The Hierophant | `3376703` | [Scripts/c3376703.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3376703.lua) | 1 |
 | Light Force | `30913809` | [Scripts/c30913809.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30913809.lua) | 1 |
-| Saion the Vaylantz Archer | `15130912` | [Scripts/c15130912.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15130912.lua) | 2 |
+| Arcana Force V - The Hierophant | `3376703` | [Scripts/c3376703.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3376703.lua) | 1 |
 | Dark Time Wizard | `40235813` | [Scripts/c40235813.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40235813.lua) | 1 |
 | Barrel Dragon the Machine Dragon | `27855495` | [Scripts/c27855495.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27855495.lua) | 1 |
+| Saion the Vaylantz Archer | `15130912` | [Scripts/c15130912.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15130912.lua) | 2 |
 | Goddess of the Two Sides | `50915474` | [Scripts/c50915474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50915474.lua) | 1 |
-| Bettan Bat | `84079032` | [Scripts/c84079032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84079032.lua) | 1 |
 | VIP Whale | `14556954` | [Scripts/c14556954.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14556954.lua) | 1 |
+| Bettan Bat | `84079032` | [Scripts/c84079032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84079032.lua) | 1 |
 | Elemental HERO Chaos Neos | `17032740` | [Scripts/c17032740.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17032740.lua) | 1 |
 | Arcana Force XII - The Hangman | `72321198` | [Scripts/c72321198.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72321198.lua) | 1 |
 | Arcana Force XIX - The Sun | `39761418` | [Scripts/c39761418.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39761418.lua) | 1 |
@@ -52,13 +52,14 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Just Flip a Coin | `25024929` | [Scripts/c25024929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25024929.lua) | 1 |
 | Arcana Spread | `76302448` | [Scripts/c76302448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76302448.lua) | 1 |
 | Arcana Reading | `11819473` | [Scripts/c11819473.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11819473.lua) | 1 |
-| Arcana Force VII - The Chariot | `34568403` | [Scripts/c34568403.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34568403.lua) | 1 |
+| Vortex of Time | `42138622` | [Scripts/c42138622.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42138622.lua) | 1 |
 | Time Wizard of Tomorrow | `26273196` | [Scripts/c26273196.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26273196.lua) | 1 |
 | Light Barrier | `73206827` | [Scripts/c73206827.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73206827.lua) | 1 |
 | Prepare to Strike Back | `4483989` | [Scripts/c4483989.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4483989.lua) | 1 |
+| Arcana Force VII - The Chariot | `34568403` | [Scripts/c34568403.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34568403.lua) | 1 |
 | Toon Barrel Dragon | `28112535` | [Scripts/c28112535.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28112535.lua) | 1 |
-| Origami Goddess | `7930346` | [Scripts/c7930346.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7930346.lua) | 1 |
-| ...and 28 more |  |  |  |
+
+:::
 
 ## Script Examples
 

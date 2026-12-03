@@ -25,16 +25,13 @@ Pendulum Summon candidate filter. It checks location, Level or pendulum_level, s
 
 ## Source
 
-- `Utilities/procedure.lua:1986`
+- [`Utilities/procedure.lua:1986`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1986)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.PConditionFilter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PConditionFilter).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PConditionFilter) with `Auxiliary.PConditionFilter`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Pendulum Evolution](/examples/cards/55795155) | `55795155` | [Scripts/c55795155.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55795155.lua) | 2 |
 | Harmonic Oscillation | `31531170` | [Scripts/c31531170.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31531170.lua) | 4 |

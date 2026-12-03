@@ -24,16 +24,13 @@ Declares that the shared Arcana Force effect will perform one coin toss for tp.
 
 ## Source
 
-- `Utilities/utility.lua:281`
+- [`Utilities/utility.lua:281`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L281)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.ArcanaCoinTarget`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.ArcanaCoinTarget).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.ArcanaCoinTarget) with `Auxiliary.ArcanaCoinTarget`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Arcana Force VII - The Chariot | `34568403` | [Scripts/c34568403.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34568403.lua) | 1 |
 

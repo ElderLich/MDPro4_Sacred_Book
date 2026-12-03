@@ -5,12 +5,12 @@ Alias: `RD.IsSameCode`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsSameCode(any card1, any card2) -> any
+RushDuel.IsSameCode(card1, card2)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns whether card1 matches the current card code of card2, including name changes.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted fr
 条件: 是否为同名卡
 ```
 
-## Parameters
-
-- `card1` `any`: Type and behavior are not yet reviewed; see the source.
-- `card2` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:36`
+[`Rush/Utilities/RDLegend.lua:36`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L36)
 
 ```lua
 function RushDuel.IsSameCode(card1, card2)
@@ -39,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 6 Rush card scripts referencing `RushDuel.IsSameCode`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSameCode).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSameCode) with `RushDuel.IsSameCode`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | The Dragiastar | `120235035` | [Rush/Scripts/c120235035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235035.lua) | 2 |
 | Back To The Fusion | `120235047` | [Rush/Scripts/c120235047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235047.lua) | 2 |
@@ -52,6 +43,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Sea Dragon Knight | `120199032` | [Rush/Scripts/c120199032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199032.lua) | 1 |
 | The Copy | `120235046` | [Rush/Scripts/c120235046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235046.lua) | 1 |
 | Bislasher | `120235048` | [Rush/Scripts/c120235048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235048.lua) | 1 |
+
+:::
 
 ## Script Examples
 

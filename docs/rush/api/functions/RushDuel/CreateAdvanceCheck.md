@@ -5,12 +5,12 @@ Alias: `RD.CreateAdvanceCheck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CreateAdvanceCheck(any card, any filter, any count, any flag) -> any
+RushDuel.CreateAdvanceCheck(card, filter, count, flag)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a material-check effect and a summon-success listener. It flags a Tribute Summon if enough released cards match filter, capping the required count at the number released. A Level 6 or lower monster cannot satisfy the two-Tribute check.
 
 ### Upstream source comment
 
@@ -18,20 +18,12 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 上级召唤时的解放怪兽检测
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `flag` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:180`
+[`Rush/Utilities/RDSummon.lua:180`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L180)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateAdvanceCheck(card, filter, count, flag)
@@ -62,14 +54,15 @@ function RushDuel.CreateAdvanceCheck(card, filter, count, flag)
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 11 Rush card scripts referencing `RushDuel.CreateAdvanceCheck`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateAdvanceCheck).
 
-- Detected in **11** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateAdvanceCheck) with `RushDuel.CreateAdvanceCheck`.
+::: details Browse 11 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Royal Rebel's Heavy Metal | `120130031` | [Rush/Scripts/c120130031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120130031.lua) | 1 |
 | Royal Rebel's Extreme | `120306006` | [Rush/Scripts/c120306006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306006.lua) | 1 |
@@ -82,6 +75,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Royal Rebel's Hard Rock | `120203012` | [Rush/Scripts/c120203012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203012.lua) | 1 |
 | Royal Rebel's Growl | `120140016` | [Rush/Scripts/c120140016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140016.lua) | 1 |
 | Royal Rebel's Invasion | `120140015` | [Rush/Scripts/c120140015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140015.lua) | 1 |
+
+:::
 
 ## Script Examples
 

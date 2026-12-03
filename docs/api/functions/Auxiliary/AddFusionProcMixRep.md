@@ -23,7 +23,7 @@ fun1 is the repeated material requirement used minc to maxc times; additional ar
 
 ## Source
 
-- `Utilities/procedure.lua:986`
+- [`Utilities/procedure.lua:986`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L986)
 
 ## Guided Examples
 
@@ -33,12 +33,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.AddFusionProcMixRep`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcMixRep).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcMixRep) with `Auxiliary.AddFusionProcMixRep`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Elemental HERO Divine Neos | `31111109` | [Scripts/c31111109.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31111109.lua) | 1 |
 

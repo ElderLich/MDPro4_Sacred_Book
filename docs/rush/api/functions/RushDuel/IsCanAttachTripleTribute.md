@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachTripleTribute`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachTripleTribute(any card, any value) -> any
+RushDuel.IsCanAttachTripleTribute(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the same player restriction and Tribute eligibility as the double-Tribute grant, then compares the proposed value with the card's labeled EFFECT_TRIPLE_TRIBUTE values.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 三重解放
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:292`
+[`Rush/Utilities/RDCondition.lua:292`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L292)
 
 ```lua
 function RushDuel.IsCanAttachTripleTribute(card, value)
@@ -46,8 +38,4 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Rush card-script index contains no direct reference to `RushDuel.IsCanAttachTripleTribute`.

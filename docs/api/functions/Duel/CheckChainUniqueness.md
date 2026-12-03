@@ -16,16 +16,16 @@ Checks whether all current Chain Links have different handler card codes.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5069`
+- [`libduel.cpp:5069`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5069)
+- [`Define/def.lua:3483`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3483)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Duel.CheckChainUniqueness`](/tools/script-explorer?format=standard&mode=code&q=Duel.CheckChainUniqueness).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.CheckChainUniqueness) with `Duel.CheckChainUniqueness`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Lightning Punisher | `45023678` | [Scripts/c45023678.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45023678.lua) | 1 |
 | Iris, the Earth Mother | `9628664` | [Scripts/c9628664.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9628664.lua) | 1 |
@@ -35,6 +35,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Chain Summoning | `9952083` | [Scripts/c9952083.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9952083.lua) | 1 |
 | Accumulated Fortune | `98444741` | [Scripts/c98444741.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98444741.lua) | 1 |
 | Chain Strike | `91623717` | [Scripts/c91623717.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91623717.lua) | 1 |
+
+:::
 
 ## Script Examples
 

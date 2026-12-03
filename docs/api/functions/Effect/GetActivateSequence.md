@@ -20,16 +20,14 @@ Returns the sequence where e was activated.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:662`
+- [`libeffect.cpp:662`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L662)
+- [`Define/def.lua:3826`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3826)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Effect.GetActivateSequence`](/tools/script-explorer?format=standard&mode=code&q=Effect.GetActivateSequence).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.GetActivateSequence) with `Effect.GetActivateSequence`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Storm Cipher | `89571015` | [Scripts/c89571015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89571015.lua) | 1 |
 

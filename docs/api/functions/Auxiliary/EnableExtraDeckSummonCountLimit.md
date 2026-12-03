@@ -12,22 +12,23 @@ Initializes the shared Extra Deck Summon count table with one count for each pla
 
 ## Source
 
-- `Utilities/utility.lua:482`
+- [`Utilities/utility.lua:482`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L482)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 5 Standard card scripts referencing `Auxiliary.EnableExtraDeckSummonCountLimit`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableExtraDeckSummonCountLimit).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableExtraDeckSummonCountLimit) with `Auxiliary.EnableExtraDeckSummonCountLimit`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Numbers Last Hope | `4606229` | [Scripts/c4606229.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4606229.lua) | 1 |
 | Celtic Mystic | `50073633` | [Scripts/c50073633.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50073633.lua) | 1 |
 | Additional Mirror Level 7 | `23812568` | [Scripts/c23812568.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23812568.lua) | 1 |
 | Fury of Fire | `92345028` | [Scripts/c92345028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92345028.lua) | 1 |
 | Squeaknight | `38783169` | [Scripts/c38783169.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38783169.lua) | 1 |
+
+:::
 
 ## Script Examples
 

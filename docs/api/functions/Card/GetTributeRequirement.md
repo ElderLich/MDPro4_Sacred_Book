@@ -21,7 +21,8 @@ Returns the minimum and maximum Tribute counts for Normal Summoning c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3710`
+- [`libcard.cpp:3710`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3710)
+- [`Define/def.lua:1775`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1775)
 
 ## Guided Examples
 
@@ -31,12 +32,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `Card.GetTributeRequirement`](/tools/script-explorer?format=standard&mode=code&q=Card.GetTributeRequirement).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetTributeRequirement) with `Card.GetTributeRequirement`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Union Activation | `38527680` | [Scripts/c38527680.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38527680.lua) | 2 |
 | Quick Summon | `10086952` | [Scripts/c10086952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10086952.lua) | 2 |
@@ -47,6 +47,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Tribute Burial | `80230510` | [Scripts/c80230510.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80230510.lua) | 1 |
 | Ancient Gear Castle | `92001300` | [Scripts/c92001300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92001300.lua) | 1 |
 | Kaiser Colosseum | `35059553` | [Scripts/c35059553.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35059553.lua) | 1 |
+
+:::
 
 ## Script Examples
 

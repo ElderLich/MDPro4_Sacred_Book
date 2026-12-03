@@ -5,24 +5,17 @@ Alias: `RD.TripleTributeTarget`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.TripleTributeTarget(any value) -> any
+RushDuel.TripleTributeTarget(value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the predicate that requires both value(e, candidate) and the candidate's is_can_triple_tribute marker before offering this procedure.
 
-## Parameters
-
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:350`
+[`Rush/Utilities/RDSummon.lua:350`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L350)
 
 ```lua
 function RushDuel.TripleTributeTarget(value)
@@ -34,8 +27,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.CreateTripleTribute`](/rush/api/functions/RushDuel/CreateTripleTribute).
 
-No indexed local card script currently calls this function.
+```lua
+e1:SetTarget(RushDuel.TripleTributeTarget(value))
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDSummon.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L335)

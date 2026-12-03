@@ -5,12 +5,12 @@ Alias: `RD.CanSelectGroupAndDoAction`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.CanSelectGroupAndDoAction(any desc, any hint, any filter, any check, any tp, any s_range, any o_range, any min, any max, any expect, any action) -> any
+RushDuel.CanSelectGroupAndDoAction(desc, hint, filter, check, tp, s_range, o_range, min, max, expect, action)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers tp an optional subgroup selection using desc. If the player selects a legal subgroup, returns action(selectedGroup). Otherwise returns zero.
 
 ### Upstream source comment
 
@@ -18,27 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 选择子卡片组
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
-- `action` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:117`
+[`Rush/Utilities/RDAction.lua:117`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L117)
 
 ```lua
 function RushDuel.CanSelectGroupAndDoAction(desc, hint, filter, check, tp, s_range, o_range, min, max, expect, action)
@@ -49,12 +32,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 9 Rush card scripts referencing `RushDuel.CanSelectGroupAndDoAction`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSelectGroupAndDoAction).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanSelectGroupAndDoAction) with `RushDuel.CanSelectGroupAndDoAction`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Valkyrian Guard](/examples/rush-cards/120231066) | `120231066` | [Rush/Scripts/c120231066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120231066.lua) | 1 |
 | Imaginary Leading Actor | `120271029` | [Rush/Scripts/c120271029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271029.lua) | 1 |
@@ -65,6 +47,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Session Together! | `120253059` | [Rush/Scripts/c120253059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253059.lua) | 1 |
 | Legacyrex Legarex | `120239032` | [Rush/Scripts/c120239032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239032.lua) | 1 |
 | Bladesaurus | `120183037` | [Rush/Scripts/c120183037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120183037.lua) | 1 |
+
+:::
 
 ## Script Examples
 

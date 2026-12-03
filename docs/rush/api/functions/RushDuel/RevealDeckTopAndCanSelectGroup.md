@@ -5,12 +5,12 @@ Alias: `RD.RevealDeckTopAndCanSelectGroup`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.RevealDeckTopAndCanSelectGroup(any player, any count, any desc, any hint, any filter, any check, any min, any max, ... any) -> any
+RushDuel.RevealDeckTopAndCanSelectGroup(player, count, desc, hint, filter, check, min, max, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reveals the top cards and offers a subgroup choice that must satisfy check as well as the size limits. Returns the selected Group and the remaining revealed cards, including all revealed cards when declined.
 
 ### Upstream source comment
 
@@ -18,25 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 翻开卡组并可以选择卡 (子卡片组)
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:456`
+[`Rush/Utilities/RDAction.lua:456`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L456)
 
 ```lua
 function RushDuel.RevealDeckTopAndCanSelectGroup(player, count, desc, hint, filter, check, min, max, ...)
@@ -56,12 +41,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 7 Rush card scripts referencing `RushDuel.RevealDeckTopAndCanSelectGroup`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RevealDeckTopAndCanSelectGroup).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RevealDeckTopAndCanSelectGroup) with `RushDuel.RevealDeckTopAndCanSelectGroup`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Moonforce Sheila](/examples/rush-cards/120300013) | `120300013` | [Rush/Scripts/c120300013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300013.lua) | 1 |
 | Hydrangea the Shadow Flower Tea Master | `120304029` | [Rush/Scripts/c120304029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304029.lua) | 1 |
@@ -70,6 +54,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Yorishiro of the Lion | `120294027` | [Rush/Scripts/c120294027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294027.lua) | 1 |
 | Star Protector Calling | `120306046` | [Rush/Scripts/c120306046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306046.lua) | 1 |
 | Encounter with the Sacred Tree | `120306049` | [Rush/Scripts/c120306049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306049.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -5,24 +5,17 @@ Alias: `RD.UnionFilter`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.UnionFilter(any target) -> any
+RushDuel.UnionFilter(target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDUnion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the equip-limit predicate for the Union card. It accepts its current equip target. The supplied target argument is unused.
 
-## Parameters
-
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDUnion.lua:65`
+[`Rush/Utilities/RDUnion.lua:65`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L65)
 
 ```lua
 function RushDuel.UnionFilter(target)
@@ -34,8 +27,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.RegisterUnionEffect`](/rush/api/functions/RushDuel/RegisterUnionEffect).
 
-No indexed local card script currently calls this function.
+```lua
+e2:SetValue(RushDuel.UnionFilter(filter))
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDUnion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDUnion.lua#L29)

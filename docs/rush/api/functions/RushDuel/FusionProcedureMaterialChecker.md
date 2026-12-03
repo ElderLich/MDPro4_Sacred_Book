@@ -5,12 +5,12 @@ Alias: `RD.FusionProcedureMaterialChecker`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.FusionProcedureMaterialChecker(any mg, any tp, any fc, any chkfnf, any sub, any funcs, any rep, any checker) -> any
+RushDuel.FusionProcedureMaterialChecker(mg, tp, fc, chkfnf, sub, funcs, rep, checker)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Tests a proposed material group against incompatibilities, mandatory Fusion Materials and any extra group checks. It then tries to assign distinct cards to the material slots.
 
 ### Upstream source comment
 
@@ -18,24 +18,12 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合手续 - 素材选择
 ```
 
-## Parameters
-
-- `mg` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `fc` `any`: Type and behavior are not yet reviewed; see the source.
-- `chkfnf` `any`: Type and behavior are not yet reviewed; see the source.
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `funcs` `any`: Type and behavior are not yet reviewed; see the source.
-- `rep` `any`: Type and behavior are not yet reviewed; see the source.
-- `checker` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:211`
+[`Rush/Utilities/RDFusion.lua:211`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L211)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.FusionProcedureMaterialChecker(mg, tp, fc, chkfnf, sub, funcs, rep, checker)
@@ -59,10 +47,16 @@ function RushDuel.FusionProcedureMaterialChecker(mg, tp, fc, chkfnf, sub, funcs,
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.FusionProcedureCondition`](/rush/api/functions/RushDuel/FusionProcedureCondition).
 
-No indexed local card script currently calls this function.
+```lua
+return mg:CheckSubGroup(RushDuel.FusionProcedureMaterialChecker, minc, maxc, tp, c, chkfnf, sub, funcs, rep, checker)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFusion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L183)
+
+Also used by [`RushDuel.FusionProcedureOperation`](/rush/api/functions/RushDuel/FusionProcedureOperation).

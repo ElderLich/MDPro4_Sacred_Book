@@ -23,7 +23,7 @@ It checks the two Pendulum Zones, current scales, hand and face-up Extra Deck ca
 
 ## Source
 
-- `Utilities/procedure.lua:1999`
+- [`Utilities/procedure.lua:1999`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1999)
 
 ## Guided Examples
 
@@ -33,12 +33,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.PendCondition`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PendCondition).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PendCondition) with `Auxiliary.PendCondition`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Pendulum Encore | `6992184` | [Scripts/c6992184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6992184.lua) | 1 |
 

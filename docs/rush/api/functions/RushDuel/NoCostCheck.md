@@ -14,8 +14,8 @@ Wraps a cost callback with a Rush cost-waiver check. An applicable player effect
 
 ## Parameters
 
-- `cost` `function`: Cost callback to invoke when no waiver applies.
-- `flag_effect` `int`: Player-effect code that can waive this cost.
+- `cost` `function` — Cost callback to invoke when no waiver applies.
+- `flag_effect` `int` — Player-effect code that can waive this cost.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Wraps a cost callback with a Rush cost-waiver check. An applicable player effect
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:124`
+[`Rush/Utilities/RDCost.lua:124`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L124)
 
 ```lua
 function RushDuel.NoCostCheck(cost, flag_effect)
@@ -44,8 +44,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.CostSendHandToGrave`](/rush/api/functions/RushDuel/CostSendHandToGrave).
 
-No indexed local card script currently calls this function.
+```lua
+return RushDuel.NoCostCheck(cost, EFFECT_NO_COST_SEND_HAND_TO_GRAVE)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDCost.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L303)
+
+Also used by [`RushDuel.CostSendHandSubToGrave`](/rush/api/functions/RushDuel/CostSendHandSubToGrave).

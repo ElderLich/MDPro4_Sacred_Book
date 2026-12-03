@@ -21,12 +21,9 @@ Checks whether player can send cards to the hand at all, or whether player can s
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5060`
+- [`libduel.cpp:5060`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5060)
+- [`Define/def.lua:3437`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3437)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Duel.IsPlayerCanSendtoHand`.

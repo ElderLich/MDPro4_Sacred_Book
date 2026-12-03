@@ -16,16 +16,14 @@ Returns the current must-select cards as a Group and clears the core must-select
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5007`
+- [`libduel.cpp:5007`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5007)
+- [`Define/def.lua:3033`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3033)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Duel.GrabSelectedCard`](/tools/script-explorer?format=standard&mode=code&q=Duel.GrabSelectedCard).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GrabSelectedCard) with `Duel.GrabSelectedCard`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Reinzwurm Conquest | `84788710` | [Scripts/c84788710.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84788710.lua) | 1 |
 

@@ -21,16 +21,15 @@ Returns the bitwise XOR of a and b.
 
 ## Source
 
-- `Utilities/utility.lua:21`
+- [`Utilities/utility.lua:21`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L21)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `bit.bxor`](/tools/script-explorer?format=standard&mode=code&q=bit.bxor).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=bit.bxor) with `bit.bxor`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | S-Force Justify | `35334193` | [Scripts/c35334193.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35334193.lua) | 1 |
 | Parallel Panzer | `93394164` | [Scripts/c93394164.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93394164.lua) | 2 |
@@ -38,8 +37,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Procession of the Tea Jar | `12612470` | [Scripts/c12612470.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12612470.lua) | 1 |
 | Gouki The Solid Ogre | `22510667` | [Scripts/c22510667.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22510667.lua) | 1 |
 | Link Back | `3567660` | [Scripts/c3567660.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3567660.lua) | 1 |
-| Yajiro Invader | `10852583` | [Scripts/c10852583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10852583.lua) | 1 |
 | Staring Contest | `97729135` | [Scripts/c97729135.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97729135.lua) | 2 |
+| Yajiro Invader | `10852583` | [Scripts/c10852583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10852583.lua) | 1 |
+
+:::
 
 ## Script Examples
 

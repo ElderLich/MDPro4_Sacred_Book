@@ -27,12 +27,8 @@ Condition for the mandatory Elemental HERO Neos Fusion End Phase return effect; 
 
 ## Source
 
-- `Utilities/utility.lua:242`
+- [`Utilities/utility.lua:242`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L242)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.NeosReturnConditionForced`.

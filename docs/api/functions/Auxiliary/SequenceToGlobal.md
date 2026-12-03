@@ -23,7 +23,7 @@ Monster Zone bits are shifted by 16*p+seq; Spell & Trap Zone bits are shifted by
 
 ## Source
 
-- `Utilities/utility.lua:1490`
+- [`Utilities/utility.lua:1490`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1490)
 
 ## Guided Examples
 
@@ -33,12 +33,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 6 Standard card scripts referencing `Auxiliary.SequenceToGlobal`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SequenceToGlobal).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SequenceToGlobal) with `Auxiliary.SequenceToGlobal`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Ninjitsu Art of Shadow Sealing | `13629812` | [Scripts/c13629812.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13629812.lua) | 1 |
 | Ghostrick Socuteboss | `32224143` | [Scripts/c32224143.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32224143.lua) | 1 |
@@ -46,6 +45,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Dimensionhole | `22959079` | [Scripts/c22959079.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22959079.lua) | 1 |
 | Magical Musket - Crooked Crown | `47810543` | [Scripts/c47810543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47810543.lua) | 1 |
 | Prometeor, the Burning Star | `75713017` | [Scripts/c75713017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75713017.lua) | 1 |
+
+:::
 
 ## Script Examples
 

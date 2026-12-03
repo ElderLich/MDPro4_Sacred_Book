@@ -27,21 +27,21 @@ Cards previously set with Duel.SetSelectedCard are forced into the sum, removed 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:926`
+- [`libgroup.cpp:926`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L926)
+- [`Define/def.lua:4010`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L4010)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 19 Standard card scripts referencing `Group.SelectWithSumEqual`](/tools/script-explorer?format=standard&mode=code&q=Group.SelectWithSumEqual).
 
-- Detected in **19** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.SelectWithSumEqual) with `Group.SelectWithSumEqual`.
+::: details Browse 19 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Prompthorn | `50548657` | [Scripts/c50548657.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50548657.lua) | 1 |
 | Blackwing - Gofu the Vague Shadow | `9929398` | [Scripts/c9929398.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9929398.lua) | 1 |
-| Rescue Ferret | `56343672` | [Scripts/c56343672.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56343672.lua) | 1 |
 | Benghalancer the Resurgent | `73345237` | [Scripts/c73345237.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73345237.lua) | 1 |
+| Rescue Ferret | `56343672` | [Scripts/c56343672.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56343672.lua) | 1 |
 | Blackwing - Vata the Emblem of Wandering | `71187462` | [Scripts/c71187462.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71187462.lua) | 1 |
 | Starliege Seyfert | `15381421` | [Scripts/c15381421.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15381421.lua) | 1 |
 | Variety Comes Out | `65196094` | [Scripts/c65196094.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65196094.lua) | 1 |
@@ -57,6 +57,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Void Feast | `31548814` | [Scripts/c31548814.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31548814.lua) | 1 |
 | The Puppet Magic of Dark Ruler | `40703393` | [Scripts/c40703393.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40703393.lua) | 1 |
 | Tokusano Shinkyojin | `50357013` | [Scripts/c50357013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50357013.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -84,14 +86,14 @@ Source: [Scripts/c9929398.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/b
 	Duel.Remove(g2,POS_FACEUP,REASON_COST)
 ```
 
-### Rescue Ferret (`56343672`)
+### Benghalancer the Resurgent (`73345237`)
 
-Source: [Scripts/c56343672.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56343672.lua)
+Source: [Scripts/c73345237.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73345237.lua)
 
 ```lua
-		local fid=c:GetFieldID()
-		Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_SPSUMMON)
-		local sg=g:SelectWithSumEqual(tp,Card.GetLevel,6,1,ct)
-		local tc=sg:GetFirst()
-		while tc do
+	if chk==0 then return g:CheckWithSumEqual(Card.GetLink,4,2,4) end
+	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_REMOVE)
+	local rg=g:SelectWithSumEqual(tp,Card.GetLink,4,2,4)
+	Duel.Remove(rg,POS_FACEUP,REASON_COST)
+end
 ```

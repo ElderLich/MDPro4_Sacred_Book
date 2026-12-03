@@ -5,12 +5,12 @@ Alias: `RD.CreateOnlySoleDirectAttackEffect`. Requires the matching Rush Duel Lu
 ## Signature
 
 ```lua
-RushDuel.CreateOnlySoleDirectAttackEffect(any e, any code, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateOnlySoleDirectAttackEffect(e, code, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Records the first direct attacker's field ID and prevents other affected monsters from attacking directly. A disabled direct attack clears the player flag so a later attacker can qualify.
 
 ### Upstream source comment
 
@@ -18,22 +18,12 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 只能用1只怪兽进行直接攻击
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:208`
+[`Rush/Utilities/RDLimit.lua:208`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L208)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateOnlySoleDirectAttackEffect(e, code, player, s_range, o_range, reset)
@@ -77,14 +67,13 @@ function RushDuel.CreateOnlySoleDirectAttackEffect(e, code, player, s_range, o_r
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.CreateOnlySoleDirectAttackEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateOnlySoleDirectAttackEffect).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateOnlySoleDirectAttackEffect) with `RushDuel.CreateOnlySoleDirectAttackEffect`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Handbook to the Spiritual Arts | `120301019` | [Rush/Scripts/c120301019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301019.lua) | 1 |
 | Lovely Shoot | `120260048` | [Rush/Scripts/c120260048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260048.lua) | 1 |

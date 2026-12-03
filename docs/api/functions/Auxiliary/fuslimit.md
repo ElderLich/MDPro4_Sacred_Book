@@ -23,42 +23,42 @@ Special Summon condition helper that returns true when summon type st contains S
 
 ## Source
 
-- `Utilities/procedure.lua:2342`
+- [`Utilities/procedure.lua:2342`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2342)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 93 Standard card scripts referencing `Auxiliary.fuslimit`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.fuslimit).
 
-- Detected in **93** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.fuslimit) with `Auxiliary.fuslimit`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 1 |
-| El Shaddoll Meshachrer | `32467459` | [Scripts/c32467459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32467459.lua) | 1 |
+| [El Shaddoll Meshachrer](/examples/cards/32467459) | `32467459` | [Scripts/c32467459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32467459.lua) | 1 |
 | Dragon Master Magia | `12381100` | [Scripts/c12381100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12381100.lua) | 1 |
 | Divine Serpent Apophis | `97800311` | [Scripts/c97800311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97800311.lua) | 1 |
 | Divine Anima Infinity the Omnific Cubic Supreme Lord | `5383983` | [Scripts/c5383983.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5383983.lua) | 1 |
-| Cyberdark End Dragon | `37542782` | [Scripts/c37542782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37542782.lua) | 1 |
 | Predaplant Daredevil | `82370493` | [Scripts/c82370493.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82370493.lua) | 1 |
+| Cyberdark End Dragon | `37542782` | [Scripts/c37542782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37542782.lua) | 1 |
 | Thunder Dragon Titan | `41685633` | [Scripts/c41685633.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41685633.lua) | 1 |
 | Rainbow Overdragon | `37440988` | [Scripts/c37440988.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37440988.lua) | 1 |
 | Egyptian God Slime | `42166000` | [Scripts/c42166000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42166000.lua) | 1 |
 | Supreme King Z-ARC | `13331639` | [Scripts/c13331639.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13331639.lua) | 1 |
-| Blue-Eyes Tyrant Dragon | `11443677` | [Scripts/c11443677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11443677.lua) | 1 |
 | Nerva the Power Patron of Creation | `53589300` | [Scripts/c53589300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53589300.lua) | 1 |
+| Blue-Eyes Tyrant Dragon | `11443677` | [Scripts/c11443677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11443677.lua) | 1 |
+| Elemental HERO Flame Wingman - Infernal Rage | `93347961` | [Scripts/c93347961.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93347961.lua) | 1 |
+| Elemental HERO Thunder Giant - Voltic Thunder | `19222426` | [Scripts/c19222426.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19222426.lua) | 1 |
 | Hecahands Jauzah | `67021206` | [Scripts/c67021206.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67021206.lua) | 1 |
 | Elemental HERO Sunrise | `22908820` | [Scripts/c22908820.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22908820.lua) | 1 |
 | Snake-Eyes Doomed Dragon | `58071334` | [Scripts/c58071334.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58071334.lua) | 1 |
-| Elemental HERO Flame Wingman - Infernal Rage | `93347961` | [Scripts/c93347961.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93347961.lua) | 1 |
 | Armed Neos | `31817415` | [Scripts/c31817415.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31817415.lua) | 1 |
 | Greedy Venom Fusion Dragon | `51570882` | [Scripts/c51570882.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51570882.lua) | 1 |
-| Elemental HERO Thunder Giant - Voltic Thunder | `19222426` | [Scripts/c19222426.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19222426.lua) | 1 |
 | Light and Darkness Dragonlord | `19652159` | [Scripts/c19652159.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19652159.lua) | 1 |
+| Prank-Kids Battle Butler | `81997228` | [Scripts/c81997228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81997228.lua) | 1 |
 | Cyberdarkness Dragon | `18967507` | [Scripts/c18967507.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18967507.lua) | 1 |
 | Elemental HERO Grandmerge | `36841733` | [Scripts/c36841733.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36841733.lua) | 1 |
-| Prank-Kids Battle Butler | `81997228` | [Scripts/c81997228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81997228.lua) | 1 |
-| ...and 69 more |  |  |  |
+
+:::
 
 ## Script Examples
 

@@ -5,30 +5,31 @@ Alias: `RD.ConditionSummonTurn`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.ConditionSummonTurn(any e) -> any
+RushDuel.ConditionSummonTurn(Effect e) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-通用条件: 这张卡召唤的回合
-```
+Condition callback for an effect usable during the turn its handler was Normal Summoned. It calls RD.IsSummonTurn on the handler and requires the Normal Summon reason, turn status and Rush summon-turn flag.
 
 ## Parameters
 
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
+- `e` `Effect` — Effect whose handler was Normal Summoned.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: Whether the handler satisfies the Normal Summon turn requirement.
+
+## Example
+
+```lua
+-- Royal Rebel's Blues (c120109004.lua) restricts its ignition effect this way.
+e1:SetCondition(RD.ConditionSummonTurn)
+```
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:436`
+[`Rush/Utilities/RDCondition.lua:436`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L436)
 
 ```lua
 function RushDuel.ConditionSummonTurn(e)
@@ -38,12 +39,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 159 Rush card scripts referencing `RushDuel.ConditionSummonTurn`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ConditionSummonTurn).
 
-- Detected in **159** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ConditionSummonTurn) with `RushDuel.ConditionSummonTurn`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Mad Rare Fitz](/examples/rush-cards/120310017) | `120310017` | [Rush/Scripts/c120310017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310017.lua) | 1 |
 | [Freshberry Collaboration](/examples/rush-cards/120301071) | `120301071` | [Rush/Scripts/c120301071.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301071.lua) | 1 |
@@ -60,7 +60,6 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Cornetlass the Music Princess | `120287066` | [Rush/Scripts/c120287066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287066.lua) | 1 |
 | Blue-Fang Teaser Burn Dragon | `120310012` | [Rush/Scripts/c120310012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310012.lua) | 1 |
 | Jointech Leo | `120232002` | [Rush/Scripts/c120232002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120232002.lua) | 1 |
-| Udzue the Frost-Purifying Purebreed | `120296001` | [Rush/Scripts/c120296001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120296001.lua) | 1 |
 | Iris the Rare Shadow Flower | `120228018` | [Rush/Scripts/c120228018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228018.lua) | 1 |
 | Jointech Raptor | `120109021` | [Rush/Scripts/c120109021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109021.lua) | 1 |
 | Lovely Ange | `120272026` | [Rush/Scripts/c120272026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272026.lua) | 1 |
@@ -69,7 +68,9 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Celeb Rose Wiz | `120253008` | [Rush/Scripts/c120253008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253008.lua) | 1 |
 | Stone Statues of the Mortar Cannons | `120310026` | [Rush/Scripts/c120310026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310026.lua) | 1 |
 | Bandijo the Battle Ballad | `120228026` | [Rush/Scripts/c120228026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228026.lua) | 1 |
-| ...and 135 more |  |  |  |
+| Udzue the Frost-Purifying Purebreed | `120296001` | [Rush/Scripts/c120296001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120296001.lua) | 1 |
+
+:::
 
 ## Script Examples
 

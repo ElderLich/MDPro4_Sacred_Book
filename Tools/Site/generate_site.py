@@ -7,6 +7,8 @@ import json
 import re
 import shutil
 import sqlite3
+from bisect import bisect_right
+from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -29,8 +31,29 @@ USAGE_TABLE_LIMIT = 24
 USAGE_SNIPPET_LIMIT = 3
 USAGE_SNIPPET_CONTEXT = 2
 
-DOT_CALL_RE = re.compile(r"\b([A-Za-z_]\w*)\.([A-Za-z_]\w*)")
+DOT_CALL_RE = re.compile(r"\b([A-Za-z_]\w*)\s*\.\s*([A-Za-z_]\w*)")
+GLOBAL_CALL_RE = re.compile(r"(?<![\w.:])([A-Za-z_]\w*)\s*\(")
+LUA_NON_CODE = re.compile(
+    r"--\[(?P<comment>=*)\[.*?(?:\](?P=comment)\]|\Z)|--[^\n]*"
+    r"|\[(?P<string>=*)\[.*?(?:\](?P=string)\]|\Z)"
+    r"|\"(?:\\.|[^\"\\])*\"|'(?:\\.|[^'\\])*'", re.DOTALL)
 COLON_CALL_RE = re.compile(r"\b[A-Za-z_]\w*:([A-Za-z_]\w*)")
+# Bound inference to straight-line Lua. Crossing a branch, scope boundary or
+# reassignment can change the object behind a perfectly ordinary local name.
+LUA_BLOCK_START = re.compile(r"(?=\b(?:function|end|else|elseif|do|repeat|until)\b)")
+METHOD_USE = re.compile(r"(?:(?<![\w.:])([A-Za-z_]\w*)\s*)?:\s*([A-Za-z_]\w*)\s*\(")
+ASSIGNMENT = re.compile(r"(?<![\w.:])([A-Za-z_]\w*(?:\s*,\s*[A-Za-z_]\w*)*)\s*=(?!=)")
+LOCAL_DECLARATION = re.compile(r"\blocal\s+(\w+(?:\s*,\s*\w+)*)[ \t]*(?:;|$)", re.MULTILINE)
+CALL_RESULT = re.compile(r"([A-Za-z_]\w*)\s*([.:])\s*([A-Za-z_]\w*)\s*\([^()\n]*\)")
+KNOWN_RESULTS = {
+    "Effect.CreateEffect": "Effect", "Effect.GlobalEffect": "Effect",
+    "Group.CreateGroup": "Group", "Group.FromCards": "Group",
+    "Duel.GetMatchingGroup": "Group", "Duel.GetFieldGroup": "Group",
+    "Duel.GetOperatedGroup": "Group", "Duel.GetDecktopGroup": "Group",
+    "Duel.SelectMatchingCard": "Group", "Duel.GetFirstTarget": "Card",
+    ":GetHandler": "Card", ":GetFirst": "Card", ":GetNext": "Card",
+    ":GetOverlayGroup": "Group", ":GetMaterial": "Group", ":Filter": "Group",
+}
 SCRIPT_CONSTANT_RE = re.compile(r"\b[A-Z][A-Z0-9_]*_[A-Z0-9_]+\b")
 SCRIPT_RE = re.compile(r"^c(\d+)\.lua$", re.IGNORECASE)
 
@@ -213,22 +236,106 @@ def category_labels_from_mask(value: int) -> list[str]:
     return labels_from_mask(mask, CATEGORY_LABELS)
 
 
-def extract_api_calls(script: str, api_names: set[str], method_names: dict[str, list[str]]) -> list[str]:
+def lua_code(script: str) -> str:
+    """Keep line numbers for linked snippets while excluding literals and comments."""
+    return LUA_NON_CODE.sub(lambda m: " " + "\n" * m.group().count("\n"), script)
+
+
+def result_namespace(call: re.Match[str]) -> str | None:
+    receiver, separator, method = call.groups()
+    return KNOWN_RESULTS.get(f"{receiver}.{method}" if separator == "." else f":{method}")
+
+
+def shared_method_lines(code: str, method_names: dict[str, list[str]]) -> dict[str, list[int]]:
+    """Zero-based lines for confirmed references. Bare keys retain unresolved method searches."""
+    shared = {short: names for short, names in method_names.items() if len(names) > 1}
+    lines = {name: [] for names in shared.values() for name in names}
+    if not any(short in code for short in shared):
+        return lines
+    breaks = [m.start() for m in re.finditer("\n", code)]
+    for ref in DOT_CALL_RE.finditer(code):
+        name = ".".join(ref.groups())
+        if name in lines:
+            lines[name].append(bisect_right(breaks, ref.start()))
+
+    start = 0
+    for block in LUA_BLOCK_START.split(code):
+        offset = start
+        start += len(block)
+        if not any(short in block for short in shared):
+            continue
+        uses = list(METHOD_USE.finditer(block))
+        if not any(m[2] in shared for m in uses):
+            continue
+        evidence: dict[str, set[str]] = defaultdict(set)
+        for use in uses:
+            names = method_names.get(use[2], [])
+            if use[1] and len(names) == 1:
+                evidence[use[1]].add(names[0].split(".")[0])
+        initial = re.match(r"function\s+[\w.]+\.initial_effect\s*\(\s*([A-Za-z_]\w*)\s*\)", block)
+        if initial:
+            evidence[initial[1]].add("Card")
+        # A local declaration or assignment invalidates evidence from an older
+        # binding. Recognize a single assignment from a known API return only.
+        assignments: dict[str, tuple[int, str | None]] = {}
+        for assignment in ASSIGNMENT.finditer(block):
+            variables = [v.strip() for v in assignment[1].split(",")]
+            rhs = block[assignment.end():].split("\n", 1)[0].strip().rstrip(";")
+            result = CALL_RESULT.fullmatch(rhs)
+            for variable in variables:
+                kind = result_namespace(result) if result and len(variables) == 1 and variable not in assignments else None
+                assignments[variable] = (assignment.end(), kind)
+        for declaration in LOCAL_DECLARATION.finditer(block):
+            for variable in declaration[1].split(","):
+                assignments[variable.strip()] = (declaration.end(), None)
+        for use in uses:
+            receiver, short = use.groups()
+            if short not in shared:
+                continue
+            kind = None
+            if receiver in assignments:
+                position, kind = assignments[receiver]
+                if use.start() < position:
+                    kind = None
+            elif receiver and len(evidence[receiver]) == 1:
+                kind = next(iter(evidence[receiver]))
+            elif not receiver:
+                chain = re.search(CALL_RESULT.pattern + r"\s*$", block[:use.start()])
+                if chain:
+                    kind = result_namespace(chain)
+            if kind is None and short == "GetType":
+                flag = re.match(r"\s*\)\s*(?:&|==|~=)\s*(EFFECT_TYPE_|TYPE_)", block[use.end():])
+                if flag:
+                    kind = "Effect" if flag[1] == "EFFECT_TYPE_" else "Card"
+            qualified = f"{kind}.{short}"
+            key = qualified if qualified in shared[short] else short
+            lines.setdefault(key, []).append(bisect_right(breaks, offset + use.start()))
+    for hits in lines.values():
+        hits.sort()
+    return lines
+
+
+def extract_api_calls(code: str, api_names: set[str], method_names: dict[str, list[str]],
+                      shared_lines: dict[str, list[int]] | None = None) -> list[str]:
     calls: set[str] = set()
-    for namespace, short in DOT_CALL_RE.findall(script):
+    for namespace, short in DOT_CALL_RE.findall(code):
         namespace = {"aux": "Auxiliary", "RD": "RushDuel"}.get(namespace, namespace)
         name = f"{namespace}.{short}"
         if name in api_names:
             calls.add(name)
-    for short in COLON_CALL_RE.findall(script):
-        for name in method_names.get(short, []):
-            calls.add(name)
+    for short in COLON_CALL_RE.findall(code):
+        names = method_names.get(short, [])
+        if len(names) == 1:
+            calls.add(names[0])
+    if shared_lines is None:
+        shared_lines = shared_method_lines(code, method_names)
+    calls.update(name for name, hits in shared_lines.items() if hits and name in api_names)
+    calls.update(name for name in GLOBAL_CALL_RE.findall(code) if name in api_names)
     return sorted(calls)
 
 
-def extract_script_constants(script: str) -> list[str]:
-    code = "\n".join(line.split("--", 1)[0] for line in script.splitlines())
-    return sorted(set(SCRIPT_CONSTANT_RE.findall(code)))
+def extract_script_constants(code: str) -> list[str]:
+    return sorted(set(SCRIPT_CONSTANT_RE.findall(lua_code(code))))
 
 
 def split_api_name(name: str) -> tuple[str, str]:
@@ -239,7 +346,7 @@ def split_api_name(name: str) -> tuple[str, str]:
 
 def api_link(name: str, rush_names: set[str] | None = None) -> str:
     namespace, short = split_api_name(name)
-    prefix = "/rush" if rush_names and name in rush_names else ""
+    prefix = "/rush" if namespace == "RushDuel" or (rush_names and name in rush_names) else ""
     return f"{prefix}/api/functions/{safe_filename(namespace)}/{safe_filename(short)}"
 
 
@@ -290,19 +397,25 @@ def call_patterns(name: str) -> list[re.Pattern[str]]:
             rf"\b{re.escape(namespace)}\s*\.\s*{escaped_short}\b",
         ])
     elif namespace == "Global":
-        patterns.append(rf"\b{escaped_short}\b")
+        patterns.append(rf"(?<![\w.:]){escaped_short}\s*\(")
     else:
         patterns.append(rf"\b{escaped_name}\b")
 
     return [re.compile(pattern) for pattern in patterns]
 
 
-def extract_call_snippet(script: str, name: str) -> str:
+def extract_call_snippet(script: str, name: str, code: str | None = None,
+                         shared_lines: dict[str, list[int]] | None = None) -> str:
     patterns = call_patterns(name)
     lines = script.splitlines()
-    for index, line in enumerate(lines):
-        if not any(pattern.search(line) for pattern in patterns):
-            continue
+    code = lua_code(script) if code is None else code
+    if shared_lines is None and split_api_name(name)[0] in {"Card", "Effect", "Group"}:
+        shared_lines = shared_method_lines(code, load_api_names()[1])
+    if shared_lines is not None and name in shared_lines:
+        indices = shared_lines[name]
+    else:
+        indices = (i for i, line in enumerate(code.splitlines()) if any(p.search(line) for p in patterns))
+    for index in indices:
         start = max(0, index - USAGE_SNIPPET_CONTEXT)
         end = min(len(lines), index + USAGE_SNIPPET_CONTEXT + 1)
         snippet = "\n".join(lines[start:end]).strip("\n")
@@ -312,7 +425,11 @@ def extract_call_snippet(script: str, name: str) -> str:
     return ""
 
 
-def count_api_calls(script: str, name: str) -> int:
+def count_api_calls(script: str, name: str, shared_lines: dict[str, list[int]] | None = None) -> int:
+    if shared_lines is None and split_api_name(name)[0] in {"Card", "Effect", "Group"}:
+        shared_lines = shared_method_lines(script, load_api_names()[1])
+    if shared_lines is not None and name in shared_lines:
+        return len(shared_lines[name])
     return sum(len(pattern.findall(script)) for pattern in call_patterns(name))
 
 
@@ -346,6 +463,40 @@ def api_page_path(name: str, format: str = "standard") -> Path:
     return root / "api" / "functions" / safe_filename(namespace) / f"{safe_filename(short)}.md"
 
 
+def rush_helper_callers(payload: dict) -> dict[str, dict[str, tuple[str, int, str]]]:
+    """Find explicit helper references inside the active bootstrap definitions."""
+    definitions = {}
+    names = {doc["name"] for doc in payload["functions"]}
+    for doc in payload["functions"]:
+        src = doc["source_files"][0]
+        definitions[src["path"], src["line"]] = doc["name"]
+    callers: dict[str, dict[str, tuple[str, int, str]]] = {}
+    tokens = re.compile(r"\b(?:function|if|do|repeat|end|until)\b|\b(?:RD|RushDuel)\s*\.\s*(\w+)")
+    for path in payload["metadata"]["source_files"]:
+        source = read_text(WORKSPACE / path)
+        raw_lines = source.splitlines()
+        caller = None
+        depth = 0
+        for line_num, line in enumerate(lua_code(source).splitlines(), 1):
+            if not caller:
+                caller = definitions.get((path, line_num))
+                if not caller:
+                    continue
+            for token in tokens.finditer(line):
+                if token[1]:
+                    target = f"RushDuel.{token[1]}"
+                    if target in names and target != caller:
+                        callers.setdefault(target, {}).setdefault(caller, (path, line_num, raw_lines[line_num - 1].strip()))
+                elif token[0] in {"end", "until"}:
+                    depth -= 1
+                    if depth == 0:
+                        caller = None
+                        break
+                else:
+                    depth += 1
+    return callers
+
+
 def tutorial_links_by_function(format: str = "standard") -> dict[str, list[tuple[str, str]]]:
     """Connect explicitly linked APIs back to their authored learning pages."""
     prefix = "/rush/api/functions/" if format == "rush" else "/api/functions/"
@@ -369,6 +520,7 @@ def append_api_usage_sections(examples: list[dict[str, object]], featured_ids: s
     api_payload = json.loads(read_text(generated / "api_functions.generated.json"))
     usage = usage_by_function(examples)
     tutorials = tutorial_links_by_function(format)
+    callers = rush_helper_callers(api_payload) if format == "rush" else {}
 
     for doc in api_payload["functions"]:
         name = str(doc["name"])
@@ -390,28 +542,37 @@ def append_api_usage_sections(examples: list[dict[str, object]], featured_ids: s
         lines.extend([
             "## Used By",
             "",
-            "Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`." if format == "rush" else "Generated from the local `Scripts/` folder and `cards.cdb`.",
-            "",
         ])
+        short = doc["short_name"]
+        if examples and name in examples[0]["_shared_lines"]:
+            lines.extend([f"Shared method names are attributed using the namespace or evidence of the receiver's type "
+                          f"in the Lua source. [Search all uses of `{short}`, including unresolved receivers]"
+                          f"(/tools/script-explorer?format={format}&mode=code&q={short}).", ""])
 
         if not items:
-            lines.extend(
-                [
-                    "No indexed local card script currently calls this function.",
-                    "",
-                    "This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.",
-                ]
-            )
+            matching_callers = callers.get(name, {})
+            if matching_callers:
+                caller, (path, line, excerpt) = next(iter(matching_callers.items()))
+                lines.extend([
+                    f"The Rush library uses this helper inside [`{caller}`]({api_link(caller)}).",
+                    "", "```lua", code_block(excerpt), "```", "",
+                    f"[Read the call in {Path(path).name}]({github_script_url(path)}#L{line})",
+                ])
+                other_callers = list(matching_callers)[1:]
+                if other_callers:
+                    lines.extend(["", "Also used by " + ", ".join(
+                        f"[`{other}`]({api_link(other)})" for other in other_callers) + "."])
+            else:
+                lines.append(f"The {format.title()} card-script index contains no direct reference to `{name}`.")
         else:
-            lines.extend(
-                [
-                    f"- Detected in **{len(items)}** indexed script(s).",
-                    f"- Search this function in the [Script Explorer](/tools/script-explorer?format={format}&mode=code&q={name}) with `{name}`.",
-                    "",
-                    "| Card | ID | Script | Detected Calls |",
-                    "| --- | ---: | --- | ---: |",
-                ]
-            )
+            count = len(items)
+            noun = "script" if count == 1 else "scripts"
+            lines.extend([f"[Explore {count:,} {format.title()} card {noun} referencing `{name}`]"
+                          f"(/tools/script-explorer?format={format}&mode=code&q={name}).", ""])
+            fold_table = count > 3
+            if fold_table:
+                lines.extend([f"::: details Browse {min(count, USAGE_TABLE_LIMIT)} matching cards", ""])
+            lines.extend(["| Card | ID | Script | References |", "| --- | ---: | --- | ---: |"])
             for item in items[:USAGE_TABLE_LIMIT]:
                 card_id = int(item["id"])
                 card_name = markdown_table_escape(str(item["name"]))
@@ -421,16 +582,16 @@ def append_api_usage_sections(examples: list[dict[str, object]], featured_ids: s
                     else card_name
                 )
                 script_path = str(item["script"])
-                detected_calls = count_api_calls(str(item["_script_text"]), name)
+                detected_calls = count_api_calls(str(item["_script_code"]), name, item["_shared_lines"])
                 lines.append(
                     f"| {card_label} | `{card_id}` | [{markdown_table_escape(script_path)}]({github_script_url(script_path)}) | {detected_calls} |"
                 )
-            if len(items) > USAGE_TABLE_LIMIT:
-                lines.append(f"| ...and {len(items) - USAGE_TABLE_LIMIT} more |  |  |  |")
+            if fold_table:
+                lines.extend(["", ":::"])
 
             snippet_entries: list[tuple[dict[str, object], str]] = []
             for item in items:
-                snippet = extract_call_snippet(str(item["_script_text"]), name)
+                snippet = extract_call_snippet(str(item["_script_text"]), name, str(item["_script_code"]), item["_shared_lines"])
                 if snippet:
                     snippet_entries.append((item, snippet))
                 if len(snippet_entries) >= USAGE_SNIPPET_LIMIT:
@@ -509,13 +670,18 @@ def sync_api_reference(format: str = "standard") -> None:
         write_api_overview()
 
 
-def tutorial_card_ids(format: str = "standard") -> set[int]:
+def linked_example_ids(format: str = "standard") -> set[int]:
     folder = "rush-cards" if format == "rush" else "cards"
     pattern = re.compile(r"/examples/" + folder + r"/(\d+)")
-    return {int(card_id)
-            for section in (DOCS_DIR / "learn", DOCS_DIR / "guides")
-            for page in section.glob("*.md")
-            for card_id in pattern.findall(read_text(page))}
+    ids = {int(card_id)
+           for section in (DOCS_DIR / "learn", DOCS_DIR / "guides")
+           for page in section.glob("*.md")
+           for card_id in pattern.findall(read_text(page))}
+    data = DOCS_DIR / "public" / "data"
+    published = (data / "rush" if format == "rush" else data) / "featured-card-ids.json"
+    if published.is_file():
+        ids.update(json.loads(read_text(published)))
+    return ids
 
 
 def scan_examples(format: str = "standard") -> tuple[list[dict[str, object]], list[dict[str, object]]]:
@@ -538,14 +704,18 @@ def scan_examples(format: str = "standard") -> tuple[list[dict[str, object]], li
             card_id,
             CardRecord(card_id, f"Card {card_id}", "", 0, 0, 0, 0, 0, 0, 0),
         )
-        calls = extract_api_calls(script, api_names, method_names)
-        constants = extract_script_constants(script)
+        code = lua_code(script)
+        shared_lines = shared_method_lines(code, method_names)
+        unresolved = sorted(name for name, hits in shared_lines.items() if hits and "." not in name)
+        calls = extract_api_calls(code, api_names, method_names, shared_lines)
+        constants = extract_script_constants(code)
         examples.append(
             {
                 "id": card.id,
                 "format": format,
                 "name": card.name,
                 "script": script_path.relative_to(WORKSPACE).as_posix(),
+                **({"missing_card_data": True} if card_id not in cards else {}),
                 "type": card.type,
                 "atk": card.atk,
                 "def": card.defense,
@@ -557,12 +727,15 @@ def scan_examples(format: str = "standard") -> tuple[list[dict[str, object]], li
                 "card_type_labels": labels_from_mask(card.type, RUSH_TYPE_LABELS if format == "rush" else TYPE_LABELS),
                 "category_labels": category_labels_from_mask(card.category),
                 "api_calls": calls,
+                **({"unresolved_methods": unresolved} if unresolved else {}),
                 "api_links": {name: api_link(name, rush_names) for name in calls} if format == "rush" else {},
                 "script_constants": constants,
                 "script_length": len(script),
                 "desc_length": len(card.desc),
                 "_desc": card.desc,
                 "_script_text": script,
+                "_script_code": code,
+                "_shared_lines": shared_lines,
             }
         )
 
@@ -576,9 +749,9 @@ def scan_examples(format: str = "standard") -> tuple[list[dict[str, object]], li
             int(item["id"]),
         ),
     )[:EXAMPLE_LIMIT]
-    # A lesson's full-card link must survive changes in featured-page ranking.
+    # Keep lesson links and previously published URLs when the ranking changes.
     featured_ids = {int(item["id"]) for item in featured}
-    required_ids = tutorial_card_ids(format) - featured_ids
+    required_ids = linked_example_ids(format) - featured_ids
     featured.extend(item for item in examples if int(item["id"]) in required_ids)
     return examples, featured
 
@@ -692,7 +865,7 @@ def write_examples(format: str = "standard") -> tuple[list[dict[str, object]], l
         "- Constant usage index: `/data/constant-usage.json`",
         f"- Interactive search: [Script Explorer](/tools/script-explorer?format={format})",
         "",
-        "The featured pages are selected from scripts with many detected API calls and card text available. The Script Explorer can search the full local script set by card ID, card name, script path, detected API function, or named Lua constant.",
+        "Browse scripts with many detected API calls, examples used in lessons, and previously featured cards. Search the full collection in Script Explorer by card ID, name, script path, Lua function, or constant.",
         "",
         "## Case Studies",
         "",

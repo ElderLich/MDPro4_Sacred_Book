@@ -5,12 +5,12 @@ Alias: `RD.AddPrimeSummonProcedure`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.AddPrimeSummonProcedure(any card, any desc, any attack, any filter) -> any
+RushDuel.AddPrimeSummonProcedure(card, desc, attack, filter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a one-Tribute Normal Summon procedure for a Level 7 or higher monster. The optional filter limits eligible Tributes and this procedure sets the summoned monster's base ATK to attack.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加解放1只的妥协召唤手续 (改变原本攻击力)
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `attack` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:175`
+[`Rush/Utilities/RDSummon.lua:175`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L175)
 
 ```lua
 function RushDuel.AddPrimeSummonProcedure(card, desc, attack, filter)
@@ -41,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 11 Rush card scripts referencing `RushDuel.AddPrimeSummonProcedure`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddPrimeSummonProcedure).
 
-- Detected in **11** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddPrimeSummonProcedure) with `RushDuel.AddPrimeSummonProcedure`.
+::: details Browse 11 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Prime Dian Keto | `120257007` | [Rush/Scripts/c120257007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257007.lua) | 1 |
 | Prime Claw Girl | `120257004` | [Rush/Scripts/c120257004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257004.lua) | 1 |
@@ -59,6 +48,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Behemoth the King of All Animals | `120238002` | [Rush/Scripts/c120238002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238002.lua) | 1 |
 | Mean Mutt Sacred Prime Shiba | `120264011` | [Rush/Scripts/c120264011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264011.lua) | 1 |
 | Prime Tractiger | `120257005` | [Rush/Scripts/c120257005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257005.lua) | 1 |
+
+:::
 
 ## Script Examples
 

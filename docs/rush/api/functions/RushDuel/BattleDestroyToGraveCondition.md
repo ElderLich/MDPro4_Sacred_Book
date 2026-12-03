@@ -5,24 +5,17 @@ Alias: `RD.BattleDestroyToGraveCondition`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.BattleDestroyToGraveCondition(any condition) -> any
+RushDuel.BattleDestroyToGraveCondition(condition)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns an event condition that requires the handler to remain related to battle and its battle target to be a monster in the GY. A supplied condition must also pass.
 
-## Parameters
-
-- `condition` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDContinuous.lua:96`
+[`Rush/Utilities/RDContinuous.lua:96`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L96)
 
 ```lua
 function RushDuel.BattleDestroyToGraveCondition(condition)
@@ -36,8 +29,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.ContinuousBattleDestroyToGrave`](/rush/api/functions/RushDuel/ContinuousBattleDestroyToGrave).
 
-No indexed local card script currently calls this function.
+```lua
+e1:SetCondition(RushDuel.BattleDestroyToGraveCondition(condition))
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDContinuous.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L89)

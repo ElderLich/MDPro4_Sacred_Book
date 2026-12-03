@@ -21,16 +21,15 @@ Returns a shifted left by b bits.
 
 ## Source
 
-- `Utilities/utility.lua:24`
+- [`Utilities/utility.lua:24`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L24)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 6 Standard card scripts referencing `bit.lshift`](/tools/script-explorer?format=standard&mode=code&q=bit.lshift).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=bit.lshift) with `bit.lshift`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Salamangreat Sunlight Wolf | `87871125` | [Scripts/c87871125.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87871125.lua) | 1 |
 | Flash Charge Dragon | `95372220` | [Scripts/c95372220.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95372220.lua) | 1 |
@@ -38,6 +37,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cairngorgon, Antiluminescent Knight | `21501505` | [Scripts/c21501505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21501505.lua) | 1 |
 | Vampire Duke | `58947797` | [Scripts/c58947797.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58947797.lua) | 1 |
 | Gouki Thunder Ogre | `30010480` | [Scripts/c30010480.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30010480.lua) | 2 |
+
+:::
 
 ## Script Examples
 

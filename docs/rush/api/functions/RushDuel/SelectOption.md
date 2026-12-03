@@ -15,8 +15,8 @@ The default is implemented as value or index: both nil and false use the origina
 
 ## Parameters
 
-- `player` `int`: Selecting player, 0 or 1.
-- `...` `table`: Each option is {available, description, value}; value may be omitted.
+- `player` `int` — Selecting player, 0 or 1.
+- `...` `table` — Each option is {available, description, value}; value may be omitted.
 
 ## Returns
 
@@ -24,7 +24,9 @@ The default is implemented as value or index: both nil and false use the origina
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:59`
+[`Rush/Utilities/RDFunction.lua:59`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L59)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.SelectOption(player, ...)
@@ -47,6 +49,8 @@ function RushDuel.SelectOption(player, ...)
 end
 ```
 
+:::
+
 ## Guided Examples
 
 Learn how to use this function in context:
@@ -55,12 +59,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 7 Rush card scripts referencing `RushDuel.SelectOption`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectOption).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectOption) with `RushDuel.SelectOption`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [The Eye of Timaeus](/examples/rush-cards/120285065) | `120285065` | [Rush/Scripts/c120285065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285065.lua) | 1 |
 | Card 120313019 | `120313019` | [Rush/Scripts/c120313019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120313019.lua) | 1 |
@@ -69,6 +72,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Voidvelg Stork | `120300001` | [Rush/Scripts/c120300001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300001.lua) | 1 |
 | Speed Trooper | `120301061` | [Rush/Scripts/c120301061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301061.lua) | 1 |
 | Card 120313067 | `120313067` | [Rush/Scripts/c120313067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120313067.lua) | 1 |
+
+:::
 
 ## Script Examples
 

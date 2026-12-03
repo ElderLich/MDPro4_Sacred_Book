@@ -5,12 +5,12 @@ Alias: `RD.ActionOnNextSelfDrawPhaseEnd`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.ActionOnNextSelfDrawPhaseEnd(any hint, any e, any player, any operation) -> any
+RushDuel.ActionOnNextSelfDrawPhaseEnd(hint, e, player, operation)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Shows a player hint and schedules operation for the end of that player's next Draw Phase. The listener passes the usual event arguments and resets after running.
 
 ### Upstream source comment
 
@@ -18,20 +18,12 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 下次自己的抽卡阶段结束时追加处理
 ```
 
-## Parameters
-
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `operation` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:627`
+[`Rush/Utilities/RDAction.lua:627`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L627)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.ActionOnNextSelfDrawPhaseEnd(hint, e, player, operation)
@@ -52,14 +44,13 @@ function RushDuel.ActionOnNextSelfDrawPhaseEnd(hint, e, player, operation)
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.ActionOnNextSelfDrawPhaseEnd`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ActionOnNextSelfDrawPhaseEnd).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ActionOnNextSelfDrawPhaseEnd) with `RushDuel.ActionOnNextSelfDrawPhaseEnd`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Card 120313019 | `120313019` | [Rush/Scripts/c120313019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120313019.lua) | 1 |
 

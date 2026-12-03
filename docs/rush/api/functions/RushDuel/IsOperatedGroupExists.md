@@ -5,32 +5,34 @@ Alias: `RD.IsOperatedGroupExists`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.IsOperatedGroupExists(any filter, any count, any expect) -> any
+RushDuel.IsOperatedGroupExists([function filter], [int count], [Card|Group|nil expect]) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-额外条件: 最后的操作是否包含某种卡
-```
+Tests the Group from the most recent core operation. Read it immediately after that operation. Pass a location check in filter when the outcome depends on where a card ended up.
 
 ## Parameters
 
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `expect` `any`: Type and behavior are not yet reviewed; see the source.
+- `filter` `function` (optional) — Predicate tested on each operated Card. Omit it to skip the check entirely.
+- `count` `int` (optional) — Minimum required matches when a predicate is supplied.
+- `expect` `Card|Group|nil` (optional) — Cards excluded from the matches.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: True if filter is nil, otherwise the result of Group.IsExists.
+
+## Example
+
+```lua
+-- Sevens Road Witch (c120115001.lua) checks its Special Summon result first,
+-- then checks that the operated Group contains its named monster.
+local summoned_named_card=RD.IsOperatedGroupExists(cm.exfilter,1,nil)
+```
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:426`
+[`Rush/Utilities/RDCondition.lua:426`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L426)
 
 ```lua
 function RushDuel.IsOperatedGroupExists(filter, count, expect)
@@ -40,16 +42,15 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 17 Rush card scripts referencing `RushDuel.IsOperatedGroupExists`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsOperatedGroupExists).
 
-- Detected in **17** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsOperatedGroupExists) with `RushDuel.IsOperatedGroupExists`.
+::: details Browse 17 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Abyssal Dragon Lord Abyss Poseidra \[L\]](/examples/rush-cards/120239013) | `120239013` | [Rush/Scripts/c120239013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239013.lua) | 1 |
-| [Curse of the Magiclad Dragon](/examples/rush-cards/120304061) | `120304061` | [Rush/Scripts/c120304061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304061.lua) | 1 |
 | [Star Protector Recapture](/examples/rush-cards/120306063) | `120306063` | [Rush/Scripts/c120306063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306063.lua) | 1 |
+| [Curse of the Magiclad Dragon](/examples/rush-cards/120304061) | `120304061` | [Rush/Scripts/c120304061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304061.lua) | 1 |
 | Celeb Rose Warlock | `120254046` | [Rush/Scripts/c120254046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254046.lua) | 1 |
 | Machine Inspector | `120257057` | [Rush/Scripts/c120257057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257057.lua) | 1 |
 | Constructor Sentry Dragline | `120247042` | [Rush/Scripts/c120247042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120247042.lua) | 1 |
@@ -65,6 +66,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Volcano Black Dragon | `120283041` | [Rush/Scripts/c120283041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283041.lua) | 1 |
 | Space Resonance | `120260019` | [Rush/Scripts/c120260019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260019.lua) | 1 |
 
+:::
+
 ## Script Examples
 
 ### Abyssal Dragon Lord Abyss Poseidra [L] (`120239013`)
@@ -79,18 +82,6 @@ Source: [Rush/Scripts/c120239013.lua](https://github.com/ElderLich/MDPro4_Sacred
 	else
 ```
 
-### Curse of the Magiclad Dragon (`120304061`)
-
-Source: [Rush/Scripts/c120304061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304061.lua)
-
-```lua
-		if Duel.SendtoGrave(g,REASON_EFFECT)~=0 then
-			if RD.CanSelectAndSpecialSummon(aux.Stringid(m,1),aux.NecroValleyFilter(cm.spfilter),tp,LOCATION_GRAVE,0,1,2,nil,e,POS_FACEUP_DEFENSE,true)~=0
-				and RD.IsOperatedGroupExists(cm.exfilter,1,nil) then
-				local filter=RD.Filter(cm.posfilter,e,tp)
-				RD.CanSelectAndDoAction(aux.Stringid(m,2),HINTMSG_SET,filter,tp,0,LOCATION_MZONE,1,1,nil,function(sg)
-```
-
 ### Star Protector Recapture (`120306063`)
 
 Source: [Rush/Scripts/c120306063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306063.lua)
@@ -101,4 +92,16 @@ Source: [Rush/Scripts/c120306063.lua](https://github.com/ElderLich/MDPro4_Sacred
 			and RD.IsOperatedGroupExists(cm.exfilter,1,nil)
 			and RD.CanSelectAndSpecialSummon(aux.Stringid(m,1),aux.NecroValleyFilter(cm.spfilter),tp,LOCATION_GRAVE,0,1,1,nil,e,POS_FACEUP)~=0 then
 			local tc=Duel.GetOperatedGroup():GetFirst()
+```
+
+### Curse of the Magiclad Dragon (`120304061`)
+
+Source: [Rush/Scripts/c120304061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304061.lua)
+
+```lua
+		if Duel.SendtoGrave(g,REASON_EFFECT)~=0 then
+			if RD.CanSelectAndSpecialSummon(aux.Stringid(m,1),aux.NecroValleyFilter(cm.spfilter),tp,LOCATION_GRAVE,0,1,2,nil,e,POS_FACEUP_DEFENSE,true)~=0
+				and RD.IsOperatedGroupExists(cm.exfilter,1,nil) then
+				local filter=RD.Filter(cm.posfilter,e,tp)
+				RD.CanSelectAndDoAction(aux.Stringid(m,2),HINTMSG_SET,filter,tp,0,LOCATION_MZONE,1,1,nil,function(sg)
 ```

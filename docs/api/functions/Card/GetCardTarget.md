@@ -20,22 +20,22 @@ Returns a Group containing all persistent card targets currently recorded on c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3595`
+- [`libcard.cpp:3595`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3595)
+- [`Define/def.lua:994`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L994)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 15 Standard card scripts referencing `Card.GetCardTarget`](/tools/script-explorer?format=standard&mode=code&q=Card.GetCardTarget).
 
-- Detected in **15** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetCardTarget) with `Card.GetCardTarget`.
+::: details Browse 15 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dark General Freed | `70676581` | [Scripts/c70676581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70676581.lua) | 1 |
 | Miracle Fertilizer | `44887817` | [Scripts/c44887817.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44887817.lua) | 1 |
-| Ancient Gear Engineer | `1953925` | [Scripts/c1953925.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1953925.lua) | 1 |
 | Freed the Matchless General | `49681811` | [Scripts/c49681811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49681811.lua) | 1 |
 | Number 66: Master Key Beetle | `76067258` | [Scripts/c76067258.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76067258.lua) | 2 |
+| Ancient Gear Engineer | `1953925` | [Scripts/c1953925.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1953925.lua) | 1 |
 | Doom Shaman | `94944637` | [Scripts/c94944637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94944637.lua) | 1 |
 | Il Blud | `70595331` | [Scripts/c70595331.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70595331.lua) | 1 |
 | Ryu Senshi | `49868263` | [Scripts/c49868263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49868263.lua) | 1 |
@@ -46,6 +46,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Obsidian Dragon | `90464188` | [Scripts/c90464188.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90464188.lua) | 1 |
 | Frontier Wiseman | `38742075` | [Scripts/c38742075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38742075.lua) | 1 |
 | Fiend Skull Dragon | `66235877` | [Scripts/c66235877.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66235877.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -73,14 +75,14 @@ end
 function c44887817.desop(e,tp,eg,ep,ev,re,r,rp)
 ```
 
-### Ancient Gear Engineer (`1953925`)
+### Freed the Matchless General (`49681811`)
 
-Source: [Scripts/c1953925.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1953925.lua)
+Source: [Scripts/c49681811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49681811.lua)
 
 ```lua
-function c1953925.distg(e,c)
-	if not c:IsType(TYPE_TRAP) or c:GetCardTargetCount()==0 then return false end
+function c49681811.distg(e,c)
+	if not c:IsType(TYPE_SPELL) or c:GetCardTargetCount()==0 then return false end
 	return c:GetCardTarget():IsContains(e:GetHandler())
 end
-function c1953925.disop(e,tp,eg,ep,ev,re,r,rp)
+function c49681811.disop(e,tp,eg,ep,ev,re,r,rp)
 ```

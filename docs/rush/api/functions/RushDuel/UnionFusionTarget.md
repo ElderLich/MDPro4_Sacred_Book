@@ -5,12 +5,12 @@ Alias: `RD.UnionFusionTarget`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.UnionFusionTarget(any e, any tp, any eg, any ep, any ev, any re, any r, any rp, any chk, any c) -> any
+RushDuel.UnionFusionTarget(e, tp, eg, ep, ev, re, r, rp, chk, c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Selects eligible face-up materials across your field, accounting for the Extra Deck zone they free. Stores the nonempty Group on the effect and returns true, or returns false for an empty selection.
 
 ### Upstream source comment
 
@@ -18,26 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 同盟融合术: 对象
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `eg` `any`: Type and behavior are not yet reviewed; see the source.
-- `ep` `any`: Type and behavior are not yet reviewed; see the source.
-- `ev` `any`: Type and behavior are not yet reviewed; see the source.
-- `re` `any`: Type and behavior are not yet reviewed; see the source.
-- `r` `any`: Type and behavior are not yet reviewed; see the source.
-- `rp` `any`: Type and behavior are not yet reviewed; see the source.
-- `chk` `any`: Type and behavior are not yet reviewed; see the source.
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:343`
+[`Rush/Utilities/RDFusion.lua:343`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L343)
 
 ```lua
 function RushDuel.UnionFusionTarget(e, tp, eg, ep, ev, re, r, rp, chk, c)
@@ -57,8 +41,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.EnableUnionFusion`](/rush/api/functions/RushDuel/EnableUnionFusion).
 
-No indexed local card script currently calls this function.
+```lua
+e:SetTarget(RushDuel.UnionFusionTarget)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFusion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L317)

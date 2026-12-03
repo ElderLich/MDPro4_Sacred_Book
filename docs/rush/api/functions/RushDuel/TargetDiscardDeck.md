@@ -5,12 +5,12 @@ Alias: `RD.TargetDiscardDeck`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.TargetDiscardDeck(any player, any count) -> any
+RushDuel.TargetDiscardDeck(player, count)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Stores the player and number of cards to send from the Deck, and declares CATEGORY_DECKDES. RD.DiscardDeck() performs the movement during resolution.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDTarget.lua`. Its argument names are extracted fr
 对玩家效果: 盲堆 - 对象
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDTarget.lua:23`
+[`Rush/Utilities/RDTarget.lua:23`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDTarget.lua#L23)
 
 ```lua
 function RushDuel.TargetDiscardDeck(player, count)
@@ -41,12 +33,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 17 Rush card scripts referencing `RushDuel.TargetDiscardDeck`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.TargetDiscardDeck).
 
-- Detected in **17** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.TargetDiscardDeck) with `RushDuel.TargetDiscardDeck`.
+::: details Browse 17 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Insect Taurus](/examples/rush-cards/120300060) | `120300060` | [Rush/Scripts/c120300060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300060.lua) | 1 |
 | Tama Tama Gachance | `120109053` | [Rush/Scripts/c120109053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109053.lua) | 1 |
@@ -65,6 +56,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Meteor Larva | `120227019` | [Rush/Scripts/c120227019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227019.lua) | 1 |
 | Psychic Burial | `120160004` | [Rush/Scripts/c120160004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120160004.lua) | 1 |
 | Heat Hyena | `120183032` | [Rush/Scripts/c120183032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120183032.lua) | 1 |
+
+:::
 
 ## Script Examples
 

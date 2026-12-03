@@ -5,12 +5,12 @@ Alias: `RD.AddFuncFusionMaterial`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.AddFuncFusionMaterial(any codes, any funcs, any func) -> any
+RushDuel.AddFuncFusionMaterial(codes, funcs, func)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Appends one material-slot matcher. It calls func(candidate, fusionMonster, allowSubstitute, pool, selected) and rejects candidates affected by effect 6205579 even if the predicate accepts them.
 
 ### Upstream source comment
 
@@ -18,19 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合素材 - 条件
 ```
 
-## Parameters
-
-- `codes` `any`: Type and behavior are not yet reviewed; see the source.
-- `funcs` `any`: Type and behavior are not yet reviewed; see the source.
-- `func` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:83`
+[`Rush/Utilities/RDFusion.lua:83`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L83)
 
 ```lua
 function RushDuel.AddFuncFusionMaterial(codes, funcs, func)
@@ -42,8 +33,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.MakeFusionMaterial`](/rush/api/functions/RushDuel/MakeFusionMaterial).
 
-No indexed local card script currently calls this function.
+```lua
+RushDuel.AddFuncFusionMaterial(codes, funcs, val)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFusion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L68)
+
+Also used by [`RushDuel.AddMixFusionMaterial`](/rush/api/functions/RushDuel/AddMixFusionMaterial).

@@ -17,16 +17,16 @@ The callback is stored with the current reason player and is later called as f(e
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4891`
+- [`libduel.cpp:4891`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4891)
+- [`Define/def.lua:2191`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2191)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 91 Standard card scripts referencing `Duel.SetChainLimit`](/tools/script-explorer?format=standard&mode=code&q=Duel.SetChainLimit).
 
-- Detected in **91** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SetChainLimit) with `Duel.SetChainLimit`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 1 |
 | [Ultra Polymerization](/examples/cards/76647978) | `76647978` | [Scripts/c76647978.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76647978.lua) | 1 |
@@ -36,23 +36,24 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Phara the Primordial Goddess | `82344137` | [Scripts/c82344137.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82344137.lua) | 1 |
 | Borrelshroud Dragon | `66452432` | [Scripts/c66452432.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66452432.lua) | 1 |
 | Accesscode Talker | `86066372` | [Scripts/c86066372.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86066372.lua) | 2 |
-| Borreload Dragon | `31833038` | [Scripts/c31833038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31833038.lua) | 1 |
-| Sky Striker Mecha Modules - Multirole | `24010609` | [Scripts/c24010609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24010609.lua) | 1 |
-| Metaltronus | `64664373` | [Scripts/c64664373.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64664373.lua) | 1 |
 | King's Resonance | `17269895` | [Scripts/c17269895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17269895.lua) | 1 |
-| Infernoid Pirmais | `60551528` | [Scripts/c60551528.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60551528.lua) | 1 |
+| Borreload Dragon | `31833038` | [Scripts/c31833038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31833038.lua) | 1 |
+| Metaltronus | `64664373` | [Scripts/c64664373.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64664373.lua) | 1 |
 | Frozen Domain of the Ice Barrier | `35380371` | [Scripts/c35380371.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35380371.lua) | 1 |
+| Sky Striker Mecha Modules - Multirole | `24010609` | [Scripts/c24010609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24010609.lua) | 1 |
 | Attribute Rejection | `87465873` | [Scripts/c87465873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87465873.lua) | 1 |
+| Infernoid Pirmais | `60551528` | [Scripts/c60551528.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60551528.lua) | 1 |
 | Borrelguard Dragon | `68987122` | [Scripts/c68987122.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68987122.lua) | 1 |
-| Super Polymerization | `48130397` | [Scripts/c48130397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48130397.lua) | 1 |
 | Number S38: Titanic Galaxy | `16110708` | [Scripts/c16110708.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16110708.lua) | 1 |
 | Knight Armed Dragon, the Armored Knight Dragon | `98007437` | [Scripts/c98007437.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98007437.lua) | 1 |
+| Borreload Liberator Dragon | `27096833` | [Scripts/c27096833.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27096833.lua) | 1 |
+| Super Polymerization | `48130397` | [Scripts/c48130397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48130397.lua) | 1 |
+| Megalith Notrah Plura | `44293356` | [Scripts/c44293356.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44293356.lua) | 1 |
+| Gouki The Tyrant Ogre | `7782069` | [Scripts/c7782069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7782069.lua) | 1 |
 | Lovely Labrynth of the Silver Castle | `2347656` | [Scripts/c2347656.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2347656.lua) | 1 |
 | Uria, Lord of Searing Flames | `6007213` | [Scripts/c6007213.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6007213.lua) | 1 |
-| The Winged Dragon of Ra - Immortal Phoenix | `10000090` | [Scripts/c10000090.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000090.lua) | 1 |
-| Borreload Liberator Dragon | `27096833` | [Scripts/c27096833.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27096833.lua) | 1 |
-| Megalith Notrah Plura | `44293356` | [Scripts/c44293356.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44293356.lua) | 1 |
-| ...and 67 more |  |  |  |
+
+:::
 
 ## Script Examples
 

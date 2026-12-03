@@ -20,16 +20,14 @@ Sets the five stored dice-result slots; missing or out-of-range values are store
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5046`
+- [`libduel.cpp:5046`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5046)
+- [`Define/def.lua:3329`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3329)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Duel.SetDiceResult`](/tools/script-explorer?format=standard&mode=code&q=Duel.SetDiceResult).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SetDiceResult) with `Duel.SetDiceResult`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Number 67: Pair-a-Dice Smasher | `35772782` | [Scripts/c35772782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35772782.lua) | 1 |
 | That Six | `39454112` | [Scripts/c39454112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39454112.lua) | 1 |

@@ -22,16 +22,13 @@ Value helper for self-protection from effect destruction; it returns true when t
 
 ## Source
 
-- `Utilities/utility.lua:827`
+- [`Utilities/utility.lua:827`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L827)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.indsval`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.indsval).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.indsval) with `Auxiliary.indsval`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Pendulum Encore | `6992184` | [Scripts/c6992184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6992184.lua) | 1 |
 | Magical Mid-Breaker Field | `71650854` | [Scripts/c71650854.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71650854.lua) | 1 |

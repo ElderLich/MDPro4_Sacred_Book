@@ -5,12 +5,12 @@ Alias: `RD.SendOpponentHandToGrave`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.SendOpponentHandToGrave(any tp, any hint, any min, any max) -> any
+RushDuel.SendOpponentHandToGrave(tp, hint, min, max)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Lets tp choose a legal quantity, then sends that many randomly selected cards from the opponent's hand to the GY by effect. Returns the moved count or zero when the minimum cannot be met.
 
 ### Upstream source comment
 
@@ -18,20 +18,12 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 随机选对方的手卡送去墓地
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:317`
+[`Rush/Utilities/RDAction.lua:317`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L317)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.SendOpponentHandToGrave(tp, hint, min, max)
@@ -59,22 +51,25 @@ function RushDuel.SendOpponentHandToGrave(tp, hint, min, max)
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 7 Rush card scripts referencing `RushDuel.SendOpponentHandToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendOpponentHandToGrave).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendOpponentHandToGrave) with `RushDuel.SendOpponentHandToGrave`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Amusi Annoyance | `120249063` | [Rush/Scripts/c120249063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249063.lua) | 1 |
-| Void Intercept | `120227028` | [Rush/Scripts/c120227028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227028.lua) | 1 |
 | Frightening Fan Mail | `120217080` | [Rush/Scripts/c120217080.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217080.lua) | 1 |
+| Void Intercept | `120227028` | [Rush/Scripts/c120227028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227028.lua) | 1 |
 | Thestalos the Firestorm Monarch | `120248001` | [Rush/Scripts/c120248001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120248001.lua) | 1 |
 | Royal Rebel's Shout | `120140018` | [Rush/Scripts/c120140018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140018.lua) | 1 |
 | Traditional Tax | `120235063` | [Rush/Scripts/c120235063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235063.lua) | 1 |
 | Handsray Destleo | `120109012` | [Rush/Scripts/c120109012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109012.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -90,18 +85,6 @@ Source: [Rush/Scripts/c120249063.lua](https://github.com/ElderLich/MDPro4_Sacred
 end
 ```
 
-### Void Intercept (`120227028`)
-
-Source: [Rush/Scripts/c120227028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227028.lua)
-
-```lua
-end
-function cm.activate(e,tp,eg,ep,ev,re,r,rp)
-	if RD.SendOpponentHandToGrave(tp,aux.Stringid(m,1),1,1)~=0
-		and Duel.GetFieldGroupCount(tp,0,LOCATION_HAND)>=2 then
-		RD.CanDraw(aux.Stringid(m,2),1-tp,1,true)
-```
-
 ### Frightening Fan Mail (`120217080`)
 
 Source: [Rush/Scripts/c120217080.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217080.lua)
@@ -112,4 +95,16 @@ function cm.activate(e,tp,eg,ep,ev,re,r,rp)
 	local dam=RD.SendOpponentHandToGrave(tp,aux.Stringid(m,1),1,ct)*300
 	if dam>0 then
 		Duel.Damage(1-tp,dam,REASON_EFFECT)
+```
+
+### Void Intercept (`120227028`)
+
+Source: [Rush/Scripts/c120227028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227028.lua)
+
+```lua
+end
+function cm.activate(e,tp,eg,ep,ev,re,r,rp)
+	if RD.SendOpponentHandToGrave(tp,aux.Stringid(m,1),1,1)~=0
+		and Duel.GetFieldGroupCount(tp,0,LOCATION_HAND)>=2 then
+		RD.CanDraw(aux.Stringid(m,2),1-tp,1,true)
 ```

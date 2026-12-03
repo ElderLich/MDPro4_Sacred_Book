@@ -16,21 +16,23 @@ Sets whether the core's self-destruction check is disabled; omitting disable dis
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4917`
+- [`libduel.cpp:4917`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4917)
+- [`Define/def.lua:2384`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2384)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Duel.DisableSelfDestroyCheck`](/tools/script-explorer?format=standard&mode=code&q=Duel.DisableSelfDestroyCheck).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.DisableSelfDestroyCheck) with `Duel.DisableSelfDestroyCheck`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Cursed Copycat Noble Arms | `23249029` | [Scripts/c23249029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23249029.lua) | 2 |
 | Advanced Crystal Beast Ruby Carbuncle | `83575471` | [Scripts/c83575471.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83575471.lua) | 2 |
 | Mikanko Water Arabesque | `43527730` | [Scripts/c43527730.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43527730.lua) | 2 |
 | Decoy Dragon | `2732323` | [Scripts/c2732323.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2732323.lua) | 2 |
+
+:::
 
 ## Script Examples
 

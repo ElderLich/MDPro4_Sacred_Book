@@ -5,12 +5,12 @@ Alias: `RD.EnableContactFusion`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EnableContactFusion(any card, any desc) -> any
+RushDuel.EnableContactFusion(card, desc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an Extra Deck Fusion Summon procedure that uses face-up monsters you control and returns them to the Deck as its cost.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 可以进行接触融合术
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:253`
+[`Rush/Utilities/RDFusion.lua:253`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L253)
 
 ```lua
 function RushDuel.EnableContactFusion(card, desc)
@@ -50,12 +42,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 45 Rush card scripts referencing `RushDuel.EnableContactFusion`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableContactFusion).
 
-- Detected in **45** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableContactFusion) with `RushDuel.EnableContactFusion`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Invincible Millennium Golem](/examples/rush-cards/120310042) | `120310042` | [Rush/Scripts/c120310042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310042.lua) | 1 |
 | Voidvelg Beyond Probe | `120300031` | [Rush/Scripts/c120300031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300031.lua) | 1 |
@@ -81,7 +72,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Duordoll the Adorable Star | `120294043` | [Rush/Scripts/c120294043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294043.lua) | 1 |
 | Dark Matter Emperor Dragon | `120264038` | [Rush/Scripts/c120264038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264038.lua) | 1 |
 | Excutie Lumière Frontier | `120264048` | [Rush/Scripts/c120264048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264048.lua) | 1 |
-| ...and 21 more |  |  |  |
+
+:::
 
 ## Script Examples
 

@@ -20,16 +20,15 @@ Returns a Contact Fusion material operation that reveals face-down materials whe
 
 ## Source
 
-- `Utilities/procedure.lua:1729`
+- [`Utilities/procedure.lua:1729`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1729)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 23 Standard card scripts referencing `Auxiliary.ContactFusionSendToDeck`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.ContactFusionSendToDeck).
 
-- Detected in **23** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.ContactFusionSendToDeck) with `Auxiliary.ContactFusionSendToDeck`.
+::: details Browse 23 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Gladiator Beast Gaiodiaz | `90957527` | [Scripts/c90957527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90957527.lua) | 1 |
 | Gladiator Beast Gyzarus | `48156348` | [Scripts/c48156348.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48156348.lua) | 1 |
@@ -54,6 +53,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Elemental HERO Air Neos | `11502550` | [Scripts/c11502550.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11502550.lua) | 1 |
 | Elemental HERO Flare Neos | `81566151` | [Scripts/c81566151.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81566151.lua) | 1 |
 | Gladiator Beast Essedarii | `73285669` | [Scripts/c73285669.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73285669.lua) | 1 |
+
+:::
 
 ## Script Examples
 

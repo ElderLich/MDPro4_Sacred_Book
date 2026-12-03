@@ -5,12 +5,12 @@ Alias: `RD.GetRitualSummonData`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetRitualSummonData(any e, any tp, any pos, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any including_self, any self_leave, any except, any effect) -> any
+RushDuel.GetRitualSummonData(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, except, effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a feasibility boolean, a list of legal routes, the checking player and any required handler. Each route groups its material-granting effect (nil for the normal route), its candidate materials and the Extra Deck Ritual Monsters they can summon.
 
 ### Upstream source comment
 
@@ -18,29 +18,12 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 获取仪式素材与仪式怪兽
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-- `matfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `spfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `exfilter` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `including_self` `any`: Type and behavior are not yet reviewed; see the source.
-- `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
-- `except` `any`: Type and behavior are not yet reviewed; see the source.
-- `effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:224`
+[`Rush/Utilities/RDRitual.lua:224`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L224)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.GetRitualSummonData(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, except, effect)
@@ -83,10 +66,16 @@ function RushDuel.GetRitualSummonData(e, tp, pos, type, matfilter, spfilter, exf
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.IsCanRitualSummon`](/rush/api/functions/RushDuel/IsCanRitualSummon).
 
-No indexed local card script currently calls this function.
+```lua
+local ritualable = RushDuel.GetRitualSummonData(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, except)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L342)
+
+Also used by [`RushDuel.RitualOperation`](/rush/api/functions/RushDuel/RitualOperation), [`RushDuel.RitualSummon`](/rush/api/functions/RushDuel/RitualSummon), [`RushDuel.CanRitualSummon`](/rush/api/functions/RushDuel/CanRitualSummon).

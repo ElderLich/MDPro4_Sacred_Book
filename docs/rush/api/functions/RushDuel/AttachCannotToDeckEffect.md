@@ -5,12 +5,12 @@ Alias: `RD.AttachCannotToDeckEffect`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.AttachCannotToDeckEffect(any e, any card, any value, any desc, any reset, any forced) -> any
+RushDuel.AttachCannotToDeckEffect(e, card, value, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Grants card protection checked by Rush effects that would return it to the Deck or Extra Deck. A value of 1 blocks the move and a callback can restrict which effects it blocks. Returns the registered protection.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 不会因效果回到手卡
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:95`
+[`Rush/Utilities/RDAttach.lua:95`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L95)
 
 ```lua
 function RushDuel.AttachCannotToDeckEffect(e, card, value, desc, reset, forced)
@@ -43,12 +31,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.AttachCannotToDeckEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachCannotToDeckEffect).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachCannotToDeckEffect) with `RushDuel.AttachCannotToDeckEffect`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Lufer the Symbol of the Devils](/examples/rush-cards/120309059) | `120309059` | [Rush/Scripts/c120309059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309059.lua) | 1 |
 

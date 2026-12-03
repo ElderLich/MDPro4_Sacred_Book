@@ -27,16 +27,13 @@ EVENT_TO_GRAVE condition helper that checks whether the handler was previously c
 
 ## Source
 
-- `Utilities/utility.lua:794`
+- [`Utilities/utility.lua:794`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L794)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.dogcon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.dogcon).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.dogcon) with `Auxiliary.dogcon`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Noble Knight Joan | `18426196` | [Scripts/c18426196.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18426196.lua) | 1 |
 | Ice Hand | `95929069` | [Scripts/c95929069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95929069.lua) | 1 |

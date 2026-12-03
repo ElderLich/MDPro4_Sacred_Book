@@ -17,16 +17,15 @@ The cost releases a Level 7 or higher monster from the hand, or banishes a valid
 
 ## Source
 
-- `Utilities/utility.lua:941`
+- [`Utilities/utility.lua:941`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L941)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 6 Standard card scripts referencing `Auxiliary.AddUrsarcticSpSummonEffect`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddUrsarcticSpSummonEffect).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddUrsarcticSpSummonEffect) with `Auxiliary.AddUrsarcticSpSummonEffect`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Ursarctic Megatanus | `54700519` | [Scripts/c54700519.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54700519.lua) | 1 |
 | Ursarctic Megapolar | `28715905` | [Scripts/c28715905.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28715905.lua) | 1 |
@@ -34,6 +33,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ursarctic Miktanus | `55936191` | [Scripts/c55936191.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55936191.lua) | 1 |
 | Ursarctic Mikpolar | `29537493` | [Scripts/c29537493.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29537493.lua) | 1 |
 | Ursarctic Mikbilis | `81321206` | [Scripts/c81321206.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81321206.lua) | 1 |
+
+:::
 
 ## Script Examples
 

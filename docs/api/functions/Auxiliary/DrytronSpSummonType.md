@@ -20,16 +20,13 @@ Returns whether c is a Special Summon procedure monster, used by Drytron Special
 
 ## Source
 
-- `Utilities/utility.lua:1082`
+- [`Utilities/utility.lua:1082`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1082)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.DrytronSpSummonType`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DrytronSpSummonType).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DrytronSpSummonType) with `Auxiliary.DrytronSpSummonType`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Drytron Meteonis Quadrantids | `95209656` | [Scripts/c95209656.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95209656.lua) | 3 |
 | Drytron Nova | `94187078` | [Scripts/c94187078.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94187078.lua) | 3 |

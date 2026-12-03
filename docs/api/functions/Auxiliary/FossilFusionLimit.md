@@ -23,16 +23,15 @@ Special Summon restriction value for Fossil Fusion effects; allows Fossil Fusion
 
 ## Source
 
-- `Utilities/procedure.lua:2380`
+- [`Utilities/procedure.lua:2380`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2380)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Auxiliary.FossilFusionLimit`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.FossilFusionLimit).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.FossilFusionLimit) with `Auxiliary.FossilFusionLimit`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Fossil Machine Skull Buggy | `10040267` | [Scripts/c10040267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10040267.lua) | 1 |
 | Fossil Machine Skull Wagon | `83656563` | [Scripts/c83656563.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83656563.lua) | 1 |
@@ -42,6 +41,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Fossil Machine Skull Convoy | `57157964` | [Scripts/c57157964.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57157964.lua) | 1 |
 | Fossil Dragon Skullgios | `21225115` | [Scripts/c21225115.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21225115.lua) | 1 |
 | Fossil Warrior Skull Bone | `86520461` | [Scripts/c86520461.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86520461.lua) | 1 |
+
+:::
 
 ## Script Examples
 

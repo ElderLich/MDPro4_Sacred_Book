@@ -21,16 +21,14 @@ Checks whether player can send c to the Graveyard.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5061`
+- [`libduel.cpp:5061`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5061)
+- [`Define/def.lua:3443`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3443)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Duel.IsPlayerCanSendtoGrave`](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanSendtoGrave).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanSendtoGrave) with `Duel.IsPlayerCanSendtoGrave`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Evil★Twins Ki-sikil &amp; Lil-la | `62098216` | [Scripts/c62098216.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62098216.lua) | 2 |
 | Dogmatikamatrix | `35569555` | [Scripts/c35569555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35569555.lua) | 1 |

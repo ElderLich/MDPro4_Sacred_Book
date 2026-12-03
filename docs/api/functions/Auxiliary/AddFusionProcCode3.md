@@ -21,7 +21,7 @@ Registers a Fusion Material procedure requiring monsters with code1, code2, and 
 
 ## Source
 
-- `Utilities/procedure.lua:1214`
+- [`Utilities/procedure.lua:1214`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1214)
 
 ## Guided Examples
 
@@ -31,12 +31,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 19 Standard card scripts referencing `Auxiliary.AddFusionProcCode3`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCode3).
 
-- Detected in **19** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCode3) with `Auxiliary.AddFusionProcCode3`.
+::: details Browse 19 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | XYZ-Hyper Dragon Cannon | `75748977` | [Scripts/c75748977.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75748977.lua) | 1 |
 | ABC-Dragon Buster | `1561110` | [Scripts/c1561110.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1561110.lua) | 1 |
@@ -47,9 +46,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Elemental HERO Chaos Neos | `17032740` | [Scripts/c17032740.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17032740.lua) | 1 |
 | Armityle the Chaos Phantasm - Phantom of Fury | `60110982` | [Scripts/c60110982.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60110982.lua) | 1 |
 | Elemental HERO Tempest | `83121692` | [Scripts/c83121692.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83121692.lua) | 1 |
-| Cyberdark Dragon | `40418351` | [Scripts/c40418351.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40418351.lua) | 1 |
 | Elemental HERO Storm Neos | `49352945` | [Scripts/c49352945.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49352945.lua) | 1 |
 | XYZ-Dragon Cannon | `91998119` | [Scripts/c91998119.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91998119.lua) | 1 |
+| Cyberdark Dragon | `40418351` | [Scripts/c40418351.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40418351.lua) | 1 |
 | Elemental HERO Magma Neos | `78512663` | [Scripts/c78512663.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78512663.lua) | 1 |
 | Arcana Knight Joker | `6150044` | [Scripts/c6150044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6150044.lua) | 1 |
 | Armityle the Chaos Phantasm | `43378048` | [Scripts/c43378048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43378048.lua) | 1 |
@@ -57,6 +56,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Super Vehicroid Jumbo Drill | `36256625` | [Scripts/c36256625.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36256625.lua) | 1 |
 | Aqua Dragon | `86164529` | [Scripts/c86164529.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86164529.lua) | 1 |
 | Man-eating Black Shark | `80727036` | [Scripts/c80727036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80727036.lua) | 1 |
+
+:::
 
 ## Script Examples
 

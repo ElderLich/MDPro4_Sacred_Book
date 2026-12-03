@@ -29,7 +29,8 @@ end
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4909`
+- [`libduel.cpp:4909`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4909)
+- [`Define/def.lua:2320`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2320)
 
 ## Guided Examples
 
@@ -39,12 +40,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 19 Standard card scripts referencing `Duel.EquipComplete`](/tools/script-explorer?format=standard&mode=code&q=Duel.EquipComplete).
 
-- Detected in **19** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.EquipComplete) with `Duel.EquipComplete`.
+::: details Browse 19 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Shining Draw](/examples/cards/35906693) | `35906693` | [Scripts/c35906693.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35906693.lua) | 1 |
 | Power Tool Braver Dragon | `63265554` | [Scripts/c63265554.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63265554.lua) | 1 |
@@ -52,19 +52,21 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Sea Lancer | `22842214` | [Scripts/c22842214.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22842214.lua) | 1 |
 | Super Armored Robot Armed Black Iron "C" | `77754169` | [Scripts/c77754169.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77754169.lua) | 1 |
 | Sacred Noble Knight of King Artorigus | `10613952` | [Scripts/c10613952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10613952.lua) | 1 |
-| Therion Irregular | `75290703` | [Scripts/c75290703.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75290703.lua) | 1 |
-| Metalhold the Moving Blockade | `42237854` | [Scripts/c42237854.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42237854.lua) | 1 |
 | Jupiter the Power Patron of Destruction | `68231287` | [Scripts/c68231287.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68231287.lua) | 1 |
 | Arsenal Audit | `49652661` | [Scripts/c49652661.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49652661.lua) | 1 |
-| Gold Pride - Pin Baller | `28497830` | [Scripts/c28497830.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28497830.lua) | 1 |
+| Therion Irregular | `75290703` | [Scripts/c75290703.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75290703.lua) | 1 |
 | Artorigus, King of the Noble Knights | `21223277` | [Scripts/c21223277.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21223277.lua) | 1 |
-| Boot-Up Corporal - Command Dynamo | `938717` | [Scripts/c938717.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c938717.lua) | 1 |
+| Gold Pride - Pin Baller | `28497830` | [Scripts/c28497830.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28497830.lua) | 1 |
+| Metalhold the Moving Blockade | `42237854` | [Scripts/c42237854.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42237854.lua) | 1 |
 | Marincess Battle Ocean | `91027843` | [Scripts/c91027843.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91027843.lua) | 1 |
-| Dragunity Knight - Barcha | `25682811` | [Scripts/c25682811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25682811.lua) | 1 |
+| Boot-Up Corporal - Command Dynamo | `938717` | [Scripts/c938717.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c938717.lua) | 1 |
 | Phantasm Spiral Battle | `34302287` | [Scripts/c34302287.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34302287.lua) | 1 |
+| Dragunity Knight - Barcha | `25682811` | [Scripts/c25682811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25682811.lua) | 1 |
 | Sword Hunter | `51345461` | [Scripts/c51345461.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51345461.lua) | 1 |
 | Gilford the Legend | `69933858` | [Scripts/c69933858.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69933858.lua) | 1 |
 | Collected Power | `7565547` | [Scripts/c7565547.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7565547.lua) | 1 |
+
+:::
 
 ## Script Examples
 

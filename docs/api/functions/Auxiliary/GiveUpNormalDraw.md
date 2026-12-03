@@ -18,23 +18,22 @@ Makes tp give up the normal draw for the current Draw Phase by setting EFFECT_DR
 
 ## Source
 
-- `Utilities/utility.lua:1867`
+- [`Utilities/utility.lua:1867`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1867)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 17 Standard card scripts referencing `Auxiliary.GiveUpNormalDraw`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GiveUpNormalDraw).
 
-- Detected in **17** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.GiveUpNormalDraw) with `Auxiliary.GiveUpNormalDraw`.
+::: details Browse 17 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Rank-Up-Magic Astral Force | `45950291` | [Scripts/c45950291.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45950291.lua) | 1 |
 | Black Luster Soldier - Legendary Swordsman | `70551291` | [Scripts/c70551291.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70551291.lua) | 1 |
 | Legacy of the Duelist | `88851326` | [Scripts/c88851326.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88851326.lua) | 1 |
 | Tachyon Chaos Hole | `59650656` | [Scripts/c59650656.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59650656.lua) | 1 |
-| Fandora, the Flying Furtress | `64400161` | [Scripts/c64400161.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64400161.lua) | 1 |
 | Dark General Freed | `70676581` | [Scripts/c70676581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70676581.lua) | 1 |
+| Fandora, the Flying Furtress | `64400161` | [Scripts/c64400161.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64400161.lua) | 1 |
 | Spirit Burner | `50418970` | [Scripts/c50418970.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50418970.lua) | 1 |
 | Gearbreed | `27979109` | [Scripts/c27979109.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27979109.lua) | 1 |
 | Freed the Matchless General | `49681811` | [Scripts/c49681811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49681811.lua) | 1 |
@@ -46,6 +45,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Iron Core of Koa'ki Meiru | `36623431` | [Scripts/c36623431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36623431.lua) | 1 |
 | Flying Saucer Muusik'i | `97697678` | [Scripts/c97697678.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97697678.lua) | 1 |
 | Flame Tiger | `66499018` | [Scripts/c66499018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66499018.lua) | 1 |
+
+:::
 
 ## Script Examples
 

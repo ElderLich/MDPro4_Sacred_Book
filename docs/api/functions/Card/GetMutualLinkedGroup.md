@@ -20,7 +20,8 @@ Returns the Group of cards mutually linked with c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3476`
+- [`libcard.cpp:3476`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3476)
+- [`Define/def.lua:293`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L293)
 
 ## Guided Examples
 
@@ -30,12 +31,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Card.GetMutualLinkedGroup`](/tools/script-explorer?format=standard&mode=code&q=Card.GetMutualLinkedGroup).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetMutualLinkedGroup) with `Card.GetMutualLinkedGroup`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Zero Extra Link | `60162470` | [Scripts/c60162470.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60162470.lua) | 1 |
 | V-LAN Hydra | `13536606` | [Scripts/c13536606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13536606.lua) | 1 |

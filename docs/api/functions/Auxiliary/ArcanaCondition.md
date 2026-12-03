@@ -20,16 +20,13 @@ Arcana Force condition helper that checks whether the handler has a stored Arcan
 
 ## Source
 
-- `Utilities/utility.lua:304`
+- [`Utilities/utility.lua:304`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L304)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.ArcanaCondition`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.ArcanaCondition).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.ArcanaCondition) with `Auxiliary.ArcanaCondition`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Arcana Force 0 - The Fool | `62892347` | [Scripts/c62892347.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62892347.lua) | 3 |
 | Arcana Force I - The Magician | `8396952` | [Scripts/c8396952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8396952.lua) | 1 |

@@ -14,7 +14,7 @@ Converts the input to a Group and includes overlay components of cards satisfyin
 
 ## Parameters
 
-- `target` `Group|Card|Effect`: Object to convert and expand.
+- `target` `Group|Card|Effect` — Object to convert and expand.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Converts the input to a Group and includes overlay components of cards satisfyin
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:112`
+[`Rush/Utilities/RDFunction.lua:112`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L112)
 
 ```lua
 function RushDuel.ToMaximunGroup(target)
@@ -40,8 +40,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.SendToDeckSort`](/rush/api/functions/RushDuel/SendToDeckSort).
 
-No indexed local card script currently calls this function.
+```lua
+local g = RushDuel.ToMaximunGroup(target)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFunction.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L164)
+
+Also used by [`RushDuel.CostSendSelfToGrave`](/rush/api/functions/RushDuel/CostSendSelfToGrave), [`RushDuel.CostSendSelfToExtra`](/rush/api/functions/RushDuel/CostSendSelfToExtra), [`RushDuel.CostSendSelfToHand`](/rush/api/functions/RushDuel/CostSendSelfToHand), [`RushDuel.SendToHandAndExists`](/rush/api/functions/RushDuel/SendToHandAndExists), [`RushDuel.SendToGraveAndExists`](/rush/api/functions/RushDuel/SendToGraveAndExists), [`RushDuel.SendToDeckAndExists`](/rush/api/functions/RushDuel/SendToDeckAndExists), [`RushDuel.SendToDeckTop`](/rush/api/functions/RushDuel/SendToDeckTop), [`RushDuel.SendToDeckBottom`](/rush/api/functions/RushDuel/SendToDeckBottom).

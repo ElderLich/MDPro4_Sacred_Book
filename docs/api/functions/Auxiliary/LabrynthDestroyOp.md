@@ -18,16 +18,13 @@ Shared extra destroy operation for the Labrynth field effect. After a non-hand-a
 
 ## Source
 
-- `Utilities/utility.lua:1099`
+- [`Utilities/utility.lua:1099`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1099)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.LabrynthDestroyOp`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.LabrynthDestroyOp).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.LabrynthDestroyOp) with `Auxiliary.LabrynthDestroyOp`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Welcome Labrynth | `5380979` | [Scripts/c5380979.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5380979.lua) | 1 |
 | Big Welcome Labrynth | `92714517` | [Scripts/c92714517.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92714517.lua) | 1 |

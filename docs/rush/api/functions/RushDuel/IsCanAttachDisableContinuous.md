@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachDisableContinuous`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachDisableContinuous(any card) -> any
+RushDuel.IsCanAttachDisableContinuous(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Requires a recorded continuous effect on the card or its Maximum pieces and the absence of EFFECT_DISABLE on the card. A card without a recorded effect can yield nil.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 永续效果无效化
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:350`
+[`Rush/Utilities/RDCondition.lua:350`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L350)
 
 ```lua
 function RushDuel.IsCanAttachDisableContinuous(card)
@@ -38,12 +31,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.IsCanAttachDisableContinuous`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachDisableContinuous).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachDisableContinuous) with `RushDuel.IsCanAttachDisableContinuous`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Darkness Galactica Oblivion | `120253036` | [Rush/Scripts/c120253036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253036.lua) | 1 |
 

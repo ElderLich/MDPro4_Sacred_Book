@@ -5,12 +5,12 @@ Alias: `RD.RitualToGrave`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualToGrave(any tp, any mat) -> any
+RushDuel.RitualToGrave(tp, mat)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sends the selected group to the GY with the effect, material and Ritual reasons. This is the default material movement in CreateRitualEffect.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 素材去向: 墓地
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:477`
+[`Rush/Utilities/RDRitual.lua:477`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L477)
 
 ```lua
 function RushDuel.RitualToGrave(tp, mat)
@@ -39,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 21 Rush card scripts referencing `RushDuel.RitualToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RitualToGrave).
 
-- Detected in **21** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RitualToGrave) with `RushDuel.RitualToGrave`.
+::: details Browse 21 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Lena's Mushroom Soup | `120310055` | [Rush/Scripts/c120310055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310055.lua) | 1 |
 | Pastel Finder Vivi | `120310034` | [Rush/Scripts/c120310034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310034.lua) | 1 |
@@ -67,6 +58,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Plasmatic Model Docking | `120285057` | [Rush/Scripts/c120285057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285057.lua) | 1 |
 | War-Lion Assault | `120294058` | [Rush/Scripts/c120294058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294058.lua) | 1 |
 | Root of Despair | `120301033` | [Rush/Scripts/c120301033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301033.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -20,21 +20,23 @@ Returns c's attack count for the current turn.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3589`
+- [`libcard.cpp:3589`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3589)
+- [`Define/def.lua:961`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L961)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Card.GetAttackedCount`](/tools/script-explorer?format=standard&mode=code&q=Card.GetAttackedCount).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetAttackedCount) with `Card.GetAttackedCount`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | ZW - Leo Arms | `60992364` | [Scripts/c60992364.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60992364.lua) | 1 |
 | Crystal Beast Emerald Tortoise | `68215963` | [Scripts/c68215963.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68215963.lua) | 1 |
 | Ancient Forest | `87624166` | [Scripts/c87624166.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87624166.lua) | 1 |
 | Ape Fighter | `41098335` | [Scripts/c41098335.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41098335.lua) | 1 |
+
+:::
 
 ## Script Examples
 

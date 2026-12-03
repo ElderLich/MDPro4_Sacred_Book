@@ -22,7 +22,8 @@ Sets the first matching flag effect label for code on c to label and returns whe
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3613`
+- [`libcard.cpp:3613`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3613)
+- [`Define/def.lua:1135`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1135)
 
 ## Guided Examples
 
@@ -32,12 +33,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 13 Standard card scripts referencing `Card.SetFlagEffectLabel`](/tools/script-explorer?format=standard&mode=code&q=Card.SetFlagEffectLabel).
 
-- Detected in **13** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.SetFlagEffectLabel) with `Card.SetFlagEffectLabel`.
+::: details Browse 13 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Groza, Tyrant of Thunder | `45420955` | [Scripts/c45420955.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45420955.lua) | 3 |
 | Sky Striker Mecha Modules - Multirole | `24010609` | [Scripts/c24010609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24010609.lua) | 2 |
@@ -52,6 +52,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Greed | `89405199` | [Scripts/c89405199.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89405199.lua) | 1 |
 | Dark Snake Syndrome | `47233801` | [Scripts/c47233801.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47233801.lua) | 1 |
 | Reversal of Fate | `36690018` | [Scripts/c36690018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36690018.lua) | 1 |
+
+:::
 
 ## Script Examples
 

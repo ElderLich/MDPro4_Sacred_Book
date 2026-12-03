@@ -20,16 +20,16 @@ Lets player choose one of the built-in coin-side options and returns the zero-ba
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5039`
+- [`libduel.cpp:5039`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5039)
+- [`Define/def.lua:3281`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3281)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 19 Standard card scripts referencing `Duel.AnnounceCoin`](/tools/script-explorer?format=standard&mode=code&q=Duel.AnnounceCoin).
 
-- Detected in **19** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.AnnounceCoin) with `Duel.AnnounceCoin`.
+::: details Browse 19 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Reversal Box | `2606417` | [Scripts/c2606417.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2606417.lua) | 1 |
 | Dark Time Wizard | `40235813` | [Scripts/c40235813.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40235813.lua) | 1 |
@@ -39,8 +39,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Time Wizard of Tomorrow | `26273196` | [Scripts/c26273196.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26273196.lua) | 1 |
 | Prepare to Strike Back | `4483989` | [Scripts/c4483989.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4483989.lua) | 1 |
 | Lucky Chance | `96012004` | [Scripts/c96012004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96012004.lua) | 1 |
-| Head Judging | `38143903` | [Scripts/c38143903.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38143903.lua) | 1 |
 | Fairy Box | `21598948` | [Scripts/c21598948.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21598948.lua) | 1 |
+| Head Judging | `38143903` | [Scripts/c38143903.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38143903.lua) | 1 |
 | Time Wizard | `71625222` | [Scripts/c71625222.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71625222.lua) | 1 |
 | Kryuel | `82642348` | [Scripts/c82642348.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82642348.lua) | 1 |
 | Goddess of Whim | `67959180` | [Scripts/c67959180.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67959180.lua) | 1 |
@@ -50,6 +50,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Fiend Comedian | `81172176` | [Scripts/c81172176.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81172176.lua) | 1 |
 | Abare Ushioni | `89718302` | [Scripts/c89718302.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89718302.lua) | 1 |
 | Jirai Gumo | `94773007` | [Scripts/c94773007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94773007.lua) | 1 |
+
+:::
 
 ## Script Examples
 

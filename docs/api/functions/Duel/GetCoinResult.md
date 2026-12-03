@@ -16,16 +16,14 @@ Returns the stored coin toss results for the current coin-toss event, one result
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5043`
+- [`libduel.cpp:5043`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5043)
+- [`Define/def.lua:3309`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3309)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Duel.GetCoinResult`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetCoinResult).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetCoinResult) with `Duel.GetCoinResult`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Proton Blast | `49511705` | [Scripts/c49511705.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49511705.lua) | 2 |
 | Origami Goddess | `7930346` | [Scripts/c7930346.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7930346.lua) | 1 |

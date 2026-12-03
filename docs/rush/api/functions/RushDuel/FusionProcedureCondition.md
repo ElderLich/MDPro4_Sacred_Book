@@ -5,12 +5,12 @@ Alias: `RD.FusionProcedureCondition`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.FusionProcedureCondition(any sub, any insf, any funcs, any rep, any min, any max, any checker) -> any
+RushDuel.FusionProcedureCondition(sub, insf, funcs, rep, min, max, checker)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds the Fusion Monster's material check. With a material pool, it checks slot eligibility, a required card if supplied, count-range overlap and whether a legal group exists. With no pool, it consults insf and the mandatory-material rule.
 
 ### Upstream source comment
 
@@ -18,23 +18,12 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合手续 - 条件
 ```
 
-## Parameters
-
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `insf` `any`: Type and behavior are not yet reviewed; see the source.
-- `funcs` `any`: Type and behavior are not yet reviewed; see the source.
-- `rep` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `checker` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:162`
+[`Rush/Utilities/RDFusion.lua:162`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L162)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.FusionProcedureCondition(sub, insf, funcs, rep, min, max, checker)
@@ -63,10 +52,14 @@ function RushDuel.FusionProcedureCondition(sub, insf, funcs, rep, min, max, chec
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.CreateFusionProcedure`](/rush/api/functions/RushDuel/CreateFusionProcedure).
 
-No indexed local card script currently calls this function.
+```lua
+e:SetCondition(RushDuel.FusionProcedureCondition(sub, insf, funcs, rep, min, max, checker))
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFusion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L141)

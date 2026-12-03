@@ -14,7 +14,7 @@ Checks REASON_SPSUMMON, STATUS_SPSUMMON_TURN and the Rush FLAG_SUMMON_TURN marke
 
 ## Parameters
 
-- `card` `Card`: Card to inspect.
+- `card` `Card` — Card to inspect.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks REASON_SPSUMMON, STATUS_SPSUMMON_TURN and the Rush FLAG_SUMMON_TURN marke
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:38`
+[`Rush/Utilities/RDCondition.lua:38`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L38)
 
 ```lua
 function RushDuel.IsSpecialSummonTurn(card)
@@ -32,12 +32,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.IsSpecialSummonTurn`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSpecialSummonTurn).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSpecialSummonTurn) with `RushDuel.IsSpecialSummonTurn`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Jointech Tridynabase | `120257041` | [Rush/Scripts/c120257041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257041.lua) | 1 |
 

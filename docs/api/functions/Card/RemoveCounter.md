@@ -25,7 +25,8 @@ When countertype is 0, the core clears every counter on c and returns no Lua val
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3687`
+- [`libcard.cpp:3687`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3687)
+- [`Define/def.lua:1607`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1607)
 
 ## Guided Examples
 
@@ -35,23 +36,22 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 28 Standard card scripts referencing `Card.RemoveCounter`](/tools/script-explorer?format=standard&mode=code&q=Card.RemoveCounter).
 
-- Detected in **28** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.RemoveCounter) with `Card.RemoveCounter`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [El Shaddoll Apkallone](/examples/cards/50907446) | `50907446` | [Scripts/c50907446.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50907446.lua) | 1 |
-| El Shaddoll Meshachrer | `32467459` | [Scripts/c32467459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32467459.lua) | 1 |
+| [El Shaddoll Meshachrer](/examples/cards/32467459) | `32467459` | [Scripts/c32467459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32467459.lua) | 1 |
 | Zebufera, Vaalmonican Hallow Heathen | `2815176` | [Scripts/c2815176.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2815176.lua) | 1 |
-| Limit Code | `86607583` | [Scripts/c86607583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86607583.lua) | 1 |
 | Enneapolis | `17621695` | [Scripts/c17621695.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17621695.lua) | 1 |
+| Limit Code | `86607583` | [Scripts/c86607583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86607583.lua) | 1 |
 | Summer Schoolwork Successful! | `77751766` | [Scripts/c77751766.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77751766.lua) | 1 |
-| Link Turret | `55034079` | [Scripts/c55034079.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55034079.lua) | 1 |
 | Full Moon Mirror | `44857722` | [Scripts/c44857722.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44857722.lua) | 1 |
-| Ursarctic Radiation | `32692693` | [Scripts/c32692693.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32692693.lua) | 1 |
 | Duralume, Vaalmonican Heathen Hallow | `76821171` | [Scripts/c76821171.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76821171.lua) | 1 |
+| Link Turret | `55034079` | [Scripts/c55034079.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55034079.lua) | 1 |
+| Ursarctic Radiation | `32692693` | [Scripts/c32692693.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32692693.lua) | 1 |
 | Gouki Cage Match | `85638822` | [Scripts/c85638822.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85638822.lua) | 1 |
 | Tempest Magician | `63101919` | [Scripts/c63101919.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63101919.lua) | 1 |
 | Thelematech Clatis | `98986900` | [Scripts/c98986900.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98986900.lua) | 1 |
@@ -66,7 +66,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Shien's Daredevil | `98162021` | [Scripts/c98162021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98162021.lua) | 1 |
 | Summon Shock | `42719764` | [Scripts/c42719764.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42719764.lua) | 1 |
 | Updraft | `90557975` | [Scripts/c90557975.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90557975.lua) | 1 |
-| ...and 4 more |  |  |  |
+
+:::
 
 ## Script Examples
 

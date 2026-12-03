@@ -18,7 +18,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDRule.lua:10`
+[`Rush/Utilities/RDRule.lua:10`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRule.lua#L10)
 
 ```lua
 function RushDuel.Init()
@@ -40,8 +40,4 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Rush card-script index contains no direct reference to `RushDuel.Init`.

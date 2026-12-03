@@ -5,12 +5,12 @@ Alias: `RD.GetBaseDefenseOnDestroy`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.GetBaseDefenseOnDestroy(any c) -> any
+RushDuel.GetBaseDefenseOnDestroy(c)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns zero when the card was destroyed in Maximum Mode. Otherwise returns its printed DEF, with a minimum of zero.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 获取被破坏时的基础守备力
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:199`
+[`Rush/Utilities/RDFunction.lua:199`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L199)
 
 ```lua
 function RushDuel.GetBaseDefenseOnDestroy(c)
@@ -44,12 +37,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.GetBaseDefenseOnDestroy`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.GetBaseDefenseOnDestroy).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.GetBaseDefenseOnDestroy) with `RushDuel.GetBaseDefenseOnDestroy`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Evil HERO Inferno Wing | `120311022` | [Rush/Scripts/c120311022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311022.lua) | 1 |
 

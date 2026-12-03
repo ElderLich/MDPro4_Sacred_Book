@@ -23,12 +23,8 @@ Adds code1 to c's listed codes, then creates an equal-Level Ritual Summon proced
 
 ## Source
 
-- `Utilities/procedure.lua:1920`
+- [`Utilities/procedure.lua:1920`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1920)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.AddRitualProcEqual2Code`.

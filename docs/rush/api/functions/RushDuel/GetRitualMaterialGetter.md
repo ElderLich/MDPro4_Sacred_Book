@@ -5,12 +5,12 @@ Alias: `RD.GetRitualMaterialGetter`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.GetRitualMaterialGetter(any type) -> any
+RushDuel.GetRitualMaterialGetter(type)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns the partial-group scoring function for the Ritual mode. Level modes use the smaller applicable Ritual Level and ATK modes use capped current ATK.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 素材数值参考
 ```
 
-## Parameters
-
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:83`
+[`Rush/Utilities/RDRitual.lua:83`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L83)
 
 ```lua
 function RushDuel.GetRitualMaterialGetter(type)
@@ -42,8 +35,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.RitualCheckAdditional`](/rush/api/functions/RushDuel/RitualCheckAdditional).
 
-No indexed local card script currently calls this function.
+```lua
+local getter = RushDuel.GetRitualMaterialGetter(type)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L178)

@@ -17,21 +17,22 @@ Target filter for Dimensional Fissure-style replacement effects. It matches card
 
 ## Source
 
-- `Utilities/utility.lua:1998`
+- [`Utilities/utility.lua:1998`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1998)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Auxiliary.DimensionalFissureTarget`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DimensionalFissureTarget).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DimensionalFissureTarget) with `Auxiliary.DimensionalFissureTarget`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Awakening of the Sacred Beasts | `53701259` | [Scripts/c53701259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53701259.lua) | 1 |
 | Invoked Oceanus | `6772168` | [Scripts/c6772168.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6772168.lua) | 1 |
 | Different Dimension Ground | `31849106` | [Scripts/c31849106.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31849106.lua) | 1 |
 | Dimensional Fissure | `81674782` | [Scripts/c81674782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81674782.lua) | 1 |
+
+:::
 
 ## Script Examples
 

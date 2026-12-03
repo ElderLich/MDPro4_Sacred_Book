@@ -29,12 +29,8 @@ Final mixed Synchro Material group check. It validates count, Extra Monster Zone
 
 ## Source
 
-- `Utilities/procedure.lua:410`
+- [`Utilities/procedure.lua:410`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L410)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.SynMixCheckGoal`.

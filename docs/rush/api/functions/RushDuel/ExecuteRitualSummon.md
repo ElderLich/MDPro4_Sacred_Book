@@ -16,15 +16,15 @@ With cancelable=true, canceling monster selection returns nil. Canceling materia
 
 ## Parameters
 
-- `e` `Effect`: Source effect.
-- `tp` `int`: Selecting and summoning player.
-- `pos` `int`: Summon position mask used when preparing the route.
-- `type` `int`: RITUAL_* material comparison mode matching the prepared route list.
-- `list` `table`: Prepared material-route entries from the matching Get*SummonData helper.
-- `chkf` `int`: Check flags from the route builder.
-- `gc` `Card|nil`: Required material, if any.
-- `mat_move` `function`: Movement callback (player, materials, effect) for the ordinary route; alternative routes use their own operation.
-- `cancelable` `bool` (optional): Allow cancellation at the monster-choice step; default false.
+- `e` `Effect` — Source effect.
+- `tp` `int` — Selecting and summoning player.
+- `pos` `int` — Summon position mask used when preparing the route.
+- `type` `int` — RITUAL_* material comparison mode matching the prepared route list.
+- `list` `table` — Prepared material-route entries from the matching Get*SummonData helper.
+- `chkf` `int` — Check flags from the route builder.
+- `gc` `Card|nil` — Required material, if any.
+- `mat_move` `function` — Movement callback (player, materials, effect) for the ordinary route; alternative routes use their own operation.
+- `cancelable` `bool` (optional) — Allow cancellation at the monster-choice step; default false.
 
 ## Returns
 
@@ -33,7 +33,9 @@ With cancelable=true, canceling monster selection returns nil. Canceling materia
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:263`
+[`Rush/Utilities/RDRitual.lua:263`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L263)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.ExecuteRitualSummon(e, tp, pos, type, list, chkf, gc, mat_move, cancelable)
@@ -95,6 +97,8 @@ function RushDuel.ExecuteRitualSummon(e, tp, pos, type, list, chkf, gc, mat_move
 end
 ```
 
+:::
+
 ## Guided Examples
 
 Learn how to use this function in context:
@@ -103,8 +107,12 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.RitualOperation`](/rush/api/functions/RushDuel/RitualOperation).
 
-No indexed local card script currently calls this function.
+```lua
+local fc, mat = RushDuel.ExecuteRitualSummon(e, tp, pos, type, list, chkf, gc, mat_move)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L380)
+
+Also used by [`RushDuel.RitualSummon`](/rush/api/functions/RushDuel/RitualSummon), [`RushDuel.CanRitualSummon`](/rush/api/functions/RushDuel/CanRitualSummon).

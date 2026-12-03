@@ -20,16 +20,16 @@ Returns the player recorded as having Summoned c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3527`
+- [`libcard.cpp:3527`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3527)
+- [`Define/def.lua:589`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L589)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 18 Standard card scripts referencing `Card.GetSummonPlayer`](/tools/script-explorer?format=standard&mode=code&q=Card.GetSummonPlayer).
 
-- Detected in **18** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetSummonPlayer) with `Card.GetSummonPlayer`.
+::: details Browse 18 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Pendulum Evolution](/examples/cards/55795155) | `55795155` | [Scripts/c55795155.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55795155.lua) | 1 |
 | [Pere-Zenet Em Heru](/examples/cards/46273941) | `46273941` | [Scripts/c46273941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46273941.lua) | 1 |
@@ -39,16 +39,18 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Nibiru, the Primal Being | `27204311` | [Scripts/c27204311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27204311.lua) | 1 |
 | Exosister Returnia | `197042` | [Scripts/c197042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c197042.lua) | 2 |
 | Ghoti of the Deep Beyond | `72309040` | [Scripts/c72309040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72309040.lua) | 1 |
-| Dark Contract with Patent License | `33814281` | [Scripts/c33814281.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33814281.lua) | 1 |
 | Armed Dragon Catapult Cannon | `75906310` | [Scripts/c75906310.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75906310.lua) | 2 |
+| Dark Contract with Patent License | `33814281` | [Scripts/c33814281.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33814281.lua) | 1 |
 | Ringowurm, the Dragon Guarding the Hundred Apples | `30765615` | [Scripts/c30765615.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30765615.lua) | 1 |
 | Jester Confit | `8487449` | [Scripts/c8487449.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8487449.lua) | 1 |
-| Trifortressops | `12275533` | [Scripts/c12275533.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12275533.lua) | 1 |
-| Qliphort Monolith | `51194046` | [Scripts/c51194046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51194046.lua) | 1 |
 | Foolish Trap Hole | `10529441` | [Scripts/c10529441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10529441.lua) | 1 |
+| Qliphort Monolith | `51194046` | [Scripts/c51194046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51194046.lua) | 1 |
 | Undaunted Bumpkin Beast | `8700633` | [Scripts/c8700633.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8700633.lua) | 1 |
+| Trifortressops | `12275533` | [Scripts/c12275533.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12275533.lua) | 1 |
 | Crystolic Potential | `3576031` | [Scripts/c3576031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3576031.lua) | 1 |
 | Summon Gate | `29724053` | [Scripts/c29724053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29724053.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -21,21 +21,23 @@ Returns the Group of cards c can attack and a boolean indicating whether c can a
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3712`
+- [`libcard.cpp:3712`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3712)
+- [`Define/def.lua:1786`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1786)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 4 Standard card scripts referencing `Card.GetAttackableTarget`](/tools/script-explorer?format=standard&mode=code&q=Card.GetAttackableTarget).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetAttackableTarget) with `Card.GetAttackableTarget`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Apple Magician Girl | `56132807` | [Scripts/c56132807.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56132807.lua) | 1 |
 | Chocolate Magician Girl | `7198399` | [Scripts/c7198399.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7198399.lua) | 1 |
 | Mutant Mindmaster | `11508758` | [Scripts/c11508758.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11508758.lua) | 1 |
 | Ultimate Tyranno | `15894048` | [Scripts/c15894048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15894048.lua) | 1 |
+
+:::
 
 ## Script Examples
 

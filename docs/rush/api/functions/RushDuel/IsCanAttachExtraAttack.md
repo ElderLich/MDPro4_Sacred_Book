@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachExtraAttack`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachExtraAttack(any card, any value) -> any
+RushDuel.IsCanAttachExtraAttack(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the card's attack ban and existing Rush extra-attack values. A proposed numeric value must exceed each existing labeled EFFECT_EXTRA_ATTACK value.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 多次攻击
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:251`
+[`Rush/Utilities/RDCondition.lua:251`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L251)
 
 ```lua
 function RushDuel.IsCanAttachExtraAttack(card, value)
@@ -48,12 +40,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 17 Rush card scripts referencing `RushDuel.IsCanAttachExtraAttack`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachExtraAttack).
 
-- Detected in **17** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachExtraAttack) with `RushDuel.IsCanAttachExtraAttack`.
+::: details Browse 17 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | The Trinity Dragiastar | `120109031` | [Rush/Scripts/c120109031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109031.lua) | 1 |
 | The Dragiastar | `120235035` | [Rush/Scripts/c120235035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235035.lua) | 1 |
@@ -72,6 +63,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Abad the Negahell Emperor | `120290100` | [Rush/Scripts/c120290100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290100.lua) | 1 |
 | Hydra Viper | `120109047` | [Rush/Scripts/c120109047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109047.lua) | 1 |
 | Twin Edge Dragon | `120110006` | [Rush/Scripts/c120110006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120110006.lua) | 1 |
+
+:::
 
 ## Script Examples
 

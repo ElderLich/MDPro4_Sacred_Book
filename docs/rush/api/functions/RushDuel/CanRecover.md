@@ -5,12 +5,12 @@ Alias: `RD.CanRecover`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CanRecover(any desc, any player, any recover, any break_effect) -> any
+RushDuel.CanRecover(desc, player, recover, break_effect)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Offers player the choice to recover a positive amount of LP by effect. An optional break occurs before recovery. Returns the recovery result or zero if declined.
 
 ### Upstream source comment
 
@@ -18,20 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 可选操作: 回复
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `recover` `any`: Type and behavior are not yet reviewed; see the source.
-- `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:606`
+[`Rush/Utilities/RDAction.lua:606`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L606)
 
 ```lua
 function RushDuel.CanRecover(desc, player, recover, break_effect)
@@ -47,12 +37,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 8 Rush card scripts referencing `RushDuel.CanRecover`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanRecover).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanRecover) with `RushDuel.CanRecover`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Tamabot King Golem | `120285039` | [Rush/Scripts/c120285039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285039.lua) | 1 |
 | JAM:P Check! | `120228054` | [Rush/Scripts/c120228054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228054.lua) | 1 |
@@ -62,6 +51,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Dream Drummer | `120189012` | [Rush/Scripts/c120189012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120189012.lua) | 1 |
 | Helpful Items | `120306054` | [Rush/Scripts/c120306054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306054.lua) | 1 |
 | Psypickupper | `120199014` | [Rush/Scripts/c120199014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199014.lua) | 1 |
+
+:::
 
 ## Script Examples
 

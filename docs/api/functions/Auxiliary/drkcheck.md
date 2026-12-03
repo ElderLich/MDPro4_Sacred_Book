@@ -16,16 +16,13 @@ Returns true if every card in g has a different Rank.
 
 ## Source
 
-- `Utilities/utility.lua:1137`
+- [`Utilities/utility.lua:1137`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1137)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.drkcheck`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.drkcheck).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.drkcheck) with `Auxiliary.drkcheck`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Number 93: Utopia Kaiser | `23187256` | [Scripts/c23187256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23187256.lua) | 1 |
 | Garbage Golem | `28968609` | [Scripts/c28968609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28968609.lua) | 1 |

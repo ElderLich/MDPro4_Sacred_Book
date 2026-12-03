@@ -20,16 +20,14 @@ Returns how many battles player has conducted in the current Battle Phase tracki
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5074`
+- [`libduel.cpp:5074`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5074)
+- [`Define/def.lua:3514`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3514)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Duel.GetBattledCount`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetBattledCount).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetBattledCount) with `Duel.GetBattledCount`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Zap Mustung | `29951323` | [Scripts/c29951323.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29951323.lua) | 2 |
 

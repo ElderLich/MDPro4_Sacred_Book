@@ -22,18 +22,17 @@ It accepts activated monster effects from monsters whose original Level or Rank 
 
 ## Source
 
-- `Utilities/utility.lua:895`
+- [`Utilities/utility.lua:895`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L895)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `Auxiliary.qlifilter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.qlifilter).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.qlifilter) with `Auxiliary.qlifilter`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
-| El Shaddoll Meshachrer | `32467459` | [Scripts/c32467459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32467459.lua) | 1 |
+| [El Shaddoll Meshachrer](/examples/cards/32467459) | `32467459` | [Scripts/c32467459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32467459.lua) | 1 |
 | Qliphort Disk | `64496451` | [Scripts/c64496451.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64496451.lua) | 1 |
 | Qliphort Stealth | `13073850` | [Scripts/c13073850.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13073850.lua) | 1 |
 | Apoqliphort Towers | `27279764` | [Scripts/c27279764.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27279764.lua) | 1 |
@@ -42,6 +41,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Qliphort Carrier | `91907707` | [Scripts/c91907707.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91907707.lua) | 1 |
 | Qliphort Helix | `37991342` | [Scripts/c37991342.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37991342.lua) | 1 |
 | Qliphort Shell | `90885155` | [Scripts/c90885155.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90885155.lua) | 1 |
+
+:::
 
 ## Script Examples
 

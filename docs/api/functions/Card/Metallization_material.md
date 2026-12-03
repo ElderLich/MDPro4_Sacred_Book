@@ -24,12 +24,8 @@ Eligible monster scripts assign this callback on their card table. The procedure
 
 ## Source
 
-- `Define/def.lua:90`
+- [`Define/def.lua:90`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L90)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Card.Metallization_material`.

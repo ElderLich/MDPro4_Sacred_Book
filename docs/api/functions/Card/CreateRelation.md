@@ -18,33 +18,35 @@ Creates a relation from c1 to c2 that is cleared by reset.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3615`
+- [`libcard.cpp:3615`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3615)
+- [`Define/def.lua:1148`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1148)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 16 Standard card scripts referencing `Card.CreateRelation`](/tools/script-explorer?format=standard&mode=code&q=Card.CreateRelation).
 
-- Detected in **16** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.CreateRelation) with `Card.CreateRelation`.
+::: details Browse 16 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Smile Action | `47870325` | [Scripts/c47870325.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47870325.lua) | 1 |
 | Alien Mother | `24104865` | [Scripts/c24104865.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24104865.lua) | 1 |
-| Victory Viper XX03 | `93130021` | [Scripts/c93130021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93130021.lua) | 1 |
 | Overmind Archfiend | `24221808` | [Scripts/c24221808.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24221808.lua) | 1 |
-| Power Capsule | `54289683` | [Scripts/c54289683.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54289683.lua) | 1 |
 | Gladiator Beast Darius | `25924653` | [Scripts/c25924653.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25924653.lua) | 2 |
+| Victory Viper XX03 | `93130021` | [Scripts/c93130021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93130021.lua) | 1 |
+| Power Capsule | `54289683` | [Scripts/c54289683.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54289683.lua) | 1 |
 | Exodius the Ultimate Forbidden Lord | `13893596` | [Scripts/c13893596.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13893596.lua) | 1 |
+| Portable Battery Pack | `61840587` | [Scripts/c61840587.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61840587.lua) | 1 |
 | Light Law Medium | `52253888` | [Scripts/c52253888.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52253888.lua) | 1 |
 | Morphtronic Vacuumen | `48868994` | [Scripts/c48868994.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48868994.lua) | 1 |
-| Portable Battery Pack | `61840587` | [Scripts/c61840587.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61840587.lua) | 1 |
 | Corrupted Keys | `67949763` | [Scripts/c67949763.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67949763.lua) | 1 |
 | Future Visions | `87902575` | [Scripts/c87902575.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87902575.lua) | 1 |
 | Elder Entity Norden | `17412721` | [Scripts/c17412721.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17412721.lua) | 2 |
-| Morphtronic Repair Unit | `90239723` | [Scripts/c90239723.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90239723.lua) | 1 |
 | Kinka-byo | `45452224` | [Scripts/c45452224.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45452224.lua) | 2 |
+| Morphtronic Repair Unit | `90239723` | [Scripts/c90239723.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90239723.lua) | 1 |
 | Escape from the Dark Dimension | `31550470` | [Scripts/c31550470.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31550470.lua) | 2 |
+
+:::
 
 ## Script Examples
 
@@ -72,14 +74,14 @@ Source: [Scripts/c24104865.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	end
 ```
 
-### Victory Viper XX03 (`93130021`)
+### Overmind Archfiend (`24221808`)
 
-Source: [Scripts/c93130021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93130021.lua)
+Source: [Scripts/c24221808.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24221808.lua)
 
 ```lua
-			or not Duel.IsPlayerCanSpecialSummonMonster(tp,93130022,0,TYPES_TOKEN_MONSTER,atk,def,lv,race,att) then return end
-		local token=Duel.CreateToken(tp,93130022)
-		c:CreateRelation(token,RESET_EVENT+RESETS_STANDARD)
-		Duel.SpecialSummonStep(token,0,tp,tp,false,false,POS_FACEUP)
-		local e1=Effect.CreateEffect(c)
+			end
+			sg:AddCard(tc)
+			tc:CreateRelation(c,RESET_EVENT+RESETS_STANDARD)
+		end
+	end
 ```

@@ -5,35 +5,37 @@ Alias: `RD.CreateAttackLimitEffect`. Requires the matching Rush Duel Lua bootstr
 ## Signature
 
 ```lua
-RushDuel.CreateAttackLimitEffect(any e, any target, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateAttackLimitEffect(Effect e, function|nil target, int player, int s_range, int o_range, int reset) -> Effect
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-创建限制: 只能用特定类型的怪兽攻击
-```
+Registers a field effect that prevents attacks by cards in the supplied location masks which match target. With a nil target it covers every card in range. The restriction ignores immunity and lasts until reset.
 
 ## Parameters
 
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
+- `e` `Effect` — Resolving source effect.
+- `target` `function|nil` — Effect target callback receiving the restriction effect and a candidate Card.
+- `player` `int` — Player registering the field effect.
+- `s_range` `int` — Locations on the registering player's side.
+- `o_range` `int` — Locations on the other side.
+- `reset` `int` — Reset mask for the restriction.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `Effect`: Registered EFFECT_CANNOT_ATTACK field effect.
+
+## Example
+
+```lua
+-- Ecliceras Drakon (c120109033.lua) prevents its player's Level 6 or lower Effect Monsters from attacking.
+RD.CreateAttackLimitEffect(e,cm.atktg,tp,LOCATION_MZONE,0,RESET_PHASE+PHASE_END)
+-- cm.atktg(e,c) returns c:IsType(TYPE_EFFECT) and c:IsLevelBelow(6).
+```
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:5`
+[`Rush/Utilities/RDLimit.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L5)
 
 ```lua
 function RushDuel.CreateAttackLimitEffect(e, target, player, s_range, o_range, reset)
@@ -53,12 +55,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 97 Rush card scripts referencing `RushDuel.CreateAttackLimitEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateAttackLimitEffect).
 
-- Detected in **97** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateAttackLimitEffect) with `RushDuel.CreateAttackLimitEffect`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Skysavior Watch](/examples/rush-cards/120235053) | `120235053` | [Rush/Scripts/c120235053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235053.lua) | 1 |
 | [Mad Rare Fitz](/examples/rush-cards/120310017) | `120310017` | [Rush/Scripts/c120310017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310017.lua) | 1 |
@@ -71,7 +72,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | [Madrhea Amelo](/examples/rush-cards/120300028) | `120300028` | [Rush/Scripts/c120300028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300028.lua) | 1 |
 | [Mad Rare Disturb](/examples/rush-cards/120310062) | `120310062` | [Rush/Scripts/c120310062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310062.lua) | 1 |
 | [Botonaginata the Music Princess](/examples/rush-cards/120290009) | `120290009` | [Rush/Scripts/c120290009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290009.lua) | 1 |
-| Ecliceras Drakon | `120109033` | [Rush/Scripts/c120109033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109033.lua) | 1 |
+| [Ecliceras Drakon](/examples/rush-cards/120109033) | `120109033` | [Rush/Scripts/c120109033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109033.lua) | 1 |
 | Voidvelg Beyond Probe | `120300031` | [Rush/Scripts/c120300031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300031.lua) | 1 |
 | Mad Rare Maqui | `120310018` | [Rush/Scripts/c120310018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310018.lua) | 1 |
 | Soul Drake | `120252007` | [Rush/Scripts/c120252007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120252007.lua) | 1 |
@@ -83,8 +84,9 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lostream Reading | `120309043` | [Rush/Scripts/c120309043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309043.lua) | 1 |
 | Excutie Lumière | `120231031` | [Rush/Scripts/c120231031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120231031.lua) | 1 |
 | Dimension Pramma | `120309026` | [Rush/Scripts/c120309026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309026.lua) | 1 |
-| Heavy Cavalry Tactics | `120155046` | [Rush/Scripts/c120155046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155046.lua) | 1 |
-| ...and 73 more |  |  |  |
+| Lostream Record | `120309044` | [Rush/Scripts/c120309044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309044.lua) | 1 |
+
+:::
 
 ## Script Examples
 

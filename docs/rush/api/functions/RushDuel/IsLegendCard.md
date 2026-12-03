@@ -14,7 +14,7 @@ Checks TYPE_LEGEND or an EFFECT_LEGEND_CARD marker. This supports both the print
 
 ## Parameters
 
-- `card` `Card`: Card to inspect.
+- `card` `Card` — Card to inspect.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks TYPE_LEGEND or an EFFECT_LEGEND_CARD marker. This supports both the print
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:26`
+[`Rush/Utilities/RDLegend.lua:26`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L26)
 
 ```lua
 function RushDuel.IsLegendCard(card)
@@ -32,18 +32,17 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 34 Rush card scripts referencing `RushDuel.IsLegendCard`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsLegendCard).
 
-- Detected in **34** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsLegendCard) with `RushDuel.IsLegendCard`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Red-Eyes Mars Dragon](/examples/rush-cards/120306034) | `120306034` | [Rush/Scripts/c120306034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306034.lua) | 1 |
-| Udzue the Frost-Purifying Purebreed | `120296001` | [Rush/Scripts/c120296001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120296001.lua) | 1 |
-| Fate of the World | `120271054` | [Rush/Scripts/c120271054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271054.lua) | 1 |
 | Legendary Saber | `120238010` | [Rush/Scripts/c120238010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238010.lua) | 1 |
 | Legendary Hunter | `120271046` | [Rush/Scripts/c120271046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271046.lua) | 1 |
+| Udzue the Frost-Purifying Purebreed | `120296001` | [Rush/Scripts/c120296001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120296001.lua) | 1 |
+| Fate of the World | `120271054` | [Rush/Scripts/c120271054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271054.lua) | 1 |
 | Legendary Scout | `120271047` | [Rush/Scripts/c120271047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271047.lua) | 2 |
 | Legendary Shooter | `120271045` | [Rush/Scripts/c120271045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271045.lua) | 1 |
 | Skysavior Aspiration | `120301051` | [Rush/Scripts/c120301051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301051.lua) | 1 |
@@ -63,7 +62,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Grand Legendary Saber | `120271041` | [Rush/Scripts/c120271041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271041.lua) | 2 |
 | Grand Legendary Magician | `120271042` | [Rush/Scripts/c120271042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271042.lua) | 1 |
 | Legendary Priest | `120271044` | [Rush/Scripts/c120271044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271044.lua) | 1 |
-| ...and 10 more |  |  |  |
+
+:::
 
 ## Script Examples
 
@@ -79,26 +79,26 @@ end
 function cm.condition(e,tp,eg,ep,ev,re,r,rp)
 ```
 
-### Udzue the Frost-Purifying Purebreed (`120296001`)
+### Legendary Saber (`120238010`)
 
-Source: [Rush/Scripts/c120296001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120296001.lua)
+Source: [Rush/Scripts/c120238010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238010.lua)
 
 ```lua
---To Hand
-function cm.thfilter(c)
-	return not RD.IsLegendCard(c) and c:GetType()==TYPE_TRAP and c:IsAbleToHand()
 end
-function cm.target(e,tp,eg,ep,ev,re,r,rp,chk)
+function cm.thfilter(c)
+	return RD.IsLegendCard(c) and c:IsRace(RACE_WARRIOR) and c:IsAbleToHand()
+end
+cm.cost=RD.CostSendGraveToDeckBottom(cm.costfilter,1,1)
 ```
 
-### Fate of the World (`120271054`)
+### Legendary Hunter (`120271046`)
 
-Source: [Rush/Scripts/c120271054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271054.lua)
+Source: [Rush/Scripts/c120271046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271046.lua)
 
 ```lua
-end
+--To Deck
 function cm.costfilter(c)
-	return RD.IsLegendCard(c) and c:IsType(TYPE_MONSTER) and c:IsAbleToDeckAsCost()
+	return RD.IsLegendCard(c) and not c:IsPublic()
 end
-function cm.filter(c)
+function cm.tdfilter(c)
 ```

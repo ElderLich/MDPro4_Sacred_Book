@@ -23,7 +23,7 @@ Use exclude_modern_count when a replacement-style effect will remove an already 
 
 ## Source
 
-- `Utilities/utility.lua:335`
+- [`Utilities/utility.lua:335`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L335)
 
 ## Guided Examples
 
@@ -33,12 +33,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Auxiliary.CheckUnionEquip`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.CheckUnionEquip).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.CheckUnionEquip) with `Auxiliary.CheckUnionEquip`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Union Hangar | `66399653` | [Scripts/c66399653.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66399653.lua) | 1 |
 | Delta Tri | `12079734` | [Scripts/c12079734.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12079734.lua) | 2 |
@@ -48,6 +47,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Formation Union | `26931058` | [Scripts/c26931058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26931058.lua) | 1 |
 | Unauthorized Reactivation | `12524259` | [Scripts/c12524259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12524259.lua) | 2 |
 | Roll Out! | `91597389` | [Scripts/c91597389.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91597389.lua) | 2 |
+
+:::
 
 ## Script Examples
 

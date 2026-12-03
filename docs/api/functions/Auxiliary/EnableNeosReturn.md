@@ -18,16 +18,15 @@ Registers the shared Elemental HERO Neos Fusion End Phase return effects on c. I
 
 ## Source
 
-- `Utilities/utility.lua:222`
+- [`Utilities/utility.lua:222`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L222)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 11 Standard card scripts referencing `Auxiliary.EnableNeosReturn`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableNeosReturn).
 
-- Detected in **11** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableNeosReturn) with `Auxiliary.EnableNeosReturn`.
+::: details Browse 11 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Elemental HERO Nebula Neos | `40080312` | [Scripts/c40080312.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40080312.lua) | 1 |
 | Elemental HERO Chaos Neos | `17032740` | [Scripts/c17032740.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17032740.lua) | 1 |
@@ -40,6 +39,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Elemental HERO Aqua Neos | `55171412` | [Scripts/c55171412.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55171412.lua) | 1 |
 | Elemental HERO Air Neos | `11502550` | [Scripts/c11502550.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11502550.lua) | 1 |
 | Elemental HERO Flare Neos | `81566151` | [Scripts/c81566151.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81566151.lua) | 1 |
+
+:::
 
 ## Script Examples
 

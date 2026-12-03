@@ -21,7 +21,7 @@ Returns true if c's text-registered type mask contains type.
 
 ## Source
 
-- `Utilities/utility.lua:584`
+- [`Utilities/utility.lua:584`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L584)
 
 ## Guided Examples
 
@@ -33,12 +33,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.IsTypeInText`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsTypeInText).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsTypeInText) with `Auxiliary.IsTypeInText`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Union Controller | `2133971` | [Scripts/c2133971.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2133971.lua) | 1 |
 | Shinobaroness Shade Peacock | `33325951` | [Scripts/c33325951.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33325951.lua) | 1 |

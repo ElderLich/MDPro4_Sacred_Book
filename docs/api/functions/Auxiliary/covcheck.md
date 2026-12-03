@@ -20,16 +20,15 @@ Returns true for a printed Monster Card, or for a non-monster whose recorded Spe
 
 ## Source
 
-- `Utilities/utility.lua:2070`
+- [`Utilities/utility.lua:2070`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2070)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Auxiliary.covcheck`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.covcheck).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.covcheck) with `Auxiliary.covcheck`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Stratiae the Stratasmasher Dino](/examples/cards/3841104) | `3841104` | [Scripts/c3841104.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3841104.lua) | 1 |
 | Cerynemesia, Mystical Beast of the Forest | `43632709` | [Scripts/c43632709.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43632709.lua) | 1 |
@@ -39,6 +38,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | The Sun God Leading Down into Darkness | `85804398` | [Scripts/c85804398.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85804398.lua) | 1 |
 | Arcana Force XII - The Hangman | `72321198` | [Scripts/c72321198.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72321198.lua) | 2 |
 | Exodia the Obliterator | `91583378` | [Scripts/c91583378.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91583378.lua) | 1 |
+
+:::
 
 ## Script Examples
 

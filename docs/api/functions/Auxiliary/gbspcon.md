@@ -27,25 +27,24 @@ Special Summon condition helper for Gladiator Beast-style returns and set 0x1019
 
 ## Source
 
-- `Utilities/utility.lua:911`
+- [`Utilities/utility.lua:911`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L911)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 16 Standard card scripts referencing `Auxiliary.gbspcon`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.gbspcon).
 
-- Detected in **16** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.gbspcon) with `Auxiliary.gbspcon`.
+::: details Browse 16 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Gladiator Beast Lanista | `2067935` | [Scripts/c2067935.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2067935.lua) | 1 |
 | Gladiator Beast Gistel | `26582143` | [Scripts/c26582143.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26582143.lua) | 1 |
-| Gladiator Beast Attorix | `52502677` | [Scripts/c52502677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52502677.lua) | 1 |
 | Gladiator Beast Darius | `25924653` | [Scripts/c25924653.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25924653.lua) | 1 |
 | Gladiator Beast Noxious | `67385964` | [Scripts/c67385964.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67385964.lua) | 1 |
+| Gladiator Beast Attorix | `52502677` | [Scripts/c52502677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52502677.lua) | 1 |
+| Gladiator Beast Augustus | `7573135` | [Scripts/c7573135.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7573135.lua) | 1 |
 | Gladiator Beast Retiari | `612115` | [Scripts/c612115.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c612115.lua) | 1 |
 | Gladiator Beast Vespasius | `88996322` | [Scripts/c88996322.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88996322.lua) | 1 |
-| Gladiator Beast Augustus | `7573135` | [Scripts/c7573135.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7573135.lua) | 1 |
 | Gladiator Beast Equeste | `57731460` | [Scripts/c57731460.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57731460.lua) | 1 |
 | Gladiator Beast Sagittarii | `16003979` | [Scripts/c16003979.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16003979.lua) | 1 |
 | Gladiator Beast Bestiari | `41470137` | [Scripts/c41470137.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41470137.lua) | 1 |
@@ -54,6 +53,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Gladiator Beast Secutor | `77642288` | [Scripts/c77642288.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77642288.lua) | 1 |
 | Gladiator Beast Tygerius | `50893987` | [Scripts/c50893987.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50893987.lua) | 1 |
 | Gladiator Beast Torax | `65984457` | [Scripts/c65984457.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65984457.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -81,14 +82,14 @@ Source: [Scripts/c26582143.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	e2:SetOperation(s.thop)
 ```
 
-### Gladiator Beast Attorix (`52502677`)
+### Gladiator Beast Darius (`25924653`)
 
-Source: [Scripts/c52502677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52502677.lua)
+Source: [Scripts/c25924653.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25924653.lua)
 
 ```lua
+	e1:SetProperty(EFFECT_FLAG_CARD_TARGET)
 	e1:SetCode(EVENT_SPSUMMON_SUCCESS)
-	e1:SetProperty(EFFECT_FLAG_DELAY)
 	e1:SetCondition(aux.gbspcon)
-	e1:SetCost(c52502677.cost)
-	e1:SetOperation(c52502677.operation)
+	e1:SetTarget(c25924653.spgtg)
+	e1:SetOperation(c25924653.spgop)
 ```

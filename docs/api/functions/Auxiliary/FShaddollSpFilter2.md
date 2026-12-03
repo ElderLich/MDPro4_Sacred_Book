@@ -25,12 +25,8 @@ Checks whether c and mc form the required Shaddoll Fusion Material pair while re
 
 ## Source
 
-- `Utilities/procedure.lua:1362`
+- [`Utilities/procedure.lua:1362`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1362)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Auxiliary.FShaddollSpFilter2`.

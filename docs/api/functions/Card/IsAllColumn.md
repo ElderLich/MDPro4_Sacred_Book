@@ -20,16 +20,14 @@ Checks whether c is treated as occupying or applying to all columns.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3484`
+- [`libcard.cpp:3484`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3484)
+- [`Define/def.lua:344`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L344)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Card.IsAllColumn`](/tools/script-explorer?format=standard&mode=code&q=Card.IsAllColumn).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsAllColumn) with `Card.IsAllColumn`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Bingo! | `99505609` | [Scripts/c99505609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99505609.lua) | 1 |
 

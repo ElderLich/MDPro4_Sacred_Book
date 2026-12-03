@@ -20,16 +20,16 @@ Returns c's temporary battle-position snapshot.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3520`
+- [`libcard.cpp:3520`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3520)
+- [`Define/def.lua:530`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L530)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 24 Standard card scripts referencing `Card.GetBattlePosition`](/tools/script-explorer?format=standard&mode=code&q=Card.GetBattlePosition).
 
-- Detected in **24** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetBattlePosition) with `Card.GetBattlePosition`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Loki, Lord of the Aesir | `67098114` | [Scripts/c67098114.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67098114.lua) | 1 |
 | Odin, Father of the Aesir | `93483212` | [Scripts/c93483212.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93483212.lua) | 1 |
@@ -55,6 +55,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Great Poseidon Beetle | `75292259` | [Scripts/c75292259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75292259.lua) | 1 |
 | Twin-Sword Marauder | `40225398` | [Scripts/c40225398.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40225398.lua) | 1 |
 | Ballista of Rampart Smashing | `242146` | [Scripts/c242146.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c242146.lua) | 1 |
+
+:::
 
 ## Script Examples
 

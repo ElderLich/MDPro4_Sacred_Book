@@ -20,7 +20,8 @@ Returns c's current DEF. Unknown or negative DEF values are clamped to 0 by this
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3497`
+- [`libcard.cpp:3497`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3497)
+- [`Define/def.lua:418`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L418)
 
 ## Guided Examples
 
@@ -30,38 +31,38 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 122 Standard card scripts referencing `Card.GetDefense`](/tools/script-explorer?format=standard&mode=code&q=Card.GetDefense).
 
-- Detected in **122** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetDefense) with `Card.GetDefense`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Duel Link Dragon, the Duel Dragon | `60025883` | [Scripts/c60025883.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60025883.lua) | 1 |
-| Amaze Attraction Wonder Wheel | `93473606` | [Scripts/c93473606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93473606.lua) | 1 |
-| Nemleria Louve | `57296396` | [Scripts/c57296396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57296396.lua) | 1 |
 | Gladiator Beast Gaiodiaz | `90957527` | [Scripts/c90957527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90957527.lua) | 2 |
-| Millennium-Eyes Restrict | `41578483` | [Scripts/c41578483.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41578483.lua) | 2 |
-| Melffy Staring Contest | `76981308` | [Scripts/c76981308.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76981308.lua) | 1 |
+| Nemleria Louve | `57296396` | [Scripts/c57296396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57296396.lua) | 1 |
+| Amaze Attraction Wonder Wheel | `93473606` | [Scripts/c93473606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93473606.lua) | 1 |
 | Gilti-Gearfried the Magical Steel Knight | `49161188` | [Scripts/c49161188.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49161188.lua) | 2 |
+| Melffy Staring Contest | `76981308` | [Scripts/c76981308.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76981308.lua) | 1 |
 | Mythical Beast Medusa | `54965929` | [Scripts/c54965929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54965929.lua) | 1 |
 | Floowandereeze &amp; Empen | `80611581` | [Scripts/c80611581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80611581.lua) | 1 |
-| Cherubini, Ebon Angel of the Burning Abyss | `58699500` | [Scripts/c58699500.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58699500.lua) | 1 |
-| Dimension Reflector | `54297661` | [Scripts/c54297661.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54297661.lua) | 2 |
+| Millennium-Eyes Restrict | `41578483` | [Scripts/c41578483.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41578483.lua) | 2 |
 | Light and Darkness Dragonlord | `19652159` | [Scripts/c19652159.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19652159.lua) | 1 |
+| Dimension Reflector | `54297661` | [Scripts/c54297661.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54297661.lua) | 2 |
+| Cherubini, Ebon Angel of the Burning Abyss | `58699500` | [Scripts/c58699500.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58699500.lua) | 1 |
 | True Draco Apocalypse | `61529473` | [Scripts/c61529473.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61529473.lua) | 1 |
 | Vanquish Soul Dr. Mad Love | `29280200` | [Scripts/c29280200.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29280200.lua) | 2 |
-| Victory Viper XX03 | `93130021` | [Scripts/c93130021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93130021.lua) | 3 |
 | Replicard LAD | `1665819` | [Scripts/c1665819.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1665819.lua) | 1 |
+| Victory Viper XX03 | `93130021` | [Scripts/c93130021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93130021.lua) | 3 |
 | Power Capsule | `54289683` | [Scripts/c54289683.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54289683.lua) | 3 |
-| Malacoda, Netherlord of the Burning Abyss | `35330871` | [Scripts/c35330871.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35330871.lua) | 1 |
+| Superheavy Samurai Helper | `44891812` | [Scripts/c44891812.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44891812.lua) | 1 |
 | Number C104: Umbral Horror Masquerade Victory | `42396591` | [Scripts/c42396591.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42396591.lua) | 1 |
 | Galaxy Brave | `55168550` | [Scripts/c55168550.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55168550.lua) | 1 |
 | Psychic Commander | `21454943` | [Scripts/c21454943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21454943.lua) | 1 |
 | Yosenju Oyam | `69838592` | [Scripts/c69838592.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69838592.lua) | 1 |
-| Superheavy Samurai Helper | `44891812` | [Scripts/c44891812.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44891812.lua) | 1 |
-| Legendary Secret of the Six Samurai | `15327215` | [Scripts/c15327215.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15327215.lua) | 2 |
-| ...and 98 more |  |  |  |
+| Malacoda, Netherlord of the Burning Abyss | `35330871` | [Scripts/c35330871.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35330871.lua) | 1 |
+| Scareclaw Sclash | `79552283` | [Scripts/c79552283.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79552283.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -77,16 +78,16 @@ end
 function c60025883.spcost(e,tp,eg,ep,ev,re,r,rp,chk)
 ```
 
-### Amaze Attraction Wonder Wheel (`93473606`)
+### Gladiator Beast Gaiodiaz (`90957527`)
 
-Source: [Scripts/c93473606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93473606.lua)
+Source: [Scripts/c90957527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90957527.lua)
 
 ```lua
-	if ec and c:IsRelateToEffect(e) then
-		local atk=ec:GetAttack()
-		local def=ec:GetDefense()
-		local e1=Effect.CreateEffect(c)
-		e1:SetType(EFFECT_TYPE_SINGLE)
+	local d=Duel.GetAttackTarget()
+	if c==a then
+		e:SetLabel(d:GetDefense())
+		return c:IsRelateToBattle() and d:IsLocation(LOCATION_GRAVE) and d:IsType(TYPE_MONSTER)
+	else
 ```
 
 ### Nemleria Louve (`57296396`)

@@ -5,12 +5,12 @@ Alias: `RD.IsSpecialSummonMainPhase`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.IsSpecialSummonMainPhase(any card, any type) -> any
+RushDuel.IsSpecialSummonMainPhase(card, type)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the Special Summon reason, the monster's Special Summon turn status and its Rush Main Phase summon marker. Supply type to require a particular Summon type as well.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 这张卡特殊召唤的自己主要阶段
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:42`
+[`Rush/Utilities/RDCondition.lua:42`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L42)
 
 ```lua
 function RushDuel.IsSpecialSummonMainPhase(card, type)
@@ -40,12 +32,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 74 Rush card scripts referencing `RushDuel.IsSpecialSummonMainPhase`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSpecialSummonMainPhase).
 
-- Detected in **74** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSpecialSummonMainPhase) with `RushDuel.IsSpecialSummonMainPhase`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Volcalizing Salamandeus](/examples/rush-cards/120272039) | `120272039` | [Rush/Scripts/c120272039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272039.lua) | 1 |
 | [Voidalfr Star Mayfly](/examples/rush-cards/120300034) | `120300034` | [Rush/Scripts/c120300034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300034.lua) | 1 |
@@ -71,7 +62,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Harpie Regina Splendid Armor | `120279004` | [Rush/Scripts/c120279004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120279004.lua) | 1 |
 | Whispurring Fairy | `120277047` | [Rush/Scripts/c120277047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277047.lua) | 1 |
 | Rising HERO Argent F | `120304043` | [Rush/Scripts/c120304043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304043.lua) | 1 |
-| ...and 50 more |  |  |  |
+
+:::
 
 ## Script Examples
 

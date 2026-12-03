@@ -5,30 +5,31 @@ Alias: `RD.ConditionSummonOrSpecialSummonMainPhase`. Requires the matching Rush 
 ## Signature
 
 ```lua
-RushDuel.ConditionSummonOrSpecialSummonMainPhase(any e) -> any
+RushDuel.ConditionSummonOrSpecialSummonMainPhase(Effect e) -> bool
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
-
-### Upstream source comment
-
-```text
-通用条件: 这张卡召唤·特殊召唤的自己主要阶段
-```
+Condition callback for an effect usable in the Main Phase in which its handler was Normal or Special Summoned. The Rush bootstrap records that phase on a successful summon and resets the marker at the end of the Main Phase.
 
 ## Parameters
 
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
+- `e` `Effect` — Effect whose handler is checked.
 
 ## Returns
 
-- `any`: Return contract has not been reviewed; inspect the source below.
+- `bool`: Whether its summon reason, turn status and Main Phase marker match.
+
+## Example
+
+```lua
+-- Cyber Search Dragon (c120109022.lua) gates its revival effect on its own summon.
+e1:SetCondition(RD.ConditionSummonOrSpecialSummonMainPhase)
+```
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:440`
+[`Rush/Utilities/RDCondition.lua:440`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L440)
 
 ```lua
 function RushDuel.ConditionSummonOrSpecialSummonMainPhase(e)
@@ -38,17 +39,16 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 110 Rush card scripts referencing `RushDuel.ConditionSummonOrSpecialSummonMainPhase`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ConditionSummonOrSpecialSummonMainPhase).
 
-- Detected in **110** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ConditionSummonOrSpecialSummonMainPhase) with `RushDuel.ConditionSummonOrSpecialSummonMainPhase`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Handy Girl](/examples/rush-cards/120290012) | `120290012` | [Rush/Scripts/c120290012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290012.lua) | 1 |
 | [Grave Shadow](/examples/rush-cards/120310100) | `120310100` | [Rush/Scripts/c120310100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310100.lua) | 1 |
 | [Necromaid Timer](/examples/rush-cards/120294014) | `120294014` | [Rush/Scripts/c120294014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294014.lua) | 1 |
-| Ecliceras Drakon | `120109033` | [Rush/Scripts/c120109033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109033.lua) | 1 |
+| [Ecliceras Drakon](/examples/rush-cards/120109033) | `120109033` | [Rush/Scripts/c120109033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109033.lua) | 1 |
 | Qadi of the Monumenthes | `120300009` | [Rush/Scripts/c120300009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300009.lua) | 1 |
 | Blaze Fiend Overlord Zebulth | `120287033` | [Rush/Scripts/c120287033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287033.lua) | 1 |
 | Speed Carrier | `120301059` | [Rush/Scripts/c120301059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301059.lua) | 1 |
@@ -69,7 +69,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Rising Unit | `120304026` | [Rush/Scripts/c120304026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304026.lua) | 1 |
 | Animagica Gardna | `120277027` | [Rush/Scripts/c120277027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277027.lua) | 1 |
 | Dedicated Gaia The Fierce Knight | `120293032` | [Rush/Scripts/c120293032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293032.lua) | 1 |
-| ...and 86 more |  |  |  |
+
+:::
 
 ## Script Examples
 

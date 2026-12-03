@@ -5,12 +5,12 @@ Alias: `RD.AttachDirectAttack`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AttachDirectAttack(any e, any card, any desc, any reset, any forced) -> any
+RushDuel.AttachDirectAttack(e, card, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an effect allowing card to attack the opponent directly until reset.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 直接攻击
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:18`
+[`Rush/Utilities/RDAttach.lua:18`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L18)
 
 ```lua
 function RushDuel.AttachDirectAttack(e, card, desc, reset, forced)
@@ -42,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 21 Rush card scripts referencing `RushDuel.AttachDirectAttack`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachDirectAttack).
 
-- Detected in **21** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachDirectAttack) with `RushDuel.AttachDirectAttack`.
+::: details Browse 21 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | OuTerverSe Direct Driver | `120109056` | [Rush/Scripts/c120109056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109056.lua) | 1 |
 | UMP Sky Forbia | `120306017` | [Rush/Scripts/c120306017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306017.lua) | 1 |
@@ -70,6 +58,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Cyber Tutu | `120102004` | [Rush/Scripts/c120102004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120102004.lua) | 1 |
 | Kimeterasu the Divine Ruler | `120246040` | [Rush/Scripts/c120246040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246040.lua) | 1 |
 | Direct Dive Dragon | `120109015` | [Rush/Scripts/c120109015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109015.lua) | 1 |
+
+:::
 
 ## Script Examples
 

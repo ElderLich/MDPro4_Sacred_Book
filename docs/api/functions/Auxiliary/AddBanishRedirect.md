@@ -17,16 +17,15 @@ Registers an EFFECT_LEAVE_FIELD_REDIRECT effect that banishes c when condition i
 
 ## Source
 
-- `Utilities/utility.lua:1937`
+- [`Utilities/utility.lua:1937`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1937)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 10 Standard card scripts referencing `Auxiliary.AddBanishRedirect`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddBanishRedirect).
 
-- Detected in **10** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddBanishRedirect) with `Auxiliary.AddBanishRedirect`.
+::: details Browse 10 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Floowandereeze &amp; Toccan | `17827173` | [Scripts/c17827173.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17827173.lua) | 1 |
 | Exodius the Ultimate Forbidden Lord | `13893596` | [Scripts/c13893596.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13893596.lua) | 1 |
@@ -38,6 +37,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Floowandereeze &amp; Robina | `18940725` | [Scripts/c18940725.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18940725.lua) | 1 |
 | Anchamoufrite | `52296675` | [Scripts/c52296675.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52296675.lua) | 1 |
 | Cockadoodledoo | `42338879` | [Scripts/c42338879.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42338879.lua) | 1 |
+
+:::
 
 ## Script Examples
 

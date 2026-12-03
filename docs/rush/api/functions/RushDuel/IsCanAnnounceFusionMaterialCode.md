@@ -5,12 +5,12 @@ Alias: `RD.IsCanAnnounceFusionMaterialCode`. Requires the matching Rush Duel Lua
 ## Signature
 
 ```lua
-RushDuel.IsCanAnnounceFusionMaterialCode(any card, any target) -> any
+RushDuel.IsCanAnnounceFusionMaterialCode(card, target)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks whether the target Fusion Monster's material table includes a passcode that the announcing card does not already have. Returns false when no such name is available.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可以宣言融合素材的卡名
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:188`
+[`Rush/Utilities/RDCondition.lua:188`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L188)
 
 ```lua
 function RushDuel.IsCanAnnounceFusionMaterialCode(card, target)
@@ -40,12 +32,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 6 Rush card scripts referencing `RushDuel.IsCanAnnounceFusionMaterialCode`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAnnounceFusionMaterialCode).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAnnounceFusionMaterialCode) with `RushDuel.IsCanAnnounceFusionMaterialCode`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [The Noodle Art of Flavor Shift](/examples/rush-cards/120300053) | `120300053` | [Rush/Scripts/c120300053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300053.lua) | 1 |
 | Variable Stellariser | `120277007` | [Rush/Scripts/c120277007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277007.lua) | 1 |
@@ -53,6 +44,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Rare Dragorite | `120294008` | [Rush/Scripts/c120294008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294008.lua) | 1 |
 | Phantasm Maskmaster | `120271028` | [Rush/Scripts/c120271028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271028.lua) | 1 |
 | Elemental HERO Prisma | `120272065` | [Rush/Scripts/c120272065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272065.lua) | 1 |
+
+:::
 
 ## Script Examples
 

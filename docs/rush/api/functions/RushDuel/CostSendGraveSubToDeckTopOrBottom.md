@@ -5,12 +5,12 @@ Alias: `RD.CostSendGraveSubToDeckTopOrBottom`. Requires the matching Rush Duel L
 ## Signature
 
 ```lua
-RushDuel.CostSendGraveSubToDeckTopOrBottom(any filter, any check, any min, any max, any top_desc, any bottom_desc, any set_label_before, any set_object_before, any set_label_after, any set_object_after) -> any
+RushDuel.CostSendGraveSubToDeckTopOrBottom(filter, check, min, max, top_desc, bottom_desc, set_label_before, set_object_before, set_label_after, set_object_after)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a GY cost with a whole-group restriction. After confirming the chosen subgroup, the player picks one destination using the supplied top and bottom option descriptions.
 
 ### Upstream source comment
 
@@ -18,26 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 让墓地的卡返回卡组上面或下面 (子卡片组)
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `top_desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `bottom_desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_after` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_after` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:485`
+[`Rush/Utilities/RDCost.lua:485`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L485)
 
 ```lua
 function RushDuel.CostSendGraveSubToDeckTopOrBottom(filter, check, min, max, top_desc, bottom_desc, set_label_before,
@@ -49,12 +33,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.CostSendGraveSubToDeckTopOrBottom`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendGraveSubToDeckTopOrBottom).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendGraveSubToDeckTopOrBottom) with `RushDuel.CostSendGraveSubToDeckTopOrBottom`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Bizarrmor | `120199044` | [Rush/Scripts/c120199044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199044.lua) | 1 |
 

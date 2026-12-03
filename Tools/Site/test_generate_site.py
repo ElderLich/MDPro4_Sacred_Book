@@ -26,6 +26,20 @@ class MarkdownLinkTests(unittest.TestCase):
 
 
 class ScriptExplorerIndexTests(unittest.TestCase):
+    def test_published_example_urls_survive_new_rankings(self) -> None:
+        with TemporaryDirectory() as directory:
+            docs = Path(directory)
+            (docs / "learn").mkdir()
+            (docs / "learn/lesson.md").write_text("[Card](/examples/cards/23)", encoding="utf-8")
+            data = docs / "public/data"
+            (data / "rush").mkdir(parents=True)
+            (data / "featured-card-ids.json").write_text("[11]", encoding="utf-8")
+            with patch.object(site, "DOCS_DIR", docs):
+                self.assertEqual(site.linked_example_ids(), {11, 23})
+                self.assertEqual(site.linked_example_ids("rush"), set())
+                (data / "rush/featured-card-ids.json").write_text("[42]", encoding="utf-8")
+                self.assertEqual(site.linked_example_ids("rush"), {42})
+
     def test_database_categories_are_not_lua_effect_categories(self) -> None:
         # Pot of Greed's DB category is 0x100; Lua CATEGORY_DRAW is 0x10000.
         self.assertEqual(site.category_labels_from_mask(0x100), ['Draw'])
@@ -44,7 +58,7 @@ class ScriptExplorerIndexTests(unittest.TestCase):
         """
 
         self.assertEqual(
-            extract_script_constants(script),
+            extract_script_constants(site.lua_code(script)),
             [
                 "EFFECT_TYPE_CONTINUOUS",
                 "EFFECT_TYPE_FIELD",
@@ -53,12 +67,112 @@ class ScriptExplorerIndexTests(unittest.TestCase):
             ],
         )
 
+    def test_global_calls_and_callbacks_exclude_comments_and_string_literals(self) -> None:
+        script = """-- GetID()
+local tip = [=[ GetID() Duel.Draw(1,2,3) ]=]
+--[==[ RD.Draw CARD_IGNORE ]==]
+local caption = "Duel.Draw -- fake"
+local s,id=GetID()
+local f=Card.IsFaceup
+"""
+        names = {"GetID", "Duel.Draw", "Card.IsFaceup", "RushDuel.Draw"}
+        code = site.lua_code(script)
+        self.assertEqual(site.extract_api_calls(code, names, {}), ["Card.IsFaceup", "GetID"])
+        self.assertEqual(site.extract_script_constants(code), [])
+        self.assertEqual(site.count_api_calls(code, "GetID"), 1)
+        self.assertIn("local s,id=GetID()", site.extract_call_snippet(script, "GetID"))
+
     def test_rush_alias_calls_link_to_canonical_reference(self) -> None:
         names = {"RushDuel.AddEffect", "Duel.Draw"}
         script = "RD.AddEffect(c)\nDuel.Draw(tp,1,REASON_EFFECT)"
         self.assertEqual(site.extract_api_calls(script, names, {}), ["Duel.Draw", "RushDuel.AddEffect"])
         self.assertEqual(site.count_api_calls(script, "RushDuel.AddEffect"), 1)
         self.assertIn("RD.AddEffect", site.extract_call_snippet(script, "RushDuel.AddEffect"))
+
+    def test_shared_method_names_use_receiver_evidence_for_counts_and_snippets(self) -> None:
+        methods = {
+            "Clone": ["Group.Clone", "Effect.Clone"], "GetCode": ["Effect.GetCode", "Card.GetCode"],
+            "GetType": ["Effect.GetType", "Card.GetType"], "GetFieldID": ["Effect.GetFieldID", "Card.GetFieldID"],
+            "GetOwner": ["Effect.GetOwner", "Card.GetOwner"], "IsFaceup": ["Card.IsFaceup"],
+        }
+        names = {name for owners in methods.values() for name in owners}
+        script = """function s.initial_effect(card)
+    card:GetCode()
+    local original = Effect.CreateEffect(card)
+    local copy = original:Clone()
+    original:GetFieldID()
+end
+function s.filter(candidate)
+    return candidate:IsFaceup() and candidate:GetCode() == 1
+end
+function s.operation(other)
+    other:GetCode()
+    local pool = Group.CreateGroup()
+    local copied = pool:Clone()
+    local card = pool:GetFirst()
+    card:GetOwner()
+    if other:GetType() & EFFECT_TYPE_TRIGGER_O ~= 0 then return end
+    pool:GetFirst():GetType()
+    local get = Effect.GetCode
+end
+"""
+        refs = site.shared_method_lines(script, methods)
+        self.assertEqual(refs["Card.GetCode"], [1, 7])
+        self.assertEqual(refs["Effect.GetCode"], [17])
+        self.assertEqual(refs["GetCode"], [10])
+        self.assertEqual(refs["Group.Clone"], [12])
+        self.assertEqual(refs["Effect.Clone"], [3])
+        self.assertEqual(refs["Effect.GetType"], [15])
+        self.assertEqual(refs["Card.GetType"], [16])
+        self.assertEqual(refs["Effect.GetFieldID"], [4])
+        self.assertEqual(refs["Card.GetOwner"], [14])
+        self.assertNotIn("Effect.GetOwner", site.extract_api_calls(script, names, methods, refs))
+        self.assertEqual(site.count_api_calls(script, "Effect.GetCode", refs), 1)
+        sample = site.extract_call_snippet(script, "Effect.GetCode", script, refs)
+        self.assertIn("local get = Effect.GetCode", sample)
+        self.assertNotIn("candidate:GetCode()", sample)
+
+    def test_unknown_reassigned_and_shadowed_receivers_stay_unqualified(self) -> None:
+        methods = {"Clone": ["Group.Clone", "Effect.Clone"]}
+        script = """function s.foo()
+    local x=Effect.CreateEffect(c)
+    x = arbitrary()
+    x:Clone()
+    game.x:Clone()
+    factory():Clone()
+end
+function s.bar(x)
+    x:Clone()
+end
+"""
+        refs = site.shared_method_lines(script, methods)
+        self.assertEqual(refs["Clone"], [3, 4, 5, 8])
+        self.assertEqual(refs["Effect.Clone"], [])
+        self.assertEqual(refs["Group.Clone"], [])
+        self.assertEqual(site.extract_api_calls(script, set(methods["Clone"]), methods, refs), [])
+
+    def test_rush_callers_only_include_callbacks_inside_active_definitions(self) -> None:
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = "RDRitual.lua"
+            (root / path).write_text(
+                "function RushDuel.CreateRitualEffect()\n    return RD.OldCallback()\nend\n"
+                "function RushDuel.CreateRitualEffect()\n"
+                "    if extra then\n        run(function() return true end)\nend\n"
+                '    note="RD.OldCallback" -- RD.OldCallback()\n'
+                "    e:SetOperation(RD.RitualOperation)\nend\nRD.OldCallback()\n",
+                encoding="utf-8")
+            functions = [
+                {"name": f"RushDuel.{name}", "source_files": [{"path": source, "line": line}]}
+                for name, source, line in (
+                    ("CreateRitualEffect", path, 4), ("RitualOperation", "Other.lua", 1),
+                    ("OldCallback", "Other.lua", 2))
+            ]
+            with patch.object(site, "WORKSPACE", root):
+                refs = site.rush_helper_callers({"functions": functions, "metadata": {"source_files": [path]}})
+            self.assertEqual(refs, {"RushDuel.RitualOperation": {
+                "RushDuel.CreateRitualEffect": (path, 9, "e:SetOperation(RD.RitualOperation)")}})
+            self.assertEqual(site.api_link("RushDuel.RitualOperation"), "/rush/api/functions/RushDuel/RitualOperation")
 
     def test_standard_and_rush_keep_same_passcode_separate(self) -> None:
         with TemporaryDirectory() as directory:

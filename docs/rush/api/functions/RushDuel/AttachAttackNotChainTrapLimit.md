@@ -5,26 +5,17 @@ Alias: `RD.AttachAttackNotChainTrapLimit`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.AttachAttackNotChainTrapLimit(any e, any rp, any tp) -> any
+RushDuel.AttachAttackNotChainTrapLimit(e, rp, tp)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Chain-limit predicate for an attack declaration. Rejects an opposing Trap Card activation while allowing other chain links.
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `rp` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDContinuous.lua:80`
+[`Rush/Utilities/RDContinuous.lua:80`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L80)
 
 ```lua
 function RushDuel.AttachAttackNotChainTrapLimit(e, rp, tp)
@@ -34,8 +25,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.AttackNotChainTrapOperation`](/rush/api/functions/RushDuel/AttackNotChainTrapOperation).
 
-No indexed local card script currently calls this function.
+```lua
+Duel.SetChainLimitTillChainEnd(RushDuel.AttachAttackNotChainTrapLimit)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDContinuous.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L78)

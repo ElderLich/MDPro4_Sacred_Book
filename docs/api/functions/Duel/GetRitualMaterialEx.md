@@ -22,7 +22,8 @@ After collecting the group, still apply the script's own race, card text, and Ri
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5002`
+- [`libduel.cpp:5002`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5002)
+- [`Define/def.lua:3010`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3010)
 
 ## Guided Examples
 
@@ -32,12 +33,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Duel.GetRitualMaterialEx`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetRitualMaterialEx).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetRitualMaterialEx) with `Duel.GetRitualMaterialEx`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Meteoroa Drytron](/examples/cards/24166324) | `24166324` | [Scripts/c24166324.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24166324.lua) | 2 |
 | Meteonis Drytron | `22398665` | [Scripts/c22398665.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22398665.lua) | 2 |

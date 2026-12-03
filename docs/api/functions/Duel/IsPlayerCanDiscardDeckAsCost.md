@@ -21,7 +21,8 @@ Checks whether player can send count cards from the top of the Deck to the Grave
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5050`
+- [`libduel.cpp:5050`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5050)
+- [`Define/def.lua:3354`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3354)
 
 ## Guided Examples
 
@@ -31,20 +32,19 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 26 Standard card scripts referencing `Duel.IsPlayerCanDiscardDeckAsCost`](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanDiscardDeckAsCost).
 
-- Detected in **26** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanDiscardDeckAsCost) with `Duel.IsPlayerCanDiscardDeckAsCost`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Deep Sea Minstrel | `71978434` | [Scripts/c71978434.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71978434.lua) | 1 |
 | Naturia Mole Cricket | `93454062` | [Scripts/c93454062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93454062.lua) | 1 |
 | Deep Sea Sentry | `45483489` | [Scripts/c45483489.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45483489.lua) | 1 |
 | Deep Sea Artisan | `8495780` | [Scripts/c8495780.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8495780.lua) | 1 |
 | Naturia Ladybug | `19605133` | [Scripts/c19605133.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19605133.lua) | 1 |
-| Dante, Traveler of the Burning Abyss | `83531441` | [Scripts/c83531441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83531441.lua) | 2 |
 | Driangle, Dragon of the Dark Deep | `98248208` | [Scripts/c98248208.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98248208.lua) | 1 |
+| Dante, Traveler of the Burning Abyss | `83531441` | [Scripts/c83531441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83531441.lua) | 2 |
 | Mythical Bestiary | `38325384` | [Scripts/c38325384.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38325384.lua) | 1 |
 | Rainbow Neos | `86346643` | [Scripts/c86346643.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86346643.lua) | 1 |
 | Celestia, Lightsworn Angel | `94381039` | [Scripts/c94381039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94381039.lua) | 1 |
@@ -57,12 +57,13 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Naturia Exterio | `99916754` | [Scripts/c99916754.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99916754.lua) | 1 |
 | Card Trooper | `85087012` | [Scripts/c85087012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85087012.lua) | 2 |
 | Naturia Beast | `33198837` | [Scripts/c33198837.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33198837.lua) | 1 |
-| Hidden Armory | `52105192` | [Scripts/c52105192.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52105192.lua) | 1 |
 | Laval Blaster | `11834972` | [Scripts/c11834972.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11834972.lua) | 2 |
+| Hidden Armory | `52105192` | [Scripts/c52105192.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52105192.lua) | 1 |
 | Battlin' Boxing Spirits | `36916401` | [Scripts/c36916401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36916401.lua) | 1 |
 | Lightsworn Barrier | `22201234` | [Scripts/c22201234.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22201234.lua) | 1 |
 | Naturia Rock | `54161401` | [Scripts/c54161401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54161401.lua) | 1 |
-| ...and 2 more |  |  |  |
+
+:::
 
 ## Script Examples
 

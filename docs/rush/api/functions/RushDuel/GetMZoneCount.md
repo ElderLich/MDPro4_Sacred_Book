@@ -14,8 +14,8 @@ Returns the available Monster Zone count capped by max, with the helper's specia
 
 ## Parameters
 
-- `player` `int`: Player, 0 or 1.
-- `max` `int`: Upper bound; required by math.min.
+- `player` `int` — Player, 0 or 1.
+- `max` `int` — Upper bound; required by math.min.
 
 ## Returns
 
@@ -23,7 +23,7 @@ Returns the available Monster Zone count capped by max, with the helper's specia
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:125`
+[`Rush/Utilities/RDFunction.lua:125`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L125)
 
 ```lua
 function RushDuel.GetMZoneCount(player, max)
@@ -37,12 +37,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 3 Rush card scripts referencing `RushDuel.GetMZoneCount`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.GetMZoneCount).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.GetMZoneCount) with `RushDuel.GetMZoneCount`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Devil Foolish](/examples/rush-cards/120244026) | `120244026` | [Rush/Scripts/c120244026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244026.lua) | 1 |
 | Plectclive the Dynamauve Deadly Dirge | `120253043` | [Rush/Scripts/c120253043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253043.lua) | 1 |

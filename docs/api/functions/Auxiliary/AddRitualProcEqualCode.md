@@ -28,7 +28,7 @@ The selected materials' Ritual Levels must exactly equal the Ritual Monster's or
 
 ## Source
 
-- `Utilities/procedure.lua:1912`
+- [`Utilities/procedure.lua:1912`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1912)
 
 ## Guided Examples
 
@@ -38,12 +38,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.AddRitualProcEqualCode`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcEqualCode).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcEqualCode) with `Auxiliary.AddRitualProcEqualCode`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dawn of the Herald | `27383110` | [Scripts/c27383110.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27383110.lua) | 1 |
 | Luminous Dragon Ritual | `34834619` | [Scripts/c34834619.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34834619.lua) | 1 |

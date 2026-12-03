@@ -18,16 +18,16 @@ Manually resets effects on c that match code and reset_type.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3608`
+- [`libcard.cpp:3608`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3608)
+- [`Define/def.lua:1096`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1096)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 18 Standard card scripts referencing `Card.ResetEffect`](/tools/script-explorer?format=standard&mode=code&q=Card.ResetEffect).
 
-- Detected in **18** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.ResetEffect) with `Card.ResetEffect`.
+::: details Browse 18 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Starving Venemy Dragon](/examples/cards/93729065) | `93729065` | [Scripts/c93729065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93729065.lua) | 2 |
 | Windwitch - Crystal Bell | `25793414` | [Scripts/c25793414.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25793414.lua) | 2 |
@@ -39,14 +39,16 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Supreme King Dragon Starving Venom | `43387895` | [Scripts/c43387895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43387895.lua) | 2 |
 | Dragon Knight Draco-Equiste | `14017402` | [Scripts/c14017402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14017402.lua) | 2 |
 | Number 8: Heraldic King Genom-Heritage | `47387961` | [Scripts/c47387961.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47387961.lua) | 2 |
+| Phantom of Chaos | `30312361` | [Scripts/c30312361.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30312361.lua) | 2 |
 | CXyz Barian Hope | `67926903` | [Scripts/c67926903.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67926903.lua) | 2 |
 | Elemental HERO Divine Neos | `31111109` | [Scripts/c31111109.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31111109.lua) | 2 |
-| Phantom of Chaos | `30312361` | [Scripts/c30312361.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30312361.lua) | 2 |
 | Arcana Call | `99189322` | [Scripts/c99189322.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99189322.lua) | 1 |
 | Neo-Spacian Dark Panther | `43237273` | [Scripts/c43237273.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43237273.lua) | 2 |
 | Pseudo Space | `77584012` | [Scripts/c77584012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77584012.lua) | 2 |
 | Satellite Cannon | `50400231` | [Scripts/c50400231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50400231.lua) | 1 |
 | Ape Fighter | `41098335` | [Scripts/c41098335.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41098335.lua) | 1 |
+
+:::
 
 ## Script Examples
 

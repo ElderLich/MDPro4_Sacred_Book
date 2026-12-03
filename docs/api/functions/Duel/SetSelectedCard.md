@@ -16,16 +16,16 @@ Sets the core must-select list to a Card or all cards in a Group for later selec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5006`
+- [`libduel.cpp:5006`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5006)
+- [`Define/def.lua:3029`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3029)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 25 Standard card scripts referencing `Duel.SetSelectedCard`](/tools/script-explorer?format=standard&mode=code&q=Duel.SetSelectedCard).
 
-- Detected in **25** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SetSelectedCard) with `Duel.SetSelectedCard`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 2 |
 | [Azure Ocean Dragon Lord - Neo-Daedalus Rage](/examples/cards/41570943) | `41570943` | [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua) | 2 |
@@ -51,7 +51,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Adamancipator Relief | `9341993` | [Scripts/c9341993.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9341993.lua) | 1 |
 | Ten Thousand Dragon | `10000` | [Scripts/c10000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000.lua) | 1 |
 | Duck Fighter | `54813225` | [Scripts/c54813225.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54813225.lua) | 1 |
-| ...and 1 more |  |  |  |
+
+:::
 
 ## Script Examples
 

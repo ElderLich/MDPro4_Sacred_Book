@@ -22,16 +22,13 @@ Oath target for the shared Drytron cost; it prevents Special Summoning monsters 
 
 ## Source
 
-- `Utilities/utility.lua:1057`
+- [`Utilities/utility.lua:1057`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1057)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.DrytronSpSummonLimit`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DrytronSpSummonLimit).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.DrytronSpSummonLimit) with `Auxiliary.DrytronSpSummonLimit`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Drytron Nova | `94187078` | [Scripts/c94187078.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94187078.lua) | 1 |
 

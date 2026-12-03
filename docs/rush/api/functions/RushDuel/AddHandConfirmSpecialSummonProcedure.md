@@ -5,12 +5,12 @@ Alias: `RD.AddHandConfirmSpecialSummonProcedure`. Requires the matching Rush Due
 ## Signature
 
 ```lua
-RushDuel.AddHandConfirmSpecialSummonProcedure(any card, any desc, any filter, any value, any position) -> any
+RushDuel.AddHandConfirmSpecialSummonProcedure(card, desc, filter, value, position)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Special Summon procedure from the hand that reveals one matching hand card to the opponent, then shuffles the hand. The filter can exclude the monster being summoned.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 添加手卡特殊召唤手续: 把手卡1张卡给对方观看
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `position` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:411`
+[`Rush/Utilities/RDSummon.lua:411`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L411)
 
 ```lua
 function RushDuel.AddHandConfirmSpecialSummonProcedure(card, desc, filter, value, position)
@@ -46,12 +35,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 14 Rush card scripts referencing `RushDuel.AddHandConfirmSpecialSummonProcedure`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddHandConfirmSpecialSummonProcedure).
 
-- Detected in **14** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddHandConfirmSpecialSummonProcedure) with `RushDuel.AddHandConfirmSpecialSummonProcedure`.
+::: details Browse 14 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Uranulycoris the Planetairy | `120293047` | [Rush/Scripts/c120293047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293047.lua) | 1 |
 | Kaien the Molten Martial Machine | `120294032` | [Rush/Scripts/c120294032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294032.lua) | 1 |
@@ -67,6 +55,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Saturnchamomile the Planetairy | `120293048` | [Rush/Scripts/c120293048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293048.lua) | 1 |
 | Rikuen the Molten Martial Machine | `120294033` | [Rush/Scripts/c120294033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294033.lua) | 1 |
 | Faceless Culdesac | `120109034` | [Rush/Scripts/c120109034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109034.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.CostSendSelfToGrave`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostSendSelfToGrave() -> any
+RushDuel.CostSendSelfToGrave()
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost callback that checks whether the handler can go to the GY as a cost. On payment it expands a Maximum Mode handler to include its components and sends the group with REASON_COST.
 
 ### Upstream source comment
 
@@ -18,13 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 把自己场上表侧表示的这张卡送去墓地
 ```
 
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:289`
+[`Rush/Utilities/RDCost.lua:289`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L289)
 
 ```lua
 function RushDuel.CostSendSelfToGrave()
@@ -40,12 +37,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 56 Rush card scripts referencing `RushDuel.CostSendSelfToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendSelfToGrave).
 
-- Detected in **56** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendSelfToGrave) with `RushDuel.CostSendSelfToGrave`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Jinzo the Machine Menace](/examples/rush-cards/120257028) | `120257028` | [Rush/Scripts/c120257028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257028.lua) | 1 |
 | Galactica Dejavu | `120244003` | [Rush/Scripts/c120244003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244003.lua) | 1 |
@@ -71,7 +67,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Contact Dark Matter Omega Voyager | `120264002` | [Rush/Scripts/c120264002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264002.lua) | 1 |
 | Voidvelg Meteon | `120227018` | [Rush/Scripts/c120227018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227018.lua) | 1 |
 | Reporter Raccoon | `120199029` | [Rush/Scripts/c120199029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199029.lua) | 1 |
-| ...and 32 more |  |  |  |
+
+:::
 
 ## Script Examples
 

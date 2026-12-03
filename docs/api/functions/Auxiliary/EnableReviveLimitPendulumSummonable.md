@@ -18,7 +18,7 @@ The helper calls Card.EnableReviveLimit, stores loc on c's metatable as psummona
 
 ## Source
 
-- `Utilities/procedure.lua:2092`
+- [`Utilities/procedure.lua:2092`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2092)
 
 ## Guided Examples
 
@@ -28,12 +28,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.EnableReviveLimitPendulumSummonable`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableReviveLimitPendulumSummonable).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EnableReviveLimitPendulumSummonable) with `Auxiliary.EnableReviveLimitPendulumSummonable`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Odd-Eyes Revolution Dragon](/examples/cards/16306932) | `16306932` | [Scripts/c16306932.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16306932.lua) | 1 |
 | Odd-Eyes Pendulumgraph Dragon | `66425726` | [Scripts/c66425726.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66425726.lua) | 1 |

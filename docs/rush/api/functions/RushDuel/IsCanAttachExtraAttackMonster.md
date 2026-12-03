@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachExtraAttackMonster`. Requires the matching Rush Duel Lua b
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachExtraAttackMonster(any card, any value) -> any
+RushDuel.IsCanAttachExtraAttackMonster(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Checks the attack ban and existing monster-only extra-attack grants. It returns false when a labeled EFFECT_EXTRA_ATTACK_MONSTER value already allows at least the proposed number.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 多次攻击 (怪兽限定)
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:264`
+[`Rush/Utilities/RDCondition.lua:264`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L264)
 
 ```lua
 function RushDuel.IsCanAttachExtraAttackMonster(card, value)
@@ -48,12 +40,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 6 Rush card scripts referencing `RushDuel.IsCanAttachExtraAttackMonster`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachExtraAttackMonster).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachExtraAttackMonster) with `RushDuel.IsCanAttachExtraAttackMonster`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Meet and Greed | `120208044` | [Rush/Scripts/c120208044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208044.lua) | 1 |
 | Mega Multistrike Dragon Dragias Burst \[L\] | `120210001` | [Rush/Scripts/c120210001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120210001.lua) | 1 |
@@ -61,6 +52,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Gilford the Rising | `120235028` | [Rush/Scripts/c120235028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235028.lua) | 1 |
 | Neutron Blast | `120283038` | [Rush/Scripts/c120283038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283038.lua) | 1 |
 | Degrace, the Flash Skysavior | `120235040` | [Rush/Scripts/c120235040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235040.lua) | 1 |
+
+:::
 
 ## Script Examples
 

@@ -28,16 +28,13 @@ Registers code1 and code2 as listed by c, then adds the Greater2 Ritual procedur
 
 ## Source
 
-- `Utilities/procedure.lua:1936`
+- [`Utilities/procedure.lua:1936`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1936)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 3 Standard card scripts referencing `Auxiliary.AddRitualProcGreater2Code2`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcGreater2Code2).
 
-- Detected in **3** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcGreater2Code2) with `Auxiliary.AddRitualProcGreater2Code2`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Cycle of the World | `32828635` | [Scripts/c32828635.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32828635.lua) | 1 |
 | Turning of the World | `95612049` | [Scripts/c95612049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95612049.lua) | 1 |

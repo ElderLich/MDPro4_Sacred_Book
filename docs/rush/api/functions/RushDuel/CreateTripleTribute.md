@@ -5,12 +5,12 @@ Alias: `RD.CreateTripleTribute`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CreateTripleTribute(any source, any card, any desc, any value, any forced) -> any
+RushDuel.CreateTripleTribute(source, card, desc, value, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a field procedure letting the monster carrying it serve as all three Tributes for an eligible monster in its controller's hand. The value predicate and the hand monster's triple-Tribute flag must both allow the summon.
 
 ### Upstream source comment
 
@@ -18,21 +18,10 @@ Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted fr
 三重解放 (临时处理方法)
 ```
 
-## Parameters
-
-- `source` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDSummon.lua:327`
+[`Rush/Utilities/RDSummon.lua:327`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDSummon.lua#L327)
 
 ```lua
 function RushDuel.CreateTripleTribute(source, card, desc, value, forced)
@@ -53,8 +42,10 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.AttachTripleTribute`](/rush/api/functions/RushDuel/AttachTripleTribute).
 
-No indexed local card script currently calls this function.
+```lua
+local e2 = RushDuel.CreateTripleTribute(e:GetHandler(), card, desc2, value, forced)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDAttach.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L48)

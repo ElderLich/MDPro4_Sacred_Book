@@ -22,7 +22,7 @@ Registers a fixed four-name Fusion procedure requiring code1, code2, code3, and 
 
 ## Source
 
-- `Utilities/procedure.lua:1225`
+- [`Utilities/procedure.lua:1225`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1225)
 
 ## Guided Examples
 
@@ -32,12 +32,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.AddFusionProcCode4`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCode4).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCode4) with `Auxiliary.AddFusionProcCode4`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Super Vehicroid - Stealth Union | `3897065` | [Scripts/c3897065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3897065.lua) | 1 |
 | Elemental HERO Electrum | `29343734` | [Scripts/c29343734.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29343734.lua) | 1 |

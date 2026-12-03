@@ -5,12 +5,12 @@ Alias: `RD.AddMixFusionMaterial`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.AddMixFusionMaterial(any codes, any funcs, any list) -> any
+RushDuel.AddMixFusionMaterial(codes, funcs, list)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Collects the numeric names and function predicates in list into a single alternative slot. Appends one matcher to funcs that accepts a candidate satisfying any alternative.
 
 ### Upstream source comment
 
@@ -18,19 +18,12 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 融合素材 - 混合
 ```
 
-## Parameters
-
-- `codes` `any`: Type and behavior are not yet reviewed; see the source.
-- `funcs` `any`: Type and behavior are not yet reviewed; see the source.
-- `list` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:89`
+[`Rush/Utilities/RDFusion.lua:89`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L89)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.AddMixFusionMaterial(codes, funcs, list)
@@ -54,10 +47,14 @@ function RushDuel.AddMixFusionMaterial(codes, funcs, list)
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.MakeFusionMaterial`](/rush/api/functions/RushDuel/MakeFusionMaterial).
 
-No indexed local card script currently calls this function.
+```lua
+RushDuel.AddMixFusionMaterial(codes, funcs, val)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDFusion.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L70)

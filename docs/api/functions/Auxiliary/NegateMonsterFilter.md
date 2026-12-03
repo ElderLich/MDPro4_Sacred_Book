@@ -20,16 +20,15 @@ Filter for effects that negate a face-up monster, such as Infinite Impermanence:
 
 ## Source
 
-- `Utilities/utility.lua:747`
+- [`Utilities/utility.lua:747`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L747)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 72 Standard card scripts referencing `Auxiliary.NegateMonsterFilter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.NegateMonsterFilter).
 
-- Detected in **72** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.NegateMonsterFilter) with `Auxiliary.NegateMonsterFilter`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [D/D/D/D Dimensional King Arc Crisis](/examples/cards/71398055) | `71398055` | [Scripts/c71398055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71398055.lua) | 3 |
 | [Starving Venemy Dragon](/examples/cards/93729065) | `93729065` | [Scripts/c93729065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93729065.lua) | 1 |
@@ -38,24 +37,25 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cyber Dragon, the Luminous Mech Dragon | `66664203` | [Scripts/c66664203.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66664203.lua) | 3 |
 | Power Tool Braver Dragon | `63265554` | [Scripts/c63265554.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63265554.lua) | 1 |
 | Clear Wing Fast Dragon | `90036274` | [Scripts/c90036274.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90036274.lua) | 1 |
+| Dual Avatar Feet - Armored Un-Gyo | `7631534` | [Scripts/c7631534.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7631534.lua) | 1 |
 | Dragunity Arma Gram | `53184342` | [Scripts/c53184342.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53184342.lua) | 1 |
 | D/D/D Super Doom King Bright Armageddon | `72402069` | [Scripts/c72402069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72402069.lua) | 1 |
-| Dual Avatar Feet - Armored Un-Gyo | `7631534` | [Scripts/c7631534.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7631534.lua) | 1 |
-| Witchcrafter Madame Verre | `21522601` | [Scripts/c21522601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21522601.lua) | 3 |
 | Primite Imperial Dragon | `81418467` | [Scripts/c81418467.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81418467.lua) | 3 |
 | Stellarnova Binding | `69678646` | [Scripts/c69678646.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69678646.lua) | 3 |
-| Ghost Mourner &amp; Moonlit Chill | `52038441` | [Scripts/c52038441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52038441.lua) | 1 |
 | The Chaotic Phantasmal Sacred Beasts | `7894706` | [Scripts/c7894706.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7894706.lua) | 3 |
-| Majestic Star Dragon | `7841112` | [Scripts/c7841112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7841112.lua) | 3 |
 | Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |
 | Seventh Eternity | `60158866` | [Scripts/c60158866.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60158866.lua) | 1 |
-| Magikey Mechmusket - Batosbuster | `19489718` | [Scripts/c19489718.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19489718.lua) | 1 |
-| Angel of Blue Tears | `91706817` | [Scripts/c91706817.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91706817.lua) | 2 |
 | Spell Shattering Sword | `77456448` | [Scripts/c77456448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77456448.lua) | 1 |
 | Officiator of Doom Samuel | `76213610` | [Scripts/c76213610.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76213610.lua) | 1 |
-| Superheavy Samurai Commander Shanawo | `90587641` | [Scripts/c90587641.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90587641.lua) | 1 |
+| Ghost Mourner &amp; Moonlit Chill | `52038441` | [Scripts/c52038441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52038441.lua) | 1 |
+| Majestic Star Dragon | `7841112` | [Scripts/c7841112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7841112.lua) | 3 |
 | Attribute Rejection | `87465873` | [Scripts/c87465873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87465873.lua) | 1 |
-| ...and 48 more |  |  |  |
+| Witchcrafter Madame Verre | `21522601` | [Scripts/c21522601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21522601.lua) | 3 |
+| Angel of Blue Tears | `91706817` | [Scripts/c91706817.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91706817.lua) | 2 |
+| Superheavy Samurai Commander Shanawo | `90587641` | [Scripts/c90587641.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90587641.lua) | 1 |
+| Magikey Mechmusket - Batosbuster | `19489718` | [Scripts/c19489718.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19489718.lua) | 1 |
+
+:::
 
 ## Script Examples
 

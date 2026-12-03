@@ -5,12 +5,12 @@ Alias: `RD.FusionToDeckBottom`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.FusionToDeckBottom(any tp, any mat) -> any
+RushDuel.FusionToDeckBottom(tp, mat)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Reveals hand and face-down Monster Zone materials, then calls the Deck-bottom placement helper with the effect, material and Fusion reasons.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 素材去向: 卡组下面
 ```
 
-## Parameters
-
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:636`
+[`Rush/Utilities/RDFusion.lua:636`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L636)
 
 ```lua
 function RushDuel.FusionToDeckBottom(tp, mat)
@@ -43,18 +35,19 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 5 Rush card scripts referencing `RushDuel.FusionToDeckBottom`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.FusionToDeckBottom).
 
-- Detected in **5** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.FusionToDeckBottom) with `RushDuel.FusionToDeckBottom`.
+::: details Browse 5 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Slay the Star Protector's Gunslinger | `120306010` | [Rush/Scripts/c120306010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306010.lua) | 1 |
 | Y-Trial Dragon | `120305009` | [Rush/Scripts/c120305009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305009.lua) | 1 |
 | Z-Trial Tank | `120305010` | [Rush/Scripts/c120305010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305010.lua) | 1 |
 | Dark Calling | `120311025` | [Rush/Scripts/c120311025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311025.lua) | 1 |
 | Miracle Fusion | `120263031` | [Rush/Scripts/c120263031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263031.lua) | 1 |
+
+:::
 
 ## Script Examples
 

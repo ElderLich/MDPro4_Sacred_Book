@@ -1,6 +1,6 @@
 # Auxiliary
 
-373 functions in the `Auxiliary` namespace.
+375 functions in the `Auxiliary` namespace.
 
 - [Auxiliary.AddBanishRedirect](AddBanishRedirect.md)
 - [Auxiliary.AddCodeList](AddCodeList.md)
@@ -85,6 +85,7 @@
 - [Auxiliary.damcon1](damcon1.md)
 - [Auxiliary.DarkFusionLimit](DarkFusionLimit.md)
 - [Auxiliary.DimensionalFissureTarget](DimensionalFissureTarget.md)
+- [Auxiliary.disfilter1](disfilter1.md)
 - [Auxiliary.dlkcheck](dlkcheck.md)
 - [Auxiliary.dlvcheck](dlvcheck.md)
 - [Auxiliary.dncheck](dncheck.md)
@@ -331,6 +332,7 @@
 - [Auxiliary.SZoneSequence](SZoneSequence.md)
 - [Auxiliary.TargetBoolFunction](TargetBoolFunction.md)
 - [Auxiliary.TargetEqualFunction](TargetEqualFunction.md)
+- [Auxiliary.tdcfop](tdcfop.md)
 - [Auxiliary.tgoval](tgoval.md)
 - [Auxiliary.tgsval](tgsval.md)
 - [Auxiliary.ThisCardInGraveAlreadyCheckReg](ThisCardInGraveAlreadyCheckReg.md)

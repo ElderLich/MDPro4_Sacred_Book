@@ -5,12 +5,12 @@ Alias: `RD.EnableUnionFusion`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EnableUnionFusion(any card, any desc) -> any
+RushDuel.EnableUnionFusion(card, desc)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an Extra Deck Fusion Summon procedure that can use face-up cards across your field, including equipped cards, and sends the materials to the bottom of the Deck as its cost.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 可以进行同盟融合术
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:309`
+[`Rush/Utilities/RDFusion.lua:309`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L309)
 
 ```lua
 function RushDuel.EnableUnionFusion(card, desc)
@@ -50,12 +42,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 8 Rush card scripts referencing `RushDuel.EnableUnionFusion`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableUnionFusion).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableUnionFusion) with `RushDuel.EnableUnionFusion`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [YXZ-Cannon Dragon](/examples/rush-cards/120305004) | `120305004` | [Rush/Scripts/c120305004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305004.lua) | 1 |
 | XYZ-Dragon Cannon | `120305003` | [Rush/Scripts/c120305003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305003.lua) | 1 |
@@ -65,6 +56,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | XY-Dragon Cannon | `120305005` | [Rush/Scripts/c120305005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305005.lua) | 1 |
 | Soitsu and Doitsu | `120306040` | [Rush/Scripts/c120306040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306040.lua) | 1 |
 | Zeil the King of the Hollowed Grounds | `120310041` | [Rush/Scripts/c120310041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310041.lua) | 1 |
+
+:::
 
 ## Script Examples
 

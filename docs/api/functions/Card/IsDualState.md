@@ -20,7 +20,8 @@ Checks whether c is currently affected by EFFECT_DUAL_STATUS.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3568`
+- [`libcard.cpp:3568`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3568)
+- [`Define/def.lua:845`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L845)
 
 ## Guided Examples
 
@@ -30,12 +31,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 9 Standard card scripts referencing `Card.IsDualState`](/tools/script-explorer?format=standard&mode=code&q=Card.IsDualState).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsDualState) with `Card.IsDualState`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dimer Synthesis | `90965652` | [Scripts/c90965652.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90965652.lua) | 1 |
 | Catalyst Field | `65959844` | [Scripts/c65959844.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65959844.lua) | 1 |
@@ -46,6 +46,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Gemini Trap Hole | `67045174` | [Scripts/c67045174.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67045174.lua) | 2 |
 | Heavy Knight of the Flame | `34761062` | [Scripts/c34761062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34761062.lua) | 1 |
 | Energy Bravery | `72631243` | [Scripts/c72631243.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72631243.lua) | 1 |
+
+:::
 
 ## Script Examples
 

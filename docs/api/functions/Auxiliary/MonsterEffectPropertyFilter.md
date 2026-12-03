@@ -20,16 +20,13 @@ Returns a predicate that checks whether an Effect has property flag and is not r
 
 ## Source
 
-- `Utilities/utility.lua:2040`
+- [`Utilities/utility.lua:2040`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2040)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.MonsterEffectPropertyFilter`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.MonsterEffectPropertyFilter).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.MonsterEffectPropertyFilter) with `Auxiliary.MonsterEffectPropertyFilter`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dimension Dice | `47292920` | [Scripts/c47292920.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47292920.lua) | 1 |
 

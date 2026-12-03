@@ -5,12 +5,12 @@ Alias: `RD.OnlyFusionSummon`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.OnlyFusionSummon(any card) -> any
+RushDuel.OnlyFusionSummon(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Restricts card to Fusion Summons and marks it so Rush scripts can recognize the restriction. Returns the Summon condition and marker.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 创建效果: 这张卡不用融合术召唤不能特殊召唤
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:88`
+[`Rush/Utilities/RDBase.lua:88`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L88)
 
 ```lua
 function RushDuel.OnlyFusionSummon(card)
@@ -49,12 +42,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 12 Rush card scripts referencing `RushDuel.OnlyFusionSummon`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.OnlyFusionSummon).
 
-- Detected in **12** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.OnlyFusionSummon) with `RushDuel.OnlyFusionSummon`.
+::: details Browse 12 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Elemental HERO Heliosphere | `120283029` | [Rush/Scripts/c120283029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283029.lua) | 1 |
 | Elemental HERO Thunder Giant | `120263003` | [Rush/Scripts/c120263003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263003.lua) | 1 |
@@ -68,6 +60,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Five-Headed Dragon | `120238001` | [Rush/Scripts/c120238001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238001.lua) | 1 |
 | Elemental HERO Flame Wingman | `120263001` | [Rush/Scripts/c120263001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263001.lua) | 1 |
 | Elemental HERO Mudballman | `120109042` | [Rush/Scripts/c120109042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109042.lua) | 1 |
+
+:::
 
 ## Script Examples
 

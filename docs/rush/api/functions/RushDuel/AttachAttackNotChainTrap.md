@@ -5,12 +5,12 @@ Alias: `RD.AttachAttackNotChainTrap`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.AttachAttackNotChainTrap(any e, any code, any card, any desc, any reset, any forced) -> any
+RushDuel.AttachAttackNotChainTrap(e, code, card, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+On card's attack declaration, shows code and blocks opposing Trap Card activations in the response chain. Returns the attack listener and a marker other Rush effects can check.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 攻击宣言时, 对方不能把陷阱卡发动
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `code` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:124`
+[`Rush/Utilities/RDAttach.lua:124`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L124)
 
 ```lua
 function RushDuel.AttachAttackNotChainTrap(e, code, card, desc, reset, forced)
@@ -55,12 +43,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 6 Rush card scripts referencing `RushDuel.AttachAttackNotChainTrap`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachAttackNotChainTrap).
 
-- Detected in **6** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachAttackNotChainTrap) with `RushDuel.AttachAttackNotChainTrap`.
+::: details Browse 6 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dragonic Force | `120246034` | [Rush/Scripts/c120246034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246034.lua) | 1 |
 | Yurushima Warrior | `120140004` | [Rush/Scripts/c120140004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140004.lua) | 1 |
@@ -68,6 +55,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Neutron Blast | `120283038` | [Rush/Scripts/c120283038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283038.lua) | 1 |
 | Jointech Tosceratops | `120224001` | [Rush/Scripts/c120224001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120224001.lua) | 1 |
 | Harpie Lady 2 | `120247005` | [Rush/Scripts/c120247005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120247005.lua) | 1 |
+
+:::
 
 ## Script Examples
 

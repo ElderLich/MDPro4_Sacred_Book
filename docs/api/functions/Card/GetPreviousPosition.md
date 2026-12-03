@@ -20,16 +20,16 @@ Returns c's previously recorded position value.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3519`
+- [`libcard.cpp:3519`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3519)
+- [`Define/def.lua:525`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L525)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 21 Standard card scripts referencing `Card.GetPreviousPosition`](/tools/script-explorer?format=standard&mode=code&q=Card.GetPreviousPosition).
 
-- Detected in **21** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetPreviousPosition) with `Card.GetPreviousPosition`.
+::: details Browse 21 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Amazoness Swordmaster | `90139089` | [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua) | 1 |
 | Chevreuil, Hunting Scout of the Deep Forest | `13023431` | [Scripts/c13023431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13023431.lua) | 1 |
@@ -42,16 +42,18 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Digital Bug Corebage | `58600555` | [Scripts/c58600555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58600555.lua) | 1 |
 | Karakuri Super Shogun mdl 00N "Bureibu" | `25904894` | [Scripts/c25904894.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25904894.lua) | 1 |
 | Ninjitsu Art of Shadow Sealing | `13629812` | [Scripts/c13629812.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13629812.lua) | 1 |
-| Karakuri Gama Oil | `11699941` | [Scripts/c11699941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11699941.lua) | 1 |
 | Karakuri Steel Shogun mdl 00X "Bureido" | `66976526` | [Scripts/c66976526.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66976526.lua) | 1 |
 | Morphtronic Map | `56074358` | [Scripts/c56074358.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56074358.lua) | 1 |
+| Karakuri Gama Oil | `11699941` | [Scripts/c11699941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11699941.lua) | 1 |
 | Madolche Chickolates | `26570480` | [Scripts/c26570480.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26570480.lua) | 1 |
 | Karakuri Anatomy | `85541675` | [Scripts/c85541675.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85541675.lua) | 1 |
-| Morpho Butterspy | `43573231` | [Scripts/c43573231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43573231.lua) | 1 |
 | Attack the Moon! | `83715234` | [Scripts/c83715234.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83715234.lua) | 1 |
+| Morpho Butterspy | `43573231` | [Scripts/c43573231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43573231.lua) | 1 |
 | Karakuri Trick House | `33184236` | [Scripts/c33184236.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33184236.lua) | 1 |
 | Earthquake Giant | `61864793` | [Scripts/c61864793.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61864793.lua) | 1 |
 | Time Machine | `80987696` | [Scripts/c80987696.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80987696.lua) | 2 |
+
+:::
 
 ## Script Examples
 

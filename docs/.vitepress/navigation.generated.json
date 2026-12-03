@@ -35,6 +35,10 @@
   ],
   "examples": [
     {
+      "text": "Astrograph Sorcerer, the Starfrost Magicia",
+      "link": "/examples/cards/48171151"
+    },
+    {
       "text": "Omega Vidolium the Power Patron of Heaven'",
       "link": "/examples/cards/90917401"
     },
@@ -43,20 +47,16 @@
       "link": "/examples/cards/62091148"
     },
     {
-      "text": "Astrograph Sorcerer, the Starfrost Magicia",
-      "link": "/examples/cards/48171151"
-    },
-    {
       "text": "Artmage Non-Finito",
       "link": "/examples/cards/74631897"
     },
     {
-      "text": "Pendulum Evolution",
-      "link": "/examples/cards/55795155"
-    },
-    {
       "text": "Levia-Dragoon - Daedalus",
       "link": "/examples/cards/78579058"
+    },
+    {
+      "text": "Pendulum Evolution",
+      "link": "/examples/cards/55795155"
     },
     {
       "text": "Lady's Dragonmaid",
@@ -79,10 +79,6 @@
       "link": "/examples/cards/95627840"
     },
     {
-      "text": "Astrograph Sorcerer",
-      "link": "/examples/cards/76794549"
-    },
-    {
       "text": "Spellbook of the Grand Circle",
       "link": "/examples/cards/11911336"
     },
@@ -91,12 +87,16 @@
       "link": "/examples/cards/76647978"
     },
     {
-      "text": "Goyo Emperor",
-      "link": "/examples/cards/59255742"
+      "text": "Astrograph Sorcerer",
+      "link": "/examples/cards/76794549"
     },
     {
       "text": "Accel Synchro Stardust Dragon",
       "link": "/examples/cards/30983281"
+    },
+    {
+      "text": "Goyo Emperor",
+      "link": "/examples/cards/59255742"
     },
     {
       "text": "Melffy Playtime Surprise",
@@ -115,6 +115,10 @@
       "link": "/examples/cards/25158975"
     },
     {
+      "text": "Illusion of the Winter Raven Witch",
+      "link": "/examples/cards/31321471"
+    },
+    {
       "text": "Yomagna the Fire Phantom",
       "link": "/examples/cards/17350692"
     },
@@ -125,10 +129,6 @@
     {
       "text": "D/D/D Alfred the Divine Sage King",
       "link": "/examples/cards/11852093"
-    },
-    {
-      "text": "El Shaddoll Apkallone",
-      "link": "/examples/cards/50907446"
     }
   ]
 }

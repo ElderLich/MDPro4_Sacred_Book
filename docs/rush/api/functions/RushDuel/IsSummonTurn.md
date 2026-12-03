@@ -14,7 +14,7 @@ Checks REASON_SUMMON, STATUS_SUMMON_TURN and the Rush FLAG_SUMMON_TURN marker. T
 
 ## Parameters
 
-- `card` `Card`: Card to inspect.
+- `card` `Card` — Card to inspect.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks REASON_SUMMON, STATUS_SUMMON_TURN and the Rush FLAG_SUMMON_TURN marker. T
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:30`
+[`Rush/Utilities/RDCondition.lua:30`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L30)
 
 ```lua
 function RushDuel.IsSummonTurn(card)
@@ -38,12 +38,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 82 Rush card scripts referencing `RushDuel.IsSummonTurn`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSummonTurn).
 
-- Detected in **82** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSummonTurn) with `RushDuel.IsSummonTurn`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Ember the Ultra Assistant](/examples/rush-cards/120283035) | `120283035` | [Rush/Scripts/c120283035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283035.lua) | 1 |
 | [Tubardiche the Music Princess](/examples/rush-cards/120247025) | `120247025` | [Rush/Scripts/c120247025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120247025.lua) | 1 |
@@ -69,7 +68,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Royal Rebel's Doom Metal | `120170024` | [Rush/Scripts/c120170024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170024.lua) | 1 |
 | Jointech Hero | `120249008` | [Rush/Scripts/c120249008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249008.lua) | 1 |
 | Mezame the Ringing Alarm | `120199015` | [Rush/Scripts/c120199015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199015.lua) | 1 |
-| ...and 58 more |  |  |  |
+
+:::
 
 ## Script Examples
 

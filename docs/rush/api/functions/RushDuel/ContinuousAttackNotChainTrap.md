@@ -5,12 +5,12 @@ Alias: `RD.ContinuousAttackNotChainTrap`. Requires the matching Rush Duel Lua bo
 ## Signature
 
 ```lua
-RushDuel.ContinuousAttackNotChainTrap(any card) -> any
+RushDuel.ContinuousAttackNotChainTrap(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns an attack-declaration listener on card. When this card attacks, the opponent cannot activate a Trap Card in that response chain.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDContinuous.lua`. Its argument names are extracte
 永续效果: 攻击宣言时, 对方不能把陷阱卡发动
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDContinuous.lua:67`
+[`Rush/Utilities/RDContinuous.lua:67`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDContinuous.lua#L67)
 
 ```lua
 function RushDuel.ContinuousAttackNotChainTrap(card)
@@ -44,12 +37,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 9 Rush card scripts referencing `RushDuel.ContinuousAttackNotChainTrap`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ContinuousAttackNotChainTrap).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ContinuousAttackNotChainTrap) with `RushDuel.ContinuousAttackNotChainTrap`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Ancient Gear Megaton Golem | `120283030` | [Rush/Scripts/c120283030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283030.lua) | 1 |
 | Master Up-Drake | `120310040` | [Rush/Scripts/c120310040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310040.lua) | 1 |
@@ -60,6 +52,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Ancient Gear Golem | `120271004` | [Rush/Scripts/c120271004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271004.lua) | 1 |
 | Ancient Gear Beast | `120271007` | [Rush/Scripts/c120271007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271007.lua) | 1 |
 | Ancient Gear Soldier | `120271008` | [Rush/Scripts/c120271008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271008.lua) | 1 |
+
+:::
 
 ## Script Examples
 

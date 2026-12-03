@@ -19,16 +19,13 @@ Restricts tp's Extra Deck summons to Synchro Summons until reset. Each Synchro M
 
 ## Source
 
-- `Utilities/procedure.lua:2291`
+- [`Utilities/procedure.lua:2291`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2291)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.RegisterSynchroMaterialRequire`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RegisterSynchroMaterialRequire).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RegisterSynchroMaterialRequire) with `Auxiliary.RegisterSynchroMaterialRequire`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Ashtrata Tamayori | `31439641` | [Scripts/c31439641.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31439641.lua) | 1 |
 | Repair Genex Controller | `8173184` | [Scripts/c8173184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8173184.lua) | 1 |

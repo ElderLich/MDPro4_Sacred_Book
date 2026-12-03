@@ -18,7 +18,8 @@ The registered status effect includes the local client hint and resets with the 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3569`
+- [`libcard.cpp:3569`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3569)
+- [`Define/def.lua:849`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L849)
 
 ## Guided Examples
 
@@ -28,12 +29,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Card.EnableDualState`](/tools/script-explorer?format=standard&mode=code&q=Card.EnableDualState).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.EnableDualState) with `Card.EnableDualState`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Burnout | `25669282` | [Scripts/c25669282.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25669282.lua) | 1 |
 | Gemini Ablation | `80758812` | [Scripts/c80758812.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80758812.lua) | 1 |
@@ -43,6 +43,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Unleash Your Power! | `73567374` | [Scripts/c73567374.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73567374.lua) | 1 |
 | Blazewing Butterfly | `16984449` | [Scripts/c16984449.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16984449.lua) | 1 |
 | Super Double Summon | `26120084` | [Scripts/c26120084.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26120084.lua) | 1 |
+
+:::
 
 ## Script Examples
 

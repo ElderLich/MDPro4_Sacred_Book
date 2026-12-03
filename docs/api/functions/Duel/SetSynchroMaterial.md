@@ -18,7 +18,8 @@ This records the selected group for the core. It does not move those cards and r
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4995`
+- [`libduel.cpp:4995`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4995)
+- [`Define/def.lua:2941`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2941)
 
 ## Guided Examples
 
@@ -28,12 +29,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 7 Standard card scripts referencing `Duel.SetSynchroMaterial`](/tools/script-explorer?format=standard&mode=code&q=Duel.SetSynchroMaterial).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SetSynchroMaterial) with `Duel.SetSynchroMaterial`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Flower Cardian Peony with Butterfly](/examples/cards/57261568) | `57261568` | [Scripts/c57261568.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57261568.lua) | 1 |
 | Flower Cardian Willow with Calligrapher | `89818984` | [Scripts/c89818984.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89818984.lua) | 1 |
@@ -42,6 +42,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | T.G. Cyber Magician | `64910482` | [Scripts/c64910482.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64910482.lua) | 1 |
 | Tatsunoko | `55863245` | [Scripts/c55863245.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55863245.lua) | 1 |
 | Tatsunecro | `3096468` | [Scripts/c3096468.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3096468.lua) | 1 |
+
+:::
 
 ## Script Examples
 

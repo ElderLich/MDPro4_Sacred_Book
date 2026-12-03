@@ -24,16 +24,13 @@ Adds code1 and code2 to c's listed codes, then creates an equal-Level Ritual Sum
 
 ## Source
 
-- `Utilities/procedure.lua:1924`
+- [`Utilities/procedure.lua:1924`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1924)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.AddRitualProcEqual2Code2`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcEqual2Code2).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcEqual2Code2) with `Auxiliary.AddRitualProcEqual2Code2`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | End of the World | `8198712` | [Scripts/c8198712.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8198712.lua) | 1 |
 

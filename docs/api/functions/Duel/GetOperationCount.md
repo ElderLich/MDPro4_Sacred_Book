@@ -20,16 +20,14 @@ Returns the number of operation categories recorded for chainc.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5014`
+- [`libduel.cpp:5014`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5014)
+- [`Define/def.lua:3089`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3089)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Duel.GetOperationCount`](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOperationCount).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOperationCount) with `Duel.GetOperationCount`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Muko | `80863132` | [Scripts/c80863132.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80863132.lua) | 1 |
 

@@ -5,12 +5,12 @@ Alias: `RD.RitualSpecialSummonFilter`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.RitualSpecialSummonFilter(any c, any e, any tp, any pos, any type, any mat, any f, any gc, any chkf, any filter) -> any
+RushDuel.RitualSpecialSummonFilter(c, e, tp, pos, type, mat, f, gc, chkf, filter)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Tests a Ritual Monster's filters, positive Level or ATK threshold, summon position and legal material group. Applies the current effect's extra material filter for this candidate and enforces any required material.
 
 ### Upstream source comment
 
@@ -18,26 +18,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 仪式召唤 - 仪式召唤的怪兽过滤
 ```
 
-## Parameters
-
-- `c` `any`: Type and behavior are not yet reviewed; see the source.
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `tp` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos` `any`: Type and behavior are not yet reviewed; see the source.
-- `type` `any`: Type and behavior are not yet reviewed; see the source.
-- `mat` `any`: Type and behavior are not yet reviewed; see the source.
-- `f` `any`: Type and behavior are not yet reviewed; see the source.
-- `gc` `any`: Type and behavior are not yet reviewed; see the source.
-- `chkf` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:133`
+[`Rush/Utilities/RDRitual.lua:133`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L133)
 
 ```lua
 function RushDuel.RitualSpecialSummonFilter(c, e, tp, pos, type, mat, f, gc, chkf, filter)
@@ -57,8 +41,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.GetRitualSummonData`](/rush/api/functions/RushDuel/GetRitualSummonData).
 
-No indexed local card script currently calls this function.
+```lua
+local sg = Duel.GetMatchingGroup(RushDuel.RitualSpecialSummonFilter, tp, LOCATION_EXTRA, 0, nil, e, tp, pos, type, mg, nil, gc, chkf, spfilter)
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDRitual.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDRitual.lua#L240)
+
+Also used by [`RushDuel.CanRitualSummonWithMaterial`](/rush/api/functions/RushDuel/CanRitualSummonWithMaterial).

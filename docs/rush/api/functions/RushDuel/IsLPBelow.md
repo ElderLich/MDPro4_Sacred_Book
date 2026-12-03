@@ -5,12 +5,12 @@ Alias: `RD.IsLPBelow`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsLPBelow(any player, any lp) -> any
+RushDuel.IsLPBelow(player, lp)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns true when the specified player's current LP is at most lp. Equality qualifies.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 玩家的LP在 lp 以下
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `lp` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:65`
+[`Rush/Utilities/RDCondition.lua:65`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L65)
 
 ```lua
 function RushDuel.IsLPBelow(player, lp)
@@ -39,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 10 Rush card scripts referencing `RushDuel.IsLPBelow`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsLPBelow).
 
-- Detected in **10** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsLPBelow) with `RushDuel.IsLPBelow`.
+::: details Browse 10 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Strong Boy Sevens Road | `120212001` | [Rush/Scripts/c120212001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120212001.lua) | 1 |
 | Dian Keto the Cooking Master | `120217052` | [Rush/Scripts/c120217052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217052.lua) | 1 |
@@ -56,6 +47,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Esperade the Smashing Superstar | `120130025` | [Rush/Scripts/c120130025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120130025.lua) | 1 |
 | Esperade the Smashing Superstar | `120253000` | [Rush/Scripts/c120253000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253000.lua) | 1 |
 | Neo-Spacian Air Hummingbird | `120272021` | [Rush/Scripts/c120272021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272021.lua) | 1 |
+
+:::
 
 ## Script Examples
 

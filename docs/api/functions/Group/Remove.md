@@ -19,16 +19,16 @@ Removes cards from mutable group g that satisfy f and are not ex, passing any ex
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:933`
+- [`libgroup.cpp:933`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L933)
+- [`Define/def.lua:4074`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L4074)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Group.Remove`](/tools/script-explorer?format=standard&mode=code&q=Group.Remove).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.Remove) with `Group.Remove`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Cubic Rebirth | `71442223` | [Scripts/c71442223.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71442223.lua) | 1 |
 | Forbidden Arts of the Gishki | `28429121` | [Scripts/c28429121.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28429121.lua) | 2 |
@@ -38,6 +38,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Treaty on Uniform Nomenclature | `13685271` | [Scripts/c13685271.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13685271.lua) | 1 |
 | Battle of the Elements | `60530944` | [Scripts/c60530944.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60530944.lua) | 2 |
 | Destructive Daruma Karma Cannon | `30748475` | [Scripts/c30748475.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30748475.lua) | 1 |
+
+:::
 
 ## Script Examples
 

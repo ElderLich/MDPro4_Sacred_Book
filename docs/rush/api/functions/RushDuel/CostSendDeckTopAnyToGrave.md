@@ -5,12 +5,12 @@ Alias: `RD.CostSendDeckTopAnyToGrave`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.CostSendDeckTopAnyToGrave(any desc, any min, any max, any set_label, any set_object) -> any
+RushDuel.CostSendDeckTopAnyToGrave(desc, min, max, set_label, set_object)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a cost that checks the minimum permitted Deck send, then lists the payable counts between min and max. The player announces one, sends that many top cards with REASON_COST and can store the operated Group through label callbacks.
 
 ### Upstream source comment
 
@@ -18,21 +18,12 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 从卡组上面把任意数量的卡送去墓地
 ```
 
-## Parameters
-
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:253`
+[`Rush/Utilities/RDCost.lua:253`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L253)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CostSendDeckTopAnyToGrave(desc, min, max, set_label, set_object)
@@ -57,14 +48,13 @@ function RushDuel.CostSendDeckTopAnyToGrave(desc, min, max, set_label, set_objec
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.CostSendDeckTopAnyToGrave`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendDeckTopAnyToGrave).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendDeckTopAnyToGrave) with `RushDuel.CostSendDeckTopAnyToGrave`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Card Trooper | `120109044` | [Rush/Scripts/c120109044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109044.lua) | 1 |
 | Vi-FRND | `120246059` | [Rush/Scripts/c120246059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246059.lua) | 1 |

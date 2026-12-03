@@ -22,16 +22,15 @@ Sends g to the top of the Deck by reason, lets p order cards that reached either
 
 ## Source
 
-- `Utilities/utility.lua:1620`
+- [`Utilities/utility.lua:1620`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1620)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 31 Standard card scripts referencing `Auxiliary.PlaceCardsOnDeckBottom`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PlaceCardsOnDeckBottom).
 
-- Detected in **31** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PlaceCardsOnDeckBottom) with `Auxiliary.PlaceCardsOnDeckBottom`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [A Bao A Qu, the Lightless Shadow](/examples/cards/4731783) | `4731783` | [Scripts/c4731783.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4731783.lua) | 1 |
 | Tearlaments Scheiren | `572850` | [Scripts/c572850.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c572850.lua) | 1 |
@@ -50,14 +49,15 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Volcanic Inferno | `84138874` | [Scripts/c84138874.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84138874.lua) | 1 |
 | Yummyusment☆Mignon | `66975205` | [Scripts/c66975205.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66975205.lua) | 1 |
 | The Chaos Creator | `90488465` | [Scripts/c90488465.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90488465.lua) | 1 |
-| Ryzeal Cross | `6798031` | [Scripts/c6798031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6798031.lua) | 1 |
-| Dark Spirit's Mastery | `14386013` | [Scripts/c14386013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14386013.lua) | 1 |
 | Favorite Contact | `75047173` | [Scripts/c75047173.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75047173.lua) | 1 |
+| Dark Spirit's Mastery | `14386013` | [Scripts/c14386013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14386013.lua) | 1 |
+| Ryzeal Cross | `6798031` | [Scripts/c6798031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6798031.lua) | 1 |
 | Nouvelles Restaurant "At Table" | `15388353` | [Scripts/c15388353.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15388353.lua) | 1 |
 | Floowandereeze and the Unexplored Winds | `55521751` | [Scripts/c55521751.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55521751.lua) | 1 |
 | Raidraptor - Roost | `64049553` | [Scripts/c64049553.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64049553.lua) | 1 |
 | Flowerdino | `10851853` | [Scripts/c10851853.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10851853.lua) | 1 |
-| ...and 7 more |  |  |  |
+
+:::
 
 ## Script Examples
 

@@ -14,14 +14,13 @@ Displays the supplied selection hint, then selects cards from group. Without che
 
 ## Parameters
 
-- `hint` `int`: Selection hint identifier.
-- `player` `int`: Selecting player, 0 or 1.
-- `group` `Group`: Candidate cards.
-- `check` `function|nil`: Optional whole-group predicate; pass nil for an ordinary selection.
-- `cancelable` `bool`: Whether cancellation is permitted.
-- `min` `int`: Minimum selected count.
-- `max` `int`: Maximum selected count.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
+- `hint` `int` — Selection hint identifier.
+- `player` `int` — Selecting player, 0 or 1.
+- `group` `Group` — Candidate cards.
+- `check` `function|nil` — Optional whole-group predicate; pass nil for an ordinary selection.
+- `cancelable` `bool` — Whether cancellation is permitted.
+- `min` `int` — Minimum selected count.
+- `max` `int` — Maximum selected count.
 
 ## Returns
 
@@ -37,7 +36,7 @@ Duel.SendtoGrave(sg, REASON_EFFECT)
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:32`
+[`Rush/Utilities/RDFunction.lua:32`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L32)
 
 ```lua
 function RushDuel.Select(hint, player, group, check, cancelable, min, max, ...)
@@ -56,12 +55,9 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 2 Rush card scripts referencing `RushDuel.Select`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.Select).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.Select) with `RushDuel.Select`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Elemental Circulation](/examples/rush-cards/120263030) | `120263030` | [Rush/Scripts/c120263030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263030.lua) | 1 |
 | I Hear Footsteps | `120217085` | [Rush/Scripts/c120217085.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217085.lua) | 1 |

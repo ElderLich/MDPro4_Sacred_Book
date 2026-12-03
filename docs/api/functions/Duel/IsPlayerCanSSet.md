@@ -21,16 +21,14 @@ Checks whether player can Set Spell/Trap Cards at all, or whether player can Set
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5053`
+- [`libduel.cpp:5053`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5053)
+- [`Define/def.lua:3377`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3377)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Duel.IsPlayerCanSSet`](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanSSet).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanSSet) with `Duel.IsPlayerCanSSet`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Silent Wolf Calupo | `15947754` | [Scripts/c15947754.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15947754.lua) | 1 |
 | Absolute King Back Jack | `60990740` | [Scripts/c60990740.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60990740.lua) | 1 |

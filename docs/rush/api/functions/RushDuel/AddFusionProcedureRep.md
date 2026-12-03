@@ -5,12 +5,12 @@ Alias: `RD.AddFusionProcedureRep`. Requires the matching Rush Duel Lua bootstrap
 ## Signature
 
 ```lua
-RushDuel.AddFusionProcedureRep(any card, any sub, any insf, any func, any min, any max, ... any) -> any
+RushDuel.AddFusionProcedureRep(card, sub, insf, func, min, max, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Fusion Material effect with the supplied fixed slots plus min to max cards matching func. Records the named materials and total material-count range. Skips registration while copying effects.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 添加融合手续: 指定条件, 不固定数量
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `sub` `any`: Type and behavior are not yet reviewed; see the source.
-- `insf` `any`: Type and behavior are not yet reviewed; see the source.
-- `func` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:37`
+[`Rush/Utilities/RDFusion.lua:37`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFusion.lua#L37)
 
 ```lua
 function RushDuel.AddFusionProcedureRep(card, sub, insf, func, min, max, ...)
@@ -51,17 +38,18 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 4 Rush card scripts referencing `RushDuel.AddFusionProcedureRep`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddFusionProcedureRep).
 
-- Detected in **4** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddFusionProcedureRep) with `RushDuel.AddFusionProcedureRep`.
+::: details Browse 4 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Princess Cosmos the Cosmic Trickster | `120293043` | [Rush/Scripts/c120293043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293043.lua) | 1 |
 | Eternum Voidvelg Requiem | `120300032` | [Rush/Scripts/c120300032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300032.lua) | 1 |
 | Chimeratech Crush Dragon | `120283031` | [Rush/Scripts/c120283031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283031.lua) | 1 |
 | Chimeratech Overdragon | `120278001` | [Rush/Scripts/c120278001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120278001.lua) | 1 |
+
+:::
 
 ## Script Examples
 

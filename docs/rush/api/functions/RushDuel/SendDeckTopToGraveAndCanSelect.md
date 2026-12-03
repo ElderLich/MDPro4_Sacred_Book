@@ -5,12 +5,12 @@ Alias: `RD.SendDeckTopToGraveAndCanSelect`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.SendDeckTopToGraveAndCanSelect(any player, any count, any desc, any hint, any filter, any min, any max, ... any) -> any
+RushDuel.SendDeckTopToGraveAndCanSelect(player, count, desc, hint, filter, min, max, ...)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Sends the top cards first, then offers a choice among matching operated cards. Returns the selection and the remaining operated cards. Declining leaves the first Group empty.
 
 ### Upstream source comment
 
@@ -18,24 +18,10 @@ Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted fr
 操作: 从卡组上面把卡送去墓地, 并可以选择被送去墓地的卡片
 ```
 
-## Parameters
-
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint` `any`: Type and behavior are not yet reviewed; see the source.
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAction.lua:501`
+[`Rush/Utilities/RDAction.lua:501`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAction.lua#L501)
 
 ```lua
 function RushDuel.SendDeckTopToGraveAndCanSelect(player, count, desc, hint, filter, min, max, ...)
@@ -57,12 +43,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 18 Rush card scripts referencing `RushDuel.SendDeckTopToGraveAndCanSelect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendDeckTopToGraveAndCanSelect).
 
-- Detected in **18** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendDeckTopToGraveAndCanSelect) with `RushDuel.SendDeckTopToGraveAndCanSelect`.
+::: details Browse 18 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Ember the Ultra Assistant](/examples/rush-cards/120283035) | `120283035` | [Rush/Scripts/c120283035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283035.lua) | 1 |
 | Lua, the Fairy of Skysavior | `120235021` | [Rush/Scripts/c120235021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235021.lua) | 1 |
@@ -82,6 +67,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Carrier Manta Ray | `120253019` | [Rush/Scripts/c120253019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253019.lua) | 1 |
 | Resolve | `120246054` | [Rush/Scripts/c120246054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246054.lua) | 1 |
 | Delirium Honeyed Words | `120274064` | [Rush/Scripts/c120274064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274064.lua) | 1 |
+
+:::
 
 ## Script Examples
 

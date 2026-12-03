@@ -5,12 +5,12 @@ Alias: `RD.CostSendGroupToGrave`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CostSendGroupToGrave(any filter, any check, any field, any min, any max, any except_self, any hint_selection, any confirm, any set_label_before, any set_object_before, any set_label_after, any set_object_after) -> any
+RushDuel.CostSendGroupToGrave(filter, check, field, min, max, except_self, hint_selection, confirm, set_label_before, set_object_before, set_label_after, set_object_after)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Builds a GY cost for cards whose selected Group must also pass check. The callback tests for a legal subgroup before activation and enforces the same check during selection. Optional label callbacks can save information before and after the send.
 
 ### Upstream source comment
 
@@ -18,28 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 选择子卡片组, 送去墓地
 ```
 
-## Parameters
-
-- `filter` `any`: Type and behavior are not yet reviewed; see the source.
-- `check` `any`: Type and behavior are not yet reviewed; see the source.
-- `field` `any`: Type and behavior are not yet reviewed; see the source.
-- `min` `any`: Type and behavior are not yet reviewed; see the source.
-- `max` `any`: Type and behavior are not yet reviewed; see the source.
-- `except_self` `any`: Type and behavior are not yet reviewed; see the source.
-- `hint_selection` `any`: Type and behavior are not yet reviewed; see the source.
-- `confirm` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_before` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_label_after` `any`: Type and behavior are not yet reviewed; see the source.
-- `set_object_after` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:153`
+[`Rush/Utilities/RDCost.lua:153`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L153)
 
 ```lua
 function RushDuel.CostSendGroupToGrave(filter, check, field, min, max, except_self, hint_selection, confirm,
@@ -52,8 +34,12 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+The Rush library uses this helper inside [`RushDuel.CostSendHandSubToGrave`](/rush/api/functions/RushDuel/CostSendHandSubToGrave).
 
-No indexed local card script currently calls this function.
+```lua
+local cost = RushDuel.CostSendGroupToGrave(filter, check, LOCATION_HAND, min, max, true, false, false,
+```
 
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+[Read the call in RDCost.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L308)
+
+Also used by [`RushDuel.CostSendMZoneSubToGrave`](/rush/api/functions/RushDuel/CostSendMZoneSubToGrave), [`RushDuel.CostSendOnFieldSubToGrave`](/rush/api/functions/RushDuel/CostSendOnFieldSubToGrave), [`RushDuel.CostSendHandOrFieldSubToGrave`](/rush/api/functions/RushDuel/CostSendHandOrFieldSubToGrave).

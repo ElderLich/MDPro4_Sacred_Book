@@ -16,12 +16,9 @@ Queues e to be activated by the core activation processor.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4890`
+- [`libduel.cpp:4890`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4890)
+- [`Define/def.lua:2184`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2184)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
-
-No indexed local card script currently calls this function.
-
-This can mean the function is unused in the current script set, is only called through an alias, or is available for future/manual scripts.
+The Standard card-script index contains no direct reference to `Duel.Activate`.

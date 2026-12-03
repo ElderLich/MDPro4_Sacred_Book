@@ -5,12 +5,12 @@ Alias: `RD.IsNormalSpell`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsNormalSpell(any card) -> any
+RushDuel.IsNormalSpell(card)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Accepts an exact current type of TYPE_SPELL or TYPE_SPELL + TYPE_LEGEND. A Spell carrying another subtype, such as a Field Spell, fails.
 
 ### Upstream source comment
 
@@ -18,17 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 卡片是通常魔法卡
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:5`
+[`Rush/Utilities/RDCondition.lua:5`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L5)
 
 ```lua
 function RushDuel.IsNormalSpell(card)
@@ -38,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 7 Rush card scripts referencing `RushDuel.IsNormalSpell`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsNormalSpell).
 
-- Detected in **7** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsNormalSpell) with `RushDuel.IsNormalSpell`.
+::: details Browse 7 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Voidvelg Gehennamagia](/examples/rush-cards/120109048) | `120109048` | [Rush/Scripts/c120109048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109048.lua) | 2 |
 | Sevens Road Ultima Witch | `120261045` | [Rush/Scripts/c120261045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261045.lua) | 1 |
@@ -52,6 +44,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Yabume the Frost-Purifying Purebreed | `120298045` | [Rush/Scripts/c120298045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298045.lua) | 1 |
 | Draconic Peace Bomber | `120294062` | [Rush/Scripts/c120294062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294062.lua) | 1 |
 | Altierra the Skysavior Transience | `120235039` | [Rush/Scripts/c120235039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235039.lua) | 1 |
+
+:::
 
 ## Script Examples
 

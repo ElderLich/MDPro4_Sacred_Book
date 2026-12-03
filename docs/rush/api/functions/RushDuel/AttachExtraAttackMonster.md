@@ -5,12 +5,12 @@ Alias: `RD.AttachExtraAttackMonster`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.AttachExtraAttackMonster(any e, any card, any value, any desc, any reset, any forced) -> any
+RushDuel.AttachExtraAttackMonster(e, card, value, desc, reset, forced)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Grants card additional attacks against monsters. The value controls how many extra monster attacks are available. Returns the registered effect.
 
 ### Upstream source comment
 
@@ -18,22 +18,10 @@ Rush Duel helper declared in `RDAttach.lua`. Its argument names are extracted fr
 赋予: 多次攻击 (怪兽限定)
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-- `forced` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDAttach.lua:30`
+[`Rush/Utilities/RDAttach.lua:30`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDAttach.lua#L30)
 
 ```lua
 function RushDuel.AttachExtraAttackMonster(e, card, value, desc, reset, forced)
@@ -43,12 +31,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 30 Rush card scripts referencing `RushDuel.AttachExtraAttackMonster`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachExtraAttackMonster).
 
-- Detected in **30** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachExtraAttackMonster) with `RushDuel.AttachExtraAttackMonster`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dark Matter Transcend Dragon | `120272044` | [Rush/Scripts/c120272044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272044.lua) | 1 |
 | Celeb Rose Influencers | `120257044` | [Rush/Scripts/c120257044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257044.lua) | 1 |
@@ -74,7 +61,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Polygon Butterfly | `120249033` | [Rush/Scripts/c120249033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249033.lua) | 1 |
 | Transam Jelai | `120223011` | [Rush/Scripts/c120223011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120223011.lua) | 1 |
 | Gilford the Rising | `120235028` | [Rush/Scripts/c120235028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235028.lua) | 1 |
-| ...and 6 more |  |  |  |
+
+:::
 
 ## Script Examples
 

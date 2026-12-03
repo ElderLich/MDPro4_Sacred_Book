@@ -20,20 +20,20 @@ Returns e's category bitmask.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:640`
+- [`libeffect.cpp:640`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L640)
+- [`Define/def.lua:3704`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3704)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 13 Standard card scripts referencing `Effect.GetCategory`](/tools/script-explorer?format=standard&mode=code&q=Effect.GetCategory).
 
-- Detected in **13** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.GetCategory) with `Effect.GetCategory`.
+::: details Browse 13 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 2 |
-| [Shooting Majestic Star Dragon](/examples/cards/40939228) | `40939228` | [Scripts/c40939228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40939228.lua) | 2 |
 | [W:P Fancy Ball](/examples/cards/4993187) | `4993187` | [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua) | 2 |
+| [Shooting Majestic Star Dragon](/examples/cards/40939228) | `40939228` | [Scripts/c40939228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40939228.lua) | 2 |
 | Darklord Uprising | `54527349` | [Scripts/c54527349.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54527349.lua) | 1 |
 | Tally-ho! Springans | `9175957` | [Scripts/c9175957.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9175957.lua) | 2 |
 | Gunkan Suship Shirauo-class Carrier | `21293424` | [Scripts/c21293424.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21293424.lua) | 1 |
@@ -44,6 +44,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Tri-Edge Master | `52445243` | [Scripts/c52445243.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52445243.lua) | 1 |
 | Linguriboh | `24842059` | [Scripts/c24842059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24842059.lua) | 2 |
 | Recette de Poisson (Fish Recipe) | `87778106` | [Scripts/c87778106.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87778106.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -59,9 +61,9 @@ Source: [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 		e:SetCategory(e:GetCategory()&~CATEGORY_GRAVE_ACTION)
 ```
 
-### Shooting Majestic Star Dragon (`40939228`)
+### W:P Fancy Ball (`4993187`)
 
-Source: [Scripts/c40939228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40939228.lua)
+Source: [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua)
 
 ```lua
 	end
@@ -71,9 +73,9 @@ Source: [Scripts/c40939228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 		e:SetCategory(e:GetCategory()&~CATEGORY_GRAVE_ACTION)
 ```
 
-### W:P Fancy Ball (`4993187`)
+### Shooting Majestic Star Dragon (`40939228`)
 
-Source: [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua)
+Source: [Scripts/c40939228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40939228.lua)
 
 ```lua
 	end

@@ -14,7 +14,7 @@ Loads c&lt;code&gt;.lua for an alternate-art card that shares its implementation
 
 ## Parameters
 
-- `code` `int`: Source card passcode.
+- `code` `int` — Source card passcode.
 
 ## Returns
 
@@ -22,7 +22,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:69`
+[`Rush/Utilities/RDBase.lua:69`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDBase.lua#L69)
 
 ```lua
 function RushDuel.AlternateCard(code)
@@ -32,12 +32,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 284 Rush card scripts referencing `RushDuel.AlternateCard`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AlternateCard).
 
-- Detected in **284** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AlternateCard) with `RushDuel.AlternateCard`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Prophecy Phrase the Colors of the Wind | `120218004` | [Rush/Scripts/c120218004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120218004.lua) | 1 |
 | Prophecy Phrase the Colors of the Wind | `120311048` | [Rush/Scripts/c120311048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311048.lua) | 1 |
@@ -63,7 +62,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Celeb Rose Warlock | `120287046` | [Rush/Scripts/c120287046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287046.lua) | 1 |
 | Etraynze the Shadow Flower Restricter | `120288002` | [Rush/Scripts/c120288002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120288002.lua) | 1 |
 | Princess Cosmos the Trickster | `120311001` | [Rush/Scripts/c120311001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311001.lua) | 1 |
-| ...and 260 more |  |  |  |
+
+:::
 
 ## Script Examples
 

@@ -5,12 +5,12 @@ Alias: `RD.CreateCannotSummonEffect`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.CreateCannotSummonEffect(any e, any desc, any target, any player, any s_range, any o_range, any reset) -> any
+RushDuel.CreateCannotSummonEffect(e, desc, target, player, s_range, o_range, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Normal Summon restriction on the selected players until reset. Pass target to limit which monsters they cannot Summon.
 
 ### Upstream source comment
 
@@ -18,23 +18,10 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 不能召唤怪兽
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `target` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `s_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `o_range` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:109`
+[`Rush/Utilities/RDLimit.lua:109`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L109)
 
 ```lua
 function RushDuel.CreateCannotSummonEffect(e, desc, target, player, s_range, o_range, reset)
@@ -55,12 +42,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 10 Rush card scripts referencing `RushDuel.CreateCannotSummonEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateCannotSummonEffect).
 
-- Detected in **10** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateCannotSummonEffect) with `RushDuel.CreateCannotSummonEffect`.
+::: details Browse 10 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Devil Foolish](/examples/rush-cards/120244026) | `120244026` | [Rush/Scripts/c120244026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244026.lua) | 1 |
 | Eria the Water Spiritualist | `120301010` | [Rush/Scripts/c120301010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301010.lua) | 1 |
@@ -72,6 +58,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Thunderbeetle Storm | `120150034` | [Rush/Scripts/c120150034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120150034.lua) | 1 |
 | Engine Reviver | `120235027` | [Rush/Scripts/c120235027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235027.lua) | 1 |
 | Tiger Roll the Sushi Fairy | `120151041` | [Rush/Scripts/c120151041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120151041.lua) | 1 |
+
+:::
 
 ## Script Examples
 

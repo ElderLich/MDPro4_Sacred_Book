@@ -22,16 +22,13 @@ Checks whether g's Ritual Levels are greater than or equal to lv for c.
 
 ## Source
 
-- `Utilities/procedure.lua:1762`
+- [`Utilities/procedure.lua:1762`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1762)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.RitualCheckGreater`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualCheckGreater).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualCheckGreater) with `Auxiliary.RitualCheckGreater`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Emperor Tanuki's Critter Count | `20560620` | [Scripts/c20560620.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20560620.lua) | 1 |
 

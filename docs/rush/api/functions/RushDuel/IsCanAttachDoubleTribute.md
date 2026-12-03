@@ -5,12 +5,12 @@ Alias: `RD.IsCanAttachDoubleTribute`. Requires the matching Rush Duel Lua bootst
 ## Signature
 
 ```lua
-RushDuel.IsCanAttachDoubleTribute(any card, any value) -> any
+RushDuel.IsCanAttachDoubleTribute(card, value)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Rejects a monster that cannot be Tributed for a Summon or whose controller has EFFECT_CANNOT_DOUBLE_TRIBUTE. It then compares the proposed value with existing labeled double-Tribute grants for duplicate coverage.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 条件: 可否赋予效果 - 双重解放
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:281`
+[`Rush/Utilities/RDCondition.lua:281`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCondition.lua#L281)
 
 ```lua
 function RushDuel.IsCanAttachDoubleTribute(card, value)
@@ -46,12 +38,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 13 Rush card scripts referencing `RushDuel.IsCanAttachDoubleTribute`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachDoubleTribute).
 
-- Detected in **13** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsCanAttachDoubleTribute) with `RushDuel.IsCanAttachDoubleTribute`.
+::: details Browse 13 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Voidalfr Antromeda | `120300005` | [Rush/Scripts/c120300005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300005.lua) | 1 |
 | Spark Voltegg | `120246006` | [Rush/Scripts/c120246006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246006.lua) | 1 |
@@ -66,6 +57,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Ultimate Flag Beast Surge Bicorn | `120181011` | [Rush/Scripts/c120181011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120181011.lua) | 1 |
 | Blasting Bird | `120170033` | [Rush/Scripts/c120170033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170033.lua) | 1 |
 | Card 120135002 | `120135002` | [Rush/Scripts/c120135002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120135002.lua) | 1 |
+
+:::
 
 ## Script Examples
 

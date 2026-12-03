@@ -21,16 +21,13 @@ Returns true if counter is registered in c.counter_add_list.
 
 ## Source
 
-- `Utilities/utility.lua:574`
+- [`Utilities/utility.lua:574`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L574)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Auxiliary.IsCounterAdded`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsCounterAdded).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsCounterAdded) with `Auxiliary.IsCounterAdded`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Battle Shogun of the Six Samurai | `74752631` | [Scripts/c74752631.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74752631.lua) | 1 |
 | Cosmic Slicer Zer'oll | `1487805` | [Scripts/c1487805.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1487805.lua) | 1 |

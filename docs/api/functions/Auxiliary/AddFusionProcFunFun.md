@@ -20,16 +20,15 @@ Registers a Fusion procedure requiring one material satisfying f1 and cc materia
 
 ## Source
 
-- `Utilities/procedure.lua:1300`
+- [`Utilities/procedure.lua:1300`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1300)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Auxiliary.AddFusionProcFunFun`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcFunFun).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcFunFun) with `Auxiliary.AddFusionProcFunFun`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Ultimate Crystal Rainbow Dragon Overdrive](/examples/cards/84544192) | `84544192` | [Scripts/c84544192.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84544192.lua) | 1 |
 | Lava Golem, Steelcage of the Sun God | `64740385` | [Scripts/c64740385.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64740385.lua) | 1 |
@@ -39,6 +38,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Phantom of Yubel | `80453041` | [Scripts/c80453041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80453041.lua) | 1 |
 | Denial Deity Dotan | `12890860` | [Scripts/c12890860.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12890860.lua) | 1 |
 | Metalfoes Crimsonite | `54401832` | [Scripts/c54401832.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54401832.lua) | 1 |
+
+:::
 
 ## Script Examples
 

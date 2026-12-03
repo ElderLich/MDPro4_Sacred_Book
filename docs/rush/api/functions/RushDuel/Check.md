@@ -14,8 +14,7 @@ Returns a group predicate that invokes check(g, ...) with captured extra argumen
 
 ## Parameters
 
-- `check` `function`: Predicate receiving the selected Group and captured arguments.
-- `...` `any`: Type and behavior are not yet reviewed; see the source.
+- `check` `function` — Predicate receiving the selected Group and captured arguments.
 
 ## Returns
 
@@ -23,7 +22,7 @@ Returns a group predicate that invokes check(g, ...) with captured extra argumen
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:24`
+[`Rush/Utilities/RDFunction.lua:24`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDFunction.lua#L24)
 
 ```lua
 function RushDuel.Check(check, ...)
@@ -36,12 +35,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 9 Rush card scripts referencing `RushDuel.Check`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.Check).
 
-- Detected in **9** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.Check) with `RushDuel.Check`.
+::: details Browse 9 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Analyze Phlogiston](/examples/rush-cards/120226001) | `120226001` | [Rush/Scripts/c120226001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120226001.lua) | 1 |
 | [Animagica Majesty](/examples/rush-cards/120277063) | `120277063` | [Rush/Scripts/c120277063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277063.lua) | 1 |
@@ -52,6 +50,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Tail Swipe | `120277059` | [Rush/Scripts/c120277059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277059.lua) | 1 |
 | Destructurtle Meteor | `120205054` | [Rush/Scripts/c120205054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120205054.lua) | 1 |
 | Blades of Divine Wind | `120130042` | [Rush/Scripts/c120130042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120130042.lua) | 1 |
+
+:::
 
 ## Script Examples
 

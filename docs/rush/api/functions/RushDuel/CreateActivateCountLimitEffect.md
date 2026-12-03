@@ -5,12 +5,12 @@ Alias: `RD.CreateActivateCountLimitEffect`. Requires the matching Rush Duel Lua 
 ## Signature
 
 ```lua
-RushDuel.CreateActivateCountLimitEffect(any e, any desc, any value, any count, any player, any reset) -> any
+RushDuel.CreateActivateCountLimitEffect(e, desc, value, count, player, reset)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Counts matching chain links activated by player and blocks further matching activations at count. Returns the restriction. Negated activations still count because this snapshot never registers the listener that subtracts them.
 
 ### Upstream source comment
 
@@ -18,22 +18,12 @@ Rush Duel helper declared in `RDLimit.lua`. Its argument names are extracted fro
 创建限制: 特定卡的效果最多发动X次 (只能针对1名玩家)
 ```
 
-## Parameters
-
-- `e` `any`: Type and behavior are not yet reviewed; see the source.
-- `desc` `any`: Type and behavior are not yet reviewed; see the source.
-- `value` `any`: Type and behavior are not yet reviewed; see the source.
-- `count` `any`: Type and behavior are not yet reviewed; see the source.
-- `player` `any`: Type and behavior are not yet reviewed; see the source.
-- `reset` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLimit.lua:358`
+[`Rush/Utilities/RDLimit.lua:358`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLimit.lua#L358)
+
+::: details Read the full Lua implementation
 
 ```lua
 function RushDuel.CreateActivateCountLimitEffect(e, desc, value, count, player, reset)
@@ -77,14 +67,13 @@ function RushDuel.CreateActivateCountLimitEffect(e, desc, value, count, player, 
 end
 ```
 
+:::
+
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 1 Rush card script referencing `RushDuel.CreateActivateCountLimitEffect`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateActivateCountLimitEffect).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateActivateCountLimitEffect) with `RushDuel.CreateActivateCountLimitEffect`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Sevens Road Ultima Witch | `120261045` | [Rush/Scripts/c120261045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261045.lua) | 1 |
 

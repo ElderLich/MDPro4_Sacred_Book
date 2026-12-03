@@ -23,7 +23,7 @@ Creates a Ritual Summon activation effect whose selected materials' Ritual Level
 
 ## Source
 
-- `Utilities/procedure.lua:1909`
+- [`Utilities/procedure.lua:1909`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1909)
 
 ## Guided Examples
 
@@ -34,12 +34,9 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 1 Standard card script referencing `Auxiliary.AddRitualProcEqual`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcEqual).
 
-- Detected in **1** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcEqual) with `Auxiliary.AddRitualProcEqual`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Super Soldier Ritual](/examples/cards/14094090) | `14094090` | [Scripts/c14094090.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14094090.lua) | 1 |
 

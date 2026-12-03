@@ -24,7 +24,8 @@ Only Monster Zone cards are checked. EFFECT_HAND_SYNCHRO has priority, then EFFE
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3605`
+- [`libcard.cpp:3605`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3605)
+- [`Define/def.lua:1065`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1065)
 
 ## Guided Examples
 
@@ -34,21 +35,22 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 8 Standard card scripts referencing `Card.GetHandSynchro`](/tools/script-explorer?format=standard&mode=code&q=Card.GetHandSynchro).
 
-- Detected in **8** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetHandSynchro) with `Card.GetHandSynchro`.
+::: details Browse 8 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Accel Synchro Stardust Dragon](/examples/cards/30983281) | `30983281` | [Scripts/c30983281.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30983281.lua) | 1 |
-| Yummy★Snatchy | `30581601` | [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua) | 2 |
+| [Yummy★Snatchy](/examples/cards/30581601) | `30581601` | [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua) | 2 |
 | Saiba the Soldier Swordsmith | `36608728` | [Scripts/c36608728.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36608728.lua) | 2 |
 | Naturia Blessing | `34813545` | [Scripts/c34813545.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34813545.lua) | 2 |
 | Stand Up Centur-Ion! | `41371602` | [Scripts/c41371602.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41371602.lua) | 2 |
 | Re-dyce-cle | `85704698` | [Scripts/c85704698.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85704698.lua) | 2 |
 | Etude of the Branded | `45675980` | [Scripts/c45675980.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45675980.lua) | 2 |
 | Yang Zing Unleashed | `77783947` | [Scripts/c77783947.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77783947.lua) | 2 |
+
+:::
 
 ## Script Examples
 

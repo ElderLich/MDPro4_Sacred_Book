@@ -5,12 +5,12 @@ Alias: `RD.CostChangeSelfPosition`. Requires the matching Rush Duel Lua bootstra
 ## Signature
 
 ```lua
-RushDuel.CostChangeSelfPosition(any pos1, any pos2) -> any
+RushDuel.CostChangeSelfPosition(pos1, pos2)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Returns a cost callback that checks the handler's ability to change position and optional starting mask pos1. Payment uses RD.ChangePosition with pos2, or toggles to the opposite face-up battle position when pos2 is omitted.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDCost.lua`. Its argument names are extracted from
 代价: 改变自身的表示形式
 ```
 
-## Parameters
-
-- `pos1` `any`: Type and behavior are not yet reviewed; see the source.
-- `pos2` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDCost.lua:515`
+[`Rush/Utilities/RDCost.lua:515`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDCost.lua#L515)
 
 ```lua
 function RushDuel.CostChangeSelfPosition(pos1, pos2)
@@ -50,12 +42,11 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 32 Rush card scripts referencing `RushDuel.CostChangeSelfPosition`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostChangeSelfPosition).
 
-- Detected in **32** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostChangeSelfPosition) with `RushDuel.CostChangeSelfPosition`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Dark Matter Freya | `120261027` | [Rush/Scripts/c120261027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261027.lua) | 1 |
 | Delirium Shewel | `120274058` | [Rush/Scripts/c120274058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274058.lua) | 1 |
@@ -72,16 +63,17 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Twin Edge Phantom Dragon | `120261030` | [Rush/Scripts/c120261030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261030.lua) | 1 |
 | Metarion Armarostar | `120272046` | [Rush/Scripts/c120272046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272046.lua) | 1 |
 | Voidvelg Hecatoncheir | `120227007` | [Rush/Scripts/c120227007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227007.lua) | 1 |
-| Yamiruler the Dark Delayer | `120120029` | [Rush/Scripts/c120120029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120120029.lua) | 1 |
 | Gamabot | `120285009` | [Rush/Scripts/c120285009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285009.lua) | 1 |
 | Grace Cat | `120287022` | [Rush/Scripts/c120287022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287022.lua) | 1 |
 | Baron Wight | `120271057` | [Rush/Scripts/c120271057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271057.lua) | 1 |
+| Yamiruler the Dark Delayer | `120120029` | [Rush/Scripts/c120120029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120120029.lua) | 1 |
 | Princess Ladybug White | `120208023` | [Rush/Scripts/c120208023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208023.lua) | 1 |
 | Plus Skull | `120261040` | [Rush/Scripts/c120261040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261040.lua) | 1 |
 | Yurushima Sage | `120140003` | [Rush/Scripts/c120140003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140003.lua) | 1 |
 | Delirium Teega | `120300025` | [Rush/Scripts/c120300025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300025.lua) | 1 |
 | Long Shield Gardna | `120145037` | [Rush/Scripts/c120145037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120145037.lua) | 1 |
-| ...and 8 more |  |  |  |
+
+:::
 
 ## Script Examples
 

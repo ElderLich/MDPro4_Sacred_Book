@@ -14,7 +14,7 @@ Effect-condition callback: checks that the handler has EFFECT_MAXIMUM_MODE and a
 
 ## Parameters
 
-- `e` `Effect`: Effect whose handler is checked.
+- `e` `Effect` — Effect whose handler is checked.
 
 ## Returns
 
@@ -22,7 +22,7 @@ Effect-condition callback: checks that the handler has EFFECT_MAXIMUM_MODE and a
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:183`
+[`Rush/Utilities/RDMaximum.lua:183`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDMaximum.lua#L183)
 
 ```lua
 function RushDuel.MaximumMode(e)
@@ -39,12 +39,11 @@ Learn how to use this function in context:
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 47 Rush card scripts referencing `RushDuel.MaximumMode`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.MaximumMode).
 
-- Detected in **47** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.MaximumMode) with `RushDuel.MaximumMode`.
+::: details Browse 24 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | [Super Galaxy King Lord of Galactica \[R\]](/examples/rush-cards/120254039) | `120254039` | [Rush/Scripts/c120254039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254039.lua) | 1 |
 | [Supreme Machine Magnum Overlord \[L\]](/examples/rush-cards/120150001) | `120150001` | [Rush/Scripts/c120150001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120150001.lua) | 1 |
@@ -70,7 +69,8 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Yggdrago the Sky Emperor \[L\] | `120150010` | [Rush/Scripts/c120150010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120150010.lua) | 1 |
 | Mega Multistrike Dragon Dragias Burst \[R\] | `120210003` | [Rush/Scripts/c120210003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120210003.lua) | 1 |
 | Abyssal Sea Dragon Abyss Kraken | `120239017` | [Rush/Scripts/c120239017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239017.lua) | 1 |
-| ...and 23 more |  |  |  |
+
+:::
 
 ## Script Examples
 

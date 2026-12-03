@@ -45,27 +45,28 @@ Use a manual activation instead when the card Special Summons first, equips card
 
 ## Source
 
-- `Utilities/utility.lua:1888`
+- [`Utilities/utility.lua:1888`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1888)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 10 Standard card scripts referencing `Auxiliary.AddEquipSpellEffect`](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddEquipSpellEffect).
 
-- Detected in **10** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddEquipSpellEffect) with `Auxiliary.AddEquipSpellEffect`.
+::: details Browse 10 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Tails of the Fairy Tails | `82119326` | [Scripts/c82119326.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82119326.lua) | 1 |
 | DoomZ Command "D.O.O.M.D.U.R.G." | `68831625` | [Scripts/c68831625.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68831625.lua) | 1 |
-| Cursed Copycat Noble Arms | `23249029` | [Scripts/c23249029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23249029.lua) | 1 |
 | Reincarnation Unveiling Mail | `68663427` | [Scripts/c68663427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68663427.lua) | 1 |
 | DoomZ Command "A.D.R.A.S.T.E.I.A." | `84054556` | [Scripts/c84054556.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84054556.lua) | 1 |
+| Cursed Copycat Noble Arms | `23249029` | [Scripts/c23249029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23249029.lua) | 1 |
 | Xyz Lay | `43150717` | [Scripts/c43150717.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43150717.lua) | 1 |
 | Orichalcos Sword of Sealing | `847217` | [Scripts/c847217.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c847217.lua) | 1 |
 | Dragon Treasure | `1435851` | [Scripts/c1435851.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1435851.lua) | 1 |
 | Ballista of Rampart Smashing | `242146` | [Scripts/c242146.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c242146.lua) | 1 |
 | WINDS OF VICTORY | `37301660` | [Scripts/c37301660.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37301660.lua) | 1 |
+
+:::
 
 ## Script Examples
 
@@ -93,14 +94,14 @@ function s.initial_effect(c)
 	local e1=Effect.CreateEffect(c)
 ```
 
-### Cursed Copycat Noble Arms (`23249029`)
+### Reincarnation Unveiling Mail (`68663427`)
 
-Source: [Scripts/c23249029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23249029.lua)
+Source: [Scripts/c68663427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68663427.lua)
 
 ```lua
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddEquipSpellEffect(c,true,true,Card.IsFaceup,nil)
-	--Atk Change
+	--indestructable
 	local e1=Effect.CreateEffect(c)
 ```

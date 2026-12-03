@@ -5,12 +5,12 @@ Alias: `RD.EnableFakeLegend`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.EnableFakeLegend(any card, any location) -> any
+RushDuel.EnableFakeLegend(card, location)
 ```
 
 ## Description
 
-Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed.
+Registers and returns a Legend marker with value zero in the specified locations. The marker remains available while Set and lets IsLegendCard recognize the card there.
 
 ### Upstream source comment
 
@@ -18,18 +18,10 @@ Rush Duel helper declared in `RDLegend.lua`. Its argument names are extracted fr
 当作传说卡 (赝品)
 ```
 
-## Parameters
-
-- `card` `any`: Type and behavior are not yet reviewed; see the source.
-- `location` `any`: Type and behavior are not yet reviewed; see the source.
-
-## Returns
-
-- `any`: Return contract has not been reviewed; inspect the source below.
 
 ## Source
 
-`Rush/Utilities/RDLegend.lua:63`
+[`Rush/Utilities/RDLegend.lua:63`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Utilities/RDLegend.lua#L63)
 
 ```lua
 function RushDuel.EnableFakeLegend(card, location)
@@ -46,15 +38,14 @@ end
 
 ## Used By
 
-Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
+[Explore 15 Rush card scripts referencing `RushDuel.EnableFakeLegend`](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableFakeLegend).
 
-- Detected in **15** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableFakeLegend) with `RushDuel.EnableFakeLegend`.
+::: details Browse 15 matching cards
 
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
-| Fate of the World | `120271054` | [Rush/Scripts/c120271054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271054.lua) | 1 |
 | Grand Legendary Priest | `120271043` | [Rush/Scripts/c120271043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271043.lua) | 1 |
+| Fate of the World | `120271054` | [Rush/Scripts/c120271054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271054.lua) | 1 |
 | Reminiscence of the Epic Tale | `120272054` | [Rush/Scripts/c120272054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272054.lua) | 1 |
 | Grand Legendar Saber Spirit | `120293067` | [Rush/Scripts/c120293067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293067.lua) | 1 |
 | Legendary Lineage Saber | `120285049` | [Rush/Scripts/c120285049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285049.lua) | 1 |
@@ -69,19 +60,9 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Legendary Lineage Magician | `120293065` | [Rush/Scripts/c120293065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293065.lua) | 1 |
 | Legendary Advent | `120285059` | [Rush/Scripts/c120285059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285059.lua) | 1 |
 
+:::
+
 ## Script Examples
-
-### Fate of the World (`120271054`)
-
-Source: [Rush/Scripts/c120271054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271054.lua)
-
-```lua
-function cm.initial_effect(c)
-	--Fake Legend
-	RD.EnableFakeLegend(c,LOCATION_HAND+LOCATION_GRAVE)
-	--Activate
-	local e1=Effect.CreateEffect(c)
-```
 
 ### Grand Legendary Priest (`120271043`)
 
@@ -92,6 +73,18 @@ Source: [Rush/Scripts/c120271043.lua](https://github.com/ElderLich/MDPro4_Sacred
 	--Fake Legend
 	RD.EnableFakeLegend(c,LOCATION_HAND+LOCATION_GRAVE)
 	--Destroy
+	local e1=Effect.CreateEffect(c)
+```
+
+### Fate of the World (`120271054`)
+
+Source: [Rush/Scripts/c120271054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271054.lua)
+
+```lua
+function cm.initial_effect(c)
+	--Fake Legend
+	RD.EnableFakeLegend(c,LOCATION_HAND+LOCATION_GRAVE)
+	--Activate
 	local e1=Effect.CreateEffect(c)
 ```
 

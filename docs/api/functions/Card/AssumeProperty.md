@@ -19,16 +19,14 @@ assume_type is one of ASSUME_CODE, ASSUME_TYPE, ASSUME_LEVEL, ASSUME_RANK, ASSUM
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3718`
+- [`libcard.cpp:3718`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3718)
+- [`Define/def.lua:1832`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1832)
 
 ## Used By
 
-Generated from the local `Scripts/` folder and `cards.cdb`.
+[Explore 2 Standard card scripts referencing `Card.AssumeProperty`](/tools/script-explorer?format=standard&mode=code&q=Card.AssumeProperty).
 
-- Detected in **2** indexed script(s).
-- Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.AssumeProperty) with `Card.AssumeProperty`.
-
-| Card | ID | Script | Detected Calls |
+| Card | ID | Script | References |
 | --- | ---: | --- | ---: |
 | Genomix Fighter | `42155488` | [Scripts/c42155488.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42155488.lua) | 1 |
 | Mono Synchron | `56897896` | [Scripts/c56897896.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56897896.lua) | 1 |
