@@ -15,7 +15,7 @@ or **Rush Duel**, then narrow the results with card types and effect categories.
   Rush aliases such as `RD.Draw` work alongside `RushDuel.Draw`.
 - Featured cards have local example pages; every result links to its source.
   Use **Show 200 more results** to continue beyond the first page.
-- Share the URL to preserve your search, mode, and format.
+- Share the URL to preserve your search, mode, format, card filters and featured-only selection.
 :::
 
 <ScriptExplorer />

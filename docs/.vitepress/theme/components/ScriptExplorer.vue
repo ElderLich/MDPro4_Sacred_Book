@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue';
-import { withBase } from 'vitepress';
+import { useRouter, withBase } from 'vitepress';
 
 type SearchMode = 'all' | 'cards' | 'text' | 'code';
 
@@ -12,19 +12,24 @@ type ScriptRecord = {
   card_type_labels?: string[];
   category_labels?: string[];
   api_calls: string[];
+  unresolved_methods?: string[];
   api_links?: Record<string, string>;
   script_constants?: string[];
   script_length: number;
   desc_length: number;
+  missing_card_data?: boolean;
 };
 
 const resultLimit = ref(200);
 const format = ref('standard');
+const cardLanguage = ref('');
+const router = useRouter();
 const query = ref('');
 const mode = ref<SearchMode>('all');
 const typeFilter = ref('all');
 const categoryFilter = ref('all');
 const featuredOnly = ref(false);
+const expanded = ref(new Set<string>());
 const loading = ref(true);
 const error = ref('');
 // Index entries are immutable after loading; avoid proxies for tens of
@@ -34,6 +39,8 @@ const featuredIds = ref(new Set<number>());
 
 let activeRequest: AbortController | undefined;
 let mounted = false;
+let restoring = false;
+let removeNavigationHook: (() => void) | undefined;
 
 async function loadIndex() {
   activeRequest?.abort();
@@ -82,34 +89,65 @@ async function loadIndex() {
   }
 }
 
-onMounted(() => {
+function restoreLocation() {
   const params = new URLSearchParams(window.location.search);
-  format.value = params.get('format') === 'rush' ? 'rush' : 'standard';
+  const requestedFormat = params.get('format') === 'rush' ? 'rush' : 'standard';
+  const needsIndex = !mounted || format.value !== requestedFormat;
+  restoring = true;
+  format.value = requestedFormat;
+  cardLanguage.value = params.get('lang') || '';
   query.value = params.get('q') || '';
   const requestedMode = params.get('mode');
-  if (['all', 'cards', 'text', 'code'].includes(requestedMode || '')) {
-    mode.value = requestedMode as SearchMode;
-  }
+  mode.value = ['cards', 'text', 'code'].includes(requestedMode || '') ? requestedMode as SearchMode : 'all';
+  typeFilter.value = params.get('type') || 'all';
+  categoryFilter.value = params.get('category') || 'all';
+  featuredOnly.value = params.get('featured') === '1';
+  restoring = false;
   mounted = true;
-  loadIndex();
+  if (needsIndex) void loadIndex();
+}
+
+onMounted(() => {
+  restoreLocation();
+  // VitePress reuses this component for query-only links and history navigation.
+  const page = router.route.data.relativePath;
+  const previous = router.onAfterRouteChange;
+  const priorHook = previous ?? router.onAfterRouteChanged;
+  const afterNavigation = async (to: string) => {
+    await priorHook?.(to);
+    if (mounted && router.route.data.relativePath === page) restoreLocation();
+  };
+  router.onAfterRouteChange = afterNavigation;
+  removeNavigationHook = () => {
+    if (router.onAfterRouteChange === afterNavigation) router.onAfterRouteChange = previous;
+  };
 });
-onUnmounted(() => activeRequest?.abort());
+onUnmounted(() => {
+  mounted = false;
+  activeRequest?.abort();
+  removeNavigationHook?.();
+});
 
 watch(format, () => {
-  if (!mounted) return;
+  if (!mounted || restoring) return;
   clearFilters();
   loadIndex();
 }, { flush: 'sync' });
 
 watch([query, mode, format, typeFilter, categoryFilter, featuredOnly], () => {
   resultLimit.value = 200;
+  expanded.value.clear();
   if (!mounted) return;
   const url = new URL(window.location.href);
-  for (const [key, value] of [['q', query.value], ['mode', mode.value === 'all' ? '' : mode.value], ['format', format.value === 'rush' ? 'rush' : '']]) {
+  for (const [key, value] of [
+    ['q', query.value], ['mode', mode.value === 'all' ? '' : mode.value],
+    ['format', format.value === 'rush' ? 'rush' : ''], ['type', typeFilter.value === 'all' ? '' : typeFilter.value],
+    ['category', categoryFilter.value === 'all' ? '' : categoryFilter.value], ['featured', featuredOnly.value ? '1' : ''],
+  ]) {
     if (value) url.searchParams.set(key, value);
     else url.searchParams.delete(key);
   }
-  window.history.replaceState(window.history.state, '', url);
+  if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url);
 });
 
 const normalizedQuery = computed(() => query.value.trim().toLowerCase());
@@ -192,9 +230,10 @@ const filteredRecords = computed(() => {
 
 const results = computed(() => {
   const q = normalizedQuery.value;
-  return [...filteredRecords.value]
-    .sort((a, b) => recordScore(b, q) - recordScore(a, q) || a.name.localeCompare(b.name))
-    .slice(0, resultLimit.value);
+  return filteredRecords.value.map(record => ({ record, score: recordScore(record, q) }))
+    .sort((a, b) => b.score - a.score || a.record.name.localeCompare(b.record.name))
+    .slice(0, resultLimit.value)
+    .map(hit => hit.record);
 });
 
 function setMode(nextMode: SearchMode) {
@@ -236,7 +275,10 @@ function recordMatchesToken(record: ScriptRecord, token: string) {
     .join(' ')
     .toLowerCase();
   const textHaystack = (record.desc || '').toLowerCase();
-  const functionHaystack = (record.api_calls || []).map(functionSearchText).join(' ');
+  const functionHaystack = [
+    ...(record.api_calls || []).map(functionSearchText),
+    ...(record.unresolved_methods || []).map(name => `:${name.toLowerCase()}`),
+  ].join(' ');
   const constantHaystack = (record.script_constants || []).join(' ').toLowerCase();
 
   if (mode.value === 'cards') {
@@ -297,7 +339,8 @@ function matchingConstants(record: ScriptRecord) {
 }
 
 function visibleConstants(record: ScriptRecord) {
-  return matchingConstants(record).slice(0, 10);
+  const found = matchingConstants(record);
+  return expanded.value.has(`constants-${record.id}`) ? found : found.slice(0, 10);
 }
 
 function hiddenConstantCount(record: ScriptRecord) {
@@ -306,6 +349,7 @@ function hiddenConstantCount(record: ScriptRecord) {
 
 function visibleCalls(record: ScriptRecord) {
   const calls = record.api_calls || [];
+  if (expanded.value.has(`calls-${record.id}`)) return calls;
   const q = normalizedQuery.value;
   const directMatches = q ? calls.filter((name) => functionSearchText(name).includes(q)) : calls;
   return (directMatches.length ? directMatches : calls).slice(0, 10);
@@ -313,6 +357,11 @@ function visibleCalls(record: ScriptRecord) {
 
 function hiddenCallCount(record: ScriptRecord) {
   return Math.max(0, (record.api_calls?.length || 0) - visibleCalls(record).length);
+}
+
+function toggleList(key: string) {
+  if (expanded.value.has(key)) expanded.value.delete(key);
+  else expanded.value.add(key);
 }
 
 function visibleTags(values: string[] | undefined, limit = 6) {
@@ -362,7 +411,7 @@ function apiHref(name: string, record?: ScriptRecord) {
   if (record?.api_links?.[name]) return withBase(record.api_links[name]);
   const index = name.lastIndexOf('.');
   if (index === -1) {
-    return withBase('/api/functions/');
+    return withBase(`/api/functions/Global/${safeSegment(name)}`);
   }
   const namespace = safeSegment(name.slice(0, index));
   const short = safeSegment(name.slice(index + 1));
@@ -375,6 +424,12 @@ function isFeatured(record: ScriptRecord) {
 
 function cardHref(record: ScriptRecord) {
   return withBase(`/examples/${format.value === 'rush' ? 'rush-cards' : 'cards'}/${record.id}`);
+}
+
+function cardDetailsHref(record: ScriptRecord) {
+  const params = new URLSearchParams({ format: format.value, id: String(record.id) });
+  if (cardLanguage.value) params.set('lang', cardLanguage.value);
+  return withBase(`/tools/card-explorer?${params}`);
 }
 
 function scriptHref(record: ScriptRecord) {
@@ -451,74 +506,78 @@ function safeSegment(value: string) {
     </p>
 
     <template v-else>
-      <div class="explorer-stats" aria-label="Script index statistics">
-        <div>
-          <strong>{{ records.length.toLocaleString() }}</strong>
-          <span>scripts indexed</span>
+      <details class="explorer-browse">
+        <summary>Browse indexed functions and constants</summary>
+        <div class="explorer-stats" aria-label="Script index statistics">
+          <div>
+            <strong>{{ records.length.toLocaleString() }}</strong>
+            <span>scripts indexed</span>
+          </div>
+          <div>
+            <strong>{{ functionCounts.length.toLocaleString() }}</strong>
+            <span>functions detected</span>
+          </div>
+          <div>
+            <strong>{{ constantCounts.length.toLocaleString() }}</strong>
+            <span>constants detected</span>
+          </div>
+          <div>
+            <strong>{{ totalApiCalls.toLocaleString() }}</strong>
+            <span>script/function links</span>
+          </div>
+          <div>
+            <strong>{{ featuredCount.toLocaleString() }}</strong>
+            <span>featured pages</span>
+          </div>
         </div>
-        <div>
-          <strong>{{ functionCounts.length.toLocaleString() }}</strong>
-          <span>functions detected</span>
-        </div>
-        <div>
-          <strong>{{ constantCounts.length.toLocaleString() }}</strong>
-          <span>constants detected</span>
-        </div>
-        <div>
-          <strong>{{ totalApiCalls.toLocaleString() }}</strong>
-          <span>script/function links</span>
-        </div>
-        <div>
-          <strong>{{ featuredCount.toLocaleString() }}</strong>
-          <span>featured pages</span>
-        </div>
-      </div>
 
-      <section
-        v-if="matchedFunctions.length"
-        class="explorer-section"
-        aria-labelledby="function-matches-heading"
-      >
-        <div class="explorer-section-head">
-          <h2 id="function-matches-heading">Function Matches</h2>
-          <span>{{ matchedFunctions.length.toLocaleString() }} shown</span>
-        </div>
-        <div class="function-chip-list">
-          <button
-            v-for="entry in matchedFunctions"
-            :key="entry.name"
-            class="api-chip button-chip"
-            type="button"
-            @click="searchFunction(entry.name)"
-          >
-            <span>{{ entry.name }}</span>
-            <small>{{ entry.count.toLocaleString() }}</small>
-          </button>
-        </div>
-      </section>
+        <section
+          v-if="matchedFunctions.length"
+          class="explorer-section"
+          aria-labelledby="function-matches-heading"
+        >
+          <div class="explorer-section-head">
+            <h2 id="function-matches-heading">Function Matches</h2>
+            <span>{{ matchedFunctions.length.toLocaleString() }} shown</span>
+          </div>
+          <div class="function-chip-list">
+            <button
+              v-for="entry in matchedFunctions"
+              :key="entry.name"
+              class="api-chip button-chip"
+              type="button"
+              @click="searchFunction(entry.name)"
+            >
+              <span>{{ entry.name }}</span>
+              <small>{{ entry.count.toLocaleString() }}</small>
+            </button>
+          </div>
+        </section>
 
-      <section
-        v-if="matchedConstants.length"
-        class="explorer-section"
-        aria-labelledby="constant-matches-heading"
-      >
-        <div class="explorer-section-head">
-          <h2 id="constant-matches-heading">Constant Matches</h2>
-          <span>{{ matchedConstants.length.toLocaleString() }} shown</span>
-        </div>
-        <div class="function-chip-list">
-          <button
-            v-for="entry in matchedConstants"
-            :key="entry.name"
-            class="api-chip button-chip"
-            type="button"
-            @click="searchConstant(entry.name)"
-          >
-            <span>{{ entry.name }}</span>
-            <small>{{ entry.count.toLocaleString() }}</small>
-          </button>
-        </div>
-      </section>
+        <section
+          v-if="matchedConstants.length"
+          class="explorer-section"
+          aria-labelledby="constant-matches-heading"
+        >
+          <div class="explorer-section-head">
+            <h2 id="constant-matches-heading">Constant Matches</h2>
+            <span>{{ matchedConstants.length.toLocaleString() }} shown</span>
+          </div>
+          <div class="function-chip-list">
+            <button
+              v-for="entry in matchedConstants"
+              :key="entry.name"
+              class="api-chip button-chip"
+              type="button"
+              @click="searchConstant(entry.name)"
+            >
+              <span>{{ entry.name }}</span>
+              <small>{{ entry.count.toLocaleString() }}</small>
+            </button>
+          </div>
+        </section>
+
+      </details>
 
       <section class="explorer-section" aria-labelledby="cards-heading">
         <div class="explorer-section-head">
@@ -542,9 +601,7 @@ function safeSegment(value: string) {
 
             <div class="result-meta">
               <span>{{ record.script }}</span>
-              <span>{{ (record.api_calls?.length || 0).toLocaleString() }} detected calls</span>
-              <span>{{ record.script_length.toLocaleString() }} script chars</span>
-              <span v-if="record.desc_length">{{ record.desc_length.toLocaleString() }} text chars</span>
+              <span>{{ (record.api_calls?.length || 0).toLocaleString() }} indexed functions</span>
             </div>
 
             <div class="result-tags" v-if="record.card_type_labels?.length || record.category_labels?.length">
@@ -573,17 +630,18 @@ function safeSegment(value: string) {
             </p>
 
             <div class="result-links">
-              <a :href="scriptHref(record)" target="_blank" rel="noreferrer">Script</a>
-              <a v-if="isFeatured(record)" :href="cardHref(record)">Example page</a>
+              <a :href="scriptHref(record)" target="_blank" rel="noreferrer">Lua source</a>
+              <a v-if="!record.missing_card_data" :href="cardDetailsHref(record)">Card details</a>
+              <a v-if="isFeatured(record)" :href="cardHref(record)">Worked example</a>
             </div>
 
             <div class="matched-call-list" v-if="record.api_calls?.length">
               <a v-for="name in visibleCalls(record)" :key="name" class="api-chip" :href="apiHref(name, record)">
                 {{ name }}
               </a>
-              <span v-if="hiddenCallCount(record)" class="more-chip">
-                +{{ hiddenCallCount(record).toLocaleString() }} more
-              </span>
+              <button v-if="expanded.has(`calls-${record.id}`) || hiddenCallCount(record)" type="button" class="more-chip" :aria-expanded="expanded.has(`calls-${record.id}`)" @click="toggleList(`calls-${record.id}`)">
+                {{ expanded.has(`calls-${record.id}`) ? 'Show fewer functions' : `Show ${hiddenCallCount(record)} more functions` }}
+              </button>
             </div>
 
             <div class="matched-call-list" v-if="visibleConstants(record).length">
@@ -596,9 +654,9 @@ function safeSegment(value: string) {
               >
                 {{ name }}
               </button>
-              <span v-if="hiddenConstantCount(record)" class="more-chip">
-                +{{ hiddenConstantCount(record).toLocaleString() }} more matching constants
-              </span>
+              <button v-if="expanded.has(`constants-${record.id}`) || hiddenConstantCount(record)" type="button" class="more-chip" :aria-expanded="expanded.has(`constants-${record.id}`)" @click="toggleList(`constants-${record.id}`)">
+                {{ expanded.has(`constants-${record.id}`) ? 'Show fewer constants' : `Show ${hiddenConstantCount(record)} more matching constants` }}
+              </button>
             </div>
           </article>
         </div>
@@ -609,3 +667,20 @@ function safeSegment(value: string) {
     </template>
   </div>
 </template>
+
+<style scoped>
+.explorer-browse {
+  border-block: 1px solid var(--vp-c-divider);
+}
+
+.explorer-browse > summary {
+  padding: 11px 2px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.more-chip:hover,
+.explorer-browse > summary:hover {
+  color: var(--vp-c-brand-1);
+}
+</style>

@@ -75,7 +75,13 @@ const visibleCards = computed(() => filteredCards.value.slice((currentPage.value
 const hasFilters = computed(() => !!(query.value || typeFilter.value || archetypeFilter.value || searchCardText.value));
 const filterBusy = computed(() => loading.value || (searchCardText.value && textLoading.value));
 const selectedSummary = computed(() => records.value.find((card) => card.id === selectedId.value));
-const scriptLink = computed(() => selectedCard.value?.scriptPath ? withBase(`/tools/script-explorer?format=${format.value}&q=${selectedCard.value.scriptPath.match(/c(\d+)\.lua$/)?.[1] || selectedCard.value.id}&mode=cards`) : '');
+const scriptLink = computed(() => {
+  const card = selectedCard.value;
+  if (!card?.scriptPath) return '';
+  const scriptId = card.scriptPath.match(/c(\d+)\.lua$/)?.[1] || String(card.id);
+  const params = new URLSearchParams({ format: format.value, q: scriptId, mode: 'cards', lang: locale.value });
+  return withBase(`/tools/script-explorer?${params}`);
+});
 const markerPositions = [
   ['Top-left', '↖'], ['Top', '↑'], ['Top-right', '↗'],
   ['Left', '←'], ['', '◆'], ['Right', '→'],
@@ -143,7 +149,7 @@ async function loadSelectedCard() {
   if (detailPanel.value) detailPanel.value.scrollTop = 0;
   if (selectedId.value == null) { detailLoading.value = false; return; }
   const summary = selectedSummary.value;
-  if (!summary) { detailError.value = 'This card ID is not in the selected database. Try the other format or return to the results.'; detailLoading.value = false; return; }
+  if (!summary) { detailError.value = 'This card ID is missing from the selected language and format.'; detailLoading.value = false; return; }
   const controller = new AbortController(); detailRequest = controller;
   const requestedId = selectedId.value; detailLoading.value = true;
   try {
@@ -212,12 +218,13 @@ function savedLanguage() {
   try { return window.localStorage.getItem(LANGUAGE_PREFERENCE) || 'en-US'; }
   catch { return 'en-US'; }
 }
-function changeLanguage(event: Event) {
-  const value = (event.target as HTMLSelectElement).value;
+function changeLanguage(value: string, remember = true) {
   if (!manifest.value?.locales.some((item) => item.id === value) || value === locale.value) return;
   clearTimeout(debounce);
   locale.value = value;
-  try { window.localStorage.setItem(LANGUAGE_PREFERENCE, value); } catch { /* Storage can be unavailable in private browsing. */ }
+  if (remember) {
+    try { window.localStorage.setItem(LANGUAGE_PREFERENCE, value); } catch { /* Storage can be unavailable in private browsing. */ }
+  }
   // Retain the same card and format when moving between translations.
   // Missing translated cards show the explicit unavailable state after loading.
   restoring = true;
@@ -286,7 +293,7 @@ onUnmounted(() => {
           <button type="button" :aria-pressed="format === 'standard'" @click="changeFormat('standard')">Standard</button>
           <button type="button" :aria-pressed="format === 'rush'" @click="changeFormat('rush')">Rush Duel</button>
         </div>
-        <label class="language-select" for="card-language"><span>Card language</span><select id="card-language" :value="locale" @change="changeLanguage"><option v-if="!manifest" value="en-US">English</option><option v-for="language in manifest?.locales" :key="language.id" :value="language.id">{{ language.nativeLabel === language.label ? language.label : language.nativeLabel + ' · ' + language.label }}</option></select></label>
+        <label class="language-select" for="card-language"><span>Card language</span><select id="card-language" :value="locale" @change="changeLanguage(($event.target as HTMLSelectElement).value)"><option v-if="!manifest" value="en-US">English</option><option v-for="language in manifest?.locales" :key="language.id" :value="language.id">{{ language.nativeLabel === language.label ? language.label : language.nativeLabel + ' · ' + language.label }}</option></select></label>
         <span class="catalog-count">{{ formatCount(formatInfo?.count || 0) }} cards<span class="count-note"> · {{ format === 'rush' ? 'Rush database' : 'Standard database' }}</span></span>
       </div>
       <p class="language-note">Your language choice is remembered on this device. Card text follows the selected database; some cards may still use English.</p>
@@ -327,7 +334,7 @@ onUnmounted(() => {
           <div class="detail-actions"><button type="button" class="quiet-button back-button" @click="backToResults">← Back to results</button><button type="button" class="quiet-button" @click="copyLink">Copy card link</button></div>
           <p v-if="copyStatus" class="copy-status" role="status">{{ copyStatus }}</p>
           <div v-if="detailLoading" class="catalog-state" role="status"><span class="loading-indicator" aria-hidden="true"></span><strong>Loading card details…</strong></div>
-          <div v-else-if="detailError" class="catalog-state error-state" role="alert"><strong>Card details unavailable</strong><p>{{ detailError }}</p><button v-if="selectedSummary" type="button" class="secondary-button" @click="loadSelectedCard">Try again</button></div>
+          <div v-else-if="detailError" class="catalog-state error-state" role="alert"><strong>Card details unavailable</strong><p>{{ detailError }}</p><button v-if="selectedSummary" type="button" class="secondary-button" @click="loadSelectedCard">Try again</button><button v-else-if="locale !== 'en-US'" type="button" class="secondary-button" @click="changeLanguage('en-US', false)">Look up this card in English</button></div>
           <article v-else-if="selectedCard" class="card-sheet">
             <header class="card-sheet-header"><div class="detail-eyebrow"><span>{{ format === 'rush' ? 'RUSH DUEL' : 'STANDARD' }}</span><span>#{{ selectedCard.id }}</span></div><h2 :lang="locale">{{ selectedCard.name }}</h2><div class="type-line">{{ selectedCard.types.join(' / ') }}</div><div class="card-tags"><span v-if="selectedCard.attribute" class="attribute-tag">{{ selectedCard.attribute }}</span><span v-if="selectedCard.race">{{ selectedCard.race }}</span><span v-if="selectedCard.legend" class="legend-tag">Legend</span></div></header>
             <div v-if="isMonster(selectedCard)" class="card-stat-grid"><div><span>{{ levelLabel(selectedCard) }}</span><strong>{{ selectedCard.level }}</strong></div><div><span>ATK</span><strong>{{ stat(selectedCard.attack) }}</strong></div><div v-if="!selectedCard.types.includes('Link')"><span>DEF</span><strong>{{ stat(selectedCard.defense) }}</strong></div><div v-if="selectedCard.maximumAttack !== null && selectedCard.maximumAttack !== undefined" class="maximum-stat"><span>Maximum ATK</span><strong>{{ stat(selectedCard.maximumAttack) }}</strong></div></div>
