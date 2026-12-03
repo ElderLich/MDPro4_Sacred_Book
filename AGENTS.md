@@ -44,8 +44,11 @@ and check SQLite integrity and card counts for each locale and format.
 ## Regenerate and sync
 
 Update the reviewed descriptions in `Tools/FunctionDocs/` and any affected
-lessons before generating. Review the changed signatures, constants and examples
-in the output, including Rush aliases.
+lessons before generating. For a new Rush helper, add its behavior to the
+matching file in `rush_summaries/`, or add a verified signature and example
+to `rush_doc_overrides.json`. Check where the helper is called, including
+inside other Rush modules. For public effect codes, compare the editor’s
+shipped `effect_creator_settings.txt` with the constant reference.
 
 ```powershell
 python Tools/FunctionDocs/generate_function_docs.py
@@ -57,6 +60,9 @@ python Tools/DataEditorX/sync_editor_data.py --destination $editorData --check
 
 The second reference pass refreshes the comparison report against the promoted
 editor data. The final check verifies that the six exports still match.
+Keep the checked-in `featured-card-ids.json` for each format when regenerating
+the site. The generator uses those IDs to retain previously published example
+URLs as long as their scripts are in the snapshot.
 
 Record the new pins, hashes, row and script counts in
 [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). For changes that affect card
