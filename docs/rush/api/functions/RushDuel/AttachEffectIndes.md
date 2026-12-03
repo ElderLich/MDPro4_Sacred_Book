@@ -47,7 +47,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **73** indexed script(s).
+- Detected in **75** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachEffectIndes) with `RushDuel.AttachEffectIndes`.
 
 | Card | ID | Script | Detected Calls |
@@ -65,6 +65,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Voidvelg Elysium | `120227001` | [Rush/Scripts/c120227001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227001.lua) | 1 |
 | Voidvelg Elysium | `120273004` | [Rush/Scripts/c120273004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120273004.lua) | 1 |
 | Divinebreath the Orchestral Music Fiend | `120247018` | [Rush/Scripts/c120247018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120247018.lua) | 1 |
+| Cosmostar the Hypernova Polairy | `120311013` | [Rush/Scripts/c120311013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311013.lua) | 1 |
 | Fate of the World | `120271054` | [Rush/Scripts/c120271054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271054.lua) | 1 |
 | Roaring Firestorm Volcalize Phoenix | `120249016` | [Rush/Scripts/c120249016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249016.lua) | 1 |
 | OuTerverSe Burst Oblivion | `120290008` | [Rush/Scripts/c120290008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290008.lua) | 1 |
@@ -75,8 +76,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Conduction Alchemicalizer Suirai | `120254042` | [Rush/Scripts/c120254042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254042.lua) | 1 |
 | Transam Variable Linac | `120245002` | [Rush/Scripts/c120245002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120245002.lua) | 1 |
 | Wish of OuTerverSe the World-Shattering Emperor \[L\] | `120293058` | [Rush/Scripts/c120293058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293058.lua) | 1 |
-| Dice Key Retra | `120272008` | [Rush/Scripts/c120272008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272008.lua) | 1 |
-| ...and 49 more |  |  |  |
+| ...and 51 more |  |  |  |
 
 ## Script Examples
 

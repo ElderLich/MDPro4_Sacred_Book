@@ -33,7 +33,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Hyperinvoked Aeon | `33166263` | [Scripts/c33166263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33166263.lua) | 2 |
 | Vanquish Soul Caesar Valius | `91073013` | [Scripts/c91073013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91073013.lua) | 2 |
 | Duality | `39973386` | [Scripts/c39973386.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39973386.lua) | 2 |
-| Number 104: Masquerade Vain | `16908882` | [Scripts/c16908882.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16908882.lua) | 2 |
+| Number 104: Masquerade V | `16908882` | [Scripts/c16908882.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16908882.lua) | 2 |
 | Witchcrafter Madame Rilliona | `33475154` | [Scripts/c33475154.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33475154.lua) | 1 |
 | Here There Be Dragons | `4575541` | [Scripts/c4575541.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4575541.lua) | 1 |
 | Spiritual Power Recovery Potion | `61082944` | [Scripts/c61082944.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61082944.lua) | 1 |

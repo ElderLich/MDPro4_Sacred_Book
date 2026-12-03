@@ -21,13 +21,13 @@ This MDPro4/YGOPro binding only takes c. It uses c's current on-field column, in
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3478`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3481`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **51** indexed script(s).
+- Detected in **52** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetColumnGroup) with `Card.GetColumnGroup`.
 
 | Card | ID | Script | Detected Calls |
@@ -56,7 +56,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Mekk-Knight Spectrum Supreme | `38502358` | [Scripts/c38502358.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38502358.lua) | 1 |
 | Girsu, the Orcust Mekk-Knight | `69811710` | [Scripts/c69811710.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69811710.lua) | 1 |
 | S-Force Orrafist | `95974848` | [Scripts/c95974848.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95974848.lua) | 1 |
-| ...and 27 more |  |  |  |
+| ...and 28 more |  |  |  |
 
 ## Script Examples
 

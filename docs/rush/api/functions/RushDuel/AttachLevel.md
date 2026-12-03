@@ -44,16 +44,20 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **44** indexed script(s).
+- Detected in **49** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachLevel) with `RushDuel.AttachLevel`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Preferlyre](/examples/rush-cards/120283046) | `120283046` | [Rush/Scripts/c120283046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283046.lua) | 1 |
+| [Invincible Millennium Golem](/examples/rush-cards/120310042) | `120310042` | [Rush/Scripts/c120310042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310042.lua) | 1 |
+| Mad Rare Maqui | `120310018` | [Rush/Scripts/c120310018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310018.lua) | 1 |
 | Pholus the Star Knight | `120203020` | [Rush/Scripts/c120203020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203020.lua) | 1 |
 | Ice Age Pounder | `120304027` | [Rush/Scripts/c120304027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304027.lua) | 2 |
 | Fiarma the Ally Spark | `120298025` | [Rush/Scripts/c120298025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298025.lua) | 1 |
 | Peit the Ally Spark | `120298024` | [Rush/Scripts/c120298024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298024.lua) | 1 |
+| Mad Rare Amy | `120310014` | [Rush/Scripts/c120310014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310014.lua) | 1 |
+| Mad Rare Beeko | `120310015` | [Rush/Scripts/c120310015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310015.lua) | 1 |
 | Condurglar the Assisting Anthem | `120293064` | [Rush/Scripts/c120293064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293064.lua) | 1 |
 | Tribute Kaiser | `120260073` | [Rush/Scripts/c120260073.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260073.lua) | 1 |
 | Royal Rebel's Great Mixer | `120306004` | [Rush/Scripts/c120306004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306004.lua) | 1 |
@@ -69,11 +73,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Delirium Polynea | `120277033` | [Rush/Scripts/c120277033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277033.lua) | 1 |
 | Jointech Prime Rex | `120109041` | [Rush/Scripts/c120109041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109041.lua) | 1 |
 | Executie Mates | `120283050` | [Rush/Scripts/c120283050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283050.lua) | 1 |
-| Royal Wisdom Guards | `120261031` | [Rush/Scripts/c120261031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261031.lua) | 1 |
-| Archfiend Shaman | `120277020` | [Rush/Scripts/c120277020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277020.lua) | 1 |
-| Glacies the Snowmeister of Sacred Splendor | `120253034` | [Rush/Scripts/c120253034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253034.lua) | 1 |
-| Transam Linac Overwrite | `120245001` | [Rush/Scripts/c120245001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120245001.lua) | 1 |
-| ...and 20 more |  |  |  |
+| ...and 25 more |  |  |  |
 
 ## Script Examples
 
@@ -89,26 +89,26 @@ Source: [Rush/Scripts/c120283046.lua](https://github.com/ElderLich/MDPro4_Sacred
 				RD.SendToHandAndExists(g,e,tp,REASON_EFFECT)
 ```
 
-### Pholus the Star Knight (`120203020`)
+### Invincible Millennium Golem (`120310042`)
 
-Source: [Rush/Scripts/c120203020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203020.lua)
+Source: [Rush/Scripts/c120310042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310042.lua)
 
 ```lua
-			Duel.BreakEffect()
-			sg:ForEach(function(tc)
-				RD.AttachLevel(e,tc,-4,RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
+				if RD.SendToDeckAndExists(sg,e,tp,REASON_EFFECT)
+					and c:IsFaceup() and c:IsRelateToEffect(e) then
+					RD.AttachLevel(e,c,2,RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
+				end
 			end)
-		end
 ```
 
-### Ice Age Pounder (`120304027`)
+### Mad Rare Maqui (`120310018`)
 
-Source: [Rush/Scripts/c120304027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304027.lua)
+Source: [Rush/Scripts/c120310018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310018.lua)
 
 ```lua
-		local g=Duel.GetOperatedGroup()
-		g:ForEach(function(tc)
-			RD.AttachLevel(e,tc,1,RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
-		end)
-		RD.CanSelectAndDoAction(aux.Stringid(m,1),aux.Stringid(m,2),cm.filter,tp,LOCATION_MZONE,0,1,1,nil,function(sg)
+		local reset=RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END
+		RD.AttachAtkDef(e,c,500,0,reset)
+		RD.AttachLevel(e,c,2,reset)
+		RD.CanSelectAndDoAction(aux.Stringid(m,1),HINTMSG_RTOHAND,cm.thfilter,tp,0,LOCATION_MZONE,1,1,nil,function(g)
+			Duel.BreakEffect()
 ```

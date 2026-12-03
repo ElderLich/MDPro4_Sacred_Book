@@ -20,7 +20,7 @@ Returns c's current Level.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3456`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3459`
 
 ## Guided Examples
 
@@ -32,7 +32,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **565** indexed script(s).
+- Detected in **575** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetLevel) with `Card.GetLevel`.
 
 | Card | ID | Script | Detected Calls |
@@ -40,7 +40,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [Lady's Dragonmaid](/examples/cards/48658295) | `48658295` | [Scripts/c48658295.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48658295.lua) | 2 |
 | [Surprise Fusion](/examples/cards/35167375) | `35167375` | [Scripts/c35167375.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35167375.lua) | 2 |
 | [Pere-Zenet Em Heru](/examples/cards/46273941) | `46273941` | [Scripts/c46273941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46273941.lua) | 2 |
-| [Am Duazenet](/examples/cards/45151304) | `45151304` | [Scripts/c45151304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45151304.lua) | 2 |
+| [Amduat Zenet](/examples/cards/45151304) | `45151304` | [Scripts/c45151304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45151304.lua) | 2 |
 | [Ursarctic Polari](/examples/cards/27693363) | `27693363` | [Scripts/c27693363.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27693363.lua) | 2 |
 | [Nekroz Kaleidoscope](/examples/cards/51124303) | `51124303` | [Scripts/c51124303.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51124303.lua) | 10 |
 | [D/D/D/D Super-Dimensional Sovereign Emperor Zero Paradox](/examples/cards/97417863) | `97417863` | [Scripts/c97417863.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97417863.lua) | 1 |
@@ -61,7 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Mixeroid | `71340250` | [Scripts/c71340250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71340250.lua) | 1 |
 | Secrets of Dark Magic | `59514116` | [Scripts/c59514116.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59514116.lua) | 5 |
 | Double Interlock | `38129297` | [Scripts/c38129297.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38129297.lua) | 6 |
-| ...and 541 more |  |  |  |
+| ...and 551 more |  |  |  |
 
 ## Script Examples
 

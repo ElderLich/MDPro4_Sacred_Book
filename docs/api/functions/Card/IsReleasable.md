@@ -22,7 +22,7 @@ reason defaults to REASON_COST. The core rejects cards being Summoned, Xyz Mater
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3650`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3653`
 
 ## Guided Examples
 
@@ -34,7 +34,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **123** indexed script(s).
+- Detected in **124** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsReleasable) with `Card.IsReleasable`.
 
 | Card | ID | Script | Detected Calls |
@@ -63,7 +63,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Bramble Rose Dragon | `6560411` | [Scripts/c6560411.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6560411.lua) | 1 |
 | Sky Striker Ace = Zero | `76072561` | [Scripts/c76072561.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76072561.lua) | 1 |
 | Crossrose Dragon | `72218246` | [Scripts/c72218246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72218246.lua) | 1 |
-| ...and 99 more |  |  |  |
+| ...and 100 more |  |  |  |
 
 ## Script Examples
 

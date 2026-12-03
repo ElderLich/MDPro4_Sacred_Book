@@ -23,7 +23,7 @@ Special Summon condition helper that returns true only when the Summon Type cont
 
 ## Source
 
-- `Utilities/procedure.lua:2293`
+- `Utilities/procedure.lua:2346`
 
 ## Used By
 

@@ -40,7 +40,7 @@ The return value is a count. Use `Duel.GetFlagEffectLabel` when the marker's lab
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4854`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4858`
 
 ## Guided Examples
 
@@ -52,7 +52,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **349** indexed script(s).
+- Detected in **358** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetFlagEffect) with `Duel.GetFlagEffect`.
 
 | Card | ID | Script | Detected Calls |
@@ -81,7 +81,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Double Interlock | `38129297` | [Scripts/c38129297.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38129297.lua) | 3 |
 | Mementotlan Shleepy | `50042011` | [Scripts/c50042011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50042011.lua) | 1 |
 | K9-X Forced Release | `53792930` | [Scripts/c53792930.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53792930.lua) | 1 |
-| ...and 325 more |  |  |  |
+| ...and 334 more |  |  |  |
 
 ## Script Examples
 

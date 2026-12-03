@@ -24,13 +24,13 @@ Nil atk arguments are skipped. Non-monsters that are not treated as monsters ret
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3545`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3548`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **166** indexed script(s).
+- Detected in **169** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsAttack) with `Card.IsAttack`.
 
 | Card | ID | Script | Detected Calls |
@@ -44,6 +44,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Union Activation | `38527680` | [Scripts/c38527680.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38527680.lua) | 1 |
 | Black Garden | `71645242` | [Scripts/c71645242.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71645242.lua) | 1 |
 | Kaiki the Unity Star | `60822251` | [Scripts/c60822251.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60822251.lua) | 1 |
+| King of Beasts, Risen from the Valley of Flames | `59128241` | [Scripts/c59128241.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59128241.lua) | 1 |
 | Drytron Meteonis DA Draconids | `56863746` | [Scripts/c56863746.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56863746.lua) | 1 |
 | Masterking Archfiend | `35606858` | [Scripts/c35606858.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35606858.lua) | 1 |
 | Salamangreat Sanctuary | `1295111` | [Scripts/c1295111.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1295111.lua) | 1 |
@@ -58,8 +59,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Invoked Baybarron | `70383419` | [Scripts/c70383419.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70383419.lua) | 1 |
 | Box of Friends | `81587028` | [Scripts/c81587028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81587028.lua) | 1 |
 | Horoscope Sorcerer, the Stargazer Magician | `1186447` | [Scripts/c1186447.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1186447.lua) | 1 |
-| The Chaotic Phantasmal Sacred Beasts | `7894706` | [Scripts/c7894706.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7894706.lua) | 1 |
-| ...and 142 more |  |  |  |
+| ...and 145 more |  |  |  |
 
 ## Script Examples
 

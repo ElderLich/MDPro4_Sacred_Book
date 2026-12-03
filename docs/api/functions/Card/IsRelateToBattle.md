@@ -20,7 +20,7 @@ Checks whether c is still related to the current battle, usually during the Dama
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3620`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3623`
 
 ## Guided Examples
 
@@ -32,17 +32,19 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **568** indexed script(s).
+- Detected in **572** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsRelateToBattle) with `Card.IsRelateToBattle`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Goyo Emperor](/examples/cards/59255742) | `59255742` | [Scripts/c59255742.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59255742.lua) | 1 |
 | [Converging Wishes](/examples/cards/20007374) | `20007374` | [Scripts/c20007374.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20007374.lua) | 1 |
-| [Light End Sublimation Dragon](/examples/cards/35614780) | `35614780` | [Scripts/c35614780.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35614780.lua) | 1 |
-| Trirealm Rift Judgment | `65195679` | [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua) | 2 |
+| Light End Sublimation Dragon | `35614780` | [Scripts/c35614780.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35614780.lua) | 1 |
+| Amazoness Swordmaster | `90139089` | [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua) | 1 |
+| Trirealm Rift Verdict | `65195679` | [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua) | 2 |
 | Performapal Odd-Eyes Dissolver | `46136942` | [Scripts/c46136942.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46136942.lua) | 1 |
 | Number 99: Utopia Dragonar | `95134948` | [Scripts/c95134948.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95134948.lua) | 1 |
+| Amazoness Spellcaster - Forbidden Spell Dance | `70612015` | [Scripts/c70612015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70612015.lua) | 2 |
 | Sea Stealth Attack | `19089195` | [Scripts/c19089195.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19089195.lua) | 1 |
 | Galaxy-Eyes Photon Dragon | `93717133` | [Scripts/c93717133.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93717133.lua) | 1 |
 | Nirvana High Paladin | `80896940` | [Scripts/c80896940.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80896940.lua) | 1 |
@@ -59,9 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | TiSolfachord Beautia | `54387923` | [Scripts/c54387923.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54387923.lua) | 1 |
 | Mechanical Mechanic | `22106558` | [Scripts/c22106558.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22106558.lua) | 1 |
 | Geira Guile the Cubic King | `40392714` | [Scripts/c40392714.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40392714.lua) | 1 |
-| Courageous Crimson Chevalier Bradamante | `91479482` | [Scripts/c91479482.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91479482.lua) | 2 |
-| Blue-Eyes Toon Ultimate Dragon | `71808988` | [Scripts/c71808988.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71808988.lua) | 1 |
-| ...and 544 more |  |  |  |
+| ...and 548 more |  |  |  |
 
 ## Script Examples
 

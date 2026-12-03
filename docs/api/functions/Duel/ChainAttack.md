@@ -17,7 +17,7 @@ The binding only sets chain-attack state. It returns no Lua value and does nothi
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4961`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4965`
 
 ## Used By
 

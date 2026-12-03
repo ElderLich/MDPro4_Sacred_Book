@@ -59,7 +59,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Evil Eyes Unleashed | `8775395` | [Scripts/c8775395.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8775395.lua) | 1 |
 | Tellarknight Constellar Caduceus | `58858807` | [Scripts/c58858807.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58858807.lua) | 1 |
 | The Chaos Creator | `90488465` | [Scripts/c90488465.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90488465.lua) | 2 |
-| Chaos End Ruler - Ruler of the Beginning and the End | `41424250` | [Scripts/c41424250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41424250.lua) | 2 |
+| Chaos End Ruler - Master of the Beginning and End | `41424250` | [Scripts/c41424250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41424250.lua) | 2 |
 | Chaos Beast | `49565413` | [Scripts/c49565413.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49565413.lua) | 2 |
 | Black Luster Soldier - Envoy of the Beginning | `72989439` | [Scripts/c72989439.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72989439.lua) | 2 |
 | Master Peace, the True Dracoslayer | `34079868` | [Scripts/c34079868.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34079868.lua) | 1 |

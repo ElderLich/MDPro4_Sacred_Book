@@ -20,7 +20,7 @@ Checks whether c is treated as occupying or applying to all columns.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3481`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3484`
 
 ## Used By
 
@@ -31,11 +31,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| Bingo Card | `99505609` | [Scripts/c99505609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99505609.lua) | 1 |
+| Bingo! | `99505609` | [Scripts/c99505609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99505609.lua) | 1 |
 
 ## Script Examples
 
-### Bingo Card (`99505609`)
+### Bingo! (`99505609`)
 
 Source: [Scripts/c99505609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99505609.lua)
 

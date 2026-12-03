@@ -23,7 +23,7 @@ The card must be in the Monster Zone and must not be affected by EFFECT_CANNOT_C
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3682`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3685`
 
 ## Guided Examples
 
@@ -35,7 +35,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **128** indexed script(s).
+- Detected in **131** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsControlerCanBeChanged) with `Card.IsControlerCanBeChanged`.
 
 | Card | ID | Script | Detected Calls |
@@ -51,10 +51,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Fabled Levilazebul | `21281085` | [Scripts/c21281085.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21281085.lua) | 1 |
 | Primite Howl | `41488249` | [Scripts/c41488249.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41488249.lua) | 1 |
 | Vanquish Soul Hollie Sue | `93156774` | [Scripts/c93156774.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93156774.lua) | 2 |
+| Sun God Domination | `43266500` | [Scripts/c43266500.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43266500.lua) | 1 |
 | Distrust Paranoia | `81965543` | [Scripts/c81965543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81965543.lua) | 4 |
 | Amaze Attraction Viking Vortex | `97182396` | [Scripts/c97182396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97182396.lua) | 1 |
 | Hecahands Xeno | `94410955` | [Scripts/c94410955.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94410955.lua) | 3 |
-| Evil Lord - Zorc | `73320394` | [Scripts/c73320394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73320394.lua) | 2 |
+| Dark Lord Zorc | `73320394` | [Scripts/c73320394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73320394.lua) | 2 |
 | Chaotic Elements | `92221402` | [Scripts/c92221402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92221402.lua) | 3 |
 | Number S38: Titanic Galaxy | `16110708` | [Scripts/c16110708.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16110708.lua) | 1 |
 | Predaplant Longinephila | `44994712` | [Scripts/c44994712.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44994712.lua) | 1 |
@@ -63,8 +64,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Time Thief Double Barrel | `91135480` | [Scripts/c91135480.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91135480.lua) | 1 |
 | Borreload Liberator Dragon | `27096833` | [Scripts/c27096833.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27096833.lua) | 1 |
 | Metaphys Horus | `36898537` | [Scripts/c36898537.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36898537.lua) | 1 |
-| Tragoedia | `98777036` | [Scripts/c98777036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98777036.lua) | 1 |
-| ...and 104 more |  |  |  |
+| ...and 107 more |  |  |  |
 
 ## Script Examples
 

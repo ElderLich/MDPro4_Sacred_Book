@@ -41,17 +41,23 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **20** indexed script(s).
+- Detected in **27** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsBaseDefense) with `RushDuel.IsBaseDefense`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Mad Rare Fitz](/examples/rush-cards/120310017) | `120310017` | [Rush/Scripts/c120310017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310017.lua) | 1 |
+| [Mad Rare Chreia](/examples/rush-cards/120310016) | `120310016` | [Rush/Scripts/c120310016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310016.lua) | 1 |
 | [Handy Girl](/examples/rush-cards/120290012) | `120290012` | [Rush/Scripts/c120290012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290012.lua) | 1 |
+| [Mad Rare Disturb](/examples/rush-cards/120310062) | `120310062` | [Rush/Scripts/c120310062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310062.lua) | 1 |
+| Mad Rare Maqui | `120310018` | [Rush/Scripts/c120310018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310018.lua) | 1 |
 | Vic Viper Spread Bomb | `120294025` | [Rush/Scripts/c120294025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294025.lua) | 1 |
 | Lovely Connect | `120300054` | [Rush/Scripts/c120300054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300054.lua) | 1 |
 | Super-Dimensional Lord British Space Fighter | `120294065` | [Rush/Scripts/c120294065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294065.lua) | 1 |
 | Lovely Blessing | `120260051` | [Rush/Scripts/c120260051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260051.lua) | 1 |
 | First Cat Search | `120290046` | [Rush/Scripts/c120290046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290046.lua) | 1 |
+| Occult Preservation Agency Mad Rare | `120310052` | [Rush/Scripts/c120310052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310052.lua) | 1 |
+| Mad Rare Heart | `120310053` | [Rush/Scripts/c120310053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310053.lua) | 1 |
 | Piping Hot Delivery | `120290045` | [Rush/Scripts/c120290045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290045.lua) | 1 |
 | Gradius' Option | `120294023` | [Rush/Scripts/c120294023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294023.lua) | 1 |
 | Power Capsule Red | `120294056` | [Rush/Scripts/c120294056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294056.lua) | 1 |
@@ -60,14 +66,35 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Legendary Party | `120309061` | [Rush/Scripts/c120309061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309061.lua) | 1 |
 | Lovely Return | `120260055` | [Rush/Scripts/c120260055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260055.lua) | 1 |
 | Home of the Charmers | `120301021` | [Rush/Scripts/c120301021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301021.lua) | 2 |
+| What Little the Blightblaze Leaves Behind | `120310046` | [Rush/Scripts/c120310046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310046.lua) | 1 |
 | Healthie Lamilla | `120306021` | [Rush/Scripts/c120306021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306021.lua) | 1 |
 | The Sounds of a Piano Heard After School | `120306008` | [Rush/Scripts/c120306008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306008.lua) | 1 |
 | Dark Battle Grounds | `120249053` | [Rush/Scripts/c120249053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249053.lua) | 1 |
-| The Emperor Realm | `120244056` | [Rush/Scripts/c120244056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244056.lua) | 1 |
-| Cheerful Waitress | `120290016` | [Rush/Scripts/c120290016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290016.lua) | 1 |
-| Freshberry Garden | `120264057` | [Rush/Scripts/c120264057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264057.lua) | 1 |
+| ...and 3 more |  |  |  |
 
 ## Script Examples
+
+### Mad Rare Fitz (`120310017`)
+
+Source: [Rush/Scripts/c120310017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310017.lua)
+
+```lua
+end
+function cm.atktg(e,c)
+	return not (RD.IsBaseDefense(c,1100) and c:IsAttribute(ATTRIBUTE_DARK))
+end
+```
+
+### Mad Rare Chreia (`120310016`)
+
+Source: [Rush/Scripts/c120310016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310016.lua)
+
+```lua
+end
+function cm.atktg(e,c)
+	return not (RD.IsBaseDefense(c,1100) and c:IsAttribute(ATTRIBUTE_DARK))
+end
+```
 
 ### Handy Girl (`120290012`)
 
@@ -79,27 +106,4 @@ function cm.matfilter(c)
 	return RD.IsBaseDefense(c,1200) and c:IsFusionAttribute(ATTRIBUTE_WIND)
 end
 cm.cost=RD.CostSendHandToDeckBottom(Card.IsAbleToDeckAsCost,1,1,false)
-```
-
-### Vic Viper Spread Bomb (`120294025`)
-
-Source: [Rush/Scripts/c120294025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294025.lua)
-
-```lua
-end
-function cm.atktg(e,c)
-	return not (RD.IsBaseDefense(c,800) and c:IsRace(RACE_MACHINE))
-end
-```
-
-### Lovely Connect (`120300054`)
-
-Source: [Rush/Scripts/c120300054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300054.lua)
-
-```lua
-function cm.exfilter(c)
-	return c:IsFaceup() and c:IsAttribute(ATTRIBUTE_LIGHT) and c:IsRace(RACE_FAIRY)
-		and c:GetBaseAttack()==0 and RD.IsBaseDefense(c,0)
-end
-function cm.tdfilter(c)
 ```

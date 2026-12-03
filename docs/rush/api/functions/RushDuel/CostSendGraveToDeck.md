@@ -48,7 +48,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **188** indexed script(s).
+- Detected in **189** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendGraveToDeck) with `RushDuel.CostSendGraveToDeck`.
 
 | Card | ID | Script | Detected Calls |
@@ -62,9 +62,10 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | [False Sun](/examples/rush-cards/120264033) | `120264033` | [Rush/Scripts/c120264033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264033.lua) | 1 |
 | [Bluetech Burst Rex](/examples/rush-cards/120261044) | `120261044` | [Rush/Scripts/c120261044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261044.lua) | 1 |
 | [Red-Reboot Enhanced Boost Dragon](/examples/rush-cards/120253037) | `120253037` | [Rush/Scripts/c120253037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253037.lua) | 1 |
+| [Transfer Maintenance](/examples/rush-cards/120310050) | `120310050` | [Rush/Scripts/c120310050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310050.lua) | 1 |
 | [Fist the Contractor of the Imprisoned Dragon](/examples/rush-cards/120306037) | `120306037` | [Rush/Scripts/c120306037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306037.lua) | 1 |
 | [Madrhea Amelo](/examples/rush-cards/120300028) | `120300028` | [Rush/Scripts/c120300028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300028.lua) | 1 |
-| [Chemicalizer Wing](/examples/rush-cards/120272057) | `120272057` | [Rush/Scripts/c120272057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272057.lua) | 1 |
+| Chemicalizer Wing | `120272057` | [Rush/Scripts/c120272057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272057.lua) | 1 |
 | Plasmatic Model Smart Owl | `120285019` | [Rush/Scripts/c120285019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285019.lua) | 1 |
 | Galactica Supreme Oblivion | `120245003` | [Rush/Scripts/c120245003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120245003.lua) | 1 |
 | Voidvelg Divine Requiem | `120109037` | [Rush/Scripts/c120109037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109037.lua) | 1 |
@@ -76,8 +77,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Ever-Grace Princess Hina | `120290038` | [Rush/Scripts/c120290038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290038.lua) | 1 |
 | Roaring Firestorm Volcalize Phoenix \[L\] | `120249015` | [Rush/Scripts/c120249015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249015.lua) | 1 |
 | Siesta Torero | `120170035` | [Rush/Scripts/c120170035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170035.lua) | 1 |
-| Vortex of Shattered Light | `120244065` | [Rush/Scripts/c120244065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244065.lua) | 1 |
-| ...and 164 more |  |  |  |
+| ...and 165 more |  |  |  |
 
 ## Script Examples
 

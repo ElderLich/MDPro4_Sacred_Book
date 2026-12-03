@@ -17,7 +17,7 @@ Sets the stored coin results in the core result slots; only 0 and 1 are preserve
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5041`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5045`
 
 ## Used By
 

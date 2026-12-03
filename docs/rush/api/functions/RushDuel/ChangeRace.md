@@ -44,12 +44,13 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **26** indexed script(s).
+- Detected in **27** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ChangeRace) with `RushDuel.ChangeRace`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | OuTerverSe Direct Driver | `120109056` | [Rush/Scripts/c120109056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109056.lua) | 1 |
+| Card 120312001 | `120312001` | [Rush/Scripts/c120312001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120312001.lua) | 1 |
 | OuTerverSe Burst Oblivion | `120290008` | [Rush/Scripts/c120290008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290008.lua) | 1 |
 | OuTerverSe Wish of Angeleva | `120293061` | [Rush/Scripts/c120293061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293061.lua) | 1 |
 | OuTerverSe Wish of Devilgear | `120293062` | [Rush/Scripts/c120293062.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293062.lua) | 1 |
@@ -72,8 +73,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Accel Wonder Flare | `120186010` | [Rush/Scripts/c120186010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120186010.lua) | 1 |
 | Bio Mechmantis | `120208030` | [Rush/Scripts/c120208030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208030.lua) | 1 |
 | Delirium Teega | `120300025` | [Rush/Scripts/c120300025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300025.lua) | 1 |
-| Delirium Papillon | `120222035` | [Rush/Scripts/c120222035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120222035.lua) | 1 |
-| ...and 2 more |  |  |  |
+| ...and 3 more |  |  |  |
 
 ## Script Examples
 
@@ -89,6 +89,18 @@ Source: [Rush/Scripts/c120109056.lua](https://github.com/ElderLich/MDPro4_Sacred
 			RD.CanSelectAndDoAction(aux.Stringid(m,1),aux.Stringid(m,2),cm.filter,tp,LOCATION_MZONE,0,2,2,nil,function(g)
 ```
 
+### Card 120312001 (`120312001`)
+
+Source: [Rush/Scripts/c120312001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120312001.lua)
+
+```lua
+			local reset=RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END+RESET_OPPO_TURN
+			RD.ChangeAttribute(e,g:GetFirst(),attr,reset)
+			RD.ChangeRace(e,g:GetFirst(),race,reset)
+		end)
+	end
+```
+
 ### OuTerverSe Burst Oblivion (`120290008`)
 
 Source: [Rush/Scripts/c120290008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290008.lua)
@@ -99,16 +111,4 @@ Source: [Rush/Scripts/c120290008.lua](https://github.com/ElderLich/MDPro4_Sacred
 		RD.ChangeRace(e,c,RACE_GALAXY,RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
 		if RD.CanSelectAndSpecialSummon(aux.Stringid(m,1),aux.NecroValleyFilter(cm.spfilter),tp,LOCATION_GRAVE,0,1,1,nil,e,POS_FACEUP,true)~=0 then
 			local tc=Duel.GetOperatedGroup():GetFirst()
-```
-
-### OuTerverSe Wish of Angeleva (`120293061`)
-
-Source: [Rush/Scripts/c120293061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293061.lua)
-
-```lua
-			and Duel.SelectEffectYesNo(tp,c,aux.Stringid(m,1)) then
-			Duel.BreakEffect()
-			RD.ChangeRace(e,c,RACE_GALAXY,RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
-		end
-	end)
 ```

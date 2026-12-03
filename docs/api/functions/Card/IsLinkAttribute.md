@@ -23,7 +23,7 @@ player defaults to the current reason player. The core uses c:GetLinkAttribute(p
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3551`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3554`
 
 ## Guided Examples
 
@@ -35,14 +35,17 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **57** indexed script(s).
+- Detected in **60** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsLinkAttribute) with `Card.IsLinkAttribute`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 1 |
+| [Codaedalus](/examples/cards/95627840) | `95627840` | [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua) | 1 |
 | [Fiendsmith's Sequence](/examples/cards/49867899) | `49867899` | [Scripts/c49867899.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49867899.lua) | 1 |
-| [Yummy★Snatchy](/examples/cards/30581601) | `30581601` | [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua) | 1 |
+| Yummy★Snatchy | `30581601` | [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua) | 1 |
+| Archidux, the Squid Sorcerer | `24902348` | [Scripts/c24902348.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24902348.lua) | 1 |
+| King of Beasts, Risen from the Valley of Flames | `59128241` | [Scripts/c59128241.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59128241.lua) | 1 |
 | Salamangreat Raging Phoenix | `57134592` | [Scripts/c57134592.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57134592.lua) | 1 |
 | Laevateinn the Burning Blade | `6260560` | [Scripts/c6260560.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6260560.lua) | 1 |
 | Salamangreat Sunlight Wolf | `87871125` | [Scripts/c87871125.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87871125.lua) | 1 |
@@ -61,16 +64,25 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | G Golem Invalid Dolmen | `24151924` | [Scripts/c24151924.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24151924.lua) | 1 |
 | X-Krawler Synaphysis | `39998992` | [Scripts/c39998992.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39998992.lua) | 1 |
 | Salamangreat Heatleo | `41463181` | [Scripts/c41463181.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41463181.lua) | 1 |
-| Dillingerous Dragon | `23732205` | [Scripts/c23732205.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23732205.lua) | 1 |
-| Ukanomitsune-no-Onari | `49451215` | [Scripts/c49451215.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49451215.lua) | 1 |
-| Fiendsmith's Agnumday | `32991300` | [Scripts/c32991300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32991300.lua) | 1 |
-| ...and 33 more |  |  |  |
+| ...and 36 more |  |  |  |
 
 ## Script Examples
 
 ### Levia-Dragoon - Daedalus (`78579058`)
 
 Source: [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua)
+
+```lua
+end
+function s.mfilter(c)
+	return c:IsLinkAttribute(ATTRIBUTE_WATER)
+end
+function s.glcheck(g,c,tp)
+```
+
+### Codaedalus (`95627840`)
+
+Source: [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua)
 
 ```lua
 end
@@ -90,16 +102,4 @@ function s.mfilter(c)
 	return c:IsLinkRace(RACE_FIEND) and c:IsLinkAttribute(ATTRIBUTE_LIGHT)
 end
 function s.filter0(c)
-```
-
-### Yummy★Snatchy (`30581601`)
-
-Source: [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua)
-
-```lua
-end
-function s.matfilter(c)
-	return c:IsLinkAttribute(ATTRIBUTE_LIGHT) and c:IsLinkRace(RACE_BEAST) and c:IsLevelBelow(4)
-end
-function s.stfilter(c,tp)
 ```

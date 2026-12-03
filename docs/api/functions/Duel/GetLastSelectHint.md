@@ -20,7 +20,7 @@ Returns the last HINT_SELECTMSG hint sent to player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5020`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5024`
 
 ## Used By
 

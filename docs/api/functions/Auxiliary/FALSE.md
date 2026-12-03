@@ -39,7 +39,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Destiny HERO - Plasma | `83965310` | [Scripts/c83965310.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83965310.lua) | 1 |
 | Myutant Fusion | `42577802` | [Scripts/c42577802.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42577802.lua) | 1 |
 | Super Polymerization | `48130397` | [Scripts/c48130397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48130397.lua) | 1 |
-| Chaos End Ruler - Ruler of the Beginning and the End | `41424250` | [Scripts/c41424250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41424250.lua) | 1 |
+| Chaos End Ruler - Master of the Beginning and End | `41424250` | [Scripts/c41424250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41424250.lua) | 1 |
 | Knight Armed Dragon, the Armored Knight Dragon | `98007437` | [Scripts/c98007437.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98007437.lua) | 1 |
 | Uria, Lord of Searing Flames | `6007213` | [Scripts/c6007213.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6007213.lua) | 1 |
 | The Winged Dragon of Ra - Immortal Phoenix | `10000090` | [Scripts/c10000090.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000090.lua) | 1 |

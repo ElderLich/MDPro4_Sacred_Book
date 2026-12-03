@@ -43,8 +43,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Kuribah | `44632120` | [Scripts/c44632120.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44632120.lua) | 1 |
 | Kuribabylon | `70914287` | [Scripts/c70914287.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70914287.lua) | 1 |
 | Bonding - D2O | `79402185` | [Scripts/c79402185.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79402185.lua) | 1 |
-| D.D. Jet Iron | `15574615` | [Scripts/c15574615.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15574615.lua) | 2 |
 | Realm Resonance | `36920182` | [Scripts/c36920182.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36920182.lua) | 1 |
+| D.D. Jet Iron | `15574615` | [Scripts/c15574615.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15574615.lua) | 2 |
 | Valkyrion the Magna Warrior | `75347539` | [Scripts/c75347539.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75347539.lua) | 1 |
 | Arcana Triumph Joker | `93880808` | [Scripts/c93880808.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93880808.lua) | 1 |
 | Frost and Flame Dragon | `55589254` | [Scripts/c55589254.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55589254.lua) | 1 |

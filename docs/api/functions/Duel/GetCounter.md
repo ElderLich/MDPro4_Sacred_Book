@@ -23,7 +23,7 @@ Returns the total number of countertype counters in player-relative locations s 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4879`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4883`
 
 ## Guided Examples
 

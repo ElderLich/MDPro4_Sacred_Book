@@ -20,17 +20,18 @@ Returns the location from which effect e was activated.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:658`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:661`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **76** indexed script(s).
+- Detected in **78** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.GetActivateLocation) with `Effect.GetActivateLocation`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 1 |
 | [Shooting Majestic Star Dragon](/examples/cards/40939228) | `40939228` | [Scripts/c40939228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40939228.lua) | 1 |
 | [W:P Fancy Ball](/examples/cards/4993187) | `4993187` | [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua) | 1 |
 | Tearlaments Havnis | `37961969` | [Scripts/c37961969.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37961969.lua) | 1 |
@@ -39,6 +40,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Fydraulis Harmonia | `70088809` | [Scripts/c70088809.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70088809.lua) | 1 |
 | Rapid Trigger | `67526112` | [Scripts/c67526112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67526112.lua) | 1 |
 | Kuriboh - Multiply! | `14965712` | [Scripts/c14965712.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14965712.lua) | 1 |
+| Evil Dragon Cards - Earth Dragon | `88300002` | [Scripts/c88300002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88300002.lua) | 1 |
 | Gravekeeper's Trap | `98715423` | [Scripts/c98715423.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98715423.lua) | 1 |
 | Arcana Force EX - The Chaos Ruler | `12686296` | [Scripts/c12686296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12686296.lua) | 1 |
 | Nerva the Power Patron of Creation | `53589300` | [Scripts/c53589300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53589300.lua) | 1 |
@@ -53,11 +55,21 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Transcendosaurus Gigantozowler | `67745632` | [Scripts/c67745632.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67745632.lua) | 1 |
 | Argostars - Home Stadium | `2674965` | [Scripts/c2674965.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2674965.lua) | 1 |
 | Dragonic Pendulum | `71817640` | [Scripts/c71817640.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71817640.lua) | 1 |
-| Krishnerd Witch | `37006702` | [Scripts/c37006702.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37006702.lua) | 1 |
-| The Zombie Vampire | `73082255` | [Scripts/c73082255.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73082255.lua) | 1 |
-| ...and 52 more |  |  |  |
+| ...and 54 more |  |  |  |
 
 ## Script Examples
+
+### Omega Vidolium the Power Patron of Heaven's End (`90917401`)
+
+Source: [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua)
+
+```lua
+		Duel.SetOperationInfo(0,CATEGORY_REMOVE,eg,1,0,0)
+	end
+	if re:GetActivateLocation()==LOCATION_GRAVE then
+		e:SetCategory(e:GetCategory()|CATEGORY_GRAVE_ACTION)
+	else
+```
 
 ### Shooting Majestic Star Dragon (`40939228`)
 
@@ -81,16 +93,4 @@ Source: [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/b
 	if re:GetActivateLocation()==LOCATION_GRAVE then
 		e:SetCategory(e:GetCategory()|CATEGORY_GRAVE_ACTION)
 	else
-```
-
-### Tearlaments Havnis (`37961969`)
-
-Source: [Scripts/c37961969.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37961969.lua)
-
-```lua
-end
-function c37961969.tgcon(e,tp,eg,ep,ev,re,r,rp)
-	return rp==1-tp and re:IsActiveType(TYPE_MONSTER) and re:GetActivateLocation()==LOCATION_MZONE
-end
-function c37961969.tgtg(e,tp,eg,ep,ev,re,r,rp,chk)
 ```

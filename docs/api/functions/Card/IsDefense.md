@@ -24,13 +24,13 @@ Nil def arguments are skipped. Unlike the old imported text, the binding does no
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3546`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3549`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **99** indexed script(s).
+- Detected in **100** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsDefense) with `Card.IsDefense`.
 
 | Card | ID | Script | Detected Calls |
@@ -59,7 +59,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Mannadium Breakheart | `71164684` | [Scripts/c71164684.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71164684.lua) | 1 |
 | Regenesis | `31786838` | [Scripts/c31786838.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31786838.lua) | 1 |
 | Replicard LAD | `1665819` | [Scripts/c1665819.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1665819.lua) | 1 |
-| ...and 75 more |  |  |  |
+| ...and 76 more |  |  |  |
 
 ## Script Examples
 

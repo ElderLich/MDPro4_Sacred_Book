@@ -16,19 +16,20 @@ Returns the core summon-cancelable flag for the current Summon selection.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5001`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5005`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **2** indexed script(s).
+- Detected in **3** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsSummonCancelable) with `Duel.IsSummonCancelable`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 1 |
 | [Azure Ocean Dragon Lord - Neo-Daedalus Rage](/examples/cards/41570943) | `41570943` | [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua) | 1 |
+| [Codaedalus](/examples/cards/95627840) | `95627840` | [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua) | 1 |
 
 ## Script Examples
 
@@ -47,6 +48,18 @@ Source: [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 ### Azure Ocean Dragon Lord - Neo-Daedalus Rage (`41570943`)
 
 Source: [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua)
+
+```lua
+				Duel.SetSelectedCard(fg)
+				Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_LMATERIAL)
+				local cancel=Duel.IsSummonCancelable()
+				local sg=mg:SelectSubGroup(tp,s.LCheckGoal,cancel,minc,maxc,tp,c,gf,lmat)
+				if sg then
+```
+
+### Codaedalus (`95627840`)
+
+Source: [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua)
 
 ```lua
 				Duel.SetSelectedCard(fg)

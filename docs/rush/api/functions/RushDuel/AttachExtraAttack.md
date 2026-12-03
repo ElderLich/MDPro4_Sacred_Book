@@ -45,7 +45,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **26** indexed script(s).
+- Detected in **27** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachExtraAttack) with `RushDuel.AttachExtraAttack`.
 
 | Card | ID | Script | Detected Calls |
@@ -61,6 +61,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lightning Volteagle | `120246001` | [Rush/Scripts/c120246001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246001.lua) | 1 |
 | Purple-Eyes Star Cat | `120235014` | [Rush/Scripts/c120235014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235014.lua) | 1 |
 | Voidvelg Gigantomachia | `120244040` | [Rush/Scripts/c120244040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244040.lua) | 1 |
+| Jointech Ace Rex | `120109069` | [Rush/Scripts/c120109069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109069.lua) | 1 |
 | Dark Matter Enigmight Geodiver | `120264041` | [Rush/Scripts/c120264041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264041.lua) | 1 |
 | Madrhea Aquila | `120244030` | [Rush/Scripts/c120244030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244030.lua) | 1 |
 | Solid Strike Dragon Metagiastar F | `120217004` | [Rush/Scripts/c120217004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120217004.lua) | 1 |
@@ -73,8 +74,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Vice Jacker | `120170025` | [Rush/Scripts/c120170025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170025.lua) | 1 |
 | Digracheon the Skysavior Radiaknight | `120301036` | [Rush/Scripts/c120301036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301036.lua) | 1 |
 | Abad the Negahell Emperor | `120290100` | [Rush/Scripts/c120290100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290100.lua) | 1 |
-| Hydra Viper | `120109047` | [Rush/Scripts/c120109047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109047.lua) | 1 |
-| ...and 2 more |  |  |  |
+| ...and 3 more |  |  |  |
 
 ## Script Examples
 

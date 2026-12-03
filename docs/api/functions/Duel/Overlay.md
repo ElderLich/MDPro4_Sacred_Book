@@ -38,7 +38,7 @@ Leave `adjust` omitted for normal scripts. Pass `false` only inside a larger pro
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5014`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5018`
 
 ## Guided Examples
 
@@ -51,7 +51,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **260** indexed script(s).
+- Detected in **265** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.Overlay) with `Duel.Overlay`.
 
 | Card | ID | Script | Detected Calls |
@@ -80,7 +80,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Purrely Sharely!? | `10780049` | [Scripts/c10780049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10780049.lua) | 2 |
 | Purrelyeap!? | `82983267` | [Scripts/c82983267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82983267.lua) | 2 |
 | Gunkan Sushipyard Seaside Supper Spot | `62200831` | [Scripts/c62200831.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62200831.lua) | 1 |
-| ...and 236 more |  |  |  |
+| ...and 241 more |  |  |  |
 
 ## Script Examples
 

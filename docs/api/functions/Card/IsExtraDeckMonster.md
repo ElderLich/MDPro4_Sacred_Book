@@ -20,7 +20,7 @@ Checks whether c is a card kind treated by the core as an Extra Deck monster.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3553`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3556`
 
 ## Used By
 

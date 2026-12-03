@@ -23,7 +23,7 @@ Special Summon restriction value for Evil HERO/Dark Fusion effects; allows Dark 
 
 ## Source
 
-- `Utilities/procedure.lua:2321`
+- `Utilities/procedure.lua:2374`
 
 ## Used By
 

@@ -19,7 +19,7 @@ Sets a player's LP, starting hand count, and cards drawn each Draw Phase.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:204`
+- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:207`
 
 ## Used By
 

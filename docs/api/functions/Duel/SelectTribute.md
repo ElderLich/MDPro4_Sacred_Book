@@ -26,7 +26,7 @@ mg can restrict the candidate pool. toplayer defaults to player; when toplayer d
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4983`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4987`
 
 ## Guided Examples
 

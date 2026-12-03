@@ -21,13 +21,13 @@ This rejects non-monsters, Extra Deck monsters, Ritual Monsters, Special Summon-
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3627`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3630`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **29** indexed script(s).
+- Detected in **30** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsSummonableCard) with `Card.IsSummonableCard`.
 
 | Card | ID | Script | Detected Calls |
@@ -41,6 +41,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Flame Coating Metalmorph | `91152455` | [Scripts/c91152455.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91152455.lua) | 1 |
 | Storm-Bane Dragon Destorbim | `94641726` | [Scripts/c94641726.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94641726.lua) | 1 |
 | Golden-Eyes Idol | `78642798` | [Scripts/c78642798.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78642798.lua) | 1 |
+| Heretic Eradicator | `30316053` | [Scripts/c30316053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30316053.lua) | 1 |
 | Chaos Space | `99266988` | [Scripts/c99266988.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99266988.lua) | 2 |
 | Crimson Blade Dragon | `3294539` | [Scripts/c3294539.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3294539.lua) | 1 |
 | Principug | `11496832` | [Scripts/c11496832.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11496832.lua) | 2 |
@@ -55,8 +56,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Monster Gate | `43040603` | [Scripts/c43040603.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43040603.lua) | 2 |
 | Reasoning | `58577036` | [Scripts/c58577036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58577036.lua) | 2 |
 | Tribute Doll | `2903036` | [Scripts/c2903036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2903036.lua) | 1 |
-| Hypernova Burst | `90384300` | [Scripts/c90384300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90384300.lua) | 1 |
-| ...and 5 more |  |  |  |
+| ...and 6 more |  |  |  |
 
 ## Script Examples
 

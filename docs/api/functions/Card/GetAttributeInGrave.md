@@ -21,7 +21,7 @@ Returns the Attribute c is treated as having in the GY for player, defaulting to
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3486`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3489`
 
 ## Used By
 

@@ -17,13 +17,13 @@ Removes c from g. The function mutates g unless g is read-only and returns no Lu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:907`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:912`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **116** indexed script(s).
+- Detected in **121** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.RemoveCard) with `Group.RemoveCard`.
 
 | Card | ID | Script | Detected Calls |
@@ -52,7 +52,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Magikey Duo | `51510279` | [Scripts/c51510279.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51510279.lua) | 2 |
 | Blessing of the Voiceless Voice | `39114494` | [Scripts/c39114494.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39114494.lua) | 1 |
 | Flower Cardian Moonflowerviewing | `33541430` | [Scripts/c33541430.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33541430.lua) | 1 |
-| ...and 92 more |  |  |  |
+| ...and 97 more |  |  |  |
 
 ## Script Examples
 

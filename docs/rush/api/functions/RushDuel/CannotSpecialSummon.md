@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:73`
+`Rush/Utilities/RDBase.lua:74`
 
 ```lua
 function RushDuel.CannotSpecialSummon(card, range)
@@ -51,7 +51,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **7** indexed script(s).
+- Detected in **8** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CannotSpecialSummon) with `RushDuel.CannotSpecialSummon`.
 
 | Card | ID | Script | Detected Calls |
@@ -59,6 +59,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Gilford the Legend | `120235029` | [Rush/Scripts/c120235029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235029.lua) | 1 |
 | Infernal Flame Emperor | `120109045` | [Rush/Scripts/c120109045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109045.lua) | 1 |
 | The Creator | `120205000` | [Rush/Scripts/c120205000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120205000.lua) | 1 |
+| Mad Rare Gramma | `120310019` | [Rush/Scripts/c120310019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310019.lua) | 1 |
 | Gilford the Rising | `120235028` | [Rush/Scripts/c120235028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235028.lua) | 1 |
 | Vanity's Fiend | `120238008` | [Rush/Scripts/c120238008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238008.lua) | 1 |
 | Ancient Gear Golem | `120271004` | [Rush/Scripts/c120271004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271004.lua) | 1 |

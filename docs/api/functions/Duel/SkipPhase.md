@@ -21,13 +21,13 @@ The phase must be one of PHASE_DRAW, PHASE_STANDBY, PHASE_MAIN1, PHASE_BATTLE, P
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4955`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4959`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **56** indexed script(s).
+- Detected in **57** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SkipPhase) with `Duel.SkipPhase`.
 
 | Card | ID | Script | Detected Calls |
@@ -38,6 +38,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Numeron Wall | `42352091` | [Scripts/c42352091.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42352091.lua) | 1 |
 | Red Nova Dragon/Assault Mode | `82323997` | [Scripts/c82323997.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82323997.lua) | 1 |
 | Melffy Footsteps | `25687946` | [Scripts/c25687946.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25687946.lua) | 3 |
+| Counter Spell "Negate Attack" | `88421252` | [Scripts/c88421252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88421252.lua) | 1 |
 | Cosmic Blazar Dragon | `21123811` | [Scripts/c21123811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21123811.lua) | 1 |
 | Sangen Kaiho | `25388971` | [Scripts/c25388971.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25388971.lua) | 1 |
 | Champion's Pulse | `46001505` | [Scripts/c46001505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46001505.lua) | 1 |
@@ -55,8 +56,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Photon Jumper | `97639441` | [Scripts/c97639441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97639441.lua) | 1 |
 | Smoke Mosquito | `28427869` | [Scripts/c28427869.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28427869.lua) | 1 |
 | Dragonox, the Empowered Warrior | `92870717` | [Scripts/c92870717.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92870717.lua) | 1 |
-| Battle Break | `22047978` | [Scripts/c22047978.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22047978.lua) | 1 |
-| ...and 32 more |  |  |  |
+| ...and 33 more |  |  |  |
 
 ## Script Examples
 

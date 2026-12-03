@@ -20,7 +20,7 @@ Returns c's Synchro Material Type mask used by Synchro Material checks.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3453`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3456`
 
 ## Used By
 

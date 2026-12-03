@@ -25,13 +25,13 @@ If e is not nil, checks whether c can be Normal Summoned by that effect. min is 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3634`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3637`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **100** indexed script(s).
+- Detected in **103** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsSummonable) with `Card.IsSummonable`.
 
 | Card | ID | Script | Detected Calls |
@@ -44,6 +44,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Kuribeh | `34419588` | [Scripts/c34419588.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34419588.lua) | 1 |
 | Ojamatch | `38395123` | [Scripts/c38395123.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38395123.lua) | 1 |
 | Quick Summon | `10086952` | [Scripts/c10086952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10086952.lua) | 8 |
+| Final Journey of the Soul | `85121747` | [Scripts/c85121747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85121747.lua) | 1 |
 | Clown Crew Biancaviso | `82159583` | [Scripts/c82159583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82159583.lua) | 2 |
 | Argostars - Giantslaying | `30964246` | [Scripts/c30964246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30964246.lua) | 1 |
 | Rahamu, Envoy of the Sacred Tome | `53904087` | [Scripts/c53904087.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53904087.lua) | 1 |
@@ -53,14 +54,13 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Bahalutiya, the Grand Radiance | `53318263` | [Scripts/c53318263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53318263.lua) | 2 |
 | Hi-Speedroid Rubber Band Shooter | `72813401` | [Scripts/c72813401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72813401.lua) | 1 |
 | Floowandereeze &amp; Empen | `80611581` | [Scripts/c80611581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80611581.lua) | 2 |
+| Spell Card "Enemy Controller" | `49122098` | [Scripts/c49122098.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49122098.lua) | 2 |
 | Exosister Betrayal | `52335937` | [Scripts/c52335937.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52335937.lua) | 1 |
 | Gizmek Yata, the Gleaming Vanguard | `13224603` | [Scripts/c13224603.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13224603.lua) | 1 |
-| Repair Genex Controller | `8173184` | [Scripts/c8173184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8173184.lua) | 1 |
 | Electrode Beast Cation | `21291696` | [Scripts/c21291696.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21291696.lua) | 1 |
 | Miasma Necromancer | `69176851` | [Scripts/c69176851.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69176851.lua) | 1 |
 | Fairy Tale Tails | `91957038` | [Scripts/c91957038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91957038.lua) | 2 |
-| Gagaga Illusion | `73496100` | [Scripts/c73496100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73496100.lua) | 1 |
-| ...and 76 more |  |  |  |
+| ...and 79 more |  |  |  |
 
 ## Script Examples
 

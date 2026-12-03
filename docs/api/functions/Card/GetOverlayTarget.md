@@ -20,7 +20,7 @@ Returns the card that c is attached to as an Xyz Material, or nil when c is not 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3581`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3584`
 
 ## Used By
 

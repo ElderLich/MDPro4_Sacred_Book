@@ -23,7 +23,7 @@ Checks whether c is compatible with the other selected Link Materials through EF
 
 ## Source
 
-- `Utilities/procedure.lua:2169`
+- `Utilities/procedure.lua:2164`
 
 ## Used By
 

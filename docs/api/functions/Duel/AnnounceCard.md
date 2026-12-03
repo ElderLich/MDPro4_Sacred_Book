@@ -22,7 +22,7 @@ Lets player declare a card code matching the optional opcode/filter expression a
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5032`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5036`
 
 ## Guided Examples
 
@@ -34,7 +34,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **32** indexed script(s).
+- Detected in **34** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.AnnounceCard) with `Duel.AnnounceCard`.
 
 | Card | ID | Script | Detected Calls |
@@ -48,10 +48,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Artmage Academic Arcane Arts Acropolis | `74733322` | [Scripts/c74733322.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74733322.lua) | 1 |
 | Forge a New Future | `27104921` | [Scripts/c27104921.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27104921.lua) | 1 |
 | Akashic Magician | `28776350` | [Scripts/c28776350.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28776350.lua) | 1 |
+| Ars Magna Academic Arcane Apparition Acropolis | `82833574` | [Scripts/c82833574.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82833574.lua) | 1 |
 | Alsei, the Sylvan High Protector | `10406322` | [Scripts/c10406322.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10406322.lua) | 1 |
 | Exosister Carpedivem | `30802207` | [Scripts/c30802207.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30802207.lua) | 1 |
 | Gunkan Suship Catch-of-the-Day | `83008724` | [Scripts/c83008724.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83008724.lua) | 1 |
 | Ancient Gear Gadget | `18486927` | [Scripts/c18486927.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18486927.lua) | 1 |
+| Aroma Strategy | `24672129` | [Scripts/c24672129.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24672129.lua) | 1 |
 | The Suppression Pluto | `24413299` | [Scripts/c24413299.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24413299.lua) | 1 |
 | Engraver of the Mark | `50078320` | [Scripts/c50078320.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50078320.lua) | 2 |
 | Goddess Urd's Verdict | `91969909` | [Scripts/c91969909.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91969909.lua) | 1 |
@@ -61,9 +63,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Lullaby of Obedience | `39238953` | [Scripts/c39238953.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39238953.lua) | 1 |
 | Archfiend's Oath | `22796548` | [Scripts/c22796548.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22796548.lua) | 1 |
 | Question | `38723936` | [Scripts/c38723936.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38723936.lua) | 1 |
-| The Black Goat Laughs | `49299410` | [Scripts/c49299410.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49299410.lua) | 1 |
-| Cloak and Dagger | `8323633` | [Scripts/c8323633.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8323633.lua) | 1 |
-| ...and 8 more |  |  |  |
+| ...and 10 more |  |  |  |
 
 ## Script Examples
 

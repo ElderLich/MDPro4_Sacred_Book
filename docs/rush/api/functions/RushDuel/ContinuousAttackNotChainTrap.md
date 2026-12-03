@@ -46,12 +46,13 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **8** indexed script(s).
+- Detected in **9** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ContinuousAttackNotChainTrap) with `RushDuel.ContinuousAttackNotChainTrap`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Ancient Gear Megaton Golem | `120283030` | [Rush/Scripts/c120283030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283030.lua) | 1 |
+| Master Up-Drake | `120310040` | [Rush/Scripts/c120310040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310040.lua) | 1 |
 | Ancient Gear Powered Soldier | `120271006` | [Rush/Scripts/c120271006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271006.lua) | 1 |
 | Abyssal Dragon Lord Abyss Poseidra | `120239014` | [Rush/Scripts/c120239014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239014.lua) | 1 |
 | Ancient Gear Gadjiltron Baena | `120272019` | [Rush/Scripts/c120272019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272019.lua) | 1 |
@@ -74,6 +75,18 @@ Source: [Rush/Scripts/c120283030.lua](https://github.com/ElderLich/MDPro4_Sacred
 	local e2=Effect.CreateEffect(c)
 ```
 
+### Master Up-Drake (`120310040`)
+
+Source: [Rush/Scripts/c120310040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310040.lua)
+
+```lua
+	c:RegisterEffect(e1)
+	-- Cannot Activate
+	local e2=RD.ContinuousAttackNotChainTrap(c)
+	e2:SetCondition(cm.condition1)
+	--Atk Up
+```
+
 ### Ancient Gear Powered Soldier (`120271006`)
 
 Source: [Rush/Scripts/c120271006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271006.lua)
@@ -84,16 +97,4 @@ Source: [Rush/Scripts/c120271006.lua](https://github.com/ElderLich/MDPro4_Sacred
 	local e2=RD.ContinuousAttackNotChainTrap(c)
 	--Continuous Effect
 	RD.AddContinuousEffect(c,e1,e2)
-```
-
-### Abyssal Dragon Lord Abyss Poseidra (`120239014`)
-
-Source: [Rush/Scripts/c120239014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239014.lua)
-
-```lua
-	RD.AddMaximumProcedure(c,4000,list[1],list[2])
-	--Cannot Activate
-	local e1=RD.ContinuousAttackNotChainTrap(c)
-	e1:SetCondition(cm.actcon)
-	--Indes
 ```

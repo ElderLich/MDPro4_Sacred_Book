@@ -16,7 +16,7 @@ Shuffles player's Deck and resets shuffle-check state.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4915`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4919`
 
 ## Guided Examples
 
@@ -28,7 +28,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **246** indexed script(s).
+- Detected in **248** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.ShuffleDeck) with `Duel.ShuffleDeck`.
 
 | Card | ID | Script | Detected Calls |
@@ -54,10 +54,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Zoodiac Combo | `73881652` | [Scripts/c73881652.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73881652.lua) | 1 |
 | Trito Enneacraft - "exapatisIA" | `44716748` | [Scripts/c44716748.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44716748.lua) | 1 |
 | Proto Enneacraft - "orgIA" | `56187077` | [Scripts/c56187077.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56187077.lua) | 1 |
+| Salamangreat Shrine | `19832229` | [Scripts/c19832229.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19832229.lua) | 1 |
 | Knightmare Unicorn | `38342335` | [Scripts/c38342335.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38342335.lua) | 1 |
 | Duality | `39973386` | [Scripts/c39973386.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39973386.lua) | 1 |
-| Galaxy Cleric | `28770951` | [Scripts/c28770951.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28770951.lua) | 1 |
-| ...and 222 more |  |  |  |
+| ...and 224 more |  |  |  |
 
 ## Script Examples
 

@@ -21,19 +21,20 @@ Checks whether c has a nonzero Link Rating that is less than or equal to link.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3671`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3674`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **14** indexed script(s).
+- Detected in **15** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsLinkBelow) with `Card.IsLinkBelow`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [W:P Fancy Ball](/examples/cards/4993187) | `4993187` | [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua) | 2 |
 | Borrelshroud Dragon | `66452432` | [Scripts/c66452432.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66452432.lua) | 1 |
+| Marincess Truth Heart | `66338401` | [Scripts/c66338401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66338401.lua) | 1 |
 | Marincess Wonder Heart | `94207108` | [Scripts/c94207108.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94207108.lua) | 1 |
 | Quadborrel Dragon | `29296344` | [Scripts/c29296344.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29296344.lua) | 1 |
 | V-LAN Hydra | `13536606` | [Scripts/c13536606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13536606.lua) | 1 |
@@ -73,14 +74,14 @@ function s.spfilter(c,e,tp)
 end
 ```
 
-### Marincess Wonder Heart (`94207108`)
+### Marincess Truth Heart (`66338401`)
 
-Source: [Scripts/c94207108.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94207108.lua)
+Source: [Scripts/c66338401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66338401.lua)
 
 ```lua
 end
-function c94207108.spfilter2(c,e,tp)
-	return c:IsSetCard(0x12b) and c:IsLinkBelow(3) and c:IsType(TYPE_LINK) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+function s.spfilter(c,e,tp)
+	return c:IsSetCard(0x12b) and c:IsType(TYPE_LINK) and c:IsLinkBelow(3)
+		and c:IsCanBeSpecialSummoned(e,0,tp,false,false) and Duel.GetLocationCountFromEx(tp,tp,nil,c)>0
 end
-function c94207108.sptg2(e,tp,eg,ep,ev,re,r,rp,chk)
 ```

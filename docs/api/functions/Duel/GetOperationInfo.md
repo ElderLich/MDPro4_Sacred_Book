@@ -46,7 +46,7 @@ The first return value is false when that category was not recorded. The remaini
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5009`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5013`
 
 ## Guided Examples
 
@@ -60,12 +60,13 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **72** indexed script(s).
+- Detected in **73** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetOperationInfo) with `Duel.GetOperationInfo`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Enneacraft - Archa.TAIL](/examples/cards/81237046) | `81237046` | [Scripts/c81237046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81237046.lua) | 1 |
+| Final Journey of the Soul | `85121747` | [Scripts/c85121747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85121747.lua) | 1 |
 | Ruddy Rose Dragon | `40139997` | [Scripts/c40139997.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40139997.lua) | 1 |
 | Keaf, Murk of the Ghoti | `99529628` | [Scripts/c99529628.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99529628.lua) | 2 |
 | Raiza the Mega Monarch | `69327790` | [Scripts/c69327790.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69327790.lua) | 2 |
@@ -75,8 +76,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Shooting Star Dragon | `24696097` | [Scripts/c24696097.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24696097.lua) | 1 |
 | Evil★Twin GG EZ | `34365442` | [Scripts/c34365442.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34365442.lua) | 1 |
 | Stardust Dragon | `44508094` | [Scripts/c44508094.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44508094.lua) | 1 |
-| Baxia, Brightness of the Yang Zing | `83755611` | [Scripts/c83755611.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83755611.lua) | 2 |
 | Mind Mirror Force | `66247039` | [Scripts/c66247039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66247039.lua) | 1 |
+| Karin the Celestial Sage of the Highest Heights | `23956724` | [Scripts/c23956724.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23956724.lua) | 1 |
+| Baxia, Brightness of the Yang Zing | `83755611` | [Scripts/c83755611.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83755611.lua) | 2 |
 | Salamangreat Charge | `83533296` | [Scripts/c83533296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83533296.lua) | 2 |
 | Cyber Angel Vrash | `78316184` | [Scripts/c78316184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78316184.lua) | 1 |
 | Van'Dalgyon the Dark Dragon Lord | `24857466` | [Scripts/c24857466.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24857466.lua) | 2 |
@@ -87,9 +89,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Vendread Chimera | `13482075` | [Scripts/c13482075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13482075.lua) | 1 |
 | Reptilianne Recoil | `17000165` | [Scripts/c17000165.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17000165.lua) | 2 |
 | Engraver of the Mark | `50078320` | [Scripts/c50078320.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50078320.lua) | 1 |
-| Number 39: Utopia Beyond | `21521304` | [Scripts/c21521304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21521304.lua) | 2 |
-| Hyper Psychic Blaster/Assault Mode | `37169670` | [Scripts/c37169670.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37169670.lua) | 2 |
-| ...and 48 more |  |  |  |
+| ...and 49 more |  |  |  |
 
 ## Script Examples
 
@@ -105,6 +105,18 @@ Source: [Scripts/c81237046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 		and ep~=tp and e:GetHandler():IsFacedown()
 ```
 
+### Final Journey of the Soul (`85121747`)
+
+Source: [Scripts/c85121747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85121747.lua)
+
+```lua
+end
+function s.condition(e,tp,eg,ep,ev,re,r,rp)
+	local ex,g,gc,dp,dv=Duel.GetOperationInfo(ev,CATEGORY_SPECIAL_SUMMON)
+	return ((ex and (dv&LOCATION_GRAVE==LOCATION_GRAVE or g and g:IsExists(s.cfilter,1,nil)))
+		or re:IsHasCategory(CATEGORY_GRAVE_SPSUMMON))
+```
+
 ### Ruddy Rose Dragon (`40139997`)
 
 Source: [Scripts/c40139997.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40139997.lua)
@@ -115,16 +127,4 @@ function c40139997.discon(e,tp,eg,ep,ev,re,r,rp)
 	local ex,tg,tc=Duel.GetOperationInfo(ev,CATEGORY_DESTROY)
 	return ex and (tg~=nil or tc>0)
 end
-```
-
-### Keaf, Murk of the Ghoti (`99529628`)
-
-Source: [Scripts/c99529628.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99529628.lua)
-
-```lua
-end
-function s.rmop(e,tp,eg,ep,ev,re,r,rp)
-	local res1,tg1=Duel.GetOperationInfo(0,CATEGORY_REMOVE)
-	local res2,tg2=Duel.GetOperationInfo(0,CATEGORY_SPECIAL_SUMMON)
-	local c=e:GetHandler()
 ```

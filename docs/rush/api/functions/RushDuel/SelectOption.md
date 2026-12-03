@@ -57,16 +57,18 @@ Learn how to use this function in context:
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **5** indexed script(s).
+- Detected in **7** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectOption) with `RushDuel.SelectOption`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [The Eye of Timaeus](/examples/rush-cards/120285065) | `120285065` | [Rush/Scripts/c120285065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285065.lua) | 1 |
+| Card 120313019 | `120313019` | [Rush/Scripts/c120313019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120313019.lua) | 1 |
 | Evil Bowler | `120271027` | [Rush/Scripts/c120271027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271027.lua) | 1 |
 | Mässig Anglurr | `120304037` | [Rush/Scripts/c120304037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304037.lua) | 1 |
 | Voidvelg Stork | `120300001` | [Rush/Scripts/c120300001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300001.lua) | 1 |
 | Speed Trooper | `120301061` | [Rush/Scripts/c120301061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301061.lua) | 1 |
+| Card 120313067 | `120313067` | [Rush/Scripts/c120313067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120313067.lua) | 1 |
 
 ## Script Examples
 
@@ -82,6 +84,18 @@ Source: [Rush/Scripts/c120285065.lua](https://github.com/ElderLich/MDPro4_Sacred
 		{mat2:GetCount()>0,aux.Stringid(m,2),list[3]}
 ```
 
+### Card 120313019 (`120313019`)
+
+Source: [Rush/Scripts/c120313019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120313019.lua)
+
+```lua
+	local b1=Duel.IsPlayerCanDiscardDeck(tp,1)
+	local b2=Duel.IsPlayerCanDiscardDeck(1-tp,1)
+	local p=RD.SelectOption(tp,
+		{b1,aux.Stringid(m,1),tp},
+		{b1,aux.Stringid(m,2),1-tp})
+```
+
 ### Evil Bowler (`120271027`)
 
 Source: [Rush/Scripts/c120271027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120271027.lua)
@@ -92,16 +106,4 @@ Source: [Rush/Scripts/c120271027.lua](https://github.com/ElderLich/MDPro4_Sacred
 		local op=RD.SelectOption(tp,{b1,aux.Stringid(m,1)},{b2,aux.Stringid(m,2)})
 		if op==1 then
 			RD.ChangeRace(e,tc,RACE_FIEND,RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
-```
-
-### Mässig Anglurr (`120304037`)
-
-Source: [Rush/Scripts/c120304037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304037.lua)
-
-```lua
-end
-function cm.operation(e,tp,eg,ep,ev,re,r,rp)
-	local op=RD.SelectOption(tp,
-		{Duel.IsPlayerCanDiscardDeck(tp,2),aux.Stringid(m,1)},
-		{Duel.IsPlayerCanDiscardDeck(1-tp,2),aux.Stringid(m,2)})
 ```

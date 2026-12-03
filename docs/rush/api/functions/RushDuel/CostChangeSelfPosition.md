@@ -52,7 +52,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **31** indexed script(s).
+- Detected in **32** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostChangeSelfPosition) with `RushDuel.CostChangeSelfPosition`.
 
 | Card | ID | Script | Detected Calls |
@@ -67,6 +67,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Delirium Polynea | `120277033` | [Rush/Scripts/c120277033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277033.lua) | 1 |
 | Delirium Mariquita | `120274057` | [Rush/Scripts/c120274057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274057.lua) | 1 |
 | Weaksauce Brassdes | `120304066` | [Rush/Scripts/c120304066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304066.lua) | 1 |
+| The Two Apprentice Witches | `120310068` | [Rush/Scripts/c120310068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310068.lua) | 1 |
 | Draco the Palm Greaser | `120301067` | [Rush/Scripts/c120301067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301067.lua) | 1 |
 | Twin Edge Phantom Dragon | `120261030` | [Rush/Scripts/c120261030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261030.lua) | 1 |
 | Metarion Armarostar | `120272046` | [Rush/Scripts/c120272046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272046.lua) | 1 |
@@ -80,8 +81,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Yurushima Sage | `120140003` | [Rush/Scripts/c120140003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140003.lua) | 1 |
 | Delirium Teega | `120300025` | [Rush/Scripts/c120300025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300025.lua) | 1 |
 | Long Shield Gardna | `120145037` | [Rush/Scripts/c120145037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120145037.lua) | 1 |
-| Royal Rebel's Grunge | `120254074` | [Rush/Scripts/c120254074.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254074.lua) | 1 |
-| ...and 7 more |  |  |  |
+| ...and 8 more |  |  |  |
 
 ## Script Examples
 

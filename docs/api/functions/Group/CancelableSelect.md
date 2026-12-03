@@ -24,13 +24,13 @@ Lets player select min to max cards from g, excluding ex; the selection can be c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:918`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:923`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **31** indexed script(s).
+- Detected in **33** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.CancelableSelect) with `Group.CancelableSelect`.
 
 | Card | ID | Script | Detected Calls |
@@ -40,6 +40,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Yummy☆Surprise | `29369059` | [Scripts/c29369059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29369059.lua) | 1 |
 | Spirit Poacher | `85150300` | [Scripts/c85150300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85150300.lua) | 1 |
 | Black Chaos | `98684220` | [Scripts/c98684220.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98684220.lua) | 1 |
+| Evil Dragon Cards - Metal Dragon | `25799717` | [Scripts/c25799717.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25799717.lua) | 1 |
+| Evil Dragon Cards - Earth Dragon | `88300002` | [Scripts/c88300002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88300002.lua) | 1 |
 | SPYRAL Sleeper | `35699` | [Scripts/c35699.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35699.lua) | 1 |
 | Heavy Beetrooper Mighty Neptune | `14357527` | [Scripts/c14357527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14357527.lua) | 1 |
 | Chaos Dragon Levianeer | `55878038` | [Scripts/c55878038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55878038.lua) | 1 |
@@ -57,9 +59,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Knight of the Red Lotus | `46237548` | [Scripts/c46237548.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46237548.lua) | 1 |
 | Beargram, Shelled Emperor of the Forest Crown | `27134209` | [Scripts/c27134209.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27134209.lua) | 1 |
 | Gaia Plate the Earth Giant | `14258627` | [Scripts/c14258627.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14258627.lua) | 1 |
-| Gigastone Omega | `79080761` | [Scripts/c79080761.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79080761.lua) | 1 |
-| Montage Dragon | `23303072` | [Scripts/c23303072.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23303072.lua) | 1 |
-| ...and 7 more |  |  |  |
+| ...and 9 more |  |  |  |
 
 ## Script Examples
 

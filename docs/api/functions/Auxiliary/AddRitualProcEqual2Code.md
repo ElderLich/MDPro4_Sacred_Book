@@ -23,7 +23,7 @@ Adds code1 to c's listed codes, then creates an equal-Level Ritual Summon proced
 
 ## Source
 
-- `Utilities/procedure.lua:1925`
+- `Utilities/procedure.lua:1920`
 
 ## Used By
 

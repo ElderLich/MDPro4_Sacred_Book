@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:241`
+`Rush/Utilities/RDFunction.lua:251`
 
 ```lua
 function RushDuel.AddTurnFlagCounter(player, code)

@@ -22,13 +22,13 @@ Returns the cards player can Tribute/Release for effect purposes. If use_hand is
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4974`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4978`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **151** indexed script(s).
+- Detected in **155** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetReleaseGroup) with `Duel.GetReleaseGroup`.
 
 | Card | ID | Script | Detected Calls |
@@ -54,10 +54,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Galaxy-Eyes Photon Dragon | `93717133` | [Scripts/c93717133.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93717133.lua) | 2 |
 | All-Eyes Phantom Dragon | `70335319` | [Scripts/c70335319.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70335319.lua) | 2 |
 | Cyberdark End Dragon | `37542782` | [Scripts/c37542782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37542782.lua) | 1 |
+| Relinquished the Wicked Eye of Illusion | `63250533` | [Scripts/c63250533.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63250533.lua) | 1 |
 | Rainbow Overdragon | `37440988` | [Scripts/c37440988.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37440988.lua) | 1 |
 | Egyptian God Slime | `42166000` | [Scripts/c42166000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42166000.lua) | 1 |
-| Subterror Nemesis Warrior | `16719140` | [Scripts/c16719140.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16719140.lua) | 2 |
-| ...and 127 more |  |  |  |
+| ...and 131 more |  |  |  |
 
 ## Script Examples
 

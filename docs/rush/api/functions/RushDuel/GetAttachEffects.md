@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:256`
+`Rush/Utilities/RDBase.lua:291`
 
 ```lua
 function RushDuel.GetAttachEffects(card, code)

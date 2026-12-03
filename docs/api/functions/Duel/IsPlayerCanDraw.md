@@ -21,7 +21,7 @@ Checks whether player can draw count cards.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5044`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5048`
 
 ## Guided Examples
 
@@ -33,7 +33,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **669** indexed script(s).
+- Detected in **681** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanDraw) with `Duel.IsPlayerCanDraw`.
 
 | Card | ID | Script | Detected Calls |
@@ -42,10 +42,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [Pere-Zenet Em Heru](/examples/cards/46273941) | `46273941` | [Scripts/c46273941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46273941.lua) | 1 |
 | [Junoldo the Shadespirit Power Patron](/examples/cards/10266279) | `10266279` | [Scripts/c10266279.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10266279.lua) | 1 |
 | [A Bao A Qu, the Lightless Shadow](/examples/cards/4731783) | `4731783` | [Scripts/c4731783.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4731783.lua) | 1 |
+| Amazoness Swordmaster | `90139089` | [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua) | 1 |
 | Magikey Dragon - Andrabime | `71159974` | [Scripts/c71159974.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71159974.lua) | 1 |
 | Ojamassimilation | `2390019` | [Scripts/c2390019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2390019.lua) | 1 |
 | Triamid Pulse | `96100333` | [Scripts/c96100333.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96100333.lua) | 1 |
 | Abyss-steam | `63941169` | [Scripts/c63941169.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63941169.lua) | 1 |
+| Power of the Duelist | `71599345` | [Scripts/c71599345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71599345.lua) | 1 |
 | Flower Cardian Moonflowerviewing | `33541430` | [Scripts/c33541430.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33541430.lua) | 1 |
 | Ojamatch | `38395123` | [Scripts/c38395123.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38395123.lua) | 1 |
 | Inzektor Picofalena | `97273514` | [Scripts/c97273514.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97273514.lua) | 1 |
@@ -57,12 +59,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Megalith Anastasis | `29876299` | [Scripts/c29876299.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29876299.lua) | 1 |
 | Fabled Realm's Revival | `57775790` | [Scripts/c57775790.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57775790.lua) | 1 |
 | Ryu-Ge Rivalry | `81549048` | [Scripts/c81549048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81549048.lua) | 1 |
+| Audhumla, Progenitor of the Frozen Expanse | `52245126` | [Scripts/c52245126.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52245126.lua) | 2 |
 | Rank-Up-Magic Zexal Force | `36224040` | [Scripts/c36224040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36224040.lua) | 1 |
 | Yummy★Redemption | `65853758` | [Scripts/c65853758.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65853758.lua) | 1 |
-| Shuffle Reborn | `14816688` | [Scripts/c14816688.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14816688.lua) | 1 |
-| Melodious Concerto | `31458630` | [Scripts/c31458630.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31458630.lua) | 1 |
-| Abyssrhine, the Atlantean Spirit | `17080584` | [Scripts/c17080584.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17080584.lua) | 1 |
-| ...and 645 more |  |  |  |
+| ...and 657 more |  |  |  |
 
 ## Script Examples
 

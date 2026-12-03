@@ -32,7 +32,7 @@ Third fixed-material candidate filter for mixed Synchro procedures, or the trans
 
 ## Source
 
-- `Utilities/procedure.lua:334`
+- `Utilities/procedure.lua:331`
 
 ## Used By
 

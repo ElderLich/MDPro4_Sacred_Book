@@ -22,7 +22,7 @@ Sends cards to player-side Extra Deck face-up for reason and returns the number 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4863`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4867`
 
 ## Guided Examples
 

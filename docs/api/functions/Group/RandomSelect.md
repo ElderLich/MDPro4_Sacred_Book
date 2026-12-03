@@ -23,13 +23,13 @@ count is clamped to g's size. The player argument is written to the random-selec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:917`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:922`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **142** indexed script(s).
+- Detected in **145** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.RandomSelect) with `Group.RandomSelect`.
 
 | Card | ID | Script | Detected Calls |
@@ -37,6 +37,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [Deftero Enneacraft - "alazoneIA"](/examples/cards/92171126) | `92171126` | [Scripts/c92171126.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92171126.lua) | 2 |
 | [Enneacraft - Asta.PIXEA](/examples/cards/28454232) | `28454232` | [Scripts/c28454232.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28454232.lua) | 1 |
 | [PSY-Framelord Omega](/examples/cards/74586817) | `74586817` | [Scripts/c74586817.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74586817.lua) | 1 |
+| Flashforce Sword | `50849686` | [Scripts/c50849686.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50849686.lua) | 1 |
 | Erebus the Underworld Monarch | `23064604` | [Scripts/c23064604.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23064604.lua) | 1 |
 | Genex Ally Triarm | `17760003` | [Scripts/c17760003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17760003.lua) | 1 |
 | Number 78: Number Archive | `29085954` | [Scripts/c29085954.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29085954.lua) | 1 |
@@ -57,8 +58,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Grapha, Dragon Lord of Dark World | `34230233` | [Scripts/c34230233.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34230233.lua) | 1 |
 | Stellarknight Triverr | `42589641` | [Scripts/c42589641.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42589641.lua) | 1 |
 | Spell Shattering Sword | `77456448` | [Scripts/c77456448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77456448.lua) | 1 |
-| Awakening of the Possessed - Gagigobyte | `74426895` | [Scripts/c74426895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74426895.lua) | 1 |
-| ...and 118 more |  |  |  |
+| ...and 121 more |  |  |  |
 
 ## Script Examples
 

@@ -21,7 +21,7 @@ Returns the zone mask of c's mutually linked zones, swapped to player viewpoint 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3475`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3478`
 
 ## Guided Examples
 

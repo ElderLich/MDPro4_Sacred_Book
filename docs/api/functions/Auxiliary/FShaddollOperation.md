@@ -20,7 +20,7 @@ Returns the operation function for Shaddoll Fusion procedures; it selects the tw
 
 ## Source
 
-- `Utilities/procedure.lua:1396`
+- `Utilities/procedure.lua:1391`
 
 ## Used By
 

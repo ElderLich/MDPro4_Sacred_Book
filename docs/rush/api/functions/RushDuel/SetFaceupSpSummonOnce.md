@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:102`
+`Rush/Utilities/RDBase.lua:115`
 
 ```lua
 function RushDuel.SetFaceupSpSummonOnce(code, hint)
@@ -63,7 +63,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| [The Black Witch Facing the Temple](/examples/rush-cards/120309048) | `120309048` | [Rush/Scripts/c120309048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309048.lua) | 1 |
+| The Black Witch Facing the Temple | `120309048` | [Rush/Scripts/c120309048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309048.lua) | 1 |
 
 ## Script Examples
 
@@ -76,5 +76,5 @@ Source: [Rush/Scripts/c120309048.lua](https://github.com/ElderLich/MDPro4_Sacred
 	--Special Summon Once
 	RD.SetFaceupSpSummonOnce(list[1],aux.Stringid(m,0))
 	--Special Summon Procedure
-	RD.AddHandSpecialSummonProcedure(c,aux.Stringid(m,1),cm.spcon,cm.sptg,cm.spop)
+	RD.AddFieldToGraveSpecialSummonProcedure(c,aux.Stringid(m,0),cm.spconfilter,LOCATION_ONFIELD,1)
 ```

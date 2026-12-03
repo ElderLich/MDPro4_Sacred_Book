@@ -22,7 +22,7 @@ The core also enforces new/old Union count compatibility between c and target.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3577`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3580`
 
 ## Guided Examples
 

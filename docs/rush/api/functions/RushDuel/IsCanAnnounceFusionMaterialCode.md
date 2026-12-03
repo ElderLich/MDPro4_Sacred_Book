@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:184`
+`Rush/Utilities/RDCondition.lua:188`
 
 ```lua
 function RushDuel.IsCanAnnounceFusionMaterialCode(card, target)

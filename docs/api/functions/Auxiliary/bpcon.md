@@ -29,7 +29,7 @@ Returns true if the player can enter the Battle Phase, or if the current phase i
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **43** indexed script(s).
+- Detected in **44** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.bpcon) with `Auxiliary.bpcon`.
 
 | Card | ID | Script | Detected Calls |
@@ -42,6 +42,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Lunalight Kaleido Chick | `35618217` | [Scripts/c35618217.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35618217.lua) | 1 |
 | Mementotlan Bone Party | `80722024` | [Scripts/c80722024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80722024.lua) | 1 |
 | Marincess Bubble Ring | `19712214` | [Scripts/c19712214.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19712214.lua) | 1 |
+| Amazoness Call | `57312333` | [Scripts/c57312333.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57312333.lua) | 1 |
 | Drill Warrior | `3429238` | [Scripts/c3429238.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3429238.lua) | 1 |
 | Parallel Port Armor | `879958` | [Scripts/c879958.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c879958.lua) | 1 |
 | D/D/D Wave King Caesar | `3758046` | [Scripts/c3758046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3758046.lua) | 1 |
@@ -57,8 +58,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Principug | `11496832` | [Scripts/c11496832.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11496832.lua) | 1 |
 | Primal Dragon, the Primordial | `64025981` | [Scripts/c64025981.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64025981.lua) | 1 |
 | Performapal Uni | `7714344` | [Scripts/c7714344.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7714344.lua) | 1 |
-| Superheavy Samurai Stealth Ninja | `50065971` | [Scripts/c50065971.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50065971.lua) | 1 |
-| ...and 19 more |  |  |  |
+| ...and 20 more |  |  |  |
 
 ## Script Examples
 

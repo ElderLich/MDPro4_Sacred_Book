@@ -16,13 +16,13 @@ Clears g unless it is a read-only group.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:905`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:910`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **22** indexed script(s).
+- Detected in **23** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.Clear) with `Group.Clear`.
 
 | Card | ID | Script | Detected Calls |
@@ -38,6 +38,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Alien Mother | `24104865` | [Scripts/c24104865.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24104865.lua) | 2 |
 | Hushed Psychic Cleric | `25343017` | [Scripts/c25343017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25343017.lua) | 4 |
 | Artmage Academic Arcane Arts Acropolis | `74733322` | [Scripts/c74733322.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74733322.lua) | 1 |
+| Ars Magna Academic Arcane Apparition Acropolis | `82833574` | [Scripts/c82833574.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82833574.lua) | 1 |
 | Overmind Archfiend | `24221808` | [Scripts/c24221808.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24221808.lua) | 1 |
 | Tiki Soul | `49514333` | [Scripts/c49514333.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49514333.lua) | 1 |
 | Battle Survivor | `64178868` | [Scripts/c64178868.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64178868.lua) | 1 |

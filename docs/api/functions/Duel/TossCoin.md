@@ -23,13 +23,13 @@ Results are 0 or 1. Normal script use passes a positive count up to MAX_COIN_COU
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5036`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5040`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **50** indexed script(s).
+- Detected in **52** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.TossCoin) with `Duel.TossCoin`.
 
 | Card | ID | Script | Detected Calls |
@@ -41,6 +41,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Light Force | `30913809` | [Scripts/c30913809.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30913809.lua) | 1 |
 | Saion the Vaylantz Archer | `15130912` | [Scripts/c15130912.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15130912.lua) | 2 |
 | Dark Time Wizard | `40235813` | [Scripts/c40235813.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40235813.lua) | 1 |
+| Barrel Dragon the Machine Dragon | `27855495` | [Scripts/c27855495.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27855495.lua) | 1 |
 | Goddess of the Two Sides | `50915474` | [Scripts/c50915474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50915474.lua) | 1 |
 | Bettan Bat | `84079032` | [Scripts/c84079032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84079032.lua) | 1 |
 | VIP Whale | `14556954` | [Scripts/c14556954.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14556954.lua) | 1 |
@@ -48,6 +49,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Arcana Force XII - The Hangman | `72321198` | [Scripts/c72321198.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72321198.lua) | 1 |
 | Arcana Force XIX - The Sun | `39761418` | [Scripts/c39761418.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39761418.lua) | 1 |
 | Ancient Warriors Saga - East-by-South Winds | `62528292` | [Scripts/c62528292.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62528292.lua) | 1 |
+| Just Flip a Coin | `25024929` | [Scripts/c25024929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25024929.lua) | 1 |
 | Arcana Spread | `76302448` | [Scripts/c76302448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76302448.lua) | 1 |
 | Arcana Reading | `11819473` | [Scripts/c11819473.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11819473.lua) | 1 |
 | Arcana Force VII - The Chariot | `34568403` | [Scripts/c34568403.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34568403.lua) | 1 |
@@ -56,9 +58,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Prepare to Strike Back | `4483989` | [Scripts/c4483989.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4483989.lua) | 1 |
 | Toon Barrel Dragon | `28112535` | [Scripts/c28112535.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28112535.lua) | 1 |
 | Origami Goddess | `7930346` | [Scripts/c7930346.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7930346.lua) | 1 |
-| Vortex of Time | `42138622` | [Scripts/c42138622.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42138622.lua) | 1 |
-| Head Judging | `38143903` | [Scripts/c38143903.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38143903.lua) | 1 |
-| ...and 26 more |  |  |  |
+| ...and 28 more |  |  |  |
 
 ## Script Examples
 

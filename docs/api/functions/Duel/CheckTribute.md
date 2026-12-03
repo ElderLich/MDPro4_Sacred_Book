@@ -26,7 +26,7 @@ max defaults to min, mg can restrict the candidate pool, toplayer defaults to c'
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4982`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4986`
 
 ## Guided Examples
 
@@ -38,7 +38,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **76** indexed script(s).
+- Detected in **77** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.CheckTribute) with `Duel.CheckTribute`.
 
 | Card | ID | Script | Detected Calls |
@@ -48,6 +48,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Koa'ki Meiru Rooklord | `10060427` | [Scripts/c10060427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10060427.lua) | 1 |
 | Erebus the Underworld Monarch | `23064604` | [Scripts/c23064604.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23064604.lua) | 1 |
 | Quick Summon | `10086952` | [Scripts/c10086952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10086952.lua) | 2 |
+| Final Journey of the Soul | `85121747` | [Scripts/c85121747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85121747.lua) | 1 |
 | Metaltron XII, the True Dracombatant | `57761191` | [Scripts/c57761191.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57761191.lua) | 6 |
 | Clown Crew Biancaviso | `82159583` | [Scripts/c82159583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82159583.lua) | 1 |
 | Egyptian God Slime | `42166000` | [Scripts/c42166000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42166000.lua) | 1 |
@@ -66,8 +67,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Slifer the Sky Dragon | `10000020` | [Scripts/c10000020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000020.lua) | 1 |
 | Twilight Ninja Getsuga, the Shogun | `76930964` | [Scripts/c76930964.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76930964.lua) | 1 |
 | Behemoth the King of a Hundred Battles | `13836592` | [Scripts/c13836592.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13836592.lua) | 1 |
-| Cosmic Horror Gangi'el | `51192573` | [Scripts/c51192573.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51192573.lua) | 1 |
-| ...and 52 more |  |  |  |
+| ...and 53 more |  |  |  |
 
 ## Script Examples
 

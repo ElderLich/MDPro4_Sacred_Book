@@ -20,13 +20,13 @@ Returns the player stored as e's owner player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:648`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:651`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **169** indexed script(s).
+- Detected in **172** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.GetOwnerPlayer) with `Effect.GetOwnerPlayer`.
 
 | Card | ID | Script | Detected Calls |
@@ -37,6 +37,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ancient Gear Duel | `53541822` | [Scripts/c53541822.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53541822.lua) | 1 |
 | Dinomorphia Frenzy | `78420796` | [Scripts/c78420796.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78420796.lua) | 1 |
 | Miscellaneousaurus | `38572779` | [Scripts/c38572779.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38572779.lua) | 2 |
+| Power of the Duelist | `71599345` | [Scripts/c71599345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71599345.lua) | 1 |
 | Fallen Paradise of the Sacred Beasts | `65861210` | [Scripts/c65861210.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65861210.lua) | 1 |
 | Dinomorphia Domain | `26631975` | [Scripts/c26631975.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26631975.lua) | 1 |
 | Vanquish Soul Caesar Valius | `91073013` | [Scripts/c91073013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91073013.lua) | 1 |
@@ -47,15 +48,14 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Red-Eyes Black Dragon Exceed | `17242022` | [Scripts/c17242022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17242022.lua) | 1 |
 | Heraldic Beast Stad Whale | `97662494` | [Scripts/c97662494.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97662494.lua) | 1 |
 | Black Chaos | `98684220` | [Scripts/c98684220.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98684220.lua) | 1 |
+| Salamangreat Shrine | `19832229` | [Scripts/c19832229.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19832229.lua) | 1 |
 | Raviel, Lord of Phantasms - Shimmering Scraper | `28651380` | [Scripts/c28651380.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28651380.lua) | 1 |
 | Shichi-Go-San | `11035075` | [Scripts/c11035075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11035075.lua) | 1 |
 | Exstellarknight Constellar Ptolemy Ω7 | `6195332` | [Scripts/c6195332.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6195332.lua) | 1 |
 | Blaze Cannon | `4059313` | [Scripts/c4059313.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4059313.lua) | 1 |
 | King's Resonance | `17269895` | [Scripts/c17269895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17269895.lua) | 1 |
 | Combat Wheel | `12501230` | [Scripts/c12501230.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12501230.lua) | 1 |
-| Miracle Raven | `18988396` | [Scripts/c18988396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18988396.lua) | 1 |
-| Crystal Clear Wing Synchro Dragon | `59765225` | [Scripts/c59765225.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59765225.lua) | 1 |
-| ...and 145 more |  |  |  |
+| ...and 148 more |  |  |  |
 
 ## Script Examples
 

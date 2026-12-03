@@ -5,7 +5,7 @@ Alias: `RD.GetRitualSummonData`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.GetRitualSummonData(any e, any tp, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any including_self, any self_leave, any except, any effect) -> any
+RushDuel.GetRitualSummonData(any e, any tp, any pos, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any including_self, any self_leave, any except, any effect) -> any
 ```
 
 ## Description
@@ -22,6 +22,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 - `e` `any`: Type and behavior are not yet reviewed; see the source.
 - `tp` `any`: Type and behavior are not yet reviewed; see the source.
+- `pos` `any`: Type and behavior are not yet reviewed; see the source.
 - `type` `any`: Type and behavior are not yet reviewed; see the source.
 - `matfilter` `any`: Type and behavior are not yet reviewed; see the source.
 - `spfilter` `any`: Type and behavior are not yet reviewed; see the source.
@@ -39,10 +40,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:223`
+`Rush/Utilities/RDRitual.lua:224`
 
 ```lua
-function RushDuel.GetRitualSummonData(e, tp, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, except, effect)
+function RushDuel.GetRitualSummonData(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, except, effect)
     local chkf = tp
     if except and self_leave then
         except:AddCard(e:GetHandler())
@@ -58,7 +59,7 @@ function RushDuel.GetRitualSummonData(e, tp, type, matfilter, spfilter, exfilter
     if including_self then
         gc = e:GetHandler()
     end
-    local sg = Duel.GetMatchingGroup(RushDuel.RitualSpecialSummonFilter, tp, LOCATION_EXTRA, 0, nil, e, tp, type, mg, nil, gc, chkf, spfilter)
+    local sg = Duel.GetMatchingGroup(RushDuel.RitualSpecialSummonFilter, tp, LOCATION_EXTRA, 0, nil, e, tp, pos, type, mg, nil, gc, chkf, spfilter)
     local list = {}
     local ritualable = false
     if #sg > 0 then
@@ -71,7 +72,7 @@ function RushDuel.GetRitualSummonData(e, tp, type, matfilter, spfilter, exfilter
         local mg2 = target(effect, e, tp, mg)
         if #mg2 > 0 then
             local mf = effect:GetValue()
-            local sg2 = Duel.GetMatchingGroup(RushDuel.RitualSpecialSummonFilter, tp, LOCATION_EXTRA, 0, nil, e, tp, type, mg2, mf, gc, chkf, spfilter)
+            local sg2 = Duel.GetMatchingGroup(RushDuel.RitualSpecialSummonFilter, tp, LOCATION_EXTRA, 0, nil, e, tp, pos, type, mg2, mf, gc, chkf, spfilter)
             if #sg2 > 0 then
                 table.insert(list, {effect, mg2, sg2})
                 ritualable = true

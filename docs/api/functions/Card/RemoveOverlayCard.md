@@ -25,7 +25,7 @@ The core also offers applicable EFFECT_OVERLAY_REMOVE_REPLACE effects before sel
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3583`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3586`
 
 ## Guided Examples
 
@@ -49,8 +49,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | D/D/D Deviser King Deus Machinex | `46593546` | [Scripts/c46593546.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46593546.lua) | 1 |
 | Darktellarknight Batlamyus | `64414267` | [Scripts/c64414267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64414267.lua) | 1 |
 | Heroic Champion - Magnum Excalibur | `14301396` | [Scripts/c14301396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14301396.lua) | 1 |
-| Salamangreat Blaze Dragon | `9608555` | [Scripts/c9608555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9608555.lua) | 1 |
 | Squeeze, the Full Moon of Raise Moon - JACKPOT! | `9484285` | [Scripts/c9484285.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9484285.lua) | 1 |
+| Salamangreat Blaze Dragon | `9608555` | [Scripts/c9608555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9608555.lua) | 1 |
 | Number 93: Utopia Kaiser | `23187256` | [Scripts/c23187256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23187256.lua) | 1 |
 | Fairy Tail - Wiccat | `27632520` | [Scripts/c27632520.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27632520.lua) | 1 |
 | Raidraptor - Rising Rebellion Falcon | `71222868` | [Scripts/c71222868.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71222868.lua) | 1 |

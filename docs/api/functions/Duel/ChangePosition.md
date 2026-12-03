@@ -45,7 +45,7 @@ For mixed current positions, pass the destination for face-up Attack, face-down 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4880`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4884`
 
 ## Guided Examples
 
@@ -61,7 +61,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **517** indexed script(s).
+- Detected in **527** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.ChangePosition) with `Duel.ChangePosition`.
 
 | Card | ID | Script | Detected Calls |
@@ -78,6 +78,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Magical Hats | `81210420` | [Scripts/c81210420.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81210420.lua) | 1 |
 | Power Tool Braver Dragon | `63265554` | [Scripts/c63265554.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63265554.lua) | 1 |
 | Enneacraft - Atori.MAR | `54842941` | [Scripts/c54842941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54842941.lua) | 2 |
+| Ghostrick Garden | `91488070` | [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua) | 1 |
+| Audhumla, Progenitor of the Frozen Expanse | `52245126` | [Scripts/c52245126.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52245126.lua) | 1 |
 | Mimighoul Maker | `13204145` | [Scripts/c13204145.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13204145.lua) | 3 |
 | Ekto Enneacraft - "tromarIA" | `29570824` | [Scripts/c29570824.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29570824.lua) | 1 |
 | Enato Enneacraft - "oknirIA" | `55965529` | [Scripts/c55965529.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55965529.lua) | 1 |
@@ -88,9 +90,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Proto Enneacraft - "orgIA" | `56187077` | [Scripts/c56187077.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56187077.lua) | 1 |
 | Performapal Corn | `33103459` | [Scripts/c33103459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33103459.lua) | 1 |
 | Arbitration of White | `57964143` | [Scripts/c57964143.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57964143.lua) | 1 |
-| First Penguin | `12975671` | [Scripts/c12975671.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12975671.lua) | 1 |
-| VARefar, the Judge of Ball | `19743887` | [Scripts/c19743887.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19743887.lua) | 1 |
-| ...and 493 more |  |  |  |
+| ...and 503 more |  |  |  |
 
 ## Script Examples
 

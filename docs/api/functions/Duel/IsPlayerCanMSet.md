@@ -22,7 +22,7 @@ Checks whether player can Set monsters at all, or whether player can Set c with 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5048`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5052`
 
 ## Used By
 

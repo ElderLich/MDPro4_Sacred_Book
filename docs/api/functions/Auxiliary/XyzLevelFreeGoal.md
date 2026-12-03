@@ -23,7 +23,7 @@ Final group check for Level-free Xyz Summons. It validates Extra Monster Zone av
 
 ## Source
 
-- `Utilities/procedure.lua:717`
+- `Utilities/procedure.lua:712`
 
 ## Used By
 

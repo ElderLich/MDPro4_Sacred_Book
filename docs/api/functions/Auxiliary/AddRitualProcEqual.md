@@ -23,7 +23,7 @@ Creates a Ritual Summon activation effect whose selected materials' Ritual Level
 
 ## Source
 
-- `Utilities/procedure.lua:1914`
+- `Utilities/procedure.lua:1909`
 
 ## Guided Examples
 

@@ -23,7 +23,7 @@ player defaults to the current reason player. The core uses c:GetFusionAttribute
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3550`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3553`
 
 ## Guided Examples
 
@@ -35,7 +35,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **84** indexed script(s).
+- Detected in **86** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsFusionAttribute) with `Card.IsFusionAttribute`.
 
 | Card | ID | Script | Detected Calls |
@@ -64,7 +64,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Darklord Eveningstar | `10136446` | [Scripts/c10136446.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10136446.lua) | 1 |
 | Dark Magician of Destruction | `59400890` | [Scripts/c59400890.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59400890.lua) | 1 |
 | Elemental HERO Sunrise | `22908820` | [Scripts/c22908820.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22908820.lua) | 1 |
-| ...and 60 more |  |  |  |
+| ...and 62 more |  |  |  |
 
 ## Script Examples
 

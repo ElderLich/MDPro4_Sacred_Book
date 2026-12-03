@@ -26,7 +26,7 @@ Filter for effects that negate a face-up monster, such as Infinite Impermanence:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **68** indexed script(s).
+- Detected in **72** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.NegateMonsterFilter) with `Auxiliary.NegateMonsterFilter`.
 
 | Card | ID | Script | Detected Calls |
@@ -47,15 +47,15 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ghost Mourner &amp; Moonlit Chill | `52038441` | [Scripts/c52038441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52038441.lua) | 1 |
 | The Chaotic Phantasmal Sacred Beasts | `7894706` | [Scripts/c7894706.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7894706.lua) | 3 |
 | Majestic Star Dragon | `7841112` | [Scripts/c7841112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7841112.lua) | 3 |
+| Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |
 | Seventh Eternity | `60158866` | [Scripts/c60158866.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60158866.lua) | 1 |
 | Magikey Mechmusket - Batosbuster | `19489718` | [Scripts/c19489718.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19489718.lua) | 1 |
 | Angel of Blue Tears | `91706817` | [Scripts/c91706817.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91706817.lua) | 2 |
 | Spell Shattering Sword | `77456448` | [Scripts/c77456448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77456448.lua) | 1 |
 | Officiator of Doom Samuel | `76213610` | [Scripts/c76213610.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76213610.lua) | 1 |
 | Superheavy Samurai Commander Shanawo | `90587641` | [Scripts/c90587641.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90587641.lua) | 1 |
-| Greedy Venom Fusion Dragon | `51570882` | [Scripts/c51570882.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51570882.lua) | 1 |
-| Underworld Goddess of the Closed World | `98127546` | [Scripts/c98127546.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98127546.lua) | 3 |
-| ...and 44 more |  |  |  |
+| Attribute Rejection | `87465873` | [Scripts/c87465873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87465873.lua) | 1 |
+| ...and 48 more |  |  |  |
 
 ## Script Examples
 

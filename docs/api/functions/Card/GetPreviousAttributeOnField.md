@@ -20,19 +20,20 @@ Returns the Attribute value recorded for c's previous on-field state.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3502`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3505`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **26** indexed script(s).
+- Detected in **27** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetPreviousAttributeOnField) with `Card.GetPreviousAttributeOnField`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Stars Align Above the Shrine](/examples/cards/15306543) | `15306543` | [Scripts/c15306543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15306543.lua) | 1 |
 | Abyss-steam | `63941169` | [Scripts/c63941169.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63941169.lua) | 1 |
+| Archidux, the Squid Sorcerer | `24902348` | [Scripts/c24902348.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24902348.lua) | 1 |
 | Chevreuil, Hunting Scout of the Deep Forest | `13023431` | [Scripts/c13023431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13023431.lua) | 1 |
 | Salamangreat Raging Phoenix | `57134592` | [Scripts/c57134592.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57134592.lua) | 1 |
 | Zaborg the Mega Monarch | `87602890` | [Scripts/c87602890.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87602890.lua) | 1 |
@@ -54,8 +55,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cataclysmic Crusted Calcifida | `9028399` | [Scripts/c9028399.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9028399.lua) | 1 |
 | Prayers of the Voiceless Voice | `52472775` | [Scripts/c52472775.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52472775.lua) | 1 |
 | Cataclysmic Circumpolar Chilblainia | `62850093` | [Scripts/c62850093.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62850093.lua) | 1 |
-| Piwraithe the Ghost Pirate | `83682209` | [Scripts/c83682209.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83682209.lua) | 1 |
-| ...and 2 more |  |  |  |
+| ...and 3 more |  |  |  |
 
 ## Script Examples
 
@@ -83,14 +83,14 @@ Source: [Scripts/c63941169.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 end
 ```
 
-### Chevreuil, Hunting Scout of the Deep Forest (`13023431`)
+### Archidux, the Squid Sorcerer (`24902348`)
 
-Source: [Scripts/c13023431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13023431.lua)
+Source: [Scripts/c24902348.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24902348.lua)
 
 ```lua
-		return bc:GetPreviousPosition()&POS_FACEUP>0 and bc:GetPreviousLocation()&LOCATION_MZONE==LOCATION_MZONE and bc:IsPreviousControler(tp)
-			and bc:GetPreviousTypeOnField()&TYPE_MONSTER==TYPE_MONSTER and c:GetPreviousRaceOnField()&RACE_WARRIOR==RACE_WARRIOR
-			and bc:GetPreviousAttributeOnField()&ATTRIBUTE_EARTH==ATTRIBUTE_EARTH
-	end
+end
+function s.cfilter(c,tp)
+	return c:IsReason(REASON_EFFECT) and c:IsType(TYPE_LINK) and c:GetPreviousAttributeOnField()&ATTRIBUTE_WATER~=0
+		and c:IsPreviousLocation(LOCATION_MZONE) and c:GetPreviousControler()==tp
 end
 ```

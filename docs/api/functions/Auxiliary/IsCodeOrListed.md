@@ -38,7 +38,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| Ecclesia and the Dark Dragon | `78397661` | [Scripts/c78397661.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78397661.lua) | 1 |
+| Elegant Tri-Mirror | `21899906` | [Scripts/c21899906.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21899906.lua) | 1 |
 | Assault Reboot | `74431740` | [Scripts/c74431740.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74431740.lua) | 1 |
 | Protector of The Agents - Moon | `90290572` | [Scripts/c90290572.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90290572.lua) | 1 |
 | Arrow of Regulus | `60439482` | [Scripts/c60439482.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60439482.lua) | 1 |
@@ -66,16 +66,16 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 
 ## Script Examples
 
-### Ecclesia and the Dark Dragon (`78397661`)
+### Elegant Tri-Mirror (`21899906`)
 
-Source: [Scripts/c78397661.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78397661.lua)
+Source: [Scripts/c21899906.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21899906.lua)
 
 ```lua
 end
 function s.spfilter(c,e,tp)
-	return aux.IsCodeOrListed(c,68468459) and c:IsLevelBelow(4) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return c:IsType(TYPE_MONSTER) and aux.IsCodeOrListed(c,76812113)
+		and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
-function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 ```
 
 ### Assault Reboot (`74431740`)

@@ -26,7 +26,7 @@ Returns the operation function for Level-free Xyz Summon procedures; it handles 
 
 ## Source
 
-- `Utilities/procedure.lua:818`
+- `Utilities/procedure.lua:813`
 
 ## Used By
 

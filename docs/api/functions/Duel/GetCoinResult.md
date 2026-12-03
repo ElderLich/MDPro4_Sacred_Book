@@ -16,7 +16,7 @@ Returns the stored coin toss results for the current coin-toss event, one result
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5039`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5043`
 
 ## Used By
 

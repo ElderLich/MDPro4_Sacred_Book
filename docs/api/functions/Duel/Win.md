@@ -17,7 +17,7 @@ Sets player as the duel winner with reason, but only if no winner has already be
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4899`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4903`
 
 ## Used By
 

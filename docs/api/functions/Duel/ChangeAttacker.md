@@ -18,7 +18,7 @@ Unless ignore_count is true, the new attacker gains an attack announcement count
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4919`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4923`
 
 ## Used By
 

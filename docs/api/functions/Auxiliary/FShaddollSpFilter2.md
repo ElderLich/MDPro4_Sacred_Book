@@ -25,7 +25,7 @@ Checks whether c and mc form the required Shaddoll Fusion Material pair while re
 
 ## Source
 
-- `Utilities/procedure.lua:1367`
+- `Utilities/procedure.lua:1362`
 
 ## Used By
 

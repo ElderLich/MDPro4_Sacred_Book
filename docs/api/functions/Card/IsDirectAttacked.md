@@ -20,7 +20,7 @@ Checks whether c has a direct-attack record.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3590`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3593`
 
 ## Used By
 

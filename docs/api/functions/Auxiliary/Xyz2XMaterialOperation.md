@@ -20,7 +20,7 @@ Consumes the count limits for selected EFFECT_DOUBLE_XMATERIAL cards needed for 
 
 ## Source
 
-- `Utilities/procedure.lua:675`
+- `Utilities/procedure.lua:670`
 
 ## Used By
 

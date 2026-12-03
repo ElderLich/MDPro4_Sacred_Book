@@ -17,7 +17,7 @@ Use it with Duel.GetCurrentPhase in Damage Step conditions, especially for ATK/D
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4956`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4960`
 
 ## Guided Examples
 

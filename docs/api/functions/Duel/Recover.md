@@ -44,7 +44,7 @@ The return value is the actual recovery applied. If recovery is reversed into da
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4902`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4906`
 
 ## Guided Examples
 
@@ -57,12 +57,12 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **268** indexed script(s).
+- Detected in **271** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.Recover) with `Duel.Recover`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| [Earthbound Servant Geo Gremlin](/examples/cards/8690387) | `8690387` | [Scripts/c8690387.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8690387.lua) | 1 |
+| Earthbound Servant Geo Gremlin | `8690387` | [Scripts/c8690387.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8690387.lua) | 1 |
 | Awakening of the Sacred Beasts | `53701259` | [Scripts/c53701259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53701259.lua) | 2 |
 | GMX - VELOX | `82706696` | [Scripts/c82706696.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82706696.lua) | 1 |
 | Darklord Uprising | `54527349` | [Scripts/c54527349.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54527349.lua) | 1 |
@@ -83,10 +83,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ancient Fairy Dragon | `25862681` | [Scripts/c25862681.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25862681.lua) | 1 |
 | Sun God Unification | `77432167` | [Scripts/c77432167.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77432167.lua) | 1 |
 | Ebon Sun | `96029570` | [Scripts/c96029570.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96029570.lua) | 1 |
-| R.B. Operation Test | `16066654` | [Scripts/c16066654.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16066654.lua) | 1 |
+| Sun God Domination | `43266500` | [Scripts/c43266500.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43266500.lua) | 1 |
 | Performapal Odd-Eyes Butler | `56677752` | [Scripts/c56677752.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56677752.lua) | 1 |
 | Gizmek Yata, the Gleaming Vanguard | `13224603` | [Scripts/c13224603.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13224603.lua) | 1 |
-| ...and 244 more |  |  |  |
+| ...and 247 more |  |  |  |
 
 ## Script Examples
 

@@ -19,7 +19,7 @@ Removes cards from mutable group g that satisfy f and are not ex, passing any ex
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:928`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:933`
 
 ## Used By
 

@@ -20,7 +20,7 @@ Returns whether playerid is the current turn player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4848`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4852`
 
 ## Used By
 
@@ -32,7 +32,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | D/D Extra Surveyor | `74387963` | [Scripts/c74387963.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74387963.lua) | 1 |
-| Trirealm Rift Territory - Valvols | `33700664` | [Scripts/c33700664.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33700664.lua) | 1 |
+| Trirealm Rift Vilvortex | `33700664` | [Scripts/c33700664.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33700664.lua) | 1 |
 | Volcanic Doomfire | `32543380` | [Scripts/c32543380.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32543380.lua) | 1 |
 | Thunderforce Attack | `42469671` | [Scripts/c42469671.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42469671.lua) | 1 |
 | Hieratic Seal From the Ashes | `53670497` | [Scripts/c53670497.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53670497.lua) | 2 |
@@ -55,7 +55,7 @@ end
 function s.dafilter(c)
 ```
 
-### Trirealm Rift Territory - Valvols (`33700664`)
+### Trirealm Rift Vilvortex (`33700664`)
 
 Source: [Scripts/c33700664.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33700664.lua)
 

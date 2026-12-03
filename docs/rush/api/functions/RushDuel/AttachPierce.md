@@ -44,11 +44,12 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **67** indexed script(s).
+- Detected in **68** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AttachPierce) with `RushDuel.AttachPierce`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Saintick Linker](/examples/rush-cards/120310044) | `120310044` | [Rush/Scripts/c120310044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310044.lua) | 1 |
 | Dark Matter Transcend Dragon | `120272044` | [Rush/Scripts/c120272044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272044.lua) | 1 |
 | Transam Scride | `120109036` | [Rush/Scripts/c120109036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109036.lua) | 1 |
 | Super Princess of the Flock - Max Mutton \[L\] | `120293007` | [Rush/Scripts/c120293007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293007.lua) | 1 |
@@ -72,10 +73,21 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Roadstar Gladimagia | `120272042` | [Rush/Scripts/c120272042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272042.lua) | 1 |
 | Alchemicalize Orb | `120272037` | [Rush/Scripts/c120272037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272037.lua) | 1 |
 | Elemental HERO Plasma Vice | `120300066` | [Rush/Scripts/c120300066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300066.lua) | 1 |
-| Soen the Molten Martial Machine | `120304036` | [Rush/Scripts/c120304036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304036.lua) | 1 |
-| ...and 43 more |  |  |  |
+| ...and 44 more |  |  |  |
 
 ## Script Examples
+
+### Saintick Linker (`120310044`)
+
+Source: [Rush/Scripts/c120310044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310044.lua)
+
+```lua
+			local c=e:GetHandler()
+			if c:IsFaceup() and c:IsRelateToEffect(e) and ct>=3 then
+				RD.AttachPierce(e,c,aux.Stringid(m,1),RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
+			end
+		end
+```
 
 ### Dark Matter Transcend Dragon (`120272044`)
 
@@ -99,16 +111,4 @@ Source: [Rush/Scripts/c120109036.lua](https://github.com/ElderLich/MDPro4_Sacred
 				RD.AttachPierce(e,tc,aux.Stringid(m,3),RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
 			end)
 			local filter=RD.Filter(cm.posfilter,e,tp)
-```
-
-### Super Princess of the Flock - Max Mutton [L] (`120293007`)
-
-Source: [Rush/Scripts/c120293007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293007.lua)
-
-```lua
-	if c:IsFaceup() and c:IsRelateToEffect(e) then
-		local reset=RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END
-		RD.AttachPierce(e,c,aux.Stringid(m,1),reset)
-		if RD.IsMaximumMode(c) then
-			RD.AttachAtkDef(e,c,1000,0,reset)
 ```

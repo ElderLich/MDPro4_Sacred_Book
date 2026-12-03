@@ -21,13 +21,13 @@ With no player argument, this returns the duel-wide turn number; with player 0 o
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4850`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4854`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **234** indexed script(s).
+- Detected in **235** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetTurnCount) with `Duel.GetTurnCount`.
 
 | Card | ID | Script | Detected Calls |
@@ -40,6 +40,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | K9-EW Special Release Experiment | `26585784` | [Scripts/c26585784.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26585784.lua) | 2 |
 | Fusion Destiny | `52947044` | [Scripts/c52947044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52947044.lua) | 2 |
 | Frightfur March | `74416026` | [Scripts/c74416026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74416026.lua) | 2 |
+| Flashforce Sword | `50849686` | [Scripts/c50849686.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50849686.lua) | 2 |
 | The Weather Painter Moonbow | `95515518` | [Scripts/c95515518.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95515518.lua) | 2 |
 | Ghoti Fury | `65898344` | [Scripts/c65898344.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65898344.lua) | 2 |
 | Purrelyeap!? | `82983267` | [Scripts/c82983267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82983267.lua) | 2 |
@@ -55,8 +56,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Bujincident | `11221418` | [Scripts/c11221418.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11221418.lua) | 3 |
 | Revendread Evolution | `7986397` | [Scripts/c7986397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7986397.lua) | 2 |
 | Metaphys Executor | `45148985` | [Scripts/c45148985.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45148985.lua) | 2 |
-| Cynet Backdoor | `43839002` | [Scripts/c43839002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43839002.lua) | 2 |
-| ...and 210 more |  |  |  |
+| ...and 211 more |  |  |  |
 
 ## Script Examples
 

@@ -52,7 +52,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **6** indexed script(s).
+- Detected in **8** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableUnionFusion) with `RushDuel.EnableUnionFusion`.
 
 | Card | ID | Script | Detected Calls |
@@ -61,8 +61,10 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | XYZ-Dragon Cannon | `120305003` | [Rush/Scripts/c120305003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305003.lua) | 1 |
 | XZ-Tank Cannon | `120305006` | [Rush/Scripts/c120305006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305006.lua) | 1 |
 | YZ-Tank Dragon | `120305007` | [Rush/Scripts/c120305007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305007.lua) | 1 |
+| Jointech Matchless Hero | `120310037` | [Rush/Scripts/c120310037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310037.lua) | 1 |
 | XY-Dragon Cannon | `120305005` | [Rush/Scripts/c120305005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305005.lua) | 1 |
 | Soitsu and Doitsu | `120306040` | [Rush/Scripts/c120306040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306040.lua) | 1 |
+| Zeil the King of the Hollowed Grounds | `120310041` | [Rush/Scripts/c120310041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310041.lua) | 1 |
 
 ## Script Examples
 

@@ -32,7 +32,7 @@ Optional arguments override the loaded card data, then pos, target_player, and s
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5052`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5056`
 
 ## Guided Examples
 
@@ -45,7 +45,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **339** indexed script(s).
+- Detected in **340** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanSpecialSummonMonster) with `Duel.IsPlayerCanSpecialSummonMonster`.
 
 | Card | ID | Script | Detected Calls |
@@ -65,8 +65,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Shinobaroness Peacock | `25415052` | [Scripts/c25415052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25415052.lua) | 2 |
 | Sentence of Doom | `40771118` | [Scripts/c40771118.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40771118.lua) | 2 |
 | Lost World | `17228908` | [Scripts/c17228908.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17228908.lua) | 2 |
+| Lord of Darkness | `52768390` | [Scripts/c52768390.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52768390.lua) | 2 |
 | Token Support | `53545926` | [Scripts/c53545926.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53545926.lua) | 2 |
-| Dark Creator | `52768390` | [Scripts/c52768390.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52768390.lua) | 2 |
 | Blackwing - Gofu the Vague Shadow | `9929398` | [Scripts/c9929398.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9929398.lua) | 2 |
 | Dark Alligator | `34479658` | [Scripts/c34479658.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34479658.lua) | 2 |
 | Phantasmal Lord Ultimitl Bishbaalkin | `90884403` | [Scripts/c90884403.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90884403.lua) | 4 |
@@ -74,7 +74,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ogdoadic Daybreak | `78789356` | [Scripts/c78789356.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78789356.lua) | 2 |
 | Generaider Boss Stage | `38053381` | [Scripts/c38053381.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38053381.lua) | 2 |
 | Blooming of the Darkest Rose | `99092624` | [Scripts/c99092624.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99092624.lua) | 3 |
-| ...and 315 more |  |  |  |
+| ...and 316 more |  |  |  |
 
 ## Script Examples
 

@@ -21,7 +21,7 @@ Returns the Attribute c uses as Link Material for player, defaulting to the curr
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3485`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3488`
 
 ## Used By
 

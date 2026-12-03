@@ -16,7 +16,7 @@ Writes tostring(msg) as a local show-hint message, truncated to the core hint bu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:212`
+- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:215`
 
 ## Used By
 

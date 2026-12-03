@@ -21,7 +21,7 @@ Checks whether player can send cards to the Deck at all, or whether player can s
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5058`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5062`
 
 ## Used By
 

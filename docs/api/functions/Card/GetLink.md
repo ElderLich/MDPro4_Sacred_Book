@@ -20,7 +20,7 @@ Returns c's Link Rating, or 0 if c is not a Link Monster.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3458`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3461`
 
 ## Guided Examples
 
@@ -32,16 +32,19 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **56** indexed script(s).
+- Detected in **60** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetLink) with `Card.GetLink`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 3 |
 | [Azure Ocean Dragon Lord - Neo-Daedalus Rage](/examples/cards/41570943) | `41570943` | [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua) | 3 |
+| [Codaedalus](/examples/cards/95627840) | `95627840` | [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua) | 3 |
+| Archidux, the Squid Sorcerer | `24902348` | [Scripts/c24902348.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24902348.lua) | 2 |
 | Marincess Cascade | `27012990` | [Scripts/c27012990.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27012990.lua) | 1 |
 | Gergonne's End | `59490397` | [Scripts/c59490397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59490397.lua) | 1 |
 | Accesscode Talker | `86066372` | [Scripts/c86066372.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86066372.lua) | 1 |
+| Marincess Truth Heart | `66338401` | [Scripts/c66338401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66338401.lua) | 2 |
 | Clown Crew Finale | `84031736` | [Scripts/c84031736.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84031736.lua) | 2 |
 | Tri-Brigade Nervall | `14816857` | [Scripts/c14816857.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14816857.lua) | 1 |
 | Sharv Sarga | `75728539` | [Scripts/c75728539.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75728539.lua) | 1 |
@@ -58,10 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Tri-Brigade Hammer | `92269002` | [Scripts/c92269002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92269002.lua) | 1 |
 | Akashic Magician | `28776350` | [Scripts/c28776350.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28776350.lua) | 2 |
 | Fiendsmith's Desirae | `82135803` | [Scripts/c82135803.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82135803.lua) | 2 |
-| Sunvine Thrasher | `91557476` | [Scripts/c91557476.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91557476.lua) | 2 |
-| Marincess Circulation | `83723605` | [Scripts/c83723605.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83723605.lua) | 1 |
-| Marincess Bubble Ring | `19712214` | [Scripts/c19712214.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19712214.lua) | 1 |
-| ...and 32 more |  |  |  |
+| ...and 36 more |  |  |  |
 
 ## Script Examples
 
@@ -89,14 +89,14 @@ function s.GetLinkCount(c)
 	else return 1 end
 ```
 
-### Marincess Cascade (`27012990`)
+### Codaedalus (`95627840`)
 
-Source: [Scripts/c27012990.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27012990.lua)
+Source: [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua)
 
 ```lua
-	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_REMOVE)
-	local rg=g:SelectSubGroup(tp,c27012990.fselect,false,1,g:GetCount(),tp)
-	local ct=rg:GetSum(Card.GetLink)
-	e:SetLabel(ct)
-	local tct=1
+end
+function s.GetLinkCount(c)
+	if c:IsLinkType(TYPE_LINK) and c:GetLink()>1 then
+		return 1+0x10000*c:GetLink()
+	else return 1 end
 ```

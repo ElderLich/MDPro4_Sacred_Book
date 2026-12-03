@@ -26,13 +26,14 @@ Returns the local column index for Monster Zone sequence seq from that controlle
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **13** indexed script(s).
+- Detected in **14** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.MZoneSequence) with `Auxiliary.MZoneSequence`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Distrust Paranoia | `81965543` | [Scripts/c81965543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81965543.lua) | 2 |
 | S-Force Signify | `19951423` | [Scripts/c19951423.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19951423.lua) | 1 |
+| Angelechy Castellan | `50284408` | [Scripts/c50284408.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50284408.lua) | 2 |
 | Angelechy Enlisted | `81797573` | [Scripts/c81797573.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81797573.lua) | 3 |
 | World Legacy's Secret | `98935722` | [Scripts/c98935722.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98935722.lua) | 2 |
 | Vaylantz World - Konig Wissen | `75952542` | [Scripts/c75952542.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75952542.lua) | 1 |
@@ -67,18 +68,18 @@ Source: [Scripts/c19951423.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 end
 function s.cfilter(c,seq2)
 	local seq1=aux.MZoneSequence(c:GetSequence())
-	return c:IsFaceup() and c:IsSetCard(0x156) and seq1==4-seq2
+	return c:IsFaceup() and seq1==4-seq2
 end
 ```
 
-### Angelechy Enlisted (`81797573`)
+### Angelechy Castellan (`50284408`)
 
-Source: [Scripts/c81797573.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81797573.lua)
+Source: [Scripts/c50284408.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50284408.lua)
 
 ```lua
 end
-function s.rmfilter(c,ec,tp)
+function s.rmfilter(c,ec)
 	local seq1=aux.MZoneSequence(c:GetSequence())
 	local seq2=aux.MZoneSequence(ec:GetSequence())
-	local seq3=4-seq2
+	return c:IsAbleToRemove()
 ```

@@ -20,7 +20,7 @@ Returns the Race value recorded for c's previous on-field state.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3503`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3506`
 
 ## Used By
 
@@ -45,7 +45,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Celestial Knightlord Parshath | `48589580` | [Scripts/c48589580.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48589580.lua) | 1 |
 | Ragnaraika Hunting Dance | `89824842` | [Scripts/c89824842.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89824842.lua) | 1 |
 | Machina Citadel | `87074380` | [Scripts/c87074380.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87074380.lua) | 1 |
-| Evil Lord - Zorc | `73320394` | [Scripts/c73320394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73320394.lua) | 1 |
+| Dark Lord Zorc | `73320394` | [Scripts/c73320394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73320394.lua) | 1 |
 | Triamid Loading | `64576557` | [Scripts/c64576557.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64576557.lua) | 1 |
 | House Dragonmaid | `41232647` | [Scripts/c41232647.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41232647.lua) | 1 |
 | Salamangreat Fennec | `49094491` | [Scripts/c49094491.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49094491.lua) | 1 |

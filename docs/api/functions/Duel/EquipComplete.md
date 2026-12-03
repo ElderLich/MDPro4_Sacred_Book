@@ -29,7 +29,7 @@ end
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4905`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4909`
 
 ## Guided Examples
 

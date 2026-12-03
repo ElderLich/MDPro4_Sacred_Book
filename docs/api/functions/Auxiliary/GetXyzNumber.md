@@ -48,7 +48,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Numbers Eveil | `20994205` | [Scripts/c20994205.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20994205.lua) | 7 |
 | Reincarnation of the Seventh Emperors | `57499304` | [Scripts/c57499304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57499304.lua) | 1 |
 | Rank-Up-Magic Quick Chaos | `33252803` | [Scripts/c33252803.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33252803.lua) | 3 |
-| CXyz Chaos Barian Hope Dragon | `79791695` | [Scripts/c79791695.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79791695.lua) | 1 |
+| CXyz Hope Chaos Barian Dragon | `79791695` | [Scripts/c79791695.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79791695.lua) | 1 |
 
 ## Script Examples
 

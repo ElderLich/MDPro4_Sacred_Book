@@ -40,7 +40,7 @@ After the Equip Card leaves the field, this relationship is gone. Use `Card.GetP
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3574`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3577`
 
 ## Guided Examples
 
@@ -52,16 +52,17 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **150** indexed script(s).
+- Detected in **154** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetEquipTarget) with `Card.GetEquipTarget`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Spirit Illusion](/examples/cards/71939275) | `71939275` | [Scripts/c71939275.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71939275.lua) | 5 |
 | [Converging Wishes](/examples/cards/20007374) | `20007374` | [Scripts/c20007374.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20007374.lua) | 3 |
-| [Camelot, Realm of Noble Knights and Noble Arms](/examples/cards/15635751) | `15635751` | [Scripts/c15635751.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15635751.lua) | 1 |
+| Camelot, Realm of Noble Knights and Noble Arms | `15635751` | [Scripts/c15635751.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15635751.lua) | 1 |
 | Fiendsmith Kyrie | `26434972` | [Scripts/c26434972.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26434972.lua) | 1 |
 | Red-Eyes Slash Dragon | `21140872` | [Scripts/c21140872.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21140872.lua) | 1 |
+| Gearfried the Steel Knight | `12738990` | [Scripts/c12738990.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12738990.lua) | 1 |
 | Clown Crew Malabarisme | `83232904` | [Scripts/c83232904.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83232904.lua) | 1 |
 | Horn of Olifant | `55749927` | [Scripts/c55749927.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55749927.lua) | 1 |
 | Amaze Attraction Wonder Wheel | `93473606` | [Scripts/c93473606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93473606.lua) | 5 |
@@ -80,8 +81,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Tailwind of Gusto | `1187243` | [Scripts/c1187243.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1187243.lua) | 4 |
 | Marincess Wonder Heart | `94207108` | [Scripts/c94207108.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94207108.lua) | 1 |
 | ZS - Ouroboros Sage | `32281491` | [Scripts/c32281491.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32281491.lua) | 2 |
-| Super Strident Blaze | `81193865` | [Scripts/c81193865.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81193865.lua) | 5 |
-| ...and 126 more |  |  |  |
+| ...and 130 more |  |  |  |
 
 ## Script Examples
 

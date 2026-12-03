@@ -23,7 +23,7 @@ Special Summon restriction value for Masked HERO/Mask Change effects; allows the
 
 ## Source
 
-- `Utilities/procedure.lua:2317`
+- `Utilities/procedure.lua:2370`
 
 ## Used By
 

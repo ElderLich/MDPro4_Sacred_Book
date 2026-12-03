@@ -23,7 +23,7 @@ The core rejects this during the Damage Step, yields while the Summon is process
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4869`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4873`
 
 ## Guided Examples
 
@@ -51,7 +51,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Tri-Brigade Revolt | `40975243` | [Scripts/c40975243.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40975243.lua) | 1 |
 | Sky Striker Special Maneuver - Lemnisgate! | `34433770` | [Scripts/c34433770.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34433770.lua) | 1 |
 | Purification Power Patron | `31822037` | [Scripts/c31822037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31822037.lua) | 1 |
-| Unchained Syncretism | `93898740` | [Scripts/c93898740.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93898740.lua) | 1 |
+| Unchained Hunger | `93898740` | [Scripts/c93898740.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93898740.lua) | 1 |
 | Unchained Soul of Anguish | `93084621` | [Scripts/c93084621.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93084621.lua) | 1 |
 | Unchained Soul of Disaster | `89019964` | [Scripts/c89019964.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89019964.lua) | 1 |
 | Outburst Dragon | `87263576` | [Scripts/c87263576.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87263576.lua) | 1 |

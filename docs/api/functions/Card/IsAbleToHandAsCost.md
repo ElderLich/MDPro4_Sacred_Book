@@ -21,7 +21,7 @@ This uses c's actual return destination and returns false when the card would go
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3644`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3647`
 
 ## Used By
 
@@ -41,12 +41,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Mind Shuffle | `24749710` | [Scripts/c24749710.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24749710.lua) | 1 |
 | Swap Frog | `9126351` | [Scripts/c9126351.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9126351.lua) | 2 |
 | Blitzclique - Breakaway | `64049762` | [Scripts/c64049762.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64049762.lua) | 1 |
-| Yoa the Plague Deity Ashtra | `1710647` | [Scripts/c1710647.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1710647.lua) | 1 |
+| Yoa the Plague Ashtra | `1710647` | [Scripts/c1710647.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1710647.lua) | 1 |
 | Battlewasp - Sachi the Ceremonial Bow | `71456737` | [Scripts/c71456737.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71456737.lua) | 1 |
 | U.A. Libero Spiker | `11637481` | [Scripts/c11637481.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11637481.lua) | 1 |
-| Kuzuha the Bewitching Deity Ashtra | `65325949` | [Scripts/c65325949.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65325949.lua) | 1 |
+| Kuzuha the Hex Ashtra | `65325949` | [Scripts/c65325949.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65325949.lua) | 1 |
 | Akasuna the Battle Ashtra | `38331244` | [Scripts/c38331244.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38331244.lua) | 1 |
-| Mikumari the Sealing Deity Ashtra | `38114652` | [Scripts/c38114652.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38114652.lua) | 1 |
+| Mikumari the Banisher Ashtra | `38114652` | [Scripts/c38114652.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38114652.lua) | 1 |
 | Reign-Beaux, Overking of Dark World | `41406613` | [Scripts/c41406613.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41406613.lua) | 1 |
 | U.A. Midfielder | `72491806` | [Scripts/c72491806.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72491806.lua) | 1 |
 | Blitzclique Return Stroke | `23526128` | [Scripts/c23526128.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23526128.lua) | 1 |

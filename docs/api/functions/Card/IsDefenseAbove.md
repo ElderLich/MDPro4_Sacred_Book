@@ -22,7 +22,7 @@ Link Monsters and cards that are not monsters or currently treated as monsters r
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3676`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3679`
 
 ## Used By
 
@@ -34,7 +34,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Dark End Evaporation Dragon](/examples/cards/62002838) | `62002838` | [Scripts/c62002838.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62002838.lua) | 2 |
-| [Light End Sublimation Dragon](/examples/cards/35614780) | `35614780` | [Scripts/c35614780.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35614780.lua) | 2 |
+| Light End Sublimation Dragon | `35614780` | [Scripts/c35614780.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35614780.lua) | 2 |
 | Amaze Attraction Wonder Wheel | `93473606` | [Scripts/c93473606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93473606.lua) | 1 |
 | Battlewasp - Hama the Conquering Bow | `80949182` | [Scripts/c80949182.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80949182.lua) | 1 |
 | Subterror Final Battle | `74640994` | [Scripts/c74640994.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74640994.lua) | 1 |

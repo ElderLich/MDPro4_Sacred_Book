@@ -34,7 +34,7 @@ Target-selection helper that first offers matching on-field effect targets with 
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **35** indexed script(s).
+- Detected in **36** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.SelectTargetFromFieldFirst) with `Auxiliary.SelectTargetFromFieldFirst`.
 
 | Card | ID | Script | Detected Calls |
@@ -45,9 +45,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Snake-Eyes Vengeance Dragon | `79415624` | [Scripts/c79415624.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79415624.lua) | 1 |
 | Snake-Eyes Flamberge Dragon | `48452496` | [Scripts/c48452496.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48452496.lua) | 1 |
 | Metalfoes Vanisher | `56518311` | [Scripts/c56518311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56518311.lua) | 1 |
+| Sinful Spoils of the Winter Raven's Forest | `42373771` | [Scripts/c42373771.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42373771.lua) | 1 |
 | Primite Roar | `92501449` | [Scripts/c92501449.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92501449.lua) | 1 |
 | Primite Howl | `41488249` | [Scripts/c41488249.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41488249.lua) | 1 |
-| Ars Magna - "Philosophirum" | `90728287` | [Scripts/c90728287.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90728287.lua) | 1 |
+| Ars Magna "Philosophorum" | `90728287` | [Scripts/c90728287.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90728287.lua) | 1 |
 | Startling Stare of the Snake-Eyes | `74906081` | [Scripts/c74906081.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74906081.lua) | 1 |
 | Filia Regis | `70538272` | [Scripts/c70538272.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70538272.lua) | 1 |
 | The Undying Legion | `43355214` | [Scripts/c43355214.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43355214.lua) | 1 |
@@ -62,8 +63,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Exosister Mikailis | `42741437` | [Scripts/c42741437.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42741437.lua) | 1 |
 | S-Force World Sorting | `11642993` | [Scripts/c11642993.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11642993.lua) | 1 |
 | Expurrely Noir | `83827392` | [Scripts/c83827392.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83827392.lua) | 1 |
-| Virgil, Rock Star of the Burning Abyss | `601193` | [Scripts/c601193.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c601193.lua) | 1 |
-| ...and 11 more |  |  |  |
+| ...and 12 more |  |  |  |
 
 ## Script Examples
 

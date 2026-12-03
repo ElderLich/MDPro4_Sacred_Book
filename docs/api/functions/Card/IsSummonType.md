@@ -21,7 +21,7 @@ Checks whether c's recorded Summon type includes every flag in sumtype.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3556`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3559`
 
 ## Guided Examples
 
@@ -37,7 +37,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **462** indexed script(s).
+- Detected in **471** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsSummonType) with `Card.IsSummonType`.
 
 | Card | ID | Script | Detected Calls |
@@ -62,11 +62,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Lunalight Masquerade | `2344618` | [Scripts/c2344618.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2344618.lua) | 1 |
 | Red Nova Dragon - Burning Soul | `65541655` | [Scripts/c65541655.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65541655.lua) | 1 |
 | The Weather Painter Moonbow | `95515518` | [Scripts/c95515518.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95515518.lua) | 2 |
+| Dual Avatar - Manifested A-Un | `28798938` | [Scripts/c28798938.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28798938.lua) | 2 |
 | Beyond the Pendulum | `22125101` | [Scripts/c22125101.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22125101.lua) | 2 |
 | Clown Crew Malabarisme | `83232904` | [Scripts/c83232904.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83232904.lua) | 1 |
 | Erebus the Underworld Monarch | `23064604` | [Scripts/c23064604.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23064604.lua) | 2 |
-| X-Saber Pellina | `9978697` | [Scripts/c9978697.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9978697.lua) | 1 |
-| ...and 438 more |  |  |  |
+| ...and 447 more |  |  |  |
 
 ## Script Examples
 

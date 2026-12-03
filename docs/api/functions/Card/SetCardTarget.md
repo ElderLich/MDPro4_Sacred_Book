@@ -18,7 +18,7 @@ This stores a card-target relation used by functions such as Card.GetCardTarget 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3591`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3594`
 
 ## Guided Examples
 
@@ -30,7 +30,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **121** indexed script(s).
+- Detected in **123** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.SetCardTarget) with `Card.SetCardTarget`.
 
 | Card | ID | Script | Detected Calls |
@@ -40,6 +40,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Trickstar Light Arena | `63492244` | [Scripts/c63492244.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63492244.lua) | 1 |
 | Future Fusion | `77565204` | [Scripts/c77565204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77565204.lua) | 1 |
 | Red Dragon Archfiend's Chains | `92936364` | [Scripts/c92936364.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92936364.lua) | 1 |
+| Castle of Vampire | `70777807` | [Scripts/c70777807.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70777807.lua) | 1 |
 | Cubic Mandala | `8837932` | [Scripts/c8837932.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8837932.lua) | 1 |
 | Goblin Freefall Squad | `85123771` | [Scripts/c85123771.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85123771.lua) | 1 |
 | Zero Extra Link | `60162470` | [Scripts/c60162470.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60162470.lua) | 1 |
@@ -58,8 +59,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Dimension Mirage | `80560728` | [Scripts/c80560728.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80560728.lua) | 1 |
 | Number 45: Crumble Logos the Prophet of Demolition | `29208536` | [Scripts/c29208536.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29208536.lua) | 1 |
 | World Legacy's Secret | `98935722` | [Scripts/c98935722.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98935722.lua) | 1 |
-| Dimension Sphinx | `17787975` | [Scripts/c17787975.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17787975.lua) | 1 |
-| ...and 97 more |  |  |  |
+| ...and 99 more |  |  |  |
 
 ## Script Examples
 

@@ -20,7 +20,7 @@ Returns a Group containing the cards currently attached to c as Xyz Materials.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3579`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3582`
 
 ## Guided Examples
 
@@ -32,7 +32,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **156** indexed script(s).
+- Detected in **157** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetOverlayGroup) with `Card.GetOverlayGroup`.
 
 | Card | ID | Script | Detected Calls |
@@ -61,7 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Salamangreat Blaze Dragon | `9608555` | [Scripts/c9608555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9608555.lua) | 1 |
 | CXyz N.As.Ch. Knight | `61374414` | [Scripts/c61374414.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61374414.lua) | 1 |
 | Rank-Up-Magic Zexal Force | `36224040` | [Scripts/c36224040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36224040.lua) | 1 |
-| ...and 132 more |  |  |  |
+| ...and 133 more |  |  |  |
 
 ## Script Examples
 

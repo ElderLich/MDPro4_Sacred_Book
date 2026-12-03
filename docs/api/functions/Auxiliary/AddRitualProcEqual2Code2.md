@@ -24,7 +24,7 @@ Adds code1 and code2 to c's listed codes, then creates an equal-Level Ritual Sum
 
 ## Source
 
-- `Utilities/procedure.lua:1929`
+- `Utilities/procedure.lua:1924`
 
 ## Used By
 

@@ -27,7 +27,7 @@ Adds a Ritual Summon effect for c that uses the Ritual Monster's current Level a
 
 ## Source
 
-- `Utilities/procedure.lua:1934`
+- `Utilities/procedure.lua:1929`
 
 ## Guided Examples
 
@@ -39,7 +39,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **22** indexed script(s).
+- Detected in **23** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddRitualProcGreater2) with `Auxiliary.AddRitualProcGreater2`.
 
 | Card | ID | Script | Detected Calls |
@@ -49,6 +49,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [Recette de Viande (Meat Recipe)](/examples/cards/14166715) | `14166715` | [Scripts/c14166715.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14166715.lua) | 1 |
 | Megalith Aratron | `25726386` | [Scripts/c25726386.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25726386.lua) | 1 |
 | Megalith Phul | `78990927` | [Scripts/c78990927.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78990927.lua) | 1 |
+| Javelin Beetle of the Alliance | `91251637` | [Scripts/c91251637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91251637.lua) | 1 |
 | Megalith Bethor | `99628747` | [Scripts/c99628747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99628747.lua) | 1 |
 | Prayers of the Voiceless Voice | `52472775` | [Scripts/c52472775.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52472775.lua) | 1 |
 | Impcantation Inception | `86758915` | [Scripts/c86758915.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86758915.lua) | 1 |

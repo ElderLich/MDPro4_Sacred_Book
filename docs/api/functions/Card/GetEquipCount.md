@@ -20,7 +20,7 @@ Returns the number of Equip Cards currently equipped to c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3573`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3576`
 
 ## Used By
 
@@ -32,14 +32,14 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Emperor Charles the Great | `97864322` | [Scripts/c97864322.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97864322.lua) | 1 |
-| Tauzenet Wadjet | `73490148` | [Scripts/c73490148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73490148.lua) | 1 |
+| Tau-Zenet Adjat | `73490148` | [Scripts/c73490148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73490148.lua) | 1 |
 | D - Burst | `47471667` | [Scripts/c47471667.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47471667.lua) | 1 |
 | Zenet-Nakhte Sphinx | `47095439` | [Scripts/c47095439.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47095439.lua) | 1 |
 | Full Armored Dark Knight Lancer | `67630394` | [Scripts/c67630394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67630394.lua) | 1 |
 | Cyberdark Inferno | `44352516` | [Scripts/c44352516.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44352516.lua) | 1 |
 | Zaralaam the Dark Palace | `64230128` | [Scripts/c64230128.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64230128.lua) | 1 |
 | Jupiter the Power Patron of Destruction | `68231287` | [Scripts/c68231287.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68231287.lua) | 1 |
-| Zenetmes Nekhbet | `10884847` | [Scripts/c10884847.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10884847.lua) | 1 |
+| Zenet-Mose Nekhbet | `10884847` | [Scripts/c10884847.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10884847.lua) | 1 |
 | Forest of Lost Flowers | `91228233` | [Scripts/c91228233.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91228233.lua) | 1 |
 | Thunder Discharge | `27623932` | [Scripts/c27623932.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27623932.lua) | 1 |
 | Yellow Dragon Ninja | `90247311` | [Scripts/c90247311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90247311.lua) | 2 |
@@ -71,7 +71,7 @@ end
 function s.copycon(e)
 ```
 
-### Tauzenet Wadjet (`73490148`)
+### Tau-Zenet Adjat (`73490148`)
 
 Source: [Scripts/c73490148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73490148.lua)
 

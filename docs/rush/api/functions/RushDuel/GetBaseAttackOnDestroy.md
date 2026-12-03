@@ -46,12 +46,13 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **2** indexed script(s).
+- Detected in **3** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.GetBaseAttackOnDestroy) with `RushDuel.GetBaseAttackOnDestroy`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Elemental HERO Shining Flare Wingman | `120264000` | [Rush/Scripts/c120264000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264000.lua) | 1 |
+| Evil HERO Inferno Wing | `120311022` | [Rush/Scripts/c120311022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311022.lua) | 1 |
 | Elemental HERO Flame Wingman | `120263001` | [Rush/Scripts/c120263001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263001.lua) | 1 |
 
 ## Script Examples
@@ -66,6 +67,18 @@ function cm.damop(e,tp,eg,ep,ev,re,r,rp,tc)
 		local dam=RD.GetBaseAttackOnDestroy(tc)
 		Duel.Hint(HINT_CARD,0,m)
 		Duel.Damage(1-tp,dam,REASON_EFFECT)
+```
+
+### Evil HERO Inferno Wing (`120311022`)
+
+Source: [Rush/Scripts/c120311022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311022.lua)
+
+```lua
+function cm.damop(e,tp,eg,ep,ev,re,r,rp,tc)
+	if tc then
+		local atk=RD.GetBaseAttackOnDestroy(tc)
+		local def=RD.GetBaseDefenseOnDestroy(tc)
+		local dam=math.max(atk,def)
 ```
 
 ### Elemental HERO Flame Wingman (`120263001`)

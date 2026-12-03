@@ -21,7 +21,7 @@ Checks whether c1 currently has c2 as a persistent card target.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3595`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3598`
 
 ## Used By
 

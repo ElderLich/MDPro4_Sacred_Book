@@ -21,19 +21,20 @@ Checks whether c can substitute for a specifically named Fusion Material listed 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3700`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3703`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **5** indexed script(s).
+- Detected in **6** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.CheckFusionSubstitute) with `Card.CheckFusionSubstitute`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Dragon Master Magia | `12381100` | [Scripts/c12381100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12381100.lua) | 1 |
 | Windwitch - Crystal Bell | `25793414` | [Scripts/c25793414.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25793414.lua) | 1 |
+| Invoked Magistus Omega | `38423248` | [Scripts/c38423248.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38423248.lua) | 1 |
 | Mirrorjade the Iceblade Dragon | `44146295` | [Scripts/c44146295.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44146295.lua) | 1 |
 | Rune-Eyes Pendulum Dragon | `1516510` | [Scripts/c1516510.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1516510.lua) | 1 |
 | Elemental HERO Neos Knight | `72926163` | [Scripts/c72926163.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72926163.lua) | 1 |
@@ -64,14 +65,14 @@ end
 function c25793414.synchro_fusion_check(tp,sg,fc)
 ```
 
-### Mirrorjade the Iceblade Dragon (`44146295`)
+### Invoked Magistus Omega (`38423248`)
 
-Source: [Scripts/c44146295.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44146295.lua)
+Source: [Scripts/c38423248.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38423248.lua)
 
 ```lua
-c44146295.material_type=TYPE_FUSION+TYPE_SYNCHRO+TYPE_XYZ+TYPE_LINK
-function c44146295.sfcfilter(c,fc)
-	return c:IsFusionCode(68468459) or c:CheckFusionSubstitute(fc)
+s.material_type=TYPE_FUSION+TYPE_SYNCHRO+TYPE_XYZ+TYPE_LINK
+function s.sfcfilter(c,fc)
+	return c:IsFusionCode(86120751) or c:CheckFusionSubstitute(fc)
 end
-function c44146295.synchro_fusion_check(tp,sg,fc)
+function s.synchro_fusion_check(tp,sg,fc)
 ```

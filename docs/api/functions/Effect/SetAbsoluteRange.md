@@ -38,7 +38,7 @@ The core stores the ranges with `EFFECT_FLAG_ABSOLUTE_TARGET` set. If `playerid`
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:616`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:619`
 
 ## Used By
 
@@ -52,9 +52,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Gouki Sheik Ogre | `7382007` | [Scripts/c7382007.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7382007.lua) | 1 |
 | Unchained Firelord of Yama | `94014327` | [Scripts/c94014327.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94014327.lua) | 1 |
 | Performage Wind Drainer | `70417076` | [Scripts/c70417076.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70417076.lua) | 1 |
+| Assault Synchron | `77202120` | [Scripts/c77202120.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77202120.lua) | 1 |
 | Readying of Rites | `71771004` | [Scripts/c71771004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71771004.lua) | 1 |
 | Swordsoul Assessment | `78836195` | [Scripts/c78836195.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78836195.lua) | 1 |
-| Assault Synchron | `77202120` | [Scripts/c77202120.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77202120.lua) | 1 |
 | Gouki Machine Suprex | `29099860` | [Scripts/c29099860.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29099860.lua) | 1 |
 | Elfnotes: Quatrain of Succession | `58809685` | [Scripts/c58809685.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58809685.lua) | 1 |
 | Outburst Dragon | `87263576` | [Scripts/c87263576.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87263576.lua) | 1 |

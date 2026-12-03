@@ -22,7 +22,7 @@ For other locations, sequence is the card's position in that location, starting 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3520`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3523`
 
 ## Guided Examples
 
@@ -34,7 +34,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **339** indexed script(s).
+- Detected in **340** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetSequence) with `Card.GetSequence`.
 
 | Card | ID | Script | Detected Calls |
@@ -55,6 +55,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | GMX - VELOX | `82706696` | [Scripts/c82706696.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82706696.lua) | 1 |
 | Seven Cities of the Golden Land | `95034141` | [Scripts/c95034141.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95034141.lua) | 1 |
 | Elfnotes: Rhapsodia of Madness | `24092792` | [Scripts/c24092792.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24092792.lua) | 2 |
+| The Winged Dragon of Ra, Sun God of Darkness | `10000100` | [Scripts/c10000100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000100.lua) | 3 |
 | Mamonaka the Vaylantz United | `40680521` | [Scripts/c40680521.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40680521.lua) | 8 |
 | Elfnote Tinia | `59581480` | [Scripts/c59581480.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59581480.lua) | 4 |
 | Cynet Circuit | `82886276` | [Scripts/c82886276.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82886276.lua) | 2 |
@@ -62,8 +63,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Geira Guile the Cubic King | `40392714` | [Scripts/c40392714.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40392714.lua) | 1 |
 | Shadowreaver Knight 21 | `95506252` | [Scripts/c95506252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95506252.lua) | 3 |
 | Paleozoic Cambroraster | `36346532` | [Scripts/c36346532.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36346532.lua) | 1 |
-| Vision Fusion | `57425061` | [Scripts/c57425061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57425061.lua) | 1 |
-| ...and 315 more |  |  |  |
+| ...and 316 more |  |  |  |
 
 ## Script Examples
 

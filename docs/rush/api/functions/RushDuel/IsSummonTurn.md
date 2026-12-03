@@ -40,7 +40,7 @@ Learn how to use this function in context:
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **81** indexed script(s).
+- Detected in **82** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsSummonTurn) with `RushDuel.IsSummonTurn`.
 
 | Card | ID | Script | Detected Calls |
@@ -69,7 +69,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Royal Rebel's Doom Metal | `120170024` | [Rush/Scripts/c120170024.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120170024.lua) | 1 |
 | Jointech Hero | `120249008` | [Rush/Scripts/c120249008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249008.lua) | 1 |
 | Mezame the Ringing Alarm | `120199015` | [Rush/Scripts/c120199015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199015.lua) | 1 |
-| ...and 57 more |  |  |  |
+| ...and 58 more |  |  |  |
 
 ## Script Examples
 

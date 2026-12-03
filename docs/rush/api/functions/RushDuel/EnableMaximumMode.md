@@ -23,7 +23,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:123`
+`Rush/Utilities/RDMaximum.lua:173`
 
 ```lua
 function RushDuel.EnableMaximumMode(card, reset)

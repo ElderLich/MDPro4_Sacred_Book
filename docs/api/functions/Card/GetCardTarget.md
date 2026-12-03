@@ -20,7 +20,7 @@ Returns a Group containing all persistent card targets currently recorded on c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3592`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3595`
 
 ## Used By
 
@@ -34,8 +34,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Dark General Freed | `70676581` | [Scripts/c70676581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70676581.lua) | 1 |
 | Miracle Fertilizer | `44887817` | [Scripts/c44887817.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44887817.lua) | 1 |
 | Ancient Gear Engineer | `1953925` | [Scripts/c1953925.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1953925.lua) | 1 |
-| Number 66: Master Key Beetle | `76067258` | [Scripts/c76067258.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76067258.lua) | 2 |
 | Freed the Matchless General | `49681811` | [Scripts/c49681811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49681811.lua) | 1 |
+| Number 66: Master Key Beetle | `76067258` | [Scripts/c76067258.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76067258.lua) | 2 |
 | Doom Shaman | `94944637` | [Scripts/c94944637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94944637.lua) | 1 |
 | Il Blud | `70595331` | [Scripts/c70595331.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70595331.lua) | 1 |
 | Ryu Senshi | `49868263` | [Scripts/c49868263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49868263.lua) | 1 |

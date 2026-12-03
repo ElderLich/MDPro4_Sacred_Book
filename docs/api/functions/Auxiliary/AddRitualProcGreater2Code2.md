@@ -28,7 +28,7 @@ Registers code1 and code2 as listed by c, then adds the Greater2 Ritual procedur
 
 ## Source
 
-- `Utilities/procedure.lua:1941`
+- `Utilities/procedure.lua:1936`
 
 ## Used By
 

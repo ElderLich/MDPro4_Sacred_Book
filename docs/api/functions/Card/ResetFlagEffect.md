@@ -33,7 +33,7 @@ This is a manual clear for flag effects, not a replacement for choosing the righ
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3609`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3612`
 
 ## Guided Examples
 
@@ -45,15 +45,18 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **39** indexed script(s).
+- Detected in **43** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.ResetFlagEffect) with `Card.ResetFlagEffect`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Goyo Emperor](/examples/cards/59255742) | `59255742` | [Scripts/c59255742.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59255742.lua) | 1 |
+| [Cubic Bodhi](/examples/cards/68272637) | `68272637` | [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua) | 1 |
 | [W:P Fancy Ball](/examples/cards/4993187) | `4993187` | [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua) | 1 |
 | Trickstar Light Stage | `35371948` | [Scripts/c35371948.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35371948.lua) | 3 |
 | Trickstar Light Arena | `63492244` | [Scripts/c63492244.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63492244.lua) | 3 |
+| B.L.A.C.K. Parfait | `65276253` | [Scripts/c65276253.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65276253.lua) | 1 |
+| Ghostrick Garden | `91488070` | [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua) | 1 |
 | LaSolfachord Angelia | `27993919` | [Scripts/c27993919.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27993919.lua) | 1 |
 | TiSolfachord Beautia | `54387923` | [Scripts/c54387923.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54387923.lua) | 1 |
 | Ghost Mourner &amp; Moonlit Chill | `52038441` | [Scripts/c52038441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52038441.lua) | 1 |
@@ -71,10 +74,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Defender of Nephthys | `51782995` | [Scripts/c51782995.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51782995.lua) | 1 |
 | Disciple of Nephthys | `98999181` | [Scripts/c98999181.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98999181.lua) | 1 |
 | Shinobaron Shade Peacock | `60823690` | [Scripts/c60823690.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60823690.lua) | 1 |
-| Dark Nephthys | `38107923` | [Scripts/c38107923.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38107923.lua) | 1 |
-| Fire King High Avatar Garunix | `23015896` | [Scripts/c23015896.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23015896.lua) | 1 |
-| Arcana Force EX - The Dark Ruler | `69831560` | [Scripts/c69831560.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69831560.lua) | 1 |
-| ...and 15 more |  |  |  |
+| ...and 19 more |  |  |  |
 
 ## Script Examples
 
@@ -90,6 +90,18 @@ Source: [Scripts/c59255742.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 		tg:DeleteGroup()
 ```
 
+### Cubic Bodhi (`68272637`)
+
+Source: [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua)
+
+```lua
+	local c=e:GetLabelObject()
+	if c:GetFlagEffect(id)>0 then
+		c:ResetFlagEffect(id)
+		Duel.RaiseEvent(c,EVENT_CUSTOM+id,re,r,rp,ep,ev)
+	end
+```
+
 ### W:P Fancy Ball (`4993187`)
 
 Source: [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua)
@@ -100,16 +112,4 @@ Source: [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/b
 	c:ResetFlagEffect(id)
 	if chk==0 then return res end
 	Duel.SetOperationInfo(0,CATEGORY_SPECIAL_SUMMON,nil,1,0,0)
-```
-
-### Trickstar Light Stage (`35371948`)
-
-Source: [Scripts/c35371948.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35371948.lua)
-
-```lua
-		c:SetCardTarget(tc)
-		e:SetLabelObject(tc)
-		c:ResetFlagEffect(35371948)
-		tc:ResetFlagEffect(35371948)
-		local fid=c:GetFieldID()
 ```

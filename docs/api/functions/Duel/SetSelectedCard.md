@@ -16,24 +16,26 @@ Sets the core must-select list to a Card or all cards in a Group for later selec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5002`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5006`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **23** indexed script(s).
+- Detected in **25** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SetSelectedCard) with `Duel.SetSelectedCard`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 2 |
 | [Azure Ocean Dragon Lord - Neo-Daedalus Rage](/examples/cards/41570943) | `41570943` | [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua) | 2 |
+| [Codaedalus](/examples/cards/95627840) | `95627840` | [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua) | 2 |
 | [Meteoroa Drytron](/examples/cards/24166324) | `24166324` | [Scripts/c24166324.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24166324.lua) | 1 |
 | [Pere-Zenet Em Heru](/examples/cards/46273941) | `46273941` | [Scripts/c46273941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46273941.lua) | 1 |
-| [Am Duazenet](/examples/cards/45151304) | `45151304` | [Scripts/c45151304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45151304.lua) | 1 |
+| [Amduat Zenet](/examples/cards/45151304) | `45151304` | [Scripts/c45151304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45151304.lua) | 1 |
 | Meteonis Drytron | `22398665` | [Scripts/c22398665.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22398665.lua) | 1 |
 | Theia, the Primal Being | `85687952` | [Scripts/c85687952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85687952.lua) | 1 |
+| Reinzwurm Conquest | `84788710` | [Scripts/c84788710.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84788710.lua) | 1 |
 | Megalith Phuloch | `8805651` | [Scripts/c8805651.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8805651.lua) | 1 |
 | Machina Ruinforce | `46033517` | [Scripts/c46033517.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46033517.lua) | 2 |
 | Subterror Nemesis Warrior | `16719140` | [Scripts/c16719140.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16719140.lua) | 1 |
@@ -49,7 +51,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Adamancipator Relief | `9341993` | [Scripts/c9341993.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9341993.lua) | 1 |
 | Ten Thousand Dragon | `10000` | [Scripts/c10000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000.lua) | 1 |
 | Duck Fighter | `54813225` | [Scripts/c54813225.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54813225.lua) | 1 |
-| Emperor Tanuki's Critter Count | `20560620` | [Scripts/c20560620.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20560620.lua) | 1 |
+| ...and 1 more |  |  |  |
 
 ## Script Examples
 
@@ -77,14 +79,14 @@ Source: [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 			end
 ```
 
-### Meteoroa Drytron (`24166324`)
+### Codaedalus (`95627840`)
 
-Source: [Scripts/c24166324.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24166324.lua)
+Source: [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua)
 
 ```lua
-function s.RitualCheckGreater(g,c,atk)
-	if atk==0 then return false end
-	Duel.SetSelectedCard(g)
-	return g:CheckWithSumGreater(aux.GetCappedAttack,atk)
-end
+				local fg=Duel.GetMustMaterial(tp,EFFECT_MUST_BE_LMATERIAL)
+				if fg:IsExists(aux.MustMaterialCounterFilter,1,nil,mg) then return false end
+				Duel.SetSelectedCard(fg)
+				return mg:CheckSubGroup(s.LCheckGoal,minc,maxc,tp,c,gf,lmat)
+			end
 ```

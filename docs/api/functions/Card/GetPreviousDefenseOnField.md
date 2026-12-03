@@ -20,7 +20,7 @@ Returns the DEF value c had while it was previously on the field.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3505`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3508`
 
 ## Used By
 

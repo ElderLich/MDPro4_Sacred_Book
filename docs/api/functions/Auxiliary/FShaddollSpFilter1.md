@@ -26,7 +26,7 @@ Checks whether c can be paired with another valid Shaddoll Fusion Material from 
 
 ## Source
 
-- `Utilities/procedure.lua:1363`
+- `Utilities/procedure.lua:1358`
 
 ## Used By
 

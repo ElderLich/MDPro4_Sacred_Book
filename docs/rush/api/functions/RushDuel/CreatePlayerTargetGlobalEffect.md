@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:123`
+`Rush/Utilities/RDBase.lua:136`
 
 ```lua
 function RushDuel.CreatePlayerTargetGlobalEffect(code, value)

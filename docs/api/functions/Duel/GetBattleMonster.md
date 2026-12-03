@@ -22,7 +22,7 @@ Each return can be nil if there is no attacker or attack target for that control
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4959`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4963`
 
 ## Guided Examples
 
@@ -34,11 +34,12 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **56** indexed script(s).
+- Detected in **58** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetBattleMonster) with `Duel.GetBattleMonster`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| Amazoness Spellcaster - Forbidden Spell Dance | `70612015` | [Scripts/c70612015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70612015.lua) | 2 |
 | Sea Stealth Attack | `19089195` | [Scripts/c19089195.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19089195.lua) | 1 |
 | Dual Avatar - Manifested A-Un | `28798938` | [Scripts/c28798938.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28798938.lua) | 2 |
 | Sangen Furo | `55484152` | [Scripts/c55484152.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55484152.lua) | 1 |
@@ -56,16 +57,27 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Heroic Champion - Jarngreipr | `23848752` | [Scripts/c23848752.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23848752.lua) | 2 |
 | Fighting Flame Sword | `35697544` | [Scripts/c35697544.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35697544.lua) | 1 |
 | Tilting Entrainment | `77855162` | [Scripts/c77855162.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77855162.lua) | 1 |
+| Amazoness Fighter - Instant Kill Dance | `44618916` | [Scripts/c44618916.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44618916.lua) | 1 |
 | Mementotlan Fracture Dance | `43215738` | [Scripts/c43215738.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43215738.lua) | 1 |
 | Performapal Ladyange | `58938528` | [Scripts/c58938528.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58938528.lua) | 2 |
 | Sunvine Gardna | `28168762` | [Scripts/c28168762.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28168762.lua) | 1 |
 | Swordsoul Auspice Chunjun | `29884951` | [Scripts/c29884951.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29884951.lua) | 3 |
 | Lyrilusc - Phantom Feathers | `8243121` | [Scripts/c8243121.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8243121.lua) | 3 |
-| Piercing the Darkness | `21862633` | [Scripts/c21862633.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21862633.lua) | 2 |
-| Lyrilusc - Promenade Thrush | `19369609` | [Scripts/c19369609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19369609.lua) | 2 |
-| ...and 32 more |  |  |  |
+| ...and 34 more |  |  |  |
 
 ## Script Examples
+
+### Amazoness Spellcaster - Forbidden Spell Dance (`70612015`)
+
+Source: [Scripts/c70612015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70612015.lua)
+
+```lua
+end
+function s.atkcon(e,tp,eg,ep,ev,re,r,rp)
+	local a,d=Duel.GetBattleMonster(tp)
+	return a and d and a:IsSetCard(0x4) and a:IsFaceup()
+end
+```
 
 ### Sea Stealth Attack (`19089195`)
 
@@ -89,16 +101,4 @@ function c28798938.atkcon(e)
 	local a=Duel.GetBattleMonster(tp)
 	return Duel.GetCurrentPhase()==PHASE_DAMAGE_CAL and a and a:IsSetCard(0x14f)
 end
-```
-
-### Sangen Furo (`55484152`)
-
-Source: [Scripts/c55484152.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55484152.lua)
-
-```lua
-end
-function s.spcon(e,tp,eg,ep,ev,re,r,rp)
-	local a=Duel.GetBattleMonster(tp)
-	return a and (a:IsLocation(LOCATION_MZONE) and a:IsRace(RACE_DRAGON) and a:IsAttribute(ATTRIBUTE_FIRE)
-		or not a:IsLocation(LOCATION_MZONE) and a:IsPreviousControler(tp)
 ```

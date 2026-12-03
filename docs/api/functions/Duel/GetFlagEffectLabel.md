@@ -39,18 +39,19 @@ If no marker exists, this returns nil. If several matching markers exist, the lo
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4857`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4861`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **6** indexed script(s).
+- Detected in **7** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetFlagEffectLabel) with `Duel.GetFlagEffectLabel`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| Trirealm Rift Judgment | `65195679` | [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua) | 2 |
+| Trirealm Rift Verdict | `65195679` | [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua) | 2 |
+| Power of the Duelist | `71599345` | [Scripts/c71599345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71599345.lua) | 2 |
 | Mayakashi Mayhem | `41867019` | [Scripts/c41867019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41867019.lua) | 2 |
 | You and A.I. | `32056070` | [Scripts/c32056070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32056070.lua) | 1 |
 | Cairngorgon, Antiluminescent Knight | `21501505` | [Scripts/c21501505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21501505.lua) | 1 |
@@ -59,7 +60,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 
 ## Script Examples
 
-### Trirealm Rift Judgment (`65195679`)
+### Trirealm Rift Verdict (`65195679`)
 
 Source: [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua)
 
@@ -69,6 +70,18 @@ function s.spfilter(c,e,tp,ec,ft)
 	return c:IsFacedown() and c:IsSetCard(0x1ed) and c:IsAttribute(ec:GetAttribute()) and not c:IsAttribute(Duel.GetFlagEffectLabel(tp,id))
 		and (c:IsAbleToHand() or (ft>0 and c:IsCanBeSpecialSummoned(e,0,tp,false,false)))
 end
+```
+
+### Power of the Duelist (`71599345`)
+
+Source: [Scripts/c71599345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71599345.lua)
+
+```lua
+		local loc,attr=Duel.GetChainInfo(ev,CHAININFO_TRIGGERING_LOCATION,CHAININFO_TRIGGERING_ATTRIBUTE)
+		if (loc&LOCATION_MZONE+LOCATION_GRAVE)~=0 then
+			local label=Duel.GetFlagEffectLabel(rp,id)
+			if label then
+				Duel.SetFlagEffectLabel(rp,id,label|attr)
 ```
 
 ### Mayakashi Mayhem (`41867019`)
@@ -81,16 +94,4 @@ Source: [Scripts/c41867019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 		local flag=Duel.GetFlagEffectLabel(tp,41867019)
 		local b1=Duel.IsPlayerCanDraw(tp,1) and bit.band(flag,0x1)==0
 		local b2=Duel.IsExistingMatchingCard(c41867019.setfilter,tp,LOCATION_DECK,0,1,nil) and bit.band(flag,0x2)==0
-```
-
-### You and A.I. (`32056070`)
-
-Source: [Scripts/c32056070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32056070.lua)
-
-```lua
-	local b3=Duel.GetLocationCount(tp,LOCATION_MZONE)>0
-		and Duel.IsPlayerCanSpecialSummonMonster(tp,11738490,0,TYPES_TOKEN_MONSTER,0,0,1,RACE_CYBERSE,ATTRIBUTE_DARK)
-	local used=Duel.GetFlagEffectLabel(tp,32056070)
-	if used==nil then
-		used=0
 ```

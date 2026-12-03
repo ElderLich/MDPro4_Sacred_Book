@@ -22,7 +22,7 @@ The core rejects this during the Damage Step, yields while the summon is process
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4868`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4872`
 
 ## Guided Examples
 
@@ -34,7 +34,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **32** indexed script(s).
+- Detected in **33** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.XyzSummon) with `Duel.XyzSummon`.
 
 | Card | ID | Script | Detected Calls |
@@ -43,10 +43,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [Bujinki Ahashima](/examples/cards/71095768) | `71095768` | [Scripts/c71095768.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71095768.lua) | 1 |
 | Supreme King Dragon Lightwurm | `41908872` | [Scripts/c41908872.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41908872.lua) | 1 |
 | Gagaga Girl - Cell Phone Subtraction | `48393693` | [Scripts/c48393693.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48393693.lua) | 1 |
+| Primrose the Rikka Fairy Duo | `42651293` | [Scripts/c42651293.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42651293.lua) | 1 |
 | Salamangreat Zebroid X | `44161893` | [Scripts/c44161893.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44161893.lua) | 1 |
 | Fire King Sanctuary | `65305978` | [Scripts/c65305978.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65305978.lua) | 1 |
 | Chronomaly Esperanza Glyph | `50797682` | [Scripts/c50797682.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50797682.lua) | 1 |
-| Raise Moon Wings Rapi | `47828069` | [Scripts/c47828069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47828069.lua) | 1 |
+| Lapi, the Wings of Raise Moon | `47828069` | [Scripts/c47828069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47828069.lua) | 1 |
 | Numbers Last Hope | `4606229` | [Scripts/c4606229.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4606229.lua) | 1 |
 | Mathmech Superfactorial | `87804365` | [Scripts/c87804365.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87804365.lua) | 1 |
 | Gazer Shark | `23536866` | [Scripts/c23536866.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23536866.lua) | 1 |
@@ -57,13 +58,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Exosister Returnia | `197042` | [Scripts/c197042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c197042.lua) | 1 |
 | Reincarnation Unveiling Mail | `68663427` | [Scripts/c68663427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68663427.lua) | 1 |
 | Artifacts Unleashed | `56611470` | [Scripts/c56611470.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56611470.lua) | 1 |
-| Hublot the Dark Directory of Death | `29081251` | [Scripts/c29081251.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29081251.lua) | 1 |
+| Hubrow, Founder of the Ominous Observers | `29081251` | [Scripts/c29081251.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29081251.lua) | 1 |
 | The Phantom Knights of Umbrage Veil | `85257384` | [Scripts/c85257384.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85257384.lua) | 1 |
 | Full-Armored Xyz | `39733924` | [Scripts/c39733924.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39733924.lua) | 1 |
 | Here There Be Dragons | `4575541` | [Scripts/c4575541.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4575541.lua) | 1 |
 | Pendulum Xyz | `46005939` | [Scripts/c46005939.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46005939.lua) | 1 |
-| K9-ØØ Lupis | `91025875` | [Scripts/c91025875.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91025875.lua) | 1 |
-| ...and 8 more |  |  |  |
+| ...and 9 more |  |  |  |
 
 ## Script Examples
 

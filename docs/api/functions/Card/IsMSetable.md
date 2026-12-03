@@ -25,13 +25,13 @@ ignore_count skips the Normal Summon/Set count check. e checks Set legality for 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3635`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3638`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **16** indexed script(s).
+- Detected in **17** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsMSetable) with `Card.IsMSetable`.
 
 | Card | ID | Script | Detected Calls |
@@ -41,6 +41,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Clown Crew Biancaviso | `82159583` | [Scripts/c82159583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82159583.lua) | 2 |
 | Doodle Beast - Tyranno | `67725394` | [Scripts/c67725394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67725394.lua) | 2 |
 | Bahalutiya, the Grand Radiance | `53318263` | [Scripts/c53318263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53318263.lua) | 2 |
+| Spell Card "Enemy Controller" | `49122098` | [Scripts/c49122098.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49122098.lua) | 2 |
 | Fairy Tale Tails | `91957038` | [Scripts/c91957038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91957038.lua) | 1 |
 | Tessera the Primal Squire | `67584223` | [Scripts/c67584223.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67584223.lua) | 2 |
 | Samsara Dragon | `33750025` | [Scripts/c33750025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33750025.lua) | 2 |

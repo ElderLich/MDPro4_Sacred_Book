@@ -23,7 +23,7 @@ Final group check for Xyz Summons that may use EFFECT_DOUBLE_XMATERIAL. It valid
 
 ## Source
 
-- `Utilities/procedure.lua:540`
+- `Utilities/procedure.lua:535`
 
 ## Used By
 

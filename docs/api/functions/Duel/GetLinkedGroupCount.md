@@ -22,7 +22,7 @@ Returns the number of cards linked to player-relative locations s and o.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4941`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4945`
 
 ## Guided Examples
 

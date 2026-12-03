@@ -20,7 +20,7 @@ Returns c's current base ATK, with unknown or negative ATK reported as 0.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3492`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3495`
 
 ## Guided Examples
 
@@ -32,7 +32,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **327** indexed script(s).
+- Detected in **332** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetBaseAttack) with `Card.GetBaseAttack`.
 
 | Card | ID | Script | Detected Calls |
@@ -51,17 +51,17 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | World Legacy Collapse | `36197902` | [Scripts/c36197902.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36197902.lua) | 2 |
 | Salamangreat Sanctuary | `1295111` | [Scripts/c1295111.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1295111.lua) | 2 |
 | Earthbound Servant Geo Gremlina | `33202303` | [Scripts/c33202303.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33202303.lua) | 4 |
+| Bunnillin Soft | `4104784` | [Scripts/c4104784.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4104784.lua) | 1 |
 | Soul of the Supreme Celestial King | `76840111` | [Scripts/c76840111.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76840111.lua) | 1 |
 | Argostars - Giantslaying | `30964246` | [Scripts/c30964246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30964246.lua) | 1 |
 | Shichi-Go-San | `11035075` | [Scripts/c11035075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11035075.lua) | 1 |
 | Brilliant Fusion | `7394770` | [Scripts/c7394770.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7394770.lua) | 1 |
 | Keel, Shipwright Fur Hire | `66736884` | [Scripts/c66736884.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66736884.lua) | 1 |
 | Destiny HERO - Dreadnought Master | `54641720` | [Scripts/c54641720.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54641720.lua) | 1 |
+| Marincess Truth Heart | `66338401` | [Scripts/c66338401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66338401.lua) | 1 |
 | Blackwing - Aurora the Northern Lights | `4068622` | [Scripts/c4068622.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4068622.lua) | 1 |
 | Ghost Mourner &amp; Moonlit Chill | `52038441` | [Scripts/c52038441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52038441.lua) | 1 |
-| Mythical Beast Master Cerberus | `53842431` | [Scripts/c53842431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53842431.lua) | 1 |
-| Junk Speeder | `77075360` | [Scripts/c77075360.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77075360.lua) | 1 |
-| ...and 303 more |  |  |  |
+| ...and 308 more |  |  |  |
 
 ## Script Examples
 

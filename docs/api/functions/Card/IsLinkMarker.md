@@ -21,7 +21,7 @@ Checks whether c has Link Marker direction dir.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3469`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3472`
 
 ## Used By
 

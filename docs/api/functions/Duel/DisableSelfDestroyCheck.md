@@ -16,7 +16,7 @@ Sets whether the core's self-destruction check is disabled; omitting disable dis
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4913`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4917`
 
 ## Used By
 

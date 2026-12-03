@@ -21,26 +21,28 @@ Checks whether c has an effect matching filter.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3563`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3566`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **12** indexed script(s).
+- Detected in **14** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsEffectProperty) with `Card.IsEffectProperty`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Argostars - Giantslaying | `30964246` | [Scripts/c30964246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30964246.lua) | 1 |
+| Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |
 | Arcana Force EX - The Chaos Ruler | `12686296` | [Scripts/c12686296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12686296.lua) | 1 |
 | Desperado Barrel Dragon | `76728962` | [Scripts/c76728962.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76728962.lua) | 1 |
 | Armor Wizard Pazoo | `56779694` | [Scripts/c56779694.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56779694.lua) | 1 |
 | Heosvarog the Mechanical Dawn | `8963089` | [Scripts/c8963089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8963089.lua) | 1 |
 | Goddess of the Two Sides | `50915474` | [Scripts/c50915474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50915474.lua) | 1 |
-| Candelato, the Beast of Light | `8315896` | [Scripts/c8315896.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8315896.lua) | 1 |
+| Candelato, the Phantom Beast of Light | `8315896` | [Scripts/c8315896.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8315896.lua) | 1 |
 | Arcana Force XIX - The Sun | `39761418` | [Scripts/c39761418.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39761418.lua) | 2 |
 | Arcana Spread | `76302448` | [Scripts/c76302448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76302448.lua) | 2 |
+| Knight of Twin Swords | `13450581` | [Scripts/c13450581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13450581.lua) | 1 |
 | Arcana Reading | `11819473` | [Scripts/c11819473.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11819473.lua) | 1 |
 | Dimension Dice | `47292920` | [Scripts/c47292920.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47292920.lua) | 2 |
 | Diced Dice | `93078761` | [Scripts/c93078761.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93078761.lua) | 1 |
@@ -59,6 +61,18 @@ Source: [Scripts/c30964246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 			or bit.band(c:GetOriginalRace(),0x3fffffff)~=0
 ```
 
+### Super Critical (`51193716`)
+
+Source: [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua)
+
+```lua
+--filter: card with a dice rolling effect
+function s.thfilter(c)
+	return c:IsEffectProperty(aux.EffectCategoryFilter(CATEGORY_DICE)) and c:IsAbleToHand()
+end
+--activation effect processing
+```
+
 ### Arcana Force EX - The Chaos Ruler (`12686296`)
 
 Source: [Scripts/c12686296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12686296.lua)
@@ -69,16 +83,4 @@ function s.thfilter(c)
 	return c:IsEffectProperty(aux.EffectPropertyFilter(EFFECT_FLAG_COIN)) and c:IsAbleToHand()
 end
 function s.coinop(e,tp,eg,ep,ev,re,r,rp)
-```
-
-### Desperado Barrel Dragon (`76728962`)
-
-Source: [Scripts/c76728962.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76728962.lua)
-
-```lua
-end
-function c76728962.thfilter(c)
-	return c:IsEffectProperty(aux.EffectPropertyFilter(EFFECT_FLAG_COIN)) and c:IsType(TYPE_MONSTER) and c:IsLevelBelow(7) and c:IsAbleToHand()
-end
-function c76728962.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 ```

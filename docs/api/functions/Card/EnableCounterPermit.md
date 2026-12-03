@@ -20,7 +20,7 @@ If location is omitted, monsters default to LOCATION_MZONE and non-monsters defa
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3686`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3689`
 
 ## Guided Examples
 
@@ -32,7 +32,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **181** indexed script(s).
+- Detected in **182** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.EnableCounterPermit) with `Card.EnableCounterPermit`.
 
 | Card | ID | Script | Detected Calls |
@@ -61,7 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Performapal Turn Trooper | `220414` | [Scripts/c220414.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c220414.lua) | 1 |
 | Mythical Beast Master Cerberus | `53842431` | [Scripts/c53842431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53842431.lua) | 1 |
 | Mythical Beast Medusa | `54965929` | [Scripts/c54965929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54965929.lua) | 1 |
-| ...and 157 more |  |  |  |
+| ...and 158 more |  |  |  |
 
 ## Script Examples
 

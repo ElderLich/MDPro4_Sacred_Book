@@ -20,7 +20,7 @@ Returns the Group of cards that can be Tributed for a Normal Summon/Set of targe
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4980`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4984`
 
 ## Guided Examples
 

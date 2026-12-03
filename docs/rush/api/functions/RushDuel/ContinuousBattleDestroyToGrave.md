@@ -51,13 +51,14 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **6** indexed script(s).
+- Detected in **7** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.ContinuousBattleDestroyToGrave) with `RushDuel.ContinuousBattleDestroyToGrave`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Executie Prouty Frontiere | `120283033` | [Rush/Scripts/c120283033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120283033.lua) | 1 |
 | Elemental HERO Shining Flare Wingman | `120264000` | [Rush/Scripts/c120264000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264000.lua) | 1 |
+| Evil HERO Inferno Wing | `120311022` | [Rush/Scripts/c120311022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311022.lua) | 1 |
 | Red-Eyes Maxi-Flare Dragon \[L\] | `120274001` | [Rush/Scripts/c120274001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274001.lua) | 1 |
 | Elemental HERO Flame Wingman | `120263001` | [Rush/Scripts/c120263001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263001.lua) | 1 |
 | Goblin Attack Force | `120307025` | [Rush/Scripts/c120307025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120307025.lua) | 1 |
@@ -89,14 +90,14 @@ Source: [Rush/Scripts/c120264000.lua](https://github.com/ElderLich/MDPro4_Sacred
 	RD.AddContinuousEffect(c,e1,e2)
 ```
 
-### Red-Eyes Maxi-Flare Dragon [L] (`120274001`)
+### Evil HERO Inferno Wing (`120311022`)
 
-Source: [Rush/Scripts/c120274001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274001.lua)
+Source: [Rush/Scripts/c120311022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311022.lua)
 
 ```lua
-	c:RegisterEffect(e2)
+	c:RegisterEffect(e1)
 	--Damage
-	local e3=RD.ContinuousBattleDestroyToGrave(c,cm.damcon,cm.damop,false)
-	e3:SetType(EFFECT_TYPE_XMATERIAL+EFFECT_TYPE_CONTINUOUS)
-	c:RegisterEffect(e3)
+	local e2=RD.ContinuousBattleDestroyToGrave(c,nil,cm.damop)
+	--Continuous Effect
+	RD.AddContinuousEffect(c,e1,e2)
 ```

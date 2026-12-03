@@ -26,7 +26,7 @@ Returns the target function for Level-free Xyz Summon procedures; it chooses bet
 
 ## Source
 
-- `Utilities/procedure.lua:761`
+- `Utilities/procedure.lua:756`
 
 ## Used By
 

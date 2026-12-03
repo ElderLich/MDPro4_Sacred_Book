@@ -24,13 +24,13 @@ Valid dice results are integers from 1 to 6. Normal script use should keep count
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5037`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5041`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **61** indexed script(s).
+- Detected in **63** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.TossDice) with `Duel.TossDice`.
 
 | Card | ID | Script | Detected Calls |
@@ -38,10 +38,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Masterking Archfiend | `35606858` | [Scripts/c35606858.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35606858.lua) | 1 |
 | Reversal Box | `2606417` | [Scripts/c2606417.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2606417.lua) | 1 |
 | Hi-Speedroid Clear Wing Rider | `86154370` | [Scripts/c86154370.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86154370.lua) | 1 |
+| Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |
 | Re-dyce-cle | `85704698` | [Scripts/c85704698.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85704698.lua) | 1 |
 | Time Magic Hammer | `10960419` | [Scripts/c10960419.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10960419.lua) | 1 |
 | Astra Ghouls | `69170403` | [Scripts/c69170403.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69170403.lua) | 1 |
-| Evil Lord - Zorc | `73320394` | [Scripts/c73320394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73320394.lua) | 1 |
+| Dark Lord Zorc | `73320394` | [Scripts/c73320394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73320394.lua) | 1 |
 | Shateki | `5574510` | [Scripts/c5574510.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5574510.lua) | 1 |
 | Vaylantz Mad Marquess | `87897777` | [Scripts/c87897777.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87897777.lua) | 2 |
 | Graceful &amp; Skull Dice | `76630812` | [Scripts/c76630812.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76630812.lua) | 2 |
@@ -51,15 +52,14 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Morphtronic Telefon | `38082437` | [Scripts/c38082437.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38082437.lua) | 2 |
 | Speedroid Wheel | `12148078` | [Scripts/c12148078.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12148078.lua) | 1 |
 | Terrorking Archfiend | `35975813` | [Scripts/c35975813.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35975813.lua) | 1 |
-| Number 7: Lucky Straight | `82308875` | [Scripts/c82308875.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82308875.lua) | 1 |
 | Infernalqueen Archfiend | `8581705` | [Scripts/c8581705.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8581705.lua) | 1 |
+| Number 7: Lucky Straight | `82308875` | [Scripts/c82308875.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82308875.lua) | 1 |
 | Number 67: Pair-a-Dice Smasher | `35772782` | [Scripts/c35772782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35772782.lua) | 1 |
 | First Striker Advantage | `58995660` | [Scripts/c58995660.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58995660.lua) | 1 |
 | Musical Sumo Dice Games | `96637156` | [Scripts/c96637156.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96637156.lua) | 1 |
 | Number 85: Crazy Box | `42421606` | [Scripts/c42421606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42421606.lua) | 1 |
-| Roulette Spider | `36708764` | [Scripts/c36708764.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36708764.lua) | 1 |
-| Dice Dungeon | `11808215` | [Scripts/c11808215.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11808215.lua) | 1 |
-| ...and 37 more |  |  |  |
+| Knight of Twin Swords | `13450581` | [Scripts/c13450581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13450581.lua) | 1 |
+| ...and 39 more |  |  |  |
 
 ## Script Examples
 

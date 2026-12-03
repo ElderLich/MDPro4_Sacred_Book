@@ -25,7 +25,7 @@ Supported built-in activity types are ACTIVITY_SUMMON, ACTIVITY_NORMALSUMMON, AC
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5066`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5070`
 
 ## Guided Examples
 
@@ -38,13 +38,14 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **83** indexed script(s).
+- Detected in **84** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetActivityCount) with `Duel.GetActivityCount`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Rank-Up-Magic Astral Force | `45950291` | [Scripts/c45950291.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45950291.lua) | 1 |
 | Numeron Calling | `77402960` | [Scripts/c77402960.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77402960.lua) | 2 |
+| Lava Golem, Steelcage of the Sun God | `64740385` | [Scripts/c64740385.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64740385.lua) | 1 |
 | Junk Warrior Extreme | `16327715` | [Scripts/c16327715.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16327715.lua) | 1 |
 | Numeron Chaos Ritual | `41850466` | [Scripts/c41850466.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41850466.lua) | 2 |
 | Red-Eyes Fusion | `6172122` | [Scripts/c6172122.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6172122.lua) | 2 |
@@ -66,8 +67,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Nekroz of Sophia | `21105106` | [Scripts/c21105106.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21105106.lua) | 2 |
 | Born from Draconis | `96699830` | [Scripts/c96699830.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96699830.lua) | 1 |
 | Lava Golem | `102380` | [Scripts/c102380.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c102380.lua) | 1 |
-| Hi-Speedroid Kendama | `97007933` | [Scripts/c97007933.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97007933.lua) | 1 |
-| ...and 59 more |  |  |  |
+| ...and 60 more |  |  |  |
 
 ## Script Examples
 
@@ -95,9 +95,9 @@ end
 function c77402960.rmfilter(c,fid)
 ```
 
-### Junk Warrior Extreme (`16327715`)
+### Lava Golem, Steelcage of the Sun God (`64740385`)
 
-Source: [Scripts/c16327715.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16327715.lua)
+Source: [Scripts/c64740385.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64740385.lua)
 
 ```lua
 end

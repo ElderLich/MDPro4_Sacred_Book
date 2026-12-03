@@ -37,7 +37,7 @@ The optional count defaults to 1. With `oath_only=true`, the local binding spend
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:661`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:664`
 
 ## Guided Examples
 
@@ -52,13 +52,15 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **86** indexed script(s).
+- Detected in **88** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.UseCountLimit) with `Effect.UseCountLimit`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 1 |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 1 |
 | [Azure Ocean Dragon Lord - Neo-Daedalus Rage](/examples/cards/41570943) | `41570943` | [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua) | 1 |
+| [Codaedalus](/examples/cards/95627840) | `95627840` | [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua) | 1 |
 | [Ghostrick Renovation](/examples/cards/61818176) | `61818176` | [Scripts/c61818176.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61818176.lua) | 1 |
 | [Ursarctic Polari](/examples/cards/27693363) | `27693363` | [Scripts/c27693363.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27693363.lua) | 2 |
 | [Prank-Kids Weather Washer](/examples/cards/44509529) | `44509529` | [Scripts/c44509529.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44509529.lua) | 1 |
@@ -79,11 +81,21 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Triamid Dancer | `69529337` | [Scripts/c69529337.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c69529337.lua) | 1 |
 | Vernusylph of the Thawing Mountains | `9238125` | [Scripts/c9238125.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9238125.lua) | 1 |
 | Prank-Kids Dodo-Doodle-Doo | `17382973` | [Scripts/c17382973.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17382973.lua) | 1 |
-| Vernusylph of the Awakening Forests | `36745317` | [Scripts/c36745317.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36745317.lua) | 1 |
-| Witchcrafter Madame Verre | `21522601` | [Scripts/c21522601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21522601.lua) | 1 |
-| ...and 62 more |  |  |  |
+| ...and 64 more |  |  |  |
 
 ## Script Examples
+
+### Omega Vidolium the Power Patron of Heaven's End (`90917401`)
+
+Source: [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua)
+
+```lua
+		local te=tc:IsHasEffect(99311889,tp)
+		if te then
+			te:UseCountLimit(tp)
+			Duel.Remove(tc,POS_FACEUP,REASON_COST+REASON_REPLACE)
+		end
+```
 
 ### Levia-Dragoon - Daedalus (`78579058`)
 
@@ -107,16 +119,4 @@ Source: [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 				te:UseCountLimit(tp)
 			end
 		end
-```
-
-### Ghostrick Renovation (`61818176`)
-
-Source: [Scripts/c61818176.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61818176.lua)
-
-```lua
-			Duel.MoveToField(sc,tp,tp,LOCATION_FZONE,POS_FACEUP,true)
-			local te=sc:GetActivateEffect()
-			te:UseCountLimit(tp,1,true)
-			local tep=sc:GetControler()
-			local cost=te:GetCost()
 ```

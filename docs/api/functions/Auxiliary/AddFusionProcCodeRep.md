@@ -20,19 +20,20 @@ Registers a fixed-count Fusion Material procedure requiring cc monsters with car
 
 ## Source
 
-- `Utilities/procedure.lua:1239`
+- `Utilities/procedure.lua:1234`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **11** indexed script(s).
+- Detected in **12** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcCodeRep) with `Auxiliary.AddFusionProcCodeRep`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Blue-Eyes Alternative Ultimate Dragon | `43228023` | [Scripts/c43228023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43228023.lua) | 1 |
 | Neo Blue-Eyes Ultimate Dragon | `56532353` | [Scripts/c56532353.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56532353.lua) | 1 |
+| Blue-Eyes Ultimate Dragon, the God-Surpassing Servant | `91461780` | [Scripts/c91461780.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91461780.lua) | 1 |
 | Crimson Nova Trinity the Dark Cubic Lord | `72664875` | [Scripts/c72664875.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72664875.lua) | 1 |
 | Blue-Eyes Twin Burst Dragon | `2129638` | [Scripts/c2129638.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2129638.lua) | 1 |
 | Mokey Mokey King | `13803864` | [Scripts/c13803864.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13803864.lua) | 1 |
@@ -69,14 +70,14 @@ Source: [Scripts/c56532353.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	local e1=Effect.CreateEffect(c)
 ```
 
-### Crimson Nova Trinity the Dark Cubic Lord (`72664875`)
+### Blue-Eyes Ultimate Dragon, the God-Surpassing Servant (`91461780`)
 
-Source: [Scripts/c72664875.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72664875.lua)
+Source: [Scripts/c91461780.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91461780.lua)
 
 ```lua
 	--fusion material
 	c:EnableReviveLimit()
-	aux.AddFusionProcCodeRep(c,30270176,3,false,false)
-	--spsummon condition
-	local e0=Effect.CreateEffect(c)
+	aux.AddFusionProcCodeRep(c,89631139,3,true,true)
+	--indestructable
+	local e1=Effect.CreateEffect(c)
 ```

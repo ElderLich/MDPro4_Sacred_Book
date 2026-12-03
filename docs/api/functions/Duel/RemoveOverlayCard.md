@@ -26,7 +26,7 @@ s marks locations on player's own field and o marks locations on the opponent's 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5018`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5022`
 
 ## Guided Examples
 
@@ -50,9 +50,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Unbreakable Xyz Barrier | `96004535` | [Scripts/c96004535.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96004535.lua) | 1 |
 | Tally-ho! Springans | `9175957` | [Scripts/c9175957.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9175957.lua) | 1 |
 | Mansion of the Dreadful Dolls | `36890111` | [Scripts/c36890111.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36890111.lua) | 1 |
+| Xyz Force | `31398842` | [Scripts/c31398842.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31398842.lua) | 1 |
 | Baromet the Sacred Sheep Shrub | `62967433` | [Scripts/c62967433.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62967433.lua) | 1 |
 | Goblin Bikers Gone Bonkers | `46014517` | [Scripts/c46014517.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46014517.lua) | 2 |
-| Xyz Force | `31398842` | [Scripts/c31398842.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31398842.lua) | 1 |
 | Ryzeal Duo Drive | `7511613` | [Scripts/c7511613.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7511613.lua) | 1 |
 | Mikanko Shinbu - Noble Twins | `84550369` | [Scripts/c84550369.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84550369.lua) | 1 |
 | Xyz Poseidon Splash | `16938770` | [Scripts/c16938770.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16938770.lua) | 1 |

@@ -23,7 +23,7 @@ Fusion effect material filter; rejects materials immune to e and applies the opt
 
 ## Source
 
-- `Utilities/procedure.lua:1493`
+- `Utilities/procedure.lua:1488`
 
 ## Used By
 

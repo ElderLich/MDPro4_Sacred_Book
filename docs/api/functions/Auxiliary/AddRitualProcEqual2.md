@@ -27,7 +27,7 @@ Registers an exact-Level Ritual Summon procedure using Card.GetLevel and returns
 
 ## Source
 
-- `Utilities/procedure.lua:1922`
+- `Utilities/procedure.lua:1917`
 
 ## Guided Examples
 

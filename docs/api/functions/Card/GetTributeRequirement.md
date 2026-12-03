@@ -21,7 +21,7 @@ Returns the minimum and maximum Tribute counts for Normal Summoning c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3707`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3710`
 
 ## Guided Examples
 

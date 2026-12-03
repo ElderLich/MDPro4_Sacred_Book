@@ -17,13 +17,13 @@ Removes every card in g2 from g1. g1 is mutated unless it is read-only; g2 is no
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:930`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:935`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **89** indexed script(s).
+- Detected in **93** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.Sub) with `Group.Sub`.
 
 | Card | ID | Script | Detected Calls |
@@ -47,12 +47,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Berserkion the Electromagna Warrior | `42901635` | [Scripts/c42901635.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42901635.lua) | 1 |
 | Nebulus, Dragon Ruler of Mishaps | `94655777` | [Scripts/c94655777.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94655777.lua) | 1 |
 | Heavy Interlock | `20071842` | [Scripts/c20071842.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20071842.lua) | 1 |
+| Angelechy Opposition | `86457955` | [Scripts/c86457955.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86457955.lua) | 1 |
 | Gem-Knight Master Diamond Dispersion | `25342956` | [Scripts/c25342956.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25342956.lua) | 2 |
 | Number 4: Stealth Kragen | `67557908` | [Scripts/c67557908.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67557908.lua) | 1 |
 | ABC-Dragon Buster | `1561110` | [Scripts/c1561110.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1561110.lua) | 1 |
 | Magikey Maftea | `99426088` | [Scripts/c99426088.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99426088.lua) | 1 |
-| Metaltron XII, the True Dracombatant | `57761191` | [Scripts/c57761191.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57761191.lua) | 1 |
-| ...and 65 more |  |  |  |
+| ...and 69 more |  |  |  |
 
 ## Script Examples
 

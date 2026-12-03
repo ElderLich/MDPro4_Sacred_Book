@@ -47,7 +47,7 @@ This is still an ordinary selection, not an official Chain target selection. Use
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:914`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:919`
 
 ## Guided Examples
 
@@ -60,7 +60,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **241** indexed script(s).
+- Detected in **244** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.FilterSelect) with `Group.FilterSelect`.
 
 | Card | ID | Script | Detected Calls |
@@ -84,12 +84,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Amazement Administrator Arlekino | `94821366` | [Scripts/c94821366.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94821366.lua) | 1 |
 | Exosisters Magnifica | `59242457` | [Scripts/c59242457.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59242457.lua) | 1 |
 | R.B. Lambda Cannon | `81794107` | [Scripts/c81794107.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81794107.lua) | 1 |
+| Angelechy Opposition | `86457955` | [Scripts/c86457955.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86457955.lua) | 1 |
 | Hyperinvoked Aeon | `33166263` | [Scripts/c33166263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33166263.lua) | 1 |
+| Archidux, the Squid Sorcerer | `24902348` | [Scripts/c24902348.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24902348.lua) | 1 |
 | Psychic Arsenal | `16238373` | [Scripts/c16238373.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16238373.lua) | 1 |
 | Dragunity Arma Leyvaten | `63487632` | [Scripts/c63487632.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63487632.lua) | 1 |
-| Kewl Tune Remix | `88170262` | [Scripts/c88170262.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88170262.lua) | 1 |
-| Fydraulis Harmonia | `70088809` | [Scripts/c70088809.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70088809.lua) | 1 |
-| ...and 217 more |  |  |  |
+| ...and 220 more |  |  |  |
 
 ## Script Examples
 

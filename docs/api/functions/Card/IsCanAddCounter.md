@@ -25,7 +25,7 @@ When loc is 0, c must currently be face-up on the field. When loc is nonzero, th
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3690`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3693`
 
 ## Guided Examples
 
@@ -37,11 +37,12 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **82** indexed script(s).
+- Detected in **84** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsCanAddCounter) with `Card.IsCanAddCounter`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Cubic Bodhi](/examples/cards/68272637) | `68272637` | [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua) | 1 |
 | Limit Code | `86607583` | [Scripts/c86607583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86607583.lua) | 1 |
 | Servant of Endymion | `92559258` | [Scripts/c92559258.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92559258.lua) | 4 |
 | Mythical Beast Medusa | `54965929` | [Scripts/c54965929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54965929.lua) | 1 |
@@ -65,10 +66,21 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Borreload Savage Dragon | `27548199` | [Scripts/c27548199.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27548199.lua) | 1 |
 | Cosmic Horror Gangi'el | `51192573` | [Scripts/c51192573.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51192573.lua) | 3 |
 | Ice Master | `32750510` | [Scripts/c32750510.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32750510.lua) | 4 |
-| Blackwing - Auster the South Wind | `17465972` | [Scripts/c17465972.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17465972.lua) | 2 |
-| ...and 58 more |  |  |  |
+| ...and 60 more |  |  |  |
 
 ## Script Examples
+
+### Cubic Bodhi (`68272637`)
+
+Source: [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua)
+
+```lua
+end
+function s.ctfilter(c)
+	return c:IsFaceup() and c:IsCanAddCounter(0x1038,1)
+end
+function s.cttg(e,tp,eg,ep,ev,re,r,rp,chk)
+```
 
 ### Limit Code (`86607583`)
 
@@ -92,16 +104,4 @@ function c92559258.countertg2(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return c:IsCanAddCounter(0x1,1) end
 	local g=Duel.GetMatchingGroup(Card.IsCanAddCounter,tp,LOCATION_ONFIELD,0,c,0x1,1)
 	g:AddCard(c)
-```
-
-### Mythical Beast Medusa (`54965929`)
-
-Source: [Scripts/c54965929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54965929.lua)
-
-```lua
-		local tc=Duel.GetFirstTarget()
-		if tc:IsRelateToEffect(e) and Duel.SpecialSummon(tc,0,tp,tp,false,false,POS_FACEUP)~=0
-			and tc:IsCanAddCounter(0x1,1) then
-			tc:AddCounter(0x1,1)
-		end
 ```

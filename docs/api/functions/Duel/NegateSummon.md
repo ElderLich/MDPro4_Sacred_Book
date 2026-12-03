@@ -36,7 +36,7 @@ This is separate from Chain negation. It expects the Card or Group being Summone
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4932`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4936`
 
 ## Guided Examples
 
@@ -50,7 +50,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **51** indexed script(s).
+- Detected in **52** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.NegateSummon) with `Duel.NegateSummon`.
 
 | Card | ID | Script | Detected Calls |
@@ -60,6 +60,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Number C79: Battlin' Boxer General Kaiser | `10300821` | [Scripts/c10300821.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10300821.lua) | 1 |
 | Daedalus Maelstrom | `64233143` | [Scripts/c64233143.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64233143.lua) | 1 |
 | The Weather Painter Rainbow | `54178659` | [Scripts/c54178659.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54178659.lua) | 1 |
+| Heretic Eradicator | `30316053` | [Scripts/c30316053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30316053.lua) | 1 |
 | Cosmic Blazar Dragon | `21123811` | [Scripts/c21123811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21123811.lua) | 1 |
 | Axon Kicker Oracle | `33171768` | [Scripts/c33171768.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33171768.lua) | 1 |
 | Infernoid Flood | `34446231` | [Scripts/c34446231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34446231.lua) | 1 |
@@ -78,8 +79,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Primite Scream | `27556460` | [Scripts/c27556460.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27556460.lua) | 1 |
 | Seed-Spitting Saplings | `35263180` | [Scripts/c35263180.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35263180.lua) | 1 |
 | Bending Destiny | `94662235` | [Scripts/c94662235.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94662235.lua) | 1 |
-| Sauravis, the Ancient and Ascended | `4810828` | [Scripts/c4810828.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4810828.lua) | 1 |
-| ...and 27 more |  |  |  |
+| ...and 28 more |  |  |  |
 
 ## Script Examples
 

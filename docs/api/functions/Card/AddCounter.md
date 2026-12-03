@@ -24,7 +24,7 @@ The card must be affected by the resolving reason effect. The current reason pla
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3683`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3686`
 
 ## Guided Examples
 
@@ -36,12 +36,13 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **144** indexed script(s).
+- Detected in **146** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.AddCounter) with `Card.AddCounter`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Deftero Enneacraft - "alazoneIA"](/examples/cards/92171126) | `92171126` | [Scripts/c92171126.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92171126.lua) | 1 |
+| [Cubic Bodhi](/examples/cards/68272637) | `68272637` | [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua) | 1 |
 | [Enneacraft - Asta.PIXEA](/examples/cards/28454232) | `28454232` | [Scripts/c28454232.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28454232.lua) | 1 |
 | [Enneacraft - Archa.TAIL](/examples/cards/81237046) | `81237046` | [Scripts/c81237046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81237046.lua) | 1 |
 | [Enneacraft - Atil.SPIA](/examples/cards/71801447) | `71801447` | [Scripts/c71801447.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71801447.lua) | 1 |
@@ -64,8 +65,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Reversal Box | `2606417` | [Scripts/c2606417.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2606417.lua) | 1 |
 | Performapal Turn Trooper | `220414` | [Scripts/c220414.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c220414.lua) | 1 |
 | Cubic Mandala | `8837932` | [Scripts/c8837932.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8837932.lua) | 1 |
-| Mythical Beast Medusa | `54965929` | [Scripts/c54965929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54965929.lua) | 2 |
-| ...and 120 more |  |  |  |
+| ...and 122 more |  |  |  |
 
 ## Script Examples
 
@@ -81,21 +81,21 @@ end
 function s.thcost(e,tp,eg,ep,ev,re,r,rp,chk)
 ```
 
+### Cubic Bodhi (`68272637`)
+
+Source: [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua)
+
+```lua
+		Duel.HintSelection(g)
+		local tc=g:GetFirst()
+		if tc:AddCounter(0x1038,1) then
+			local e1=Effect.CreateEffect(c)
+			e1:SetType(EFFECT_TYPE_SINGLE)
+```
+
 ### Enneacraft - Asta.PIXEA (`28454232`)
 
 Source: [Scripts/c28454232.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28454232.lua)
-
-```lua
-function s.ctop(e,tp,eg,ep,ev,re,r,rp)
-	local c=e:GetHandler()
-	c:AddCounter(0x71,1)
-end
-function s.cfilter(c)
-```
-
-### Enneacraft - Archa.TAIL (`81237046`)
-
-Source: [Scripts/c81237046.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81237046.lua)
 
 ```lua
 function s.ctop(e,tp,eg,ep,ev,re,r,rp)

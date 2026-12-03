@@ -24,7 +24,7 @@ Nil setcode arguments are skipped. This uses the previous state recorded before 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3445`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3448`
 
 ## Guided Examples
 
@@ -36,13 +36,14 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **77** indexed script(s).
+- Detected in **78** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsPreviousSetCard) with `Card.IsPreviousSetCard`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [D/D/D/D Super-Dimensional Sovereign Emperor Zero Paradox](/examples/cards/97417863) | `97417863` | [Scripts/c97417863.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97417863.lua) | 1 |
 | Fossil Fusion | `59419719` | [Scripts/c59419719.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59419719.lua) | 1 |
+| Amazoness Swordmaster | `90139089` | [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua) | 1 |
 | Ursarctic Quint Charge | `15758127` | [Scripts/c15758127.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15758127.lua) | 1 |
 | Gem-Knight Master Diamond Dispersion | `25342956` | [Scripts/c25342956.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25342956.lua) | 1 |
 | Gunkan Sushipyard Seaside Supper Spot | `62200831` | [Scripts/c62200831.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62200831.lua) | 1 |
@@ -64,8 +65,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Icejade Manifestation | `72776252` | [Scripts/c72776252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72776252.lua) | 1 |
 | Alviss of the Nordic Alfar | `27024795` | [Scripts/c27024795.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27024795.lua) | 1 |
 | Centur-Ion Primera Primus | `8841431` | [Scripts/c8841431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8841431.lua) | 1 |
-| Mythical Institution | `94599451` | [Scripts/c94599451.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94599451.lua) | 1 |
-| ...and 53 more |  |  |  |
+| ...and 54 more |  |  |  |
 
 ## Script Examples
 
@@ -93,14 +93,14 @@ function c59419719.cfilter(c,tp)
 end
 ```
 
-### Ursarctic Quint Charge (`15758127`)
+### Amazoness Swordmaster (`90139089`)
 
-Source: [Scripts/c15758127.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15758127.lua)
+Source: [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua)
 
 ```lua
+	else
+		return bc:GetPreviousPosition()&POS_FACEUP>0 and bc:GetPreviousLocation()&LOCATION_MZONE==LOCATION_MZONE and bc:IsPreviousControler(tp)
+			and bc:GetPreviousTypeOnField()&TYPE_MONSTER==TYPE_MONSTER and bc:IsPreviousSetCard(0x4)
+	end
 end
-function c15758127.cfilter(c,tp)
-	return c:IsPreviousSetCard(0x163) and c:IsPreviousPosition(POS_FACEUP) and c:GetPreviousTypeOnField()&TYPE_SYNCHRO~=0 and c:GetPreviousControler()==tp
-end
-function c15758127.tdcon(e,tp,eg,ep,ev,re,r,rp)
 ```

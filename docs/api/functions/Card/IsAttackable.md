@@ -21,7 +21,7 @@ The card must be face-up Attack Position, or face-up Defense Position with EFFEC
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3653`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3656`
 
 ## Used By
 

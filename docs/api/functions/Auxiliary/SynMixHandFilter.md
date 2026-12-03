@@ -22,7 +22,7 @@ Returns true for a hand material that is being used because another card enables
 
 ## Source
 
-- `Utilities/procedure.lua:383`
+- `Utilities/procedure.lua:380`
 
 ## Used By
 

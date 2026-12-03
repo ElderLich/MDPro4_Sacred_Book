@@ -19,7 +19,7 @@ Both players must be valid and count must be at least 1. If count is larger than
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4893`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4897`
 
 ## Guided Examples
 

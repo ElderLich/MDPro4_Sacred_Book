@@ -19,7 +19,7 @@ Registers a Fusion Summon procedure on c that requires one material satisfying f
 
 ## Source
 
-- `Utilities/procedure.lua:1275`
+- `Utilities/procedure.lua:1270`
 
 ## Guided Examples
 
@@ -31,7 +31,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **143** indexed script(s).
+- Detected in **144** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddFusionProcFun2) with `Auxiliary.AddFusionProcFun2`.
 
 | Card | ID | Script | Detected Calls |
@@ -59,8 +59,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Invoked Baybarron | `70383419` | [Scripts/c70383419.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70383419.lua) | 1 |
 | Borreload Fatalflare Dragon | `84464389` | [Scripts/c84464389.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84464389.lua) | 1 |
 | Predaplant Chimerafflesia | `25586143` | [Scripts/c25586143.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25586143.lua) | 1 |
-| Dinomorphia Rexterm | `92798873` | [Scripts/c92798873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92798873.lua) | 1 |
-| ...and 119 more |  |  |  |
+| Diabellze, Heiress of the Winter Raven's Forest | `63928793` | [Scripts/c63928793.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63928793.lua) | 1 |
+| ...and 120 more |  |  |  |
 
 ## Script Examples
 

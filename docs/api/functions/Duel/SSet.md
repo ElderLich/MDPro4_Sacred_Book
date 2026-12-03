@@ -23,7 +23,7 @@ Makes player Set targets to target_player's Spell & Trap Zone. If targets is a G
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4871`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4875`
 
 ## Guided Examples
 
@@ -37,13 +37,14 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **364** indexed script(s).
+- Detected in **378** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SSet) with `Duel.SSet`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Artmage Non-Finito](/examples/cards/74631897) | `74631897` | [Scripts/c74631897.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74631897.lua) | 1 |
 | [Ashtraja Susanoo](/examples/cards/17020474) | `17020474` | [Scripts/c17020474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17020474.lua) | 2 |
+| [Illusion of the Winter Raven Witch](/examples/cards/31321471) | `31321471` | [Scripts/c31321471.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31321471.lua) | 1 |
 | [Albion the Branded Dragon](/examples/cards/87746184) | `87746184` | [Scripts/c87746184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87746184.lua) | 1 |
 | [Stars Align Above the Shrine](/examples/cards/15306543) | `15306543` | [Scripts/c15306543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15306543.lua) | 1 |
 | K9-EW Special Release Experiment | `26585784` | [Scripts/c26585784.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26585784.lua) | 1 |
@@ -65,8 +66,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Abyss Actor - Superstar | `25629622` | [Scripts/c25629622.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25629622.lua) | 1 |
 | Dark Spell Regeneration | `12930501` | [Scripts/c12930501.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12930501.lua) | 1 |
 | K9-LC Release Restraint | `27308231` | [Scripts/c27308231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27308231.lua) | 1 |
-| Loris, Lady of Lament | `50699850` | [Scripts/c50699850.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50699850.lua) | 1 |
-| ...and 340 more |  |  |  |
+| ...and 354 more |  |  |  |
 
 ## Script Examples
 
@@ -94,14 +94,14 @@ Source: [Scripts/c17020474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 		end
 ```
 
-### Albion the Branded Dragon (`87746184`)
+### Illusion of the Winter Raven Witch (`31321471`)
 
-Source: [Scripts/c87746184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87746184.lua)
+Source: [Scripts/c31321471.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31321471.lua)
 
 ```lua
-			Duel.ConfirmCards(1-tp,tc)
-		else
-			Duel.SSet(tp,tc)
-		end
-	end
+	local c=e:GetHandler()
+	if c:IsRelateToChain() and aux.NecroValleyFilter()(c)
+		and Duel.SSet(tp,c)~=0 then
+		local g=Duel.GetMatchingGroup(Card.IsAbleToHand,tp,0,LOCATION_ONFIELD,nil)
+		Duel.SendtoHand(g,nil,REASON_EFFECT)
 ```

@@ -20,7 +20,7 @@ Returns the Equip Cards currently equipped to c as a Group.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3572`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3575`
 
 ## Guided Examples
 

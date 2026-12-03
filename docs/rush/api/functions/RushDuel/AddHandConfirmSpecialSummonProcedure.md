@@ -48,13 +48,14 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **13** indexed script(s).
+- Detected in **14** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddHandConfirmSpecialSummonProcedure) with `RushDuel.AddHandConfirmSpecialSummonProcedure`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Uranulycoris the Planetairy | `120293047` | [Rush/Scripts/c120293047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293047.lua) | 1 |
 | Kaien the Molten Martial Machine | `120294032` | [Rush/Scripts/c120294032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294032.lua) | 1 |
+| Pluamone the Planetairy | `120311010` | [Rush/Scripts/c120311010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311010.lua) | 1 |
 | Grace Princess Mari | `120287019` | [Rush/Scripts/c120287019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287019.lua) | 1 |
 | Prey Archfiend | `120304034` | [Rush/Scripts/c120304034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304034.lua) | 1 |
 | Grace Princess Kaori | `120287018` | [Rush/Scripts/c120287018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287018.lua) | 1 |
@@ -93,14 +94,14 @@ function cm.initial_effect(c)
 	local e1=Effect.CreateEffect(c)
 ```
 
-### Grace Princess Mari (`120287019`)
+### Pluamone the Planetairy (`120311010`)
 
-Source: [Rush/Scripts/c120287019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287019.lua)
+Source: [Rush/Scripts/c120311010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311010.lua)
 
 ```lua
 	RD.AddCodeList(c,list)
 	--Special Summon Procedure
 	RD.AddHandConfirmSpecialSummonProcedure(c,aux.Stringid(m,0),cm.spconfilter)
-	--Atk Up
-	local e1=Effect.CreateEffect(c)
+	--Fusion Summon
+	local e1=RD.CreateFusionEffect(c,nil,cm.spfilter)
 ```

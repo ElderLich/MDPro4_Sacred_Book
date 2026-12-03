@@ -72,7 +72,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **100** indexed script(s).
+- Detected in **102** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CreateRaceCannotAttackEffect) with `RushDuel.CreateRaceCannotAttackEffect`.
 
 | Card | ID | Script | Detected Calls |
@@ -101,7 +101,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Legendary Saber | `120238010` | [Rush/Scripts/c120238010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238010.lua) | 1 |
 | Accel Wonder Dark | `120285005` | [Rush/Scripts/c120285005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285005.lua) | 1 |
 | Evil Star Beacon | `120155041` | [Rush/Scripts/c120155041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120155041.lua) | 1 |
-| ...and 76 more |  |  |  |
+| ...and 78 more |  |  |  |
 
 ## Script Examples
 

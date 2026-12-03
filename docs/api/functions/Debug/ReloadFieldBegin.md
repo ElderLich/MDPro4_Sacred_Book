@@ -17,7 +17,7 @@ Clears the duel and starts a field reload with duel option flag and optional rul
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:209`
+- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:212`
 
 ## Used By
 

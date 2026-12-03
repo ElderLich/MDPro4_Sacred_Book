@@ -17,7 +17,7 @@ Changes the target player recorded for Chain Link count.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4925`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4929`
 
 ## Guided Examples
 

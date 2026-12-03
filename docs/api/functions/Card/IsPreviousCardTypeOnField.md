@@ -21,13 +21,13 @@ Returns true if at least one requested TYPE_* bit is present in the previous on-
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3535`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3538`
 
 ## Guided Examples
 
 Learn how to use this function in context:
 
-- [Applying The Latest Engine And Script Changes](/learn/engine-updates)
+- [Applying the October 2026 Engine and Script Changes](/learn/engine-updates)
 
 ## Used By
 

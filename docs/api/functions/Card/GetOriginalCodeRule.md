@@ -22,7 +22,7 @@ Double-code cards return two codes: the printed original code and the second rul
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3438`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3441`
 
 ## Guided Examples
 
@@ -34,7 +34,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **48** indexed script(s).
+- Detected in **50** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetOriginalCodeRule) with `Card.GetOriginalCodeRule`.
 
 | Card | ID | Script | Detected Calls |
@@ -53,6 +53,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Rokket Recharger | `5969957` | [Scripts/c5969957.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5969957.lua) | 1 |
 | The Kaiju Files | `11163040` | [Scripts/c11163040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11163040.lua) | 2 |
 | Steel-Stringed Sacrifice | `7166709` | [Scripts/c7166709.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7166709.lua) | 1 |
+| The League of Uniform Nomenclature Strikes | `29265962` | [Scripts/c29265962.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29265962.lua) | 2 |
 | War Rock Meteoragon | `10497636` | [Scripts/c10497636.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10497636.lua) | 2 |
 | Nephthys, the Sacred Preserver | `50669347` | [Scripts/c50669347.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50669347.lua) | 1 |
 | Supreme King Dragon Starving Venom | `43387895` | [Scripts/c43387895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43387895.lua) | 1 |
@@ -62,8 +63,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Dark Magic Talisman | `71440209` | [Scripts/c71440209.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71440209.lua) | 1 |
 | Number 8: Heraldic King Genom-Heritage | `47387961` | [Scripts/c47387961.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47387961.lua) | 1 |
 | Fist of Fate | `79868386` | [Scripts/c79868386.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79868386.lua) | 2 |
-| Harpie Lady Elegance | `65664792` | [Scripts/c65664792.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65664792.lua) | 3 |
-| ...and 24 more |  |  |  |
+| ...and 26 more |  |  |  |
 
 ## Script Examples
 

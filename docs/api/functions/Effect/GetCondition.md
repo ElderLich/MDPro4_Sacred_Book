@@ -20,7 +20,7 @@ Returns e's condition callback, or nil when no condition is set.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:641`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:644`
 
 ## Used By
 

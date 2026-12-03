@@ -20,17 +20,18 @@ Returns e's category bitmask.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:637`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:640`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **12** indexed script(s).
+- Detected in **13** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Effect.GetCategory) with `Effect.GetCategory`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 2 |
 | [Shooting Majestic Star Dragon](/examples/cards/40939228) | `40939228` | [Scripts/c40939228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40939228.lua) | 2 |
 | [W:P Fancy Ball](/examples/cards/4993187) | `4993187` | [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua) | 2 |
 | Darklord Uprising | `54527349` | [Scripts/c54527349.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54527349.lua) | 1 |
@@ -45,6 +46,18 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Recette de Poisson (Fish Recipe) | `87778106` | [Scripts/c87778106.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87778106.lua) | 1 |
 
 ## Script Examples
+
+### Omega Vidolium the Power Patron of Heaven's End (`90917401`)
+
+Source: [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua)
+
+```lua
+	end
+	if re:GetActivateLocation()==LOCATION_GRAVE then
+		e:SetCategory(e:GetCategory()|CATEGORY_GRAVE_ACTION)
+	else
+		e:SetCategory(e:GetCategory()&~CATEGORY_GRAVE_ACTION)
+```
 
 ### Shooting Majestic Star Dragon (`40939228`)
 
@@ -68,16 +81,4 @@ Source: [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/b
 		e:SetCategory(e:GetCategory()|CATEGORY_GRAVE_ACTION)
 	else
 		e:SetCategory(e:GetCategory()&~CATEGORY_GRAVE_ACTION)
-```
-
-### Darklord Uprising (`54527349`)
-
-Source: [Scripts/c54527349.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54527349.lua)
-
-```lua
-	end
-	Duel.SetOperationInfo(0,CATEGORY_SPECIAL_SUMMON,nil,1,tp,LOCATION_EXTRA)
-	local cat=e:GetCategory()
-	if e:IsHasType(EFFECT_TYPE_ACTIVATE) and label==100 and rec>0 then
-		e:SetCategory(bit.bor(cat,CATEGORY_RECOVER))
 ```

@@ -16,7 +16,7 @@ Checks whether the game is currently resolving a Chain or resolving an effect th
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5060`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5064`
 
 ## Used By
 
@@ -32,7 +32,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Awakening of the Sacred Beasts | `53701259` | [Scripts/c53701259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53701259.lua) | 2 |
 | Squeeze, the Full Moon of Raise Moon - JACKPOT! | `9484285` | [Scripts/c9484285.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9484285.lua) | 2 |
 | Odd-Eyes Pendulumgraph Dragon | `66425726` | [Scripts/c66425726.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66425726.lua) | 2 |
-| Raise Moon Starter Squeeze | `47605577` | [Scripts/c47605577.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47605577.lua) | 3 |
+| Squeeze, the New Moon of Raise Moon | `47605577` | [Scripts/c47605577.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47605577.lua) | 3 |
 | Guilt-Gripping Morganite | `61822419` | [Scripts/c61822419.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61822419.lua) | 1 |
 | Crystal Tree | `47408488` | [Scripts/c47408488.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47408488.lua) | 2 |
 | Ghost Sister &amp; Spooky Dogwood | `60643553` | [Scripts/c60643553.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60643553.lua) | 2 |

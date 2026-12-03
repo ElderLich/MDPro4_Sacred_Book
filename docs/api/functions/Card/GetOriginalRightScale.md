@@ -20,7 +20,7 @@ Returns c's printed right Pendulum Scale.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3467`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3470`
 
 ## Guided Examples
 

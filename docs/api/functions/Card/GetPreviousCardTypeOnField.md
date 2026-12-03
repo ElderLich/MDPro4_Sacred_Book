@@ -20,13 +20,13 @@ Returns the card-type bitmask saved in the previous on-field state, before the c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3498`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3501`
 
 ## Guided Examples
 
 Learn how to use this function in context:
 
-- [Applying The Latest Engine And Script Changes](/learn/engine-updates)
+- [Applying the October 2026 Engine and Script Changes](/learn/engine-updates)
 
 ## Used By
 

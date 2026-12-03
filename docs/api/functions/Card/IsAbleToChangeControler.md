@@ -20,7 +20,7 @@ Checks only whether c is free of EFFECT_CANNOT_CHANGE_CONTROL.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3681`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3684`
 
 ## Guided Examples
 
@@ -32,19 +32,20 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **88** indexed script(s).
+- Detected in **89** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsAbleToChangeControler) with `Card.IsAbleToChangeControler`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [D/D/D/D Super-Dimensional Sovereign Emperor Zero Paradox](/examples/cards/97417863) | `97417863` | [Scripts/c97417863.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97417863.lua) | 3 |
-| [Radiant Typhoon Varuroon, the Marine Eidolon](/examples/cards/39341885) | `39341885` | [Scripts/c39341885.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39341885.lua) | 2 |
+| Radiant Typhoon Varuroon, the Marine Eidolon | `39341885` | [Scripts/c39341885.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39341885.lua) | 2 |
 | Relinquished Fusion | `78063197` | [Scripts/c78063197.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78063197.lua) | 1 |
-| Meklord Astro Mekanikle | `63468625` | [Scripts/c63468625.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63468625.lua) | 1 |
 | Zoroa, the Magistus Verethragna | `37260677` | [Scripts/c37260677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37260677.lua) | 1 |
+| Meklord Astro Mekanikle | `63468625` | [Scripts/c63468625.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63468625.lua) | 1 |
 | Yummy★Redemption | `65853758` | [Scripts/c65853758.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65853758.lua) | 2 |
 | Cyberdark End Dragon | `37542782` | [Scripts/c37542782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37542782.lua) | 1 |
 | Millennium-Eyes Restrict | `41578483` | [Scripts/c41578483.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41578483.lua) | 1 |
+| Relinquished the Wicked Eye of Illusion | `63250533` | [Scripts/c63250533.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63250533.lua) | 1 |
 | Snake-Eyes Vengeance Dragon | `79415624` | [Scripts/c79415624.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79415624.lua) | 1 |
 | Immortal Phoenix Gearfried | `22091647` | [Scripts/c22091647.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22091647.lua) | 1 |
 | Allure Queen LV5 | `23756165` | [Scripts/c23756165.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23756165.lua) | 1 |
@@ -60,8 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Sky Striker Ace - Azalea Temperance | `56741506` | [Scripts/c56741506.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56741506.lua) | 1 |
 | Mikanko Spiritwalk | `53174748` | [Scripts/c53174748.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53174748.lua) | 1 |
 | Allure Queen LV3 | `87257460` | [Scripts/c87257460.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87257460.lua) | 1 |
-| Vylon Disigma | `39987164` | [Scripts/c39987164.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39987164.lua) | 1 |
-| ...and 64 more |  |  |  |
+| ...and 65 more |  |  |  |
 
 ## Script Examples
 

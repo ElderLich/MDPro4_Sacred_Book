@@ -21,13 +21,13 @@ Checks whether c's previous position included pos.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3661`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3664`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **445** indexed script(s).
+- Detected in **448** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsPreviousPosition) with `Card.IsPreviousPosition`.
 
 | Card | ID | Script | Detected Calls |
@@ -48,6 +48,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Dragon Master Magia | `12381100` | [Scripts/c12381100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12381100.lua) | 1 |
 | Ursarctic Quint Charge | `15758127` | [Scripts/c15758127.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15758127.lua) | 1 |
 | Abyss-steam | `63941169` | [Scripts/c63941169.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63941169.lua) | 1 |
+| Divine Anima Infinity the Omnific Cubic Supreme Lord | `5383983` | [Scripts/c5383983.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5383983.lua) | 1 |
 | Despia, Theater of the Branded | `99543666` | [Scripts/c99543666.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99543666.lua) | 1 |
 | Gunkan Sushipyard Seaside Supper Spot | `62200831` | [Scripts/c62200831.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62200831.lua) | 1 |
 | Angelechy Problem | `17782288` | [Scripts/c17782288.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17782288.lua) | 1 |
@@ -55,8 +56,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Miracle Synchro Fusion | `36484016` | [Scripts/c36484016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36484016.lua) | 1 |
 | Melffy Pinny | `34800281` | [Scripts/c34800281.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34800281.lua) | 1 |
 | World Legacy Collapse | `36197902` | [Scripts/c36197902.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36197902.lua) | 1 |
-| Salamangreat Raging Phoenix | `57134592` | [Scripts/c57134592.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57134592.lua) | 1 |
-| ...and 421 more |  |  |  |
+| ...and 424 more |  |  |  |
 
 ## Script Examples
 

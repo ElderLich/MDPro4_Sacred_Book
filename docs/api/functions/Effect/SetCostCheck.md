@@ -17,7 +17,7 @@ Sets e's cost-check flag to b.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:657`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:660`
 
 ## Used By
 

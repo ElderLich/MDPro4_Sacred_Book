@@ -52,12 +52,11 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **30** indexed script(s).
+- Detected in **31** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SelectAndSet) with `RushDuel.SelectAndSet`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| [The Black Witch Facing the Temple](/examples/rush-cards/120309048) | `120309048` | [Rush/Scripts/c120309048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309048.lua) | 1 |
 | [Magician's Sense](/examples/rush-cards/120246088) | `120246088` | [Rush/Scripts/c120246088.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246088.lua) | 1 |
 | Fusionic Defense | `120257064` | [Rush/Scripts/c120257064.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120257064.lua) | 1 |
 | Celeb Rose Rich Magicians | `120287040` | [Rush/Scripts/c120287040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287040.lua) | 1 |
@@ -68,8 +67,10 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Light-Calling Griffore | `120280008` | [Rush/Scripts/c120280008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120280008.lua) | 1 |
 | Shariel, the Novice Sushi Fairy | `120228028` | [Rush/Scripts/c120228028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228028.lua) | 1 |
 | Purple-Eyes Star Cat | `120235014` | [Rush/Scripts/c120235014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235014.lua) | 1 |
+| The Black Witch Facing the Temple | `120309048` | [Rush/Scripts/c120309048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309048.lua) | 1 |
 | Shield in the Right Hand | `120246048` | [Rush/Scripts/c120246048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120246048.lua) | 1 |
 | Yabume the Frost-Purifying Purebreed | `120298045` | [Rush/Scripts/c120298045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298045.lua) | 1 |
+| Strong-Armed Hitotsu-Me Giant | `120310027` | [Rush/Scripts/c120310027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310027.lua) | 1 |
 | Necromaid Doctor | `120294015` | [Rush/Scripts/c120294015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294015.lua) | 1 |
 | Astrobio Drake | `120235026` | [Rush/Scripts/c120235026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120235026.lua) | 1 |
 | Wooly Wonderland Planewe | `120208020` | [Rush/Scripts/c120208020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208020.lua) | 1 |
@@ -80,21 +81,9 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Winged Dragon of Chaos | `120280006` | [Rush/Scripts/c120280006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120280006.lua) | 1 |
 | Trap Mole | `120238039` | [Rush/Scripts/c120238039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238039.lua) | 1 |
 | Charging Remora | `120253018` | [Rush/Scripts/c120253018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253018.lua) | 1 |
-| Swordfish Vanguard Gaju | `120208022` | [Rush/Scripts/c120208022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208022.lua) | 1 |
-| ...and 6 more |  |  |  |
+| ...and 7 more |  |  |  |
 
 ## Script Examples
-
-### The Black Witch Facing the Temple (`120309048`)
-
-Source: [Rush/Scripts/c120309048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309048.lua)
-
-```lua
-end
-function cm.operation(e,tp,eg,ep,ev,re,r,rp)
-	RD.SelectAndSet(aux.NecroValleyFilter(cm.setfilter),tp,LOCATION_GRAVE,0,1,1,nil,e)
-end
-```
 
 ### Magician's Sense (`120246088`)
 
@@ -118,4 +107,16 @@ function cm.activate(e,tp,eg,ep,ev,re,r,rp)
 	if RD.SelectAndSet(aux.NecroValleyFilter(cm.setfilter),tp,LOCATION_GRAVE,0,1,1,nil,e)~=0 then
 		local filter=RD.Filter(cm.filter,tp)
 		RD.CanSelectAndDoAction(aux.Stringid(m,1),aux.Stringid(m,2),filter,tp,LOCATION_MZONE,0,1,1,nil,function(g)
+```
+
+### Celeb Rose Rich Magicians (`120287040`)
+
+Source: [Rush/Scripts/c120287040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287040.lua)
+
+```lua
+end
+function cm.operation(e,tp,eg,ep,ev,re,r,rp)
+	if RD.SelectAndSet(aux.NecroValleyFilter(cm.setfilter),tp,LOCATION_GRAVE,0,1,2,nil,e)~=0 then
+		RD.CanSelectAndDoAction(aux.Stringid(m,1),HINTMSG_DESTROY,cm.desfilter,tp,0,LOCATION_ONFIELD,1,1,nil,function(g)
+			Duel.BreakEffect()
 ```

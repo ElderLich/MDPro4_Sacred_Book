@@ -20,7 +20,7 @@ Checks whether chainc has already been negated.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5063`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5067`
 
 ## Used By
 

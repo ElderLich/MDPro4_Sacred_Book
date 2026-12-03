@@ -1,6 +1,6 @@
 # Auxiliary
 
-368 functions in the `Auxiliary` namespace.
+373 functions in the `Auxiliary` namespace.
 
 - [Auxiliary.AddBanishRedirect](AddBanishRedirect.md)
 - [Auxiliary.AddCodeList](AddCodeList.md)
@@ -277,6 +277,7 @@
 - [Auxiliary.RegisterMergedDelayedEvent_ToSingleCard](RegisterMergedDelayedEvent_ToSingleCard.md)
 - [Auxiliary.RegisterMergedDelayedEvent_ToSingleCard_AddOperation](RegisterMergedDelayedEvent_ToSingleCard_AddOperation.md)
 - [Auxiliary.RegisterMergedDelayedEvent_ToSingleCard_RaiseEvent](RegisterMergedDelayedEvent_ToSingleCard_RaiseEvent.md)
+- [Auxiliary.RegisterSynchroMaterialRequire](RegisterSynchroMaterialRequire.md)
 - [Auxiliary.ritlimit](ritlimit.md)
 - [Auxiliary.RitualCheck](RitualCheck.md)
 - [Auxiliary.RitualCheckAdditional](RitualCheckAdditional.md)
@@ -303,6 +304,10 @@
 - [Auxiliary.SpiritReturnTargetOptional](SpiritReturnTargetOptional.md)
 - [Auxiliary.Stringid](Stringid.md)
 - [Auxiliary.sumreg](sumreg.md)
+- [Auxiliary.SynchroRequireCheck](SynchroRequireCheck.md)
+- [Auxiliary.SynchroRequireMaterialLimit](SynchroRequireMaterialLimit.md)
+- [Auxiliary.SynchroRequireSummonLimit](SynchroRequireSummonLimit.md)
+- [Auxiliary.SynchroRequireTunerLimit](SynchroRequireTunerLimit.md)
 - [Auxiliary.SynCondition](SynCondition.md)
 - [Auxiliary.SynGroupCheckLevelAddition](SynGroupCheckLevelAddition.md)
 - [Auxiliary.synlimit](synlimit.md)

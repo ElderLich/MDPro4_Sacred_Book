@@ -53,7 +53,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **32** indexed script(s).
+- Detected in **34** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddSummonProcedureOne) with `RushDuel.AddSummonProcedureOne`.
 
 | Card | ID | Script | Detected Calls |
@@ -82,7 +82,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lostream Nereides | `120109068` | [Rush/Scripts/c120109068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109068.lua) | 1 |
 | Mordorne the Skullcrag Knight | `120298004` | [Rush/Scripts/c120298004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298004.lua) | 1 |
 | Mega Star Monarch Estrome | `120244019` | [Rush/Scripts/c120244019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120244019.lua) | 1 |
-| ...and 8 more |  |  |  |
+| ...and 10 more |  |  |  |
 
 ## Script Examples
 

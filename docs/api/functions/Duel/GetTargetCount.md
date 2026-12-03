@@ -25,7 +25,7 @@ Counts cards matching filter in the given field locations that can be used as ef
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4984`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4988`
 
 ## Used By
 
@@ -39,7 +39,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [D/D/D Alfred the Divine Sage King](/examples/cards/11852093) | `11852093` | [Scripts/c11852093.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11852093.lua) | 1 |
 | Amazement Administrator Arlekino | `94821366` | [Scripts/c94821366.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94821366.lua) | 1 |
 | Astrazma Urania | `18738846` | [Scripts/c18738846.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18738846.lua) | 1 |
-| Tauzenet Wadjet | `73490148` | [Scripts/c73490148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73490148.lua) | 1 |
+| Tau-Zenet Adjat | `73490148` | [Scripts/c73490148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73490148.lua) | 1 |
 | Gouki The Master Ogre | `30286474` | [Scripts/c30286474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30286474.lua) | 1 |
 | Exstellarknight Constellar Ptolemy Ω7 | `6195332` | [Scripts/c6195332.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6195332.lua) | 1 |
 | Sacred Noble Knight of King Custennin | `78876707` | [Scripts/c78876707.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78876707.lua) | 1 |

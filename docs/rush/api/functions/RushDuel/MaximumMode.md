@@ -22,7 +22,7 @@ Effect-condition callback: checks that the handler has EFFECT_MAXIMUM_MODE and a
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:133`
+`Rush/Utilities/RDMaximum.lua:183`
 
 ```lua
 function RushDuel.MaximumMode(e)

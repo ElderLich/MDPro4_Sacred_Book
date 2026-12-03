@@ -22,7 +22,7 @@ Lets player choose one of the allowed positions for c and returns the selected P
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5026`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5030`
 
 ## Guided Examples
 
@@ -34,17 +34,20 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **28** indexed script(s).
+- Detected in **31** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SelectPosition) with `Duel.SelectPosition`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Ehther the Heavenly Monarch](/examples/cards/96570609) | `96570609` | [Scripts/c96570609.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96570609.lua) | 1 |
 | Quick Summon | `10086952` | [Scripts/c10086952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10086952.lua) | 2 |
+| Ghostrick Garden | `91488070` | [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua) | 1 |
 | Mimighoul Maker | `13204145` | [Scripts/c13204145.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13204145.lua) | 1 |
 | Clown Crew Biancaviso | `82159583` | [Scripts/c82159583.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82159583.lua) | 1 |
 | Doodle Beast - Tyranno | `67725394` | [Scripts/c67725394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67725394.lua) | 1 |
+| Ghostrick Art | `27872075` | [Scripts/c27872075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27872075.lua) | 1 |
 | Bahalutiya, the Grand Radiance | `53318263` | [Scripts/c53318263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53318263.lua) | 1 |
+| Spell Card "Enemy Controller" | `49122098` | [Scripts/c49122098.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49122098.lua) | 1 |
 | Fairy Tale Tails | `91957038` | [Scripts/c91957038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91957038.lua) | 1 |
 | Subterror Final Battle | `74640994` | [Scripts/c74640994.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74640994.lua) | 1 |
 | Mimighoul Archfiend | `50415441` | [Scripts/c50415441.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50415441.lua) | 1 |
@@ -60,10 +63,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Eda the Sun Magician | `96352326` | [Scripts/c96352326.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96352326.lua) | 1 |
 | Proof of Pruflas | `85847157` | [Scripts/c85847157.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85847157.lua) | 1 |
 | The Hidden City | `5697558` | [Scripts/c5697558.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5697558.lua) | 2 |
-| Spell Card "Soul Exchange" | `15735108` | [Scripts/c15735108.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15735108.lua) | 1 |
-| Gemini Summoner | `19041767` | [Scripts/c19041767.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19041767.lua) | 1 |
-| Cry Havoc! | `39712330` | [Scripts/c39712330.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39712330.lua) | 1 |
-| ...and 4 more |  |  |  |
+| ...and 7 more |  |  |  |
 
 ## Script Examples
 
@@ -91,14 +91,14 @@ Source: [Scripts/c10086952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 		else Duel.MSet(tp,tc,true,ne) end
 ```
 
-### Mimighoul Maker (`13204145`)
+### Ghostrick Garden (`91488070`)
 
-Source: [Scripts/c13204145.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13204145.lua)
+Source: [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua)
 
 ```lua
-			Duel.ChangePosition(tc,POS_FACEUP_ATTACK)
-		else
-			local pos=Duel.SelectPosition(tp,tc,POS_FACEUP)
-			Duel.ChangePosition(tc,pos)
-		end
+		if not tc:IsPosition(POS_FACEUP_DEFENSE) then pos=POS_FACEUP_DEFENSE end
+		if tc:IsFaceup() and tc:IsCanTurnSet() then pos=pos|POS_FACEDOWN_DEFENSE end
+		Duel.ChangePosition(tc,Duel.SelectPosition(tp,tc,pos))
+	elseif op==2 then
+		local g=Duel.GetDecktopGroup(tp,1)
 ```

@@ -35,8 +35,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Duel Link Dragon, the Duel Dragon | `60025883` | [Scripts/c60025883.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60025883.lua) | 1 |
 | The Winged Dragon of Ra - Sphere Mode | `10000080` | [Scripts/c10000080.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000080.lua) | 1 |
 | Ultimaya Tzolkin | `1686814` | [Scripts/c1686814.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1686814.lua) | 1 |
-| Rokket Recharger | `5969957` | [Scripts/c5969957.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5969957.lua) | 1 |
 | Performapal Miss Director | `92932860` | [Scripts/c92932860.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92932860.lua) | 1 |
+| Rokket Recharger | `5969957` | [Scripts/c5969957.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5969957.lua) | 1 |
 | Princess Cologne | `75574498` | [Scripts/c75574498.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75574498.lua) | 1 |
 | Selene, Queen of the Master Magicians | `45819647` | [Scripts/c45819647.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45819647.lua) | 1 |
 | Appliancer Celtopus | `78225596` | [Scripts/c78225596.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78225596.lua) | 1 |

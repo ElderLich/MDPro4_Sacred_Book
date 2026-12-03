@@ -16,13 +16,13 @@ Registers a chain-limit callback that persists until the current chain ends.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4888`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4892`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **43** indexed script(s).
+- Detected in **44** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SetChainLimitTillChainEnd) with `Duel.SetChainLimitTillChainEnd`.
 
 | Card | ID | Script | Detected Calls |
@@ -43,15 +43,15 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Sweet Dreams, Nemleria | `44843954` | [Scripts/c44843954.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44843954.lua) | 2 |
 | Dragonroid | `9069157` | [Scripts/c9069157.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9069157.lua) | 2 |
 | Arcana Force V - The Hierophant | `3376703` | [Scripts/c3376703.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3376703.lua) | 2 |
-| Chaos End Ruler - Ruler of the Beginning and the End | `41424250` | [Scripts/c41424250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41424250.lua) | 1 |
+| Chaos End Ruler - Master of the Beginning and End | `41424250` | [Scripts/c41424250.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41424250.lua) | 1 |
+| Gilford the Lightning, the Warrior of Thunderbolts | `26633847` | [Scripts/c26633847.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26633847.lua) | 1 |
 | SolSolfachord Gracia | `91598270` | [Scripts/c91598270.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91598270.lua) | 2 |
 | Slifer the Sky Dragon | `10000020` | [Scripts/c10000020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000020.lua) | 1 |
 | GMX Lab #5 | `74378580` | [Scripts/c74378580.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74378580.lua) | 2 |
 | Stellarknight Delteros | `56638325` | [Scripts/c56638325.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56638325.lua) | 2 |
 | Theorealize Past Lull | `36709484` | [Scripts/c36709484.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36709484.lua) | 1 |
 | Tri-Brigade Arms Bucephalus II | `10019086` | [Scripts/c10019086.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10019086.lua) | 2 |
-| The Winged Dragon of Ra | `10000010` | [Scripts/c10000010.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000010.lua) | 1 |
-| ...and 19 more |  |  |  |
+| ...and 20 more |  |  |  |
 
 ## Script Examples
 

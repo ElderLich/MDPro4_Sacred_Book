@@ -20,13 +20,13 @@ Lets player choose one of the built-in coin-side options and returns the zero-ba
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5035`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5039`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **18** indexed script(s).
+- Detected in **19** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.AnnounceCoin) with `Duel.AnnounceCoin`.
 
 | Card | ID | Script | Detected Calls |
@@ -35,6 +35,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Dark Time Wizard | `40235813` | [Scripts/c40235813.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40235813.lua) | 1 |
 | Goddess of the Two Sides | `50915474` | [Scripts/c50915474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50915474.lua) | 1 |
 | VIP Whale | `14556954` | [Scripts/c14556954.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14556954.lua) | 1 |
+| Just Flip a Coin | `25024929` | [Scripts/c25024929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25024929.lua) | 1 |
 | Time Wizard of Tomorrow | `26273196` | [Scripts/c26273196.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26273196.lua) | 1 |
 | Prepare to Strike Back | `4483989` | [Scripts/c4483989.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4483989.lua) | 1 |
 | Lucky Chance | `96012004` | [Scripts/c96012004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96012004.lua) | 1 |

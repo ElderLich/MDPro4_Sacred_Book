@@ -21,7 +21,7 @@ The helper forwards sub and insf unchanged to Auxiliary.AddFusionProcMix.
 
 ## Source
 
-- `Utilities/procedure.lua:1209`
+- `Utilities/procedure.lua:1204`
 
 ## Guided Examples
 
@@ -49,8 +49,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Gate Guardian of Wind and Water | `61398234` | [Scripts/c61398234.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61398234.lua) | 1 |
 | Gate Guardian of Thunder and Wind | `34904525` | [Scripts/c34904525.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34904525.lua) | 1 |
 | Elemental HERO Glow Neos | `85507811` | [Scripts/c85507811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85507811.lua) | 1 |
-| Elemental HERO Dark Neos | `28677304` | [Scripts/c28677304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28677304.lua) | 1 |
 | Elemental HERO Neos Kluger | `90307498` | [Scripts/c90307498.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90307498.lua) | 1 |
+| Elemental HERO Dark Neos | `28677304` | [Scripts/c28677304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28677304.lua) | 1 |
 | VWXYZ-Dragon Catapult Cannon | `84243274` | [Scripts/c84243274.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84243274.lua) | 1 |
 | XY-Dragon Cannon | `2111707` | [Scripts/c2111707.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2111707.lua) | 1 |
 | Multiple Piece Golem | `71628381` | [Scripts/c71628381.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71628381.lua) | 1 |
@@ -61,7 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Reaper on the Nightmare | `85684223` | [Scripts/c85684223.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85684223.lua) | 1 |
 | Ryu Senshi | `49868263` | [Scripts/c49868263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49868263.lua) | 1 |
 | Elemental HERO Thunder Giant | `61204971` | [Scripts/c61204971.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61204971.lua) | 1 |
-| Elemental HERO Grand Neos | `48996569` | [Scripts/c48996569.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48996569.lua) | 1 |
+| Super Robolady | `75923050` | [Scripts/c75923050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75923050.lua) | 1 |
 | ...and 90 more |  |  |  |
 
 ## Script Examples

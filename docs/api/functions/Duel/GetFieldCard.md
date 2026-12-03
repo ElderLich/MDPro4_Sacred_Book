@@ -23,7 +23,7 @@ The binding also returns nil while the card at that slot is in Summoning or Spec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4943`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4947`
 
 ## Guided Examples
 
@@ -36,7 +36,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **75** indexed script(s).
+- Detected in **80** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetFieldCard) with `Duel.GetFieldCard`.
 
 | Card | ID | Script | Detected Calls |
@@ -45,8 +45,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [El Shaddoll Apkallone](/examples/cards/50907446) | `50907446` | [Scripts/c50907446.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50907446.lua) | 2 |
 | [Ghostrick Renovation](/examples/cards/61818176) | `61818176` | [Scripts/c61818176.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61818176.lua) | 1 |
 | [Ursarctic Polari](/examples/cards/27693363) | `27693363` | [Scripts/c27693363.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27693363.lua) | 1 |
-| [Camelot, Realm of Noble Knights and Noble Arms](/examples/cards/15635751) | `15635751` | [Scripts/c15635751.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15635751.lua) | 1 |
-| [Yummy★Snatchy](/examples/cards/30581601) | `30581601` | [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua) | 1 |
+| Camelot, Realm of Noble Knights and Noble Arms | `15635751` | [Scripts/c15635751.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15635751.lua) | 1 |
+| Yummy★Snatchy | `30581601` | [Scripts/c30581601.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30581601.lua) | 1 |
 | El Shaddoll Meshachrer | `32467459` | [Scripts/c32467459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32467459.lua) | 2 |
 | Sea Stealth Attack | `19089195` | [Scripts/c19089195.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19089195.lua) | 1 |
 | Favorite Hero | `11881272` | [Scripts/c11881272.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11881272.lua) | 1 |
@@ -63,9 +63,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Triamid Master | `32912040` | [Scripts/c32912040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32912040.lua) | 1 |
 | Odd-Eyes Phantasma Dragon | `21770839` | [Scripts/c21770839.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21770839.lua) | 2 |
 | Dream Mirror Recap | `81038234` | [Scripts/c81038234.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81038234.lua) | 1 |
+| The Pyramid of Kepher | `17993053` | [Scripts/c17993053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17993053.lua) | 1 |
 | Super Quantal Alphan Spike | `72332074` | [Scripts/c72332074.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72332074.lua) | 1 |
-| Enneacraft Reset | `19504025` | [Scripts/c19504025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19504025.lua) | 1 |
-| ...and 51 more |  |  |  |
+| ...and 56 more |  |  |  |
 
 ## Script Examples
 

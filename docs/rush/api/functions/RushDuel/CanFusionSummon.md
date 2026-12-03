@@ -69,7 +69,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **32** indexed script(s).
+- Detected in **33** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CanFusionSummon) with `RushDuel.CanFusionSummon`.
 
 | Card | ID | Script | Detected Calls |
@@ -98,7 +98,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Transam Nebula Fusion | `120272048` | [Rush/Scripts/c120272048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272048.lua) | 1 |
 | Skullcrag Incursion | `120298015` | [Rush/Scripts/c120298015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298015.lua) | 1 |
 | Towline Cattle Healer | `120290026` | [Rush/Scripts/c120290026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290026.lua) | 1 |
-| ...and 8 more |  |  |  |
+| ...and 9 more |  |  |  |
 
 ## Script Examples
 

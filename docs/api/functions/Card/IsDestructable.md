@@ -22,19 +22,19 @@ Without e, the core only rejects Xyz Materials and cards already in the GY or ba
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3626`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3629`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **89** indexed script(s).
+- Detected in **90** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsDestructable) with `Card.IsDestructable`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Astrograph Sorcerer, the Starfrost Magician](/examples/cards/48171151) | `48171151` | [Scripts/c48171151.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48171151.lua) | 1 |
-| [Camelot, Realm of Noble Knights and Noble Arms](/examples/cards/15635751) | `15635751` | [Scripts/c15635751.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15635751.lua) | 1 |
+| Camelot, Realm of Noble Knights and Noble Arms | `15635751` | [Scripts/c15635751.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15635751.lua) | 1 |
 | Heavy Interlock | `20071842` | [Scripts/c20071842.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20071842.lua) | 1 |
 | Sleepy Scapegoats | `3129527` | [Scripts/c3129527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3129527.lua) | 1 |
 | Sea Lancer | `22842214` | [Scripts/c22842214.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22842214.lua) | 1 |
@@ -57,7 +57,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Abyss Actor - Sassy Rookie | `51028231` | [Scripts/c51028231.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51028231.lua) | 1 |
 | Hollowrokket Dragon | `51548207` | [Scripts/c51548207.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51548207.lua) | 1 |
 | ReSolfachord Dreamia | `92610868` | [Scripts/c92610868.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92610868.lua) | 1 |
-| ...and 65 more |  |  |  |
+| ...and 66 more |  |  |  |
 
 ## Script Examples
 

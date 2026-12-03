@@ -24,7 +24,7 @@ Lets player select a subset of g whose f-value sum reaches or exceeds sum accord
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:923`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:928`
 
 ## Used By
 

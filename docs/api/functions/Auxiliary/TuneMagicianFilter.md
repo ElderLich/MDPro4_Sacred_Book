@@ -17,7 +17,7 @@ Calls the effect's value function as f(e, c) and returns that result.
 
 ## Source
 
-- `Utilities/procedure.lua:443`
+- `Utilities/procedure.lua:438`
 
 ## Used By
 

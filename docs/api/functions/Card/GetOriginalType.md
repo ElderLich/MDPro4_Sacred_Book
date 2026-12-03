@@ -20,13 +20,13 @@ Returns c's original card-data type bitmask, not its current modified type.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3451`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3454`
 
 ## Guided Examples
 
 Learn how to use this function in context:
 
-- [Applying The Latest Engine And Script Changes](/learn/engine-updates)
+- [Applying the October 2026 Engine and Script Changes](/learn/engine-updates)
 
 ## Used By
 

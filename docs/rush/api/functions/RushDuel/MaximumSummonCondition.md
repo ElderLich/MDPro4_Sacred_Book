@@ -23,7 +23,7 @@ Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted f
 
 ## Source
 
-`Rush/Utilities/RDMaximum.lua:75`
+`Rush/Utilities/RDMaximum.lua:92`
 
 ```lua
 function RushDuel.MaximumSummonCondition(left_code, right_code)

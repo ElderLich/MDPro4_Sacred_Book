@@ -20,7 +20,7 @@ Returns the number of current Xyz Materials attached to c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3580`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3583`
 
 ## Guided Examples
 
@@ -32,7 +32,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **83** indexed script(s).
+- Detected in **84** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetOverlayCount) with `Card.GetOverlayCount`.
 
 | Card | ID | Script | Detected Calls |
@@ -61,7 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Rank-Up-Magic Revolution Force | `43476205` | [Scripts/c43476205.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43476205.lua) | 1 |
 | Springans Merrymaker | `48285768` | [Scripts/c48285768.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48285768.lua) | 1 |
 | Cyber Dragon Infinity | `10443957` | [Scripts/c10443957.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10443957.lua) | 1 |
-| ...and 59 more |  |  |  |
+| ...and 60 more |  |  |  |
 
 ## Script Examples
 

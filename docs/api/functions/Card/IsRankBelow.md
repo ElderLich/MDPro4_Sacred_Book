@@ -21,7 +21,7 @@ Checks whether c has a nonzero Rank that is less than or equal to rank.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3669`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3672`
 
 ## Used By
 
@@ -34,7 +34,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | --- | ---: | --- | ---: |
 | Galaxy-Eyes Cipher X Dragon | `28346136` | [Scripts/c28346136.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28346136.lua) | 1 |
 | Number 93: Utopia Kaiser | `23187256` | [Scripts/c23187256.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23187256.lua) | 1 |
-| Hyper-Rank-Up-Magic Ultimate Force | `87818869` | [Scripts/c87818869.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87818869.lua) | 1 |
+| Hyper Rank-Up-Magic Ultimate Force | `87818869` | [Scripts/c87818869.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87818869.lua) | 1 |
 | Hyper Rank-Up-Magic Utopiforce | `67517351` | [Scripts/c67517351.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67517351.lua) | 1 |
 | Tailwind of Gusto | `1187243` | [Scripts/c1187243.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1187243.lua) | 1 |
 | Xyz Revive Splash | `32764863` | [Scripts/c32764863.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32764863.lua) | 1 |
@@ -79,7 +79,7 @@ function c23187256.filter(c,e,tp)
 end
 ```
 
-### Hyper-Rank-Up-Magic Ultimate Force (`87818869`)
+### Hyper Rank-Up-Magic Ultimate Force (`87818869`)
 
 Source: [Scripts/c87818869.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87818869.lua)
 

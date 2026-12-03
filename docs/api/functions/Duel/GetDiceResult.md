@@ -20,21 +20,34 @@ Returns the five stored dice-result slots for the current dice event.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5040`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5044`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **2** indexed script(s).
+- Detected in **3** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetDiceResult) with `Duel.GetDiceResult`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |
 | Number 67: Pair-a-Dice Smasher | `35772782` | [Scripts/c35772782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35772782.lua) | 1 |
 | That Six | `39454112` | [Scripts/c39454112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39454112.lua) | 1 |
 
 ## Script Examples
+
+### Super Critical (`51193716`)
+
+Source: [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua)
+
+```lua
+	local ct1=bit.band(ev,0xffff)
+	local ct2=bit.rshift(ev,16)
+	local dc={Duel.GetDiceResult()}
+	local c=e:GetHandler()
+	if s.hasone(dc,1,ct1) then
+```
 
 ### Number 67: Pair-a-Dice Smasher (`35772782`)
 

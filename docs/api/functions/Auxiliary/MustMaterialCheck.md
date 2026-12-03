@@ -23,13 +23,13 @@ When v is nil, the helper succeeds only if Duel.GetMustMaterial(tp, code) is emp
 
 ## Source
 
-- `Utilities/procedure.lua:2274`
+- `Utilities/procedure.lua:2269`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **148** indexed script(s).
+- Detected in **154** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.MustMaterialCheck) with `Auxiliary.MustMaterialCheck`.
 
 | Card | ID | Script | Detected Calls |
@@ -58,7 +58,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Frightfur March | `74416026` | [Scripts/c74416026.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74416026.lua) | 1 |
 | Alba System Dogmatikalamity | `93053159` | [Scripts/c93053159.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93053159.lua) | 1 |
 | Phantom Knights' Rank-Up-Magic Force | `88504133` | [Scripts/c88504133.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88504133.lua) | 2 |
-| ...and 124 more |  |  |  |
+| ...and 130 more |  |  |  |
 
 ## Script Examples
 

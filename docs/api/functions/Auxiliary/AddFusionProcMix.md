@@ -20,7 +20,7 @@ Each extra argument is a required material slot and may be a card code, filter f
 
 ## Source
 
-- `Utilities/procedure.lua:862`
+- `Utilities/procedure.lua:857`
 
 ## Guided Examples
 

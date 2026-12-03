@@ -34,7 +34,7 @@ It checks the operation info for damage to tp, or recovery to tp that is reverse
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **21** indexed script(s).
+- Detected in **22** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.damcon1) with `Auxiliary.damcon1`.
 
 | Card | ID | Script | Detected Calls |
@@ -53,6 +53,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Sargasso Lighthouse | `37511832` | [Scripts/c37511832.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37511832.lua) | 1 |
 | Performage Hat Tricker | `31292357` | [Scripts/c31292357.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31292357.lua) | 1 |
 | Curse Reflection Doll | `33391067` | [Scripts/c33391067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33391067.lua) | 1 |
+| Trap of Board Eraser | `3055837` | [Scripts/c3055837.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3055837.lua) | 1 |
 | Link Restart | `27664101` | [Scripts/c27664101.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27664101.lua) | 1 |
 | Crimson Fire | `24566654` | [Scripts/c24566654.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24566654.lua) | 1 |
 | Junkuriboh | `38491199` | [Scripts/c38491199.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38491199.lua) | 1 |

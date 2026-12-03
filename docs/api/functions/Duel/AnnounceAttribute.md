@@ -23,13 +23,13 @@ available should be a bitwise combination of ATTRIBUTE_* constants.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5030`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5034`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **54** indexed script(s).
+- Detected in **55** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.AnnounceAttribute) with `Duel.AnnounceAttribute`.
 
 | Card | ID | Script | Detected Calls |
@@ -37,6 +37,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [Surprise Fusion](/examples/cards/35167375) | `35167375` | [Scripts/c35167375.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35167375.lua) | 2 |
 | [Mixousia the Confounder](/examples/cards/80843006) | `80843006` | [Scripts/c80843006.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80843006.lua) | 2 |
 | Plunder Patrollship Jord | `85969517` | [Scripts/c85969517.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85969517.lua) | 1 |
+| Power of the Duelist | `71599345` | [Scripts/c71599345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71599345.lua) | 1 |
 | Hyperinvoked Aeon | `33166263` | [Scripts/c33166263.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33166263.lua) | 1 |
 | Nephe Shaddoll Fusion | `60226558` | [Scripts/c60226558.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60226558.lua) | 1 |
 | Eidos the Underworld Monarch | `31596518` | [Scripts/c31596518.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31596518.lua) | 1 |
@@ -57,8 +58,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ancient Warriors Saga - Sun-Liu Alliance | `58116537` | [Scripts/c58116537.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58116537.lua) | 1 |
 | You and A.I. | `32056070` | [Scripts/c32056070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32056070.lua) | 1 |
 | Tualatin | `27769400` | [Scripts/c27769400.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27769400.lua) | 1 |
-| Maple Maiden | `73104892` | [Scripts/c73104892.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73104892.lua) | 1 |
-| ...and 30 more |  |  |  |
+| ...and 31 more |  |  |  |
 
 ## Script Examples
 

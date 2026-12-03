@@ -27,12 +27,13 @@ Returns a shifted right by b bits.
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **8** indexed script(s).
+- Detected in **9** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=bit.rshift) with `bit.rshift`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Nekroz Kaleidoscope](/examples/cards/51124303) | `51124303` | [Scripts/c51124303.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51124303.lua) | 1 |
+| Super Critical | `51193716` | [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua) | 1 |
 | S-Force Mystify | `4611341` | [Scripts/c4611341.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4611341.lua) | 1 |
 | Cairngorgon, Antiluminescent Knight | `21501505` | [Scripts/c21501505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21501505.lua) | 1 |
 | Dueltaining | `19162134` | [Scripts/c19162134.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19162134.lua) | 1 |
@@ -55,6 +56,18 @@ end
 function c51124303.filter(c,e,tp)
 ```
 
+### Super Critical (`51193716`)
+
+Source: [Scripts/c51193716.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51193716.lua)
+
+```lua
+function s.checkdice(e,tp,eg,ep,ev,re,r,rp)
+	local ct1=bit.band(ev,0xffff)
+	local ct2=bit.rshift(ev,16)
+	local dc={Duel.GetDiceResult()}
+	local c=e:GetHandler()
+```
+
 ### S-Force Mystify (`4611341`)
 
 Source: [Scripts/c4611341.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4611341.lua)
@@ -65,16 +78,4 @@ Source: [Scripts/c4611341.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/b
 		local nseq=math.log(bit.rshift(fd,16),2)
 		Duel.MoveSequence(tc,nseq)
 	end
-```
-
-### Cairngorgon, Antiluminescent Knight (`21501505`)
-
-Source: [Scripts/c21501505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21501505.lua)
-
-```lua
-	local label=Duel.GetFlagEffectLabel(0,21501505)
-	if label then
-		if ev==bit.rshift(label,16) then ct=bit.band(label,0xffff) end
-	end
-	if chkc then return chkc:IsOnField() and c21501505.filter(chkc,ct) end
 ```

@@ -22,7 +22,7 @@ Checks whether g's Ritual Levels exactly equal lv for c.
 
 ## Source
 
-- `Utilities/procedure.lua:1775`
+- `Utilities/procedure.lua:1770`
 
 ## Used By
 

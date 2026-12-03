@@ -23,7 +23,7 @@ fun1 is the repeated material requirement used minc to maxc times; additional ar
 
 ## Source
 
-- `Utilities/procedure.lua:991`
+- `Utilities/procedure.lua:986`
 
 ## Guided Examples
 

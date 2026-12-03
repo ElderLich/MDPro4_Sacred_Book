@@ -22,7 +22,7 @@ Default Graveyard-material filter for Fusion effects that banish materials; retu
 
 ## Source
 
-- `Utilities/procedure.lua:1434`
+- `Utilities/procedure.lua:1429`
 
 ## Used By
 

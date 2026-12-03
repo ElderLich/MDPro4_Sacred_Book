@@ -20,13 +20,13 @@ Checks whether c can be Released by the current resolving effect, using the curr
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3651`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3654`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **43** indexed script(s).
+- Detected in **44** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsReleasableByEffect) with `Card.IsReleasableByEffect`.
 
 | Card | ID | Script | Detected Calls |
@@ -44,6 +44,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | V-LAN Hydra | `13536606` | [Scripts/c13536606.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13536606.lua) | 1 |
 | Baelgrill de Nouvelles | `88890658` | [Scripts/c88890658.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88890658.lua) | 2 |
 | Neo Galaxy-Eyes Photon Dragon - Photon Howling | `28331069` | [Scripts/c28331069.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28331069.lua) | 1 |
+| Teardrop the Rikka Sacred Queen | `94078362` | [Scripts/c94078362.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94078362.lua) | 2 |
 | Nibiru, the Primal Being | `27204311` | [Scripts/c27204311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27204311.lua) | 1 |
 | Albion the Sanctifire Dragon | `38811586` | [Scripts/c38811586.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38811586.lua) | 1 |
 | Balameuniere de Nouvelles | `52495649` | [Scripts/c52495649.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52495649.lua) | 1 |
@@ -54,8 +55,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Starry Knight Orbitael | `44818` | [Scripts/c44818.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44818.lua) | 1 |
 | Foie Glasya de Nouvelles | `15001940` | [Scripts/c15001940.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15001940.lua) | 2 |
 | Confiras de Nouvelles | `53618197` | [Scripts/c53618197.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53618197.lua) | 2 |
-| Prima Light | `2507443` | [Scripts/c2507443.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2507443.lua) | 1 |
-| ...and 19 more |  |  |  |
+| ...and 20 more |  |  |  |
 
 ## Script Examples
 

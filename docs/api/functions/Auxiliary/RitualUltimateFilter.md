@@ -28,7 +28,7 @@ Checks whether c is a valid Ritual Monster that can be Ritual Summoned with the 
 
 ## Source
 
-- `Utilities/procedure.lua:1825`
+- `Utilities/procedure.lua:1820`
 
 ## Guided Examples
 
@@ -40,7 +40,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **26** indexed script(s).
+- Detected in **29** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualUltimateFilter) with `Auxiliary.RitualUltimateFilter`.
 
 | Card | ID | Script | Detected Calls |
@@ -53,11 +53,14 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Blessing of the Voiceless Voice | `39114494` | [Scripts/c39114494.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39114494.lua) | 2 |
 | Heavy Interlock | `20071842` | [Scripts/c20071842.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20071842.lua) | 2 |
 | Magikey Maftea | `99426088` | [Scripts/c99426088.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99426088.lua) | 2 |
+| Reinzwurm Amurusa | `39590415` | [Scripts/c39590415.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39590415.lua) | 2 |
 | Nekroz Divinemirror | `50596425` | [Scripts/c50596425.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50596425.lua) | 2 |
 | Revendread Evolution | `7986397` | [Scripts/c7986397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7986397.lua) | 2 |
 | Megalith Phuloch | `8805651` | [Scripts/c8805651.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8805651.lua) | 1 |
+| Reinzwurm Luvian | `66589510` | [Scripts/c66589510.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66589510.lua) | 2 |
 | Dogmatikaturgy | `42158279` | [Scripts/c42158279.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42158279.lua) | 2 |
 | Dogmatikalamity | `31002402` | [Scripts/c31002402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31002402.lua) | 2 |
+| Reinzwurm Carcasas | `2083229` | [Scripts/c2083229.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2083229.lua) | 2 |
 | Megalith Och | `36849933` | [Scripts/c36849933.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36849933.lua) | 2 |
 | Rise of the Salamangreat | `38784726` | [Scripts/c38784726.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38784726.lua) | 2 |
 | Megalith Ophiel | `63056220` | [Scripts/c63056220.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63056220.lua) | 2 |
@@ -66,10 +69,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Archfiend's Usurpation | `82997779` | [Scripts/c82997779.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82997779.lua) | 2 |
 | High Ritual Art | `36350300` | [Scripts/c36350300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36350300.lua) | 2 |
 | Forbidden Arts of the Gishki | `28429121` | [Scripts/c28429121.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28429121.lua) | 2 |
-| Throne of the Archfiends | `63679166` | [Scripts/c63679166.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63679166.lua) | 2 |
-| Mitsurugi Ritual | `81560239` | [Scripts/c81560239.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81560239.lua) | 4 |
-| Odd-Eyes Advent | `16494704` | [Scripts/c16494704.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16494704.lua) | 2 |
-| ...and 2 more |  |  |  |
+| ...and 5 more |  |  |  |
 
 ## Script Examples
 

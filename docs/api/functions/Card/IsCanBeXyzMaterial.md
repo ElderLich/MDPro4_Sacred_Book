@@ -22,7 +22,7 @@ The core rejects Tokens, cards whose Xyz-material type is not a monster, cards w
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3697`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3700`
 
 ## Guided Examples
 
@@ -34,7 +34,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **70** indexed script(s).
+- Detected in **71** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsCanBeXyzMaterial) with `Card.IsCanBeXyzMaterial`.
 
 | Card | ID | Script | Detected Calls |
@@ -63,7 +63,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Rank-Up-Magic Zexal Force | `36224040` | [Scripts/c36224040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36224040.lua) | 1 |
 | Materiactor Meltthrough | `66059345` | [Scripts/c66059345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66059345.lua) | 1 |
 | Rank-Up-Magic Numeron Force | `48333324` | [Scripts/c48333324.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48333324.lua) | 1 |
-| ...and 46 more |  |  |  |
+| ...and 47 more |  |  |  |
 
 ## Script Examples
 

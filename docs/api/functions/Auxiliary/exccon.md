@@ -26,7 +26,7 @@ Condition helper for effects that cannot be activated during the same turn their
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **118** indexed script(s).
+- Detected in **119** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.exccon) with `Auxiliary.exccon`.
 
 | Card | ID | Script | Detected Calls |
@@ -47,6 +47,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Winds Over the Ice Barrier | `17197110` | [Scripts/c17197110.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17197110.lua) | 1 |
 | Zexal Catapult | `95664204` | [Scripts/c95664204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95664204.lua) | 1 |
 | Xyz Entrust | `81978611` | [Scripts/c81978611.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81978611.lua) | 1 |
+| Angelechy Strategy Score | `13068112` | [Scripts/c13068112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13068112.lua) | 1 |
 | Speedroid Ultra Hound | `86976918` | [Scripts/c86976918.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86976918.lua) | 1 |
 | Rank-Up-Magic Skip Force | `58988903` | [Scripts/c58988903.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58988903.lua) | 1 |
 | Gunkan Suship Daily Special | `24393683` | [Scripts/c24393683.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24393683.lua) | 1 |
@@ -54,8 +55,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Regenesis Code | `67171933` | [Scripts/c67171933.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67171933.lua) | 1 |
 | Interrupted Kaiju Slumber | `99330325` | [Scripts/c99330325.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99330325.lua) | 1 |
 | Gagaga Illusion | `73496100` | [Scripts/c73496100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73496100.lua) | 1 |
-| Magician Navigation | `7922915` | [Scripts/c7922915.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7922915.lua) | 1 |
-| ...and 94 more |  |  |  |
+| ...and 95 more |  |  |  |
 
 ## Script Examples
 

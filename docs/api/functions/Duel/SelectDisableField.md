@@ -26,7 +26,7 @@ The returned mask uses player-relative bits: own Monster Zone seq, own Spell & T
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5028`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5032`
 
 ## Guided Examples
 

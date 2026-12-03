@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:453`
+`Rush/Utilities/RDRitual.lua:489`
 
 ```lua
 function RushDuel.RitualToDeckBottom(tp, mat)

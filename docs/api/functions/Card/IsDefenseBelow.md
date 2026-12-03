@@ -22,7 +22,7 @@ Link Monsters and non-monsters return false, and unknown or negative DEF also re
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3675`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3678`
 
 ## Used By
 

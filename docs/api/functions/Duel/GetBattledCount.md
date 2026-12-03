@@ -20,7 +20,7 @@ Returns how many battles player has conducted in the current Battle Phase tracki
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5070`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5074`
 
 ## Used By
 

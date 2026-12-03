@@ -26,7 +26,7 @@ s marks locations on player's own field and o marks locations on the opponent's 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4877`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4881`
 
 ## Guided Examples
 

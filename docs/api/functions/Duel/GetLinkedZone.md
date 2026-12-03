@@ -21,7 +21,7 @@ Use bit operations to test individual zones. For one Link Monster's markers, use
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4942`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4946`
 
 ## Guided Examples
 

@@ -26,7 +26,7 @@ alterf, alterdesc, and alterop define an optional one-card alternate Xyz Summon 
 
 ## Source
 
-- `Utilities/procedure.lua:485`
+- `Utilities/procedure.lua:480`
 
 ## Guided Examples
 
@@ -38,7 +38,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **587** indexed script(s).
+- Detected in **594** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddXyzProcedure) with `Auxiliary.AddXyzProcedure`.
 
 | Card | ID | Script | Detected Calls |
@@ -58,8 +58,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Raider's Knight | `28781003` | [Scripts/c28781003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28781003.lua) | 1 |
 | Number 78: Number Archive | `29085954` | [Scripts/c29085954.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29085954.lua) | 1 |
 | Borreload eXcharge Dragon | `6247535` | [Scripts/c6247535.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6247535.lua) | 1 |
-| Salamangreat Blaze Dragon | `9608555` | [Scripts/c9608555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9608555.lua) | 1 |
 | Squeeze, the Full Moon of Raise Moon - JACKPOT! | `9484285` | [Scripts/c9484285.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9484285.lua) | 1 |
+| Salamangreat Blaze Dragon | `9608555` | [Scripts/c9608555.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9608555.lua) | 1 |
 | CXyz N.As.Ch. Knight | `61374414` | [Scripts/c61374414.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61374414.lua) | 1 |
 | Fairy Tail - Wiccat | `27632520` | [Scripts/c27632520.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27632520.lua) | 1 |
 | Raidraptor - Rising Rebellion Falcon | `71222868` | [Scripts/c71222868.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71222868.lua) | 1 |
@@ -67,7 +67,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Joyous Melffys | `53054164` | [Scripts/c53054164.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53054164.lua) | 1 |
 | Majespecter Draco - Ryu | `3594985` | [Scripts/c3594985.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3594985.lua) | 1 |
 | Mimighoul Throne | `42940335` | [Scripts/c42940335.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42940335.lua) | 1 |
-| ...and 563 more |  |  |  |
+| ...and 570 more |  |  |  |
 
 ## Script Examples
 

@@ -20,7 +20,7 @@ Returns the active effect type, such as monster, Spell, or Trap. This can differ
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:646`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:649`
 
 ## Guided Examples
 

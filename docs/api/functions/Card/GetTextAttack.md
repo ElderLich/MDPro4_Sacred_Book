@@ -21,21 +21,25 @@ This is the printed/database value, not the current ATK. Unlike Card.GetAttack, 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3493`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3496`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **109** indexed script(s).
+- Detected in **117** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetTextAttack) with `Card.GetTextAttack`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| [Destratification Dino Stratiae](/examples/cards/3841104) | `3841104` | [Scripts/c3841104.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3841104.lua) | 1 |
+| [Stratiae the Stratasmasher Dino](/examples/cards/3841104) | `3841104` | [Scripts/c3841104.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3841104.lua) | 1 |
 | Duel Link Dragon, the Duel Dragon | `60025883` | [Scripts/c60025883.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60025883.lua) | 1 |
 | Meklord Astro Mekanikle | `63468625` | [Scripts/c63468625.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63468625.lua) | 2 |
+| Abyss Vagrada the Abyssal Cubic Lord | `28395288` | [Scripts/c28395288.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28395288.lua) | 1 |
+| Divine Anima Infinity the Omnific Cubic Supreme Lord | `5383983` | [Scripts/c5383983.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5383983.lua) | 1 |
 | Spirit Poacher | `85150300` | [Scripts/c85150300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85150300.lua) | 1 |
+| The Winged Dragon of Ra, Sun God of Darkness | `10000100` | [Scripts/c10000100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000100.lua) | 1 |
+| King of Beasts, Risen from the Valley of Flames | `59128241` | [Scripts/c59128241.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59128241.lua) | 1 |
 | Raidraptor - Rising Rebellion Falcon | `71222868` | [Scripts/c71222868.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71222868.lua) | 2 |
 | Super Armored Robot Armed Black Iron "C" | `77754169` | [Scripts/c77754169.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77754169.lua) | 2 |
 | Cynet Backdoor | `43839002` | [Scripts/c43839002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43839002.lua) | 4 |
@@ -52,15 +56,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ebon Sun | `96029570` | [Scripts/c96029570.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96029570.lua) | 1 |
 | Crystal Clear Wing Synchro Dragon | `59765225` | [Scripts/c59765225.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59765225.lua) | 1 |
 | Meklord Emperor Wisel | `68140974` | [Scripts/c68140974.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68140974.lua) | 1 |
-| Gizmek Okami, the Dreaded Deluge Dragon | `43218406` | [Scripts/c43218406.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43218406.lua) | 1 |
-| Zenet Per Akh | `72278590` | [Scripts/c72278590.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72278590.lua) | 1 |
-| Nibiru, the Primal Being | `27204311` | [Scripts/c27204311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27204311.lua) | 2 |
-| Loud Cloud the Storm Serpent | `61465001` | [Scripts/c61465001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61465001.lua) | 1 |
-| ...and 85 more |  |  |  |
+| ...and 93 more |  |  |  |
 
 ## Script Examples
 
-### Destratification Dino Stratiae (`3841104`)
+### Stratiae the Stratasmasher Dino (`3841104`)
 
 Source: [Scripts/c3841104.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3841104.lua)
 

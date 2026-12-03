@@ -18,7 +18,7 @@ count is clamped to the remaining Deck size. The function yields for the reveal 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4890`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4894`
 
 ## Guided Examples
 

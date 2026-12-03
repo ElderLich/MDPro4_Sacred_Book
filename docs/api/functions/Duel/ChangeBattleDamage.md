@@ -19,7 +19,7 @@ When check is true or omitted, existing 0 battle damage is left unchanged.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4923`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4927`
 
 ## Used By
 

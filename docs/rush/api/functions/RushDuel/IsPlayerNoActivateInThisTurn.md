@@ -42,7 +42,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **29** indexed script(s).
+- Detected in **32** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsPlayerNoActivateInThisTurn) with `RushDuel.IsPlayerNoActivateInThisTurn`.
 
 | Card | ID | Script | Detected Calls |
@@ -57,8 +57,10 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lostream Reading | `120309043` | [Rush/Scripts/c120309043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309043.lua) | 1 |
 | Memory of Sunlit | `120300051` | [Rush/Scripts/c120300051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300051.lua) | 1 |
 | Shadowforce Explosion | `120300042` | [Rush/Scripts/c120300042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300042.lua) | 1 |
+| The Crossroads of the Blackblight | `120310054` | [Rush/Scripts/c120310054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310054.lua) | 1 |
 | Micha the Symbol of the Angels | `120309058` | [Rush/Scripts/c120309058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309058.lua) | 1 |
 | Encounter of the Stars | `120305025` | [Rush/Scripts/c120305025.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305025.lua) | 1 |
+| Card 120109070 | `120109070` | [Rush/Scripts/c120109070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109070.lua) | 1 |
 | Handbook to the Spiritual Arts | `120301019` | [Rush/Scripts/c120301019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301019.lua) | 1 |
 | Book of Life | `120109058` | [Rush/Scripts/c120109058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109058.lua) | 1 |
 | Beginning Skullrise | `120298014` | [Rush/Scripts/c120298014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298014.lua) | 1 |
@@ -69,9 +71,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | The Allied Dark Magicians | `120309015` | [Rush/Scripts/c120309015.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309015.lua) | 1 |
 | Happy Journal | `120304048` | [Rush/Scripts/c120304048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304048.lua) | 1 |
 | Beacon of Dragon Destroyer | `120301066` | [Rush/Scripts/c120301066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301066.lua) | 1 |
-| The United Front with Timaeus | `120309016` | [Rush/Scripts/c120309016.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309016.lua) | 1 |
-| Princess Cosmos' Astronomical Observation | `120293055` | [Rush/Scripts/c120293055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293055.lua) | 1 |
-| ...and 5 more |  |  |  |
+| ...and 8 more |  |  |  |
 
 ## Script Examples
 

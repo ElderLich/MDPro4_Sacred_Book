@@ -16,7 +16,7 @@ Enables showing the real sequence when selecting cards from the Deck.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4914`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4918`
 
 ## Used By
 

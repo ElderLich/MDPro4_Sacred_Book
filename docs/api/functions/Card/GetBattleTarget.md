@@ -20,7 +20,7 @@ Returns the monster currently battling c, or nil if c is not the current attacke
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3708`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3711`
 
 ## Guided Examples
 
@@ -32,7 +32,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **356** indexed script(s).
+- Detected in **359** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetBattleTarget) with `Card.GetBattleTarget`.
 
 | Card | ID | Script | Detected Calls |
@@ -61,7 +61,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Gussari @Ignister | `55762976` | [Scripts/c55762976.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55762976.lua) | 1 |
 | Infinitrack Earth Slicer | `97584719` | [Scripts/c97584719.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97584719.lua) | 1 |
 | Magikey Mechmusket - Batosbuster | `19489718` | [Scripts/c19489718.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19489718.lua) | 1 |
-| ...and 332 more |  |  |  |
+| ...and 335 more |  |  |  |
 
 ## Script Examples
 

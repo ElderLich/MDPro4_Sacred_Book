@@ -16,7 +16,7 @@ Enables the supplied core global_flag bit for the Duel and returns no Lua value.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4845`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4849`
 
 ## Used By
 

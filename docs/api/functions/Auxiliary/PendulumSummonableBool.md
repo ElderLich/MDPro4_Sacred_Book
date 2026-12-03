@@ -21,7 +21,7 @@ The shared Pendulum candidate filter passes this result as the nocheck and nolim
 
 ## Source
 
-- `Utilities/procedure.lua:2111`
+- `Utilities/procedure.lua:2106`
 
 ## Guided Examples
 

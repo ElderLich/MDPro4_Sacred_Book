@@ -22,7 +22,7 @@ If count is larger than the remaining Deck size, only the available cards are in
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4967`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4971`
 
 ## Guided Examples
 
@@ -34,11 +34,12 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **200** indexed script(s).
+- Detected in **204** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetDecktopGroup) with `Duel.GetDecktopGroup`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 1 |
 | [GMX 55th Experiment Report](/examples/cards/38984832) | `38984832` | [Scripts/c38984832.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38984832.lua) | 2 |
 | [Junoldo the Shadespirit Power Patron](/examples/cards/10266279) | `10266279` | [Scripts/c10266279.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10266279.lua) | 1 |
 | [Flower Cardian Peony with Butterfly](/examples/cards/57261568) | `57261568` | [Scripts/c57261568.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57261568.lua) | 2 |
@@ -47,9 +48,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Nervedo the Shadebeast Power Patron | `17473466` | [Scripts/c17473466.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17473466.lua) | 1 |
 | Purrely | `25550531` | [Scripts/c25550531.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25550531.lua) | 3 |
 | Sylvan Dancepione | `21903613` | [Scripts/c21903613.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21903613.lua) | 1 |
+| Ghostrick Garden | `91488070` | [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua) | 1 |
 | Squeeze, the Full Moon of Raise Moon - JACKPOT! | `9484285` | [Scripts/c9484285.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9484285.lua) | 1 |
 | Materiactor Meltthrough | `66059345` | [Scripts/c66059345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66059345.lua) | 2 |
-| Mad Tempest Trirealm Rift Ploutonion | `33822112` | [Scripts/c33822112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33822112.lua) | 2 |
+| Trirealm Rift Savage Storms | `33822112` | [Scripts/c33822112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33822112.lua) | 2 |
 | Time Thief Redoer | `55285840` | [Scripts/c55285840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55285840.lua) | 1 |
 | Ma'at | `18631392` | [Scripts/c18631392.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18631392.lua) | 2 |
 | Loris, Lady of Lament | `50699850` | [Scripts/c50699850.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50699850.lua) | 1 |
@@ -61,11 +63,21 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Buerillabaisse de Nouvelles | `26223582` | [Scripts/c26223582.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26223582.lua) | 1 |
 | Magikey Mechmusket - Batosbuster | `19489718` | [Scripts/c19489718.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19489718.lua) | 1 |
 | Super Koi Koi | `66171432` | [Scripts/c66171432.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66171432.lua) | 1 |
-| Mariamne, the True Dracophoenix | `94160895` | [Scripts/c94160895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94160895.lua) | 1 |
-| Chaos Ruler, the Chaotic Magical Dragon | `3040496` | [Scripts/c3040496.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3040496.lua) | 1 |
-| ...and 176 more |  |  |  |
+| ...and 180 more |  |  |  |
 
 ## Script Examples
+
+### Omega Vidolium the Power Patron of Heaven's End (`90917401`)
+
+Source: [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua)
+
+```lua
+end
+function s.negcost(e,tp,eg,ep,ev,re,r,rp,chk)
+	local g=Duel.GetDecktopGroup(tp,3)
+	if chk==0 then return g:FilterCount(Card.IsAbleToRemoveAsCost,nil,POS_FACEDOWN)==3
+		and Duel.GetFieldGroupCount(tp,LOCATION_DECK,0)>=3
+```
 
 ### GMX 55th Experiment Report (`38984832`)
 
@@ -89,16 +101,4 @@ function s.spcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	local g=Duel.GetDecktopGroup(tp,3)
 	if chk==0 then return g:FilterCount(Card.IsAbleToRemoveAsCost,nil,POS_FACEDOWN)==3
 		and Duel.GetFieldGroupCount(tp,LOCATION_DECK,0)>=3
-```
-
-### Flower Cardian Peony with Butterfly (`57261568`)
-
-Source: [Scripts/c57261568.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57261568.lua)
-
-```lua
-			if ct==0 then return end
-			Duel.BreakEffect()
-			local g=Duel.GetDecktopGroup(1-tp,ct)
-			Duel.ConfirmCards(tp,g)
-			local opt=Duel.SelectOption(tp,aux.Stringid(57261568,1),aux.Stringid(57261568,2))
 ```

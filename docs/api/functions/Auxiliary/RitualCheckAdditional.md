@@ -22,13 +22,13 @@ Returns an additional subgroup check used while selecting Ritual Materials for E
 
 ## Source
 
-- `Utilities/procedure.lua:1810`
+- `Utilities/procedure.lua:1805`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **31** indexed script(s).
+- Detected in **34** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualCheckAdditional) with `Auxiliary.RitualCheckAdditional`.
 
 | Card | ID | Script | Detected Calls |
@@ -41,11 +41,14 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Blessing of the Voiceless Voice | `39114494` | [Scripts/c39114494.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39114494.lua) | 1 |
 | Heavy Interlock | `20071842` | [Scripts/c20071842.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20071842.lua) | 1 |
 | Magikey Maftea | `99426088` | [Scripts/c99426088.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99426088.lua) | 1 |
+| Reinzwurm Amurusa | `39590415` | [Scripts/c39590415.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39590415.lua) | 1 |
 | Nekroz Divinemirror | `50596425` | [Scripts/c50596425.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50596425.lua) | 1 |
 | Revendread Evolution | `7986397` | [Scripts/c7986397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7986397.lua) | 1 |
 | Megalith Phuloch | `8805651` | [Scripts/c8805651.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8805651.lua) | 1 |
+| Reinzwurm Luvian | `66589510` | [Scripts/c66589510.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66589510.lua) | 1 |
 | Dogmatikaturgy | `42158279` | [Scripts/c42158279.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42158279.lua) | 1 |
 | Dogmatikalamity | `31002402` | [Scripts/c31002402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31002402.lua) | 1 |
+| Reinzwurm Carcasas | `2083229` | [Scripts/c2083229.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2083229.lua) | 1 |
 | Megalith Och | `36849933` | [Scripts/c36849933.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36849933.lua) | 1 |
 | Miracle Raven | `18988396` | [Scripts/c18988396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18988396.lua) | 2 |
 | Rise of the Salamangreat | `38784726` | [Scripts/c38784726.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38784726.lua) | 1 |
@@ -54,10 +57,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Underworld Ritual of Prediction | `8428836` | [Scripts/c8428836.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8428836.lua) | 2 |
 | Megalith Hagith | `90444325` | [Scripts/c90444325.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90444325.lua) | 1 |
 | Fire Formation - Domei | `93754402` | [Scripts/c93754402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93754402.lua) | 1 |
-| Ravenous Vendread | `13386407` | [Scripts/c13386407.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13386407.lua) | 2 |
-| Archfiend's Usurpation | `82997779` | [Scripts/c82997779.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82997779.lua) | 1 |
-| High Ritual Art | `36350300` | [Scripts/c36350300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36350300.lua) | 1 |
-| ...and 7 more |  |  |  |
+| ...and 10 more |  |  |  |
 
 ## Script Examples
 

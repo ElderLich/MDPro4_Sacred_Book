@@ -40,7 +40,7 @@ It is lower-level than `Group.Select` and is mostly useful inside helper procedu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:916`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:921`
 
 ## Guided Examples
 
@@ -52,7 +52,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **175** indexed script(s).
+- Detected in **177** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.SelectUnselect) with `Group.SelectUnselect`.
 
 | Card | ID | Script | Detected Calls |
@@ -70,6 +70,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Todoroki the Earthbolt Star | `30118701` | [Scripts/c30118701.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30118701.lua) | 1 |
 | Thunder Dragonlord | `5206415` | [Scripts/c5206415.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5206415.lua) | 1 |
 | Dragunity Arma Leyvaten | `63487632` | [Scripts/c63487632.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63487632.lua) | 1 |
+| Reinzwurm Conquest | `84788710` | [Scripts/c84788710.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84788710.lua) | 2 |
 | Cyberdark End Dragon | `37542782` | [Scripts/c37542782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37542782.lua) | 1 |
 | Red-Eyes Black Dragon Exceed | `17242022` | [Scripts/c17242022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17242022.lua) | 1 |
 | Rainbow Overdragon | `37440988` | [Scripts/c37440988.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37440988.lua) | 1 |
@@ -79,9 +80,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Grapha, Dragon Lord of Dark World | `34230233` | [Scripts/c34230233.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34230233.lua) | 1 |
 | Blue-Eyes Tyrant Dragon | `11443677` | [Scripts/c11443677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11443677.lua) | 1 |
 | Hieratic Dragon of Su | `3300267` | [Scripts/c3300267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3300267.lua) | 1 |
-| Dark Magician of Destruction | `59400890` | [Scripts/c59400890.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59400890.lua) | 1 |
-| Infernoid Pirmais | `60551528` | [Scripts/c60551528.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60551528.lua) | 1 |
-| ...and 151 more |  |  |  |
+| Silent Magician, the Silent Fighter | `99522650` | [Scripts/c99522650.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99522650.lua) | 1 |
+| ...and 153 more |  |  |  |
 
 ## Script Examples
 

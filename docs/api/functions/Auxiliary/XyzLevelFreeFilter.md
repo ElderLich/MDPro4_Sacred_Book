@@ -22,7 +22,7 @@ Level-free Xyz Material filter; c must be face-up if on the field, usable as Xyz
 
 ## Source
 
-- `Utilities/procedure.lua:714`
+- `Utilities/procedure.lua:709`
 
 ## Used By
 

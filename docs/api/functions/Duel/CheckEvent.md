@@ -28,23 +28,27 @@ With get_info true, returns true plus event cards, event player, event value, re
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4894`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4898`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **19** indexed script(s).
+- Detected in **23** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.CheckEvent) with `Duel.CheckEvent`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Eternal Favorite](/examples/cards/87532344) | `87532344` | [Scripts/c87532344.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87532344.lua) | 1 |
 | [Spellbook of the Grand Circle](/examples/cards/11911336) | `11911336` | [Scripts/c11911336.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11911336.lua) | 1 |
+| [Cubic Bodhi](/examples/cards/68272637) | `68272637` | [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua) | 1 |
 | [Dracotail Shaulas](/examples/cards/42125140) | `42125140` | [Scripts/c42125140.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42125140.lua) | 4 |
+| B.L.A.C.K. Parfait | `65276253` | [Scripts/c65276253.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65276253.lua) | 1 |
 | Dracotail Arthalion | `33760966` | [Scripts/c33760966.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33760966.lua) | 4 |
+| Ghostrick Garden | `91488070` | [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua) | 1 |
 | Dracotail Gulamel | `79755671` | [Scripts/c79755671.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79755671.lua) | 4 |
 | U.A. Penalty Box | `70043345` | [Scripts/c70043345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70043345.lua) | 1 |
+| Counter Spell "Negate Attack" | `88421252` | [Scripts/c88421252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88421252.lua) | 1 |
 | Kunai with Chain | `37390589` | [Scripts/c37390589.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37390589.lua) | 1 |
 | Eye of Illusion | `23446369` | [Scripts/c23446369.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23446369.lua) | 1 |
 | Crusadia Testament | `87497553` | [Scripts/c87497553.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87497553.lua) | 1 |
@@ -85,14 +89,14 @@ function s.cedop(e,tp,eg,ep,ev,re,r,rp)
 	end
 ```
 
-### Dracotail Shaulas (`42125140`)
+### Cubic Bodhi (`68272637`)
 
-Source: [Scripts/c42125140.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42125140.lua)
+Source: [Scripts/c68272637.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68272637.lua)
 
 ```lua
-	local c=e:GetOwner()
-	g:Merge(eg)
-	if Duel.CheckEvent(EVENT_MOVE) then
-		local _,meg=Duel.CheckEvent(EVENT_MOVE,true)
-		if meg:IsContains(c) and (c:IsFaceup() or c:IsPublic()) then
+function s.regop(e,tp,eg,ep,ev,re,r,rp)
+	local c=e:GetHandler()
+	if Duel.GetCurrentChain()==0 and not Duel.CheckEvent(EVENT_CHAIN_END) then
+		Duel.RaiseEvent(c,EVENT_CUSTOM+id,re,r,rp,ep,ev)
+	elseif c:GetFlagEffect(id)==0 then
 ```

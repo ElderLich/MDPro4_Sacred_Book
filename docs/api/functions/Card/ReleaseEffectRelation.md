@@ -17,7 +17,7 @@ Releases c's relation to effect e.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3615`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3618`
 
 ## Used By
 

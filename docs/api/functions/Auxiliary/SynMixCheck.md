@@ -29,7 +29,7 @@ Checks whether the remaining mixed Synchro Material pool can complete the select
 
 ## Source
 
-- `Utilities/procedure.lua:356`
+- `Utilities/procedure.lua:353`
 
 ## Used By
 

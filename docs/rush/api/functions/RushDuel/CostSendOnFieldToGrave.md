@@ -49,7 +49,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **23** indexed script(s).
+- Detected in **24** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendOnFieldToGrave) with `RushDuel.CostSendOnFieldToGrave`.
 
 | Card | ID | Script | Detected Calls |
@@ -72,6 +72,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Levia-Dragon - Daedalus | `120199000` | [Rush/Scripts/c120199000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199000.lua) | 1 |
 | Bendorbreak the Conqueror | `120145018` | [Rush/Scripts/c120145018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120145018.lua) | 1 |
 | Stratohammer Mjolnir | `120287071` | [Rush/Scripts/c120287071.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287071.lua) | 1 |
+| Elemental HERO Tempest | `120311036` | [Rush/Scripts/c120311036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311036.lua) | 1 |
 | Dynamic Dino Dynatyranno | `120274038` | [Rush/Scripts/c120274038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274038.lua) | 1 |
 | Gray Storm Reverie | `120229001` | [Rush/Scripts/c120229001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120229001.lua) | 1 |
 | Space Yggdrago | `120260009` | [Rush/Scripts/c120260009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260009.lua) | 1 |

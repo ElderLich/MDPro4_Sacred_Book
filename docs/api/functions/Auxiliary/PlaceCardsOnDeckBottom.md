@@ -28,7 +28,7 @@ Sends g to the top of the Deck by reason, lets p order cards that reached either
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **30** indexed script(s).
+- Detected in **31** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.PlaceCardsOnDeckBottom) with `Auxiliary.PlaceCardsOnDeckBottom`.
 
 | Card | ID | Script | Detected Calls |
@@ -43,6 +43,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Squeeze, the Full Moon of Raise Moon - JACKPOT! | `9484285` | [Scripts/c9484285.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9484285.lua) | 1 |
 | Possessed Destiny - Wynn | `60516416` | [Scripts/c60516416.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60516416.lua) | 1 |
 | Rahamu, Envoy of the Sacred Tome | `53904087` | [Scripts/c53904087.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53904087.lua) | 1 |
+| Chaos Barian's Change | `18016631` | [Scripts/c18016631.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18016631.lua) | 1 |
 | Yummyusment★Acroquey | `93360904` | [Scripts/c93360904.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93360904.lua) | 1 |
 | Saryuja Skull Dread | `74997493` | [Scripts/c74997493.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74997493.lua) | 1 |
 | Skull Archfiend of Chaos | `24088928` | [Scripts/c24088928.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24088928.lua) | 1 |
@@ -56,8 +57,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Floowandereeze and the Unexplored Winds | `55521751` | [Scripts/c55521751.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55521751.lua) | 1 |
 | Raidraptor - Roost | `64049553` | [Scripts/c64049553.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64049553.lua) | 1 |
 | Flowerdino | `10851853` | [Scripts/c10851853.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10851853.lua) | 1 |
-| Link Bound | `51335426` | [Scripts/c51335426.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51335426.lua) | 1 |
-| ...and 6 more |  |  |  |
+| ...and 7 more |  |  |  |
 
 ## Script Examples
 

@@ -19,7 +19,7 @@ Special Summon condition helper that returns true only when st contains SUMMON_T
 
 ## Source
 
-- `Utilities/procedure.lua:2301`
+- `Utilities/procedure.lua:2354`
 
 ## Used By
 

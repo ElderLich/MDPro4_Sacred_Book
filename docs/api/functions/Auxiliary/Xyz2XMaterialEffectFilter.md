@@ -25,7 +25,7 @@ Checks whether c has a valid EFFECT_DOUBLE_XMATERIAL effect for xyzc, optionally
 
 ## Source
 
-- `Utilities/procedure.lua:532`
+- `Utilities/procedure.lua:527`
 
 ## Used By
 

@@ -23,7 +23,7 @@ Regular Link Material filter. The card must be visible or selectable by e, usabl
 
 ## Source
 
-- `Utilities/procedure.lua:2143`
+- `Utilities/procedure.lua:2138`
 
 ## Used By
 

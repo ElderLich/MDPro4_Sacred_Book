@@ -21,7 +21,7 @@ Returns the number of effects with code currently found by c's effect filter.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3606`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3609`
 
 ## Used By
 

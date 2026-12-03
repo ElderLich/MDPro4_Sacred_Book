@@ -22,7 +22,7 @@ Standard Shaddoll Fusion Material filter. The card must be either a Shaddoll mon
 
 ## Source
 
-- `Utilities/procedure.lua:1351`
+- `Utilities/procedure.lua:1346`
 
 ## Used By
 

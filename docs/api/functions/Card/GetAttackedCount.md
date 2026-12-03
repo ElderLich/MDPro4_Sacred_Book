@@ -20,7 +20,7 @@ Returns c's attack count for the current turn.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3586`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3589`
 
 ## Used By
 

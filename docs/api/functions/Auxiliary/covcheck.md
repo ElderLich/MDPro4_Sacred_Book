@@ -26,19 +26,23 @@ Returns true for a printed Monster Card, or for a non-monster whose recorded Spe
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **4** indexed script(s).
+- Detected in **8** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.covcheck) with `Auxiliary.covcheck`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| [Destratification Dino Stratiae](/examples/cards/3841104) | `3841104` | [Scripts/c3841104.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3841104.lua) | 1 |
-| [Cerynemesia, Mystical Beast of the Forest](/examples/cards/43632709) | `43632709` | [Scripts/c43632709.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43632709.lua) | 1 |
+| [Stratiae the Stratasmasher Dino](/examples/cards/3841104) | `3841104` | [Scripts/c3841104.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3841104.lua) | 1 |
+| Cerynemesia, Mystical Beast of the Forest | `43632709` | [Scripts/c43632709.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43632709.lua) | 1 |
+| Attribute Rejection | `87465873` | [Scripts/c87465873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87465873.lua) | 1 |
+| Cubic Dimension | `31878592` | [Scripts/c31878592.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31878592.lua) | 1 |
 | Dark Time Wizard | `40235813` | [Scripts/c40235813.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40235813.lua) | 1 |
+| The Sun God Leading Down into Darkness | `85804398` | [Scripts/c85804398.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85804398.lua) | 1 |
 | Arcana Force XII - The Hangman | `72321198` | [Scripts/c72321198.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c72321198.lua) | 2 |
+| Exodia the Obliterator | `91583378` | [Scripts/c91583378.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91583378.lua) | 1 |
 
 ## Script Examples
 
-### Destratification Dino Stratiae (`3841104`)
+### Stratiae the Stratasmasher Dino (`3841104`)
 
 Source: [Scripts/c3841104.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3841104.lua)
 
@@ -62,14 +66,14 @@ function s.rmfilter(c,e,tp)
 end
 ```
 
-### Dark Time Wizard (`40235813`)
+### Attribute Rejection (`87465873`)
 
-Source: [Scripts/c40235813.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40235813.lua)
+Source: [Scripts/c87465873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87465873.lua)
 
 ```lua
-function s.calfilter(c)
-	if c:GetTextAttack()<0 then return false end
-	return aux.covcheck(c)
+function s.tgfilter(c)
+	return c:IsFaceupEx() and (c:IsRace(RACE_ZOMBIE) or c:IsAttribute(ATTRIBUTE_DARK)) and c:IsAbleToGrave()
+		and aux.covcheck(c) and c:GetTextAttack()>0
 end
-function s.activate(e,tp,eg,ep,ev,re,r,rp)
+function s.target(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
 ```

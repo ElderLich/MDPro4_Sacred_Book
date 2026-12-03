@@ -44,7 +44,7 @@ The score function receives each candidate card first, then any extra arguments.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:925`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:930`
 
 ## Guided Examples
 
@@ -59,7 +59,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **54** indexed script(s).
+- Detected in **55** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.GetMaxGroup) with `Group.GetMaxGroup`.
 
 | Card | ID | Script | Detected Calls |
@@ -78,17 +78,17 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Armed Neos | `31817415` | [Scripts/c31817415.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31817415.lua) | 1 |
 | Winged Kuriboh Sabatiel LV10 | `40237839` | [Scripts/c40237839.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40237839.lua) | 1 |
 | Centur-Ion Legatia | `15982593` | [Scripts/c15982593.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15982593.lua) | 1 |
+| Mind Mirror Force | `66247039` | [Scripts/c66247039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66247039.lua) | 1 |
 | Dreamland | `26920296` | [Scripts/c26920296.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26920296.lua) | 2 |
+| Zombyra | `52915304` | [Scripts/c52915304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52915304.lua) | 1 |
 | Drill Armed Dragon | `46221535` | [Scripts/c46221535.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46221535.lua) | 1 |
 | Tri-Brigade Revolt | `40975243` | [Scripts/c40975243.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40975243.lua) | 2 |
 | Ancient Warriors - Rebellious Lu Feng | `82791472` | [Scripts/c82791472.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82791472.lua) | 4 |
 | Divine Serpent Geh | `82103466` | [Scripts/c82103466.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82103466.lua) | 2 |
-| Mind Mirror Force | `66247039` | [Scripts/c66247039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66247039.lua) | 1 |
 | Rock of the Vanquisher | `28168628` | [Scripts/c28168628.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28168628.lua) | 1 |
 | Timaeus the Knight of Destiny | `53315891` | [Scripts/c53315891.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53315891.lua) | 2 |
 | Ace★Spades Speculation | `10796448` | [Scripts/c10796448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10796448.lua) | 1 |
-| Pandemic Dragon | `68299524` | [Scripts/c68299524.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68299524.lua) | 1 |
-| ...and 30 more |  |  |  |
+| ...and 31 more |  |  |  |
 
 ## Script Examples
 

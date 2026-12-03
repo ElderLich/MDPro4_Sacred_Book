@@ -25,13 +25,13 @@ Returns the selected number and the core's 0-based option index for that number.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5034`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5038`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **82** indexed script(s).
+- Detected in **83** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.AnnounceNumber) with `Duel.AnnounceNumber`.
 
 | Card | ID | Script | Detected Calls |
@@ -52,6 +52,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Galaxy Photon Dragon | `85747929` | [Scripts/c85747929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85747929.lua) | 1 |
 | Zexal Catapult | `95664204` | [Scripts/c95664204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95664204.lua) | 1 |
 | The Agent of Destruction - Venus | `99054885` | [Scripts/c99054885.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99054885.lua) | 1 |
+| Silent Magician, the Silent Fighter | `99522650` | [Scripts/c99522650.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99522650.lua) | 1 |
 | Puzzlomino, the Drop-n-Deleter | `84271823` | [Scripts/c84271823.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84271823.lua) | 1 |
 | Shamanite Shamanknight | `16237004` | [Scripts/c16237004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16237004.lua) | 1 |
 | Cosmic Tree Irmistil | `74139959` | [Scripts/c74139959.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74139959.lua) | 1 |
@@ -59,8 +60,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Junk Meister | `73218792` | [Scripts/c73218792.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73218792.lua) | 1 |
 | Mythical Institution | `94599451` | [Scripts/c94599451.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94599451.lua) | 1 |
 | Spell Power Attainment | `39123673` | [Scripts/c39123673.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39123673.lua) | 1 |
-| Division | `42427230` | [Scripts/c42427230.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42427230.lua) | 1 |
-| ...and 58 more |  |  |  |
+| ...and 59 more |  |  |  |
 
 ## Script Examples
 

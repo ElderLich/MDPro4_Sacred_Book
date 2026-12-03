@@ -23,17 +23,18 @@ With c, checks whether player can banish c for reason; reason defaults to REASON
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5055`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5059`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **32** indexed script(s).
+- Detected in **33** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsPlayerCanRemove) with `Duel.IsPlayerCanRemove`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 1 |
 | Clock Lizard | `51476410` | [Scripts/c51476410.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51476410.lua) | 2 |
 | Witchcrafter Pittore | `95245544` | [Scripts/c95245544.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95245544.lua) | 1 |
 | Silk Bomb Moth | `18300894` | [Scripts/c18300894.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18300894.lua) | 1 |
@@ -57,10 +58,21 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Primite Scream | `27556460` | [Scripts/c27556460.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27556460.lua) | 1 |
 | Sauravis, the Ancient and Ascended | `4810828` | [Scripts/c4810828.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4810828.lua) | 1 |
 | Ghost Reaper &amp; Winter Cherries | `62015408` | [Scripts/c62015408.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62015408.lua) | 1 |
-| Let's Go Together | `38625110` | [Scripts/c38625110.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38625110.lua) | 1 |
-| ...and 8 more |  |  |  |
+| ...and 9 more |  |  |  |
 
 ## Script Examples
+
+### Omega Vidolium the Power Patron of Heaven's End (`90917401`)
+
+Source: [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua)
+
+```lua
+function s.nbcond(tp,re)
+	local rc=re:GetHandler()
+	return Duel.IsPlayerCanRemove(tp)
+		and (not rc:IsRelateToEffect(re) or rc:IsAbleToRemove(tp,POS_FACEDOWN))
+end
+```
 
 ### Clock Lizard (`51476410`)
 
@@ -84,16 +96,4 @@ function c95245544.drtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsPlayerCanRemove(tp) and Duel.IsPlayerCanDraw(tp,1) end
 	Duel.SetTargetPlayer(tp)
 	Duel.SetTargetParam(1)
-```
-
-### Silk Bomb Moth (`18300894`)
-
-Source: [Scripts/c18300894.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18300894.lua)
-
-```lua
-function s.dktg(e,tp,eg,ep,ev,re,r,rp,chk)
-	if chk==0 then return Duel.GetFieldGroupCount(tp,0,LOCATION_DECK)>0
-		and (Duel.GetLocationCount(tp,LOCATION_SZONE,1-tp,r)>0 or Duel.IsPlayerCanRemove(tp))
-	end
-	Duel.SetTargetPlayer(tp)
 ```

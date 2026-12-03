@@ -16,7 +16,7 @@ Sends tostring(msg) to the local debug message handler.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:202`
+- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:205`
 
 ## Used By
 

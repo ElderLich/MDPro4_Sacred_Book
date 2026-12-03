@@ -35,6 +35,10 @@
   ],
   "examples": [
     {
+      "text": "Omega Vidolium the Power Patron of Heaven'",
+      "link": "/examples/cards/90917401"
+    },
+    {
       "text": "Salamandra with Chain",
       "link": "/examples/cards/62091148"
     },
@@ -69,6 +73,10 @@
     {
       "text": "Surprise Fusion",
       "link": "/examples/cards/35167375"
+    },
+    {
+      "text": "Codaedalus",
+      "link": "/examples/cards/95627840"
     },
     {
       "text": "Astrograph Sorcerer",
@@ -121,14 +129,6 @@
     {
       "text": "El Shaddoll Apkallone",
       "link": "/examples/cards/50907446"
-    },
-    {
-      "text": "Mementotlan Fusion",
-      "link": "/examples/cards/66518509"
-    },
-    {
-      "text": "Meteoroa Drytron",
-      "link": "/examples/cards/24166324"
     }
   ]
 }

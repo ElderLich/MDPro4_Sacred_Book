@@ -20,7 +20,7 @@ Returns the Group of cards mutually linked with c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3473`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3476`
 
 ## Guided Examples
 

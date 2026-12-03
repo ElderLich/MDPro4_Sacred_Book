@@ -20,7 +20,7 @@ Returns the number of cards currently recorded as c's materials.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3571`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3574`
 
 ## Used By
 

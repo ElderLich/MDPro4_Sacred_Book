@@ -28,7 +28,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:394`
+`Rush/Utilities/RDCondition.lua:398`
 
 ```lua
 function RushDuel.IsCanChangeAttackTarget(card)

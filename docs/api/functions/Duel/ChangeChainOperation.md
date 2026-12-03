@@ -17,7 +17,7 @@ Replaces the operation function of Chain Link chainc with f.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4928`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4932`
 
 ## Used By
 

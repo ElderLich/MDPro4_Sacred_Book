@@ -17,13 +17,13 @@ The core fails if there is no valid current attacker, if the attacker moved or c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4960`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4964`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **125** indexed script(s).
+- Detected in **128** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.NegateAttack) with `Duel.NegateAttack`.
 
 | Card | ID | Script | Detected Calls |
@@ -41,18 +41,18 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Destined Duel | `48128081` | [Scripts/c48128081.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48128081.lua) | 1 |
 | Red Nova Dragon/Assault Mode | `82323997` | [Scripts/c82323997.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82323997.lua) | 1 |
 | Amaze Attraction Viking Vortex | `97182396` | [Scripts/c97182396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97182396.lua) | 1 |
+| Cubic Defense | `4661345` | [Scripts/c4661345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4661345.lua) | 1 |
 | Beetrooper Light Flapper | `88962829` | [Scripts/c88962829.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88962829.lua) | 1 |
 | Performapal Duelist Extraordinaire | `92644052` | [Scripts/c92644052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92644052.lua) | 1 |
 | Shooting Star Dragon | `24696097` | [Scripts/c24696097.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24696097.lua) | 1 |
 | Marincess Bubble Ring | `19712214` | [Scripts/c19712214.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19712214.lua) | 1 |
+| Counter Spell "Negate Attack" | `88421252` | [Scripts/c88421252.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88421252.lua) | 1 |
 | The Door of Destiny | `27062594` | [Scripts/c27062594.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27062594.lua) | 1 |
 | Legacy of the Duelist | `88851326` | [Scripts/c88851326.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88851326.lua) | 1 |
 | Artmage Varnish -Alteration- | `74011784` | [Scripts/c74011784.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74011784.lua) | 1 |
 | Cosmic Blazar Dragon | `21123811` | [Scripts/c21123811.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21123811.lua) | 1 |
 | Light Law Medium | `52253888` | [Scripts/c52253888.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52253888.lua) | 1 |
-| Turn Silence | `5786513` | [Scripts/c5786513.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5786513.lua) | 1 |
-| Raging Storm Dragon - Beaufort IX | `8836329` | [Scripts/c8836329.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8836329.lua) | 1 |
-| ...and 101 more |  |  |  |
+| ...and 104 more |  |  |  |
 
 ## Script Examples
 

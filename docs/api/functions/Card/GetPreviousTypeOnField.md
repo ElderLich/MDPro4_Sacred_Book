@@ -20,18 +20,19 @@ Returns the Type value recorded for c's previous on-field state.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3499`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3502`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **73** indexed script(s).
+- Detected in **77** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetPreviousTypeOnField) with `Card.GetPreviousTypeOnField`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Fossil Fusion | `59419719` | [Scripts/c59419719.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59419719.lua) | 1 |
+| Amazoness Swordmaster | `90139089` | [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua) | 1 |
 | Supreme King Dragon Lightwurm | `41908872` | [Scripts/c41908872.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41908872.lua) | 1 |
 | Performapal Celestial Magician | `58092907` | [Scripts/c58092907.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58092907.lua) | 1 |
 | Ursarctic Quint Charge | `15758127` | [Scripts/c15758127.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15758127.lua) | 1 |
@@ -49,13 +50,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Grenosaurus Giga-Cannon | `34481518` | [Scripts/c34481518.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34481518.lua) | 1 |
 | Synchro Overtop | `653675` | [Scripts/c653675.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c653675.lua) | 1 |
 | Valiant Shark Lancer | `23672629` | [Scripts/c23672629.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23672629.lua) | 1 |
+| Tenyi Spirit - Shthana | `24557335` | [Scripts/c24557335.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24557335.lua) | 1 |
 | Aluber the Jester of Despia | `62962630` | [Scripts/c62962630.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62962630.lua) | 1 |
 | Sunvine Thrasher | `91557476` | [Scripts/c91557476.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91557476.lua) | 1 |
-| Tenyi Spirit - Shthana | `24557335` | [Scripts/c24557335.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24557335.lua) | 1 |
 | World Legacy - "World Ark" | `42388271` | [Scripts/c42388271.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42388271.lua) | 1 |
 | Princess Cologne | `75574498` | [Scripts/c75574498.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75574498.lua) | 1 |
-| Voloferniges, the Darkest Dragon Doomrider | `38694052` | [Scripts/c38694052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38694052.lua) | 1 |
-| ...and 49 more |  |  |  |
+| ...and 53 more |  |  |  |
 
 ## Script Examples
 
@@ -71,6 +71,18 @@ function c59419719.cfilter(c,tp)
 end
 ```
 
+### Amazoness Swordmaster (`90139089`)
+
+Source: [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua)
+
+```lua
+	else
+		return bc:GetPreviousPosition()&POS_FACEUP>0 and bc:GetPreviousLocation()&LOCATION_MZONE==LOCATION_MZONE and bc:IsPreviousControler(tp)
+			and bc:GetPreviousTypeOnField()&TYPE_MONSTER==TYPE_MONSTER and bc:IsPreviousSetCard(0x4)
+	end
+end
+```
+
 ### Supreme King Dragon Lightwurm (`41908872`)
 
 Source: [Scripts/c41908872.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41908872.lua)
@@ -81,16 +93,4 @@ function c41908872.thfilter2(c,tp)
 	return c:IsReason(REASON_BATTLE+REASON_EFFECT) and bit.band(c:GetPreviousTypeOnField(),TYPE_PENDULUM)~=0
 		and c:IsPreviousLocation(LOCATION_MZONE) and c:IsPreviousControler(tp) and c:IsPreviousPosition(POS_FACEUP)
 end
-```
-
-### Performapal Celestial Magician (`58092907`)
-
-Source: [Scripts/c58092907.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58092907.lua)
-
-```lua
-	return (c:IsReason(REASON_BATTLE) or (c:IsReason(REASON_EFFECT) and rp==1-tp)) and c:IsPreviousLocation(LOCATION_MZONE)
-		and c:IsPreviousControler(tp) and c:IsSummonLocation(LOCATION_EXTRA)
-		and bit.band(c:GetPreviousTypeOnField(),TYPE_FUSION+TYPE_SYNCHRO+TYPE_XYZ)~=0 and c:IsPreviousPosition(POS_FACEUP)
-end
-function c58092907.spcon(e,tp,eg,ep,ev,re,r,rp)
 ```

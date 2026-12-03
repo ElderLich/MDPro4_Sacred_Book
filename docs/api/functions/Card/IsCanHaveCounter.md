@@ -21,7 +21,7 @@ Checks whether c can hold counters of countertype.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3692`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3695`
 
 ## Guided Examples
 
@@ -33,7 +33,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **9** indexed script(s).
+- Detected in **10** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsCanHaveCounter) with `Card.IsCanHaveCounter`.
 
 | Card | ID | Script | Detected Calls |
@@ -45,6 +45,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Mythical Beast Medusa | `54965929` | [Scripts/c54965929.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54965929.lua) | 1 |
 | Mythical Institution | `94599451` | [Scripts/c94599451.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94599451.lua) | 2 |
 | Summer | `97254001` | [Scripts/c97254001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97254001.lua) | 1 |
+| Autumn | `6771402` | [Scripts/c6771402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6771402.lua) | 1 |
 | Spring | `60600821` | [Scripts/c60600821.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60600821.lua) | 1 |
 | Mythical Bestiary | `38325384` | [Scripts/c38325384.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38325384.lua) | 1 |
 

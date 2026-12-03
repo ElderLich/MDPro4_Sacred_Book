@@ -16,7 +16,7 @@ Checks whether all current Chain Links have different handler card codes.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5065`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5069`
 
 ## Used By
 

@@ -23,7 +23,7 @@ Extra Link Material filter for hand, Spell & Trap Zone, or opponent-field cards 
 
 ## Source
 
-- `Utilities/procedure.lua:2147`
+- `Utilities/procedure.lua:2142`
 
 ## Used By
 

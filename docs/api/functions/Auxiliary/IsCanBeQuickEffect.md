@@ -28,18 +28,21 @@ Checks whether player tp is affected by code, code has a registered quick-effect
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **16** indexed script(s).
+- Detected in **19** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.IsCanBeQuickEffect) with `Auxiliary.IsCanBeQuickEffect`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Enlilgirsu, the Orcust Mekk-Knight | `74820316` | [Scripts/c74820316.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c74820316.lua) | 4 |
+| Ars Magna Elfnote | `23133136` | [Scripts/c23133136.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23133136.lua) | 2 |
 | Chaos Allure Queen | `29925614` | [Scripts/c29925614.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29925614.lua) | 2 |
 | Allure Queen LV5 | `23756165` | [Scripts/c23756165.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23756165.lua) | 2 |
-| Ars Magna of Purification and Corruption | `62368221` | [Scripts/c62368221.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62368221.lua) | 2 |
-| Ars Magna of Infinity and Finity | `36270527` | [Scripts/c36270527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36270527.lua) | 2 |
+| Ars Magna DoomZ | `96749437` | [Scripts/c96749437.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96749437.lua) | 2 |
+| Ars Magna Artmage | `60344723` | [Scripts/c60344723.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60344723.lua) | 2 |
+| Ars Magna the Corruption and the Purification | `62368221` | [Scripts/c62368221.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62368221.lua) | 2 |
+| Ars Magna the Finite and the Infinite | `36270527` | [Scripts/c36270527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36270527.lua) | 2 |
 | Allure Queen LV3 | `87257460` | [Scripts/c87257460.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87257460.lua) | 2 |
-| Ars Magna of Unification and Separation | `99753860` | [Scripts/c99753860.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99753860.lua) | 2 |
+| Ars Magna the Division and the Union | `99753860` | [Scripts/c99753860.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99753860.lua) | 2 |
 | Galatea-I, the Orcust Automaton | `48835607` | [Scripts/c48835607.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48835607.lua) | 2 |
 | Longirsu, the Orcust Orchestrator | `76145142` | [Scripts/c76145142.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76145142.lua) | 2 |
 | Galatea, the Orcust Automaton | `30741503` | [Scripts/c30741503.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30741503.lua) | 2 |
@@ -64,6 +67,18 @@ end
 function s.thcon2(e,tp,eg,ep,ev,re,r,rp)
 ```
 
+### Ars Magna Elfnote (`23133136`)
+
+Source: [Scripts/c23133136.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23133136.lua)
+
+```lua
+end
+function s.thcon1(e,tp,eg,ep,ev,re,r,rp)
+	return not aux.IsCanBeQuickEffect(e:GetHandler(),tp,37279096)
+end
+function s.thcon2(e,tp,eg,ep,ev,re,r,rp)
+```
+
 ### Chaos Allure Queen (`29925614`)
 
 Source: [Scripts/c29925614.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29925614.lua)
@@ -74,16 +89,4 @@ function s.eqcon1(e,tp,eg,ep,ev,re,r,rp)
 	return not aux.IsCanBeQuickEffect(e:GetHandler(),tp,95937545)
 end
 function s.eqcon2(e,tp,eg,ep,ev,re,r,rp)
-```
-
-### Allure Queen LV5 (`23756165`)
-
-Source: [Scripts/c23756165.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23756165.lua)
-
-```lua
-function c23756165.eqcon1(e,tp,eg,ep,ev,re,r,rp)
-	local c=e:GetHandler()
-	return c:GetFlagEffect(id+1)>0 and not aux.IsSelfEquip(c,FLAG_ID_ALLURE_QUEEN) and not aux.IsCanBeQuickEffect(c,tp,95937545)
-end
-function c23756165.eqcon2(e,tp,eg,ep,ev,re,r,rp)
 ```

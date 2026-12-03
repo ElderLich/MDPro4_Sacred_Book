@@ -28,7 +28,7 @@ Value helper for indestructibility against opponent's effects; it returns true w
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **113** indexed script(s).
+- Detected in **116** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.indoval) with `Auxiliary.indoval`.
 
 | Card | ID | Script | Detected Calls |
@@ -37,6 +37,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Sea Stealth Attack | `19089195` | [Scripts/c19089195.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19089195.lua) | 1 |
 | Endymion, the Mighty Master of Magic | `3611830` | [Scripts/c3611830.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3611830.lua) | 1 |
 | Neo Super Quantal Mech King Blaster Magna | `95493471` | [Scripts/c95493471.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95493471.lua) | 1 |
+| Audhumla, Progenitor of the Frozen Expanse | `52245126` | [Scripts/c52245126.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52245126.lua) | 1 |
 | Drytron Meteonis DA Draconids | `56863746` | [Scripts/c56863746.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56863746.lua) | 1 |
 | Red Hypernova Dragon | `30698243` | [Scripts/c30698243.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30698243.lua) | 1 |
 | Majesty Pegasus, the Dracoslayer | `92332424` | [Scripts/c92332424.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92332424.lua) | 1 |
@@ -56,8 +57,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ancient Warriors - Ambitious Cao De | `33545259` | [Scripts/c33545259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33545259.lua) | 1 |
 | War Rock Meteoragon | `10497636` | [Scripts/c10497636.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10497636.lua) | 1 |
 | Signal Warrior | `9634146` | [Scripts/c9634146.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9634146.lua) | 1 |
-| B.E.F. Zelos | `975299` | [Scripts/c975299.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c975299.lua) | 1 |
-| ...and 89 more |  |  |  |
+| ...and 92 more |  |  |  |
 
 ## Script Examples
 

@@ -32,7 +32,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:193`
+`Rush/Utilities/RDRitual.lua:194`
 
 ```lua
 function RushDuel.RitualChecker(mg, rc, tp, type, gc)

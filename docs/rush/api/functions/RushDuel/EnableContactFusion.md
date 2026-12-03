@@ -52,13 +52,15 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **41** indexed script(s).
+- Detected in **45** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableContactFusion) with `RushDuel.EnableContactFusion`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Invincible Millennium Golem](/examples/rush-cards/120310042) | `120310042` | [Rush/Scripts/c120310042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310042.lua) | 1 |
 | Voidvelg Beyond Probe | `120300031` | [Rush/Scripts/c120300031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300031.lua) | 1 |
 | Dark Matter Transcend Dragon | `120272044` | [Rush/Scripts/c120272044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272044.lua) | 1 |
+| Early Access Burn Drake | `120310039` | [Rush/Scripts/c120310039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310039.lua) | 1 |
 | Harpie Lady Feather Duster | `120279002` | [Rush/Scripts/c120279002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120279002.lua) | 1 |
 | Harpie Regina Splendid Armor | `120279004` | [Rush/Scripts/c120279004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120279004.lua) | 1 |
 | Whispurring Fairy | `120277047` | [Rush/Scripts/c120277047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277047.lua) | 1 |
@@ -79,11 +81,21 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Duordoll the Adorable Star | `120294043` | [Rush/Scripts/c120294043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294043.lua) | 1 |
 | Dark Matter Emperor Dragon | `120264038` | [Rush/Scripts/c120264038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264038.lua) | 1 |
 | Excutie Lumière Frontier | `120264048` | [Rush/Scripts/c120264048.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264048.lua) | 1 |
-| Draco the Doubly Tiny | `120294039` | [Rush/Scripts/c120294039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294039.lua) | 1 |
-| Elemental HERO Earth Neos | `120306068` | [Rush/Scripts/c120306068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306068.lua) | 1 |
-| ...and 17 more |  |  |  |
+| ...and 21 more |  |  |  |
 
 ## Script Examples
+
+### Invincible Millennium Golem (`120310042`)
+
+Source: [Rush/Scripts/c120310042.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310042.lua)
+
+```lua
+	RD.AddFusionProcedure(c,list[1],cm.matfilter)
+	--Contact Fusion
+	RD.EnableContactFusion(c,aux.Stringid(m,0))
+	--To Hand
+	local e1=Effect.CreateEffect(c)
+```
 
 ### Voidvelg Beyond Probe (`120300031`)
 
@@ -106,17 +118,5 @@ Source: [Rush/Scripts/c120272044.lua](https://github.com/ElderLich/MDPro4_Sacred
 	--Contact Fusion
 	RD.EnableContactFusion(c,aux.Stringid(m,0))
 	--Discard Deck
-	local e1=Effect.CreateEffect(c)
-```
-
-### Harpie Lady Feather Duster (`120279002`)
-
-Source: [Rush/Scripts/c120279002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120279002.lua)
-
-```lua
-	RD.SetFusionMaterial(c,{list[1]},2,2)
-	--Contact Fusion
-	RD.EnableContactFusion(c,aux.Stringid(m,0))
-	--Change Code
 	local e1=Effect.CreateEffect(c)
 ```

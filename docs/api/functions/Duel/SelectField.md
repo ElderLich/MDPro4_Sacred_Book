@@ -26,17 +26,18 @@ When desc is supplied, the core shows it as a selection hint. The return value i
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5027`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5031`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **9** indexed script(s).
+- Detected in **10** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SelectField) with `Duel.SelectField`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| The Winged Dragon of Ra, Sun God of Darkness | `10000100` | [Scripts/c10000100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000100.lua) | 1 |
 | Cynet Circuit | `82886276` | [Scripts/c82886276.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82886276.lua) | 1 |
 | Solving for Pendulum | `5208118` | [Scripts/c5208118.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5208118.lua) | 1 |
 | Zenet Cataract | `12555008` | [Scripts/c12555008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12555008.lua) | 1 |
@@ -48,6 +49,18 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Springans Blast! | `10584050` | [Scripts/c10584050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10584050.lua) | 2 |
 
 ## Script Examples
+
+### The Winged Dragon of Ra, Sun God of Darkness (`10000100`)
+
+Source: [Scripts/c10000100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000100.lua)
+
+```lua
+	end
+	if chk==0 then return fdzone&0x1f>0 end
+	local dis=Duel.SelectField(tp,e:GetLabel(),0,LOCATION_MZONE,(~fdzone|0x60)<<16)
+	e:SetLabel(dis)
+	local g=Duel.GetMatchingGroup(s.tgfilter2,tp,0,LOCATION_MZONE,nil,dis)
+```
 
 ### Cynet Circuit (`82886276`)
 
@@ -71,16 +84,4 @@ Source: [Scripts/c5208118.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/b
 		local ss=Duel.SelectField(tp,1,LOCATION_MZONE,0,~flag)
 		local nseq=math.log(ss,2)
 		Duel.MoveSequence(tc,nseq)
-```
-
-### Zenet Cataract (`12555008`)
-
-Source: [Scripts/c12555008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12555008.lua)
-
-```lua
-	if chk==0 then return ct>0 end
-	local diss={}
-	local dis=Duel.SelectField(tp,math.min(ct,5),0,LOCATION_MZONE,0x60<<16)
-	for i=0,4 do
-		if dis&(1<<(i+16))~=0 then
 ```

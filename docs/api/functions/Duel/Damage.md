@@ -44,7 +44,7 @@ The return value is the actual damage applied. If damage is reversed, prevented,
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4901`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4905`
 
 ## Guided Examples
 
@@ -56,7 +56,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **824** indexed script(s).
+- Detected in **833** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.Damage) with `Duel.Damage`.
 
 | Card | ID | Script | Detected Calls |
@@ -76,6 +76,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Gladiator Beast Gaiodiaz | `90957527` | [Scripts/c90957527.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90957527.lua) | 1 |
 | Cupid Pitch | `21915012` | [Scripts/c21915012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21915012.lua) | 1 |
 | Indiora Doom Volt the Cubic Emperor | `3775068` | [Scripts/c3775068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3775068.lua) | 1 |
+| Lava Golem, Steelcage of the Sun God | `64740385` | [Scripts/c64740385.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64740385.lua) | 1 |
 | Meklord Astro the Eradicator | `2992036` | [Scripts/c2992036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2992036.lua) | 1 |
 | Vulcan Dragni the Cubic King | `77387463` | [Scripts/c77387463.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77387463.lua) | 1 |
 | Chaos Emperor Dragon - Envoy of the End | `82301904` | [Scripts/c82301904.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82301904.lua) | 1 |
@@ -84,8 +85,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Master Spirit Tech Force - Pendulum Ruler | `68508433` | [Scripts/c68508433.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68508433.lua) | 1 |
 | Black-Winged Assault Dragon | `73218989` | [Scripts/c73218989.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73218989.lua) | 1 |
 | Earthbound Servant Geo Gremlina | `33202303` | [Scripts/c33202303.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33202303.lua) | 1 |
-| Raidraptor - Rising Rebellion Falcon | `71222868` | [Scripts/c71222868.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71222868.lua) | 1 |
-| ...and 800 more |  |  |  |
+| ...and 809 more |  |  |  |
 
 ## Script Examples
 

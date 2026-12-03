@@ -17,13 +17,13 @@ The callback is stored with the current reason player and is later called as f(e
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4887`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4891`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **89** indexed script(s).
+- Detected in **91** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SetChainLimit) with `Duel.SetChainLimit`.
 
 | Card | ID | Script | Detected Calls |
@@ -42,6 +42,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | King's Resonance | `17269895` | [Scripts/c17269895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17269895.lua) | 1 |
 | Infernoid Pirmais | `60551528` | [Scripts/c60551528.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60551528.lua) | 1 |
 | Frozen Domain of the Ice Barrier | `35380371` | [Scripts/c35380371.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35380371.lua) | 1 |
+| Attribute Rejection | `87465873` | [Scripts/c87465873.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c87465873.lua) | 1 |
 | Borrelguard Dragon | `68987122` | [Scripts/c68987122.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68987122.lua) | 1 |
 | Super Polymerization | `48130397` | [Scripts/c48130397.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48130397.lua) | 1 |
 | Number S38: Titanic Galaxy | `16110708` | [Scripts/c16110708.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16110708.lua) | 1 |
@@ -51,8 +52,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | The Winged Dragon of Ra - Immortal Phoenix | `10000090` | [Scripts/c10000090.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10000090.lua) | 1 |
 | Borreload Liberator Dragon | `27096833` | [Scripts/c27096833.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27096833.lua) | 1 |
 | Megalith Notrah Plura | `44293356` | [Scripts/c44293356.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44293356.lua) | 1 |
-| Hot Red Dragon Archfiend King Calamity | `62242678` | [Scripts/c62242678.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62242678.lua) | 1 |
-| ...and 65 more |  |  |  |
+| ...and 67 more |  |  |  |
 
 ## Script Examples
 

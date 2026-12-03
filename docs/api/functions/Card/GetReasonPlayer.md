@@ -20,13 +20,13 @@ Returns c's current reason player, the player recorded in c's current reason sta
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3513`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3516`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **167** indexed script(s).
+- Detected in **169** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetReasonPlayer) with `Card.GetReasonPlayer`.
 
 | Card | ID | Script | Detected Calls |
@@ -35,7 +35,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Gravity Balance | `37930737` | [Scripts/c37930737.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37930737.lua) | 1 |
 | Cyberse Reminder | `56337500` | [Scripts/c56337500.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56337500.lua) | 1 |
 | Dragon Master Magia | `12381100` | [Scripts/c12381100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12381100.lua) | 1 |
+| Divine Anima Infinity the Omnific Cubic Supreme Lord | `5383983` | [Scripts/c5383983.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5383983.lua) | 1 |
 | Gunkan Sushipyard Seaside Supper Spot | `62200831` | [Scripts/c62200831.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62200831.lua) | 1 |
+| Ghostrick Garden | `91488070` | [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua) | 1 |
 | Synchro Panic | `83962752` | [Scripts/c83962752.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c83962752.lua) | 1 |
 | Neo Super Quantal Mech King Blaster Magna | `95493471` | [Scripts/c95493471.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95493471.lua) | 1 |
 | World Legacy Collapse | `36197902` | [Scripts/c36197902.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36197902.lua) | 1 |
@@ -53,9 +55,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Mirrorjade the Iceblade Dragon | `44146295` | [Scripts/c44146295.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44146295.lua) | 1 |
 | Galactikuriboh | `46261704` | [Scripts/c46261704.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46261704.lua) | 1 |
 | Chronomaly Acambaro Figures | `24506253` | [Scripts/c24506253.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24506253.lua) | 1 |
-| Twilight Specter Rayrage | `71222649` | [Scripts/c71222649.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71222649.lua) | 1 |
-| Lancea, Ancestral Dragon of the Ice Mountain | `96402918` | [Scripts/c96402918.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96402918.lua) | 1 |
-| ...and 143 more |  |  |  |
+| ...and 145 more |  |  |  |
 
 ## Script Examples
 

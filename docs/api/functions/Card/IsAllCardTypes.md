@@ -21,33 +21,36 @@ Returns true if every bit in type is present in c:GetCardType(). A zero mask mat
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3534`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3537`
 
 ## Guided Examples
 
 Learn how to use this function in context:
 
-- [Applying The Latest Engine And Script Changes](/learn/engine-updates)
+- [Applying the October 2026 Engine and Script Changes](/learn/engine-updates)
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **11** indexed script(s).
+- Detected in **14** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsAllCardTypes) with `Card.IsAllCardTypes`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Pere-Zenet Em Heru](/examples/cards/46273941) | `46273941` | [Scripts/c46273941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46273941.lua) | 1 |
-| [Am Duazenet](/examples/cards/45151304) | `45151304` | [Scripts/c45151304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45151304.lua) | 2 |
+| [Amduat Zenet](/examples/cards/45151304) | `45151304` | [Scripts/c45151304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45151304.lua) | 2 |
 | Zenet Revelator Nefertari | `84512726` | [Scripts/c84512726.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84512726.lua) | 1 |
-| Tauzenet Wadjet | `73490148` | [Scripts/c73490148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73490148.lua) | 1 |
+| Tau-Zenet Adjat | `73490148` | [Scripts/c73490148.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73490148.lua) | 1 |
+| Marincess Truth Heart | `66338401` | [Scripts/c66338401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66338401.lua) | 1 |
 | Zenet-Nakhte Sphinx | `47095439` | [Scripts/c47095439.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47095439.lua) | 1 |
-| Zenet Prophet - Amenhotep | `10007434` | [Scripts/c10007434.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10007434.lua) | 1 |
-| A Journey Back to the Light - "Zenet" | `9762295` | [Scripts/c9762295.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9762295.lua) | 1 |
-| Zenetmes Nekhbet | `10884847` | [Scripts/c10884847.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10884847.lua) | 1 |
+| Marincess Overflow | `29711214` | [Scripts/c29711214.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29711214.lua) | 1 |
+| Zenet Revelator Amenhotep | `10007434` | [Scripts/c10007434.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10007434.lua) | 1 |
+| Return Journey to the Light "Zenet" | `9762295` | [Scripts/c9762295.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9762295.lua) | 1 |
+| Zenet-Mose Nekhbet | `10884847` | [Scripts/c10884847.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10884847.lua) | 1 |
 | Zenet Cataract | `12555008` | [Scripts/c12555008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12555008.lua) | 1 |
-| Zenet Thunderfall | `48940617` | [Scripts/c48940617.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48940617.lua) | 1 |
+| Marincess Ulpis | `67050049` | [Scripts/c67050049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67050049.lua) | 1 |
+| Zenet Thunder Fall | `48940617` | [Scripts/c48940617.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48940617.lua) | 1 |
 | Ancient Secrets | `30752324` | [Scripts/c30752324.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30752324.lua) | 1 |
 
 ## Script Examples
@@ -58,13 +61,13 @@ Source: [Scripts/c46273941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 
 ```lua
 end
-function s.matfilter(c)
+function s.matfilter(c,e)
 	return c:IsAllCardTypes(TYPE_NORMAL+TYPE_MONSTER)
-		and c:IsFaceupEx() and c:IsAbleToGrave()
+		and c:IsFaceupEx() and c:IsAbleToGrave() and not c:IsImmuneToEffect(e)
 end
 ```
 
-### Am Duazenet (`45151304`)
+### Amduat Zenet (`45151304`)
 
 Source: [Scripts/c45151304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45151304.lua)
 

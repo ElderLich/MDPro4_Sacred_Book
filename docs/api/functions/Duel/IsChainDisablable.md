@@ -27,13 +27,13 @@ While a Chain is resolving, this asks the core whether that Chain link can curre
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5062`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5066`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **166** indexed script(s).
+- Detected in **171** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.IsChainDisablable) with `Duel.IsChainDisablable`.
 
 | Card | ID | Script | Detected Calls |
@@ -42,10 +42,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [W:P Fancy Ball](/examples/cards/4993187) | `4993187` | [Scripts/c4993187.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4993187.lua) | 1 |
 | Nervedo the Shadebeast Power Patron | `17473466` | [Scripts/c17473466.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17473466.lua) | 1 |
 | Number 38: Hope Harbinger Dragon Titanic Galaxy | `63767246` | [Scripts/c63767246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63767246.lua) | 1 |
-| Shimmering Shatterer of the Sacred Beasts | `3441553` | [Scripts/c3441553.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3441553.lua) | 2 |
+| Final Journey of the Soul | `85121747` | [Scripts/c85121747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85121747.lua) | 1 |
+| Sacred Beasts Skyfall | `3441553` | [Scripts/c3441553.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3441553.lua) | 2 |
 | Tensei Ryu-Ge Anva | `56322832` | [Scripts/c56322832.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56322832.lua) | 1 |
 | Gilti-Gearfried the Magical Steel Knight | `49161188` | [Scripts/c49161188.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49161188.lua) | 1 |
 | Solfachord Solfegia | `84693918` | [Scripts/c84693918.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84693918.lua) | 1 |
+| Evil Dragon Cards - Earth Dragon | `88300002` | [Scripts/c88300002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88300002.lua) | 1 |
 | Horoscope Sorcerer, the Stargazer Magician | `1186447` | [Scripts/c1186447.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c1186447.lua) | 1 |
 | Odd-Eyes Pendulumgraph Dragon | `66425726` | [Scripts/c66425726.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66425726.lua) | 1 |
 | Dinomist Rex | `63251695` | [Scripts/c63251695.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63251695.lua) | 1 |
@@ -56,13 +58,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Rindbrumm the Striking Dragon | `51409648` | [Scripts/c51409648.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51409648.lua) | 1 |
 | Imposter Shift | `89027418` | [Scripts/c89027418.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c89027418.lua) | 1 |
 | Stardust Sifr Divine Dragon | `26268488` | [Scripts/c26268488.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26268488.lua) | 1 |
+| Cubic Defense | `4661345` | [Scripts/c4661345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4661345.lua) | 1 |
 | Marincess Aqua Argonaut | `20934852` | [Scripts/c20934852.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20934852.lua) | 1 |
 | Rubysapphirus, the Adamant Jewel | `6906306` | [Scripts/c6906306.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6906306.lua) | 1 |
 | Dragon's Light and Darkness | `63295720` | [Scripts/c63295720.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63295720.lua) | 1 |
-| Master Peace, the True Dracoverlord | `12800564` | [Scripts/c12800564.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12800564.lua) | 1 |
-| Odd-Eyes Override Dragon | `58083496` | [Scripts/c58083496.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c58083496.lua) | 1 |
-| Mystical Elf - White Lightning | `15613529` | [Scripts/c15613529.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15613529.lua) | 1 |
-| ...and 142 more |  |  |  |
+| ...and 147 more |  |  |  |
 
 ## Script Examples
 

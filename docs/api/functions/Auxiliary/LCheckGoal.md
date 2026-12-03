@@ -24,7 +24,7 @@ Final Link Material group check. It verifies Link Rating total, Extra Monster Zo
 
 ## Source
 
-- `Utilities/procedure.lua:2185`
+- `Utilities/procedure.lua:2180`
 
 ## Used By
 

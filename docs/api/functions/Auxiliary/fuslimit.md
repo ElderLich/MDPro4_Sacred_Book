@@ -23,20 +23,22 @@ Special Summon condition helper that returns true when summon type st contains S
 
 ## Source
 
-- `Utilities/procedure.lua:2289`
+- `Utilities/procedure.lua:2342`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **89** indexed script(s).
+- Detected in **93** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.fuslimit) with `Auxiliary.fuslimit`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Omega Vidolium the Power Patron of Heaven's End](/examples/cards/90917401) | `90917401` | [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua) | 1 |
 | El Shaddoll Meshachrer | `32467459` | [Scripts/c32467459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32467459.lua) | 1 |
 | Dragon Master Magia | `12381100` | [Scripts/c12381100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12381100.lua) | 1 |
 | Divine Serpent Apophis | `97800311` | [Scripts/c97800311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97800311.lua) | 1 |
+| Divine Anima Infinity the Omnific Cubic Supreme Lord | `5383983` | [Scripts/c5383983.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c5383983.lua) | 1 |
 | Cyberdark End Dragon | `37542782` | [Scripts/c37542782.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37542782.lua) | 1 |
 | Predaplant Daredevil | `82370493` | [Scripts/c82370493.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82370493.lua) | 1 |
 | Thunder Dragon Titan | `41685633` | [Scripts/c41685633.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41685633.lua) | 1 |
@@ -56,11 +58,21 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cyberdarkness Dragon | `18967507` | [Scripts/c18967507.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18967507.lua) | 1 |
 | Elemental HERO Grandmerge | `36841733` | [Scripts/c36841733.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36841733.lua) | 1 |
 | Prank-Kids Battle Butler | `81997228` | [Scripts/c81997228.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81997228.lua) | 1 |
-| Fullmetalfoes Alkahest | `77693536` | [Scripts/c77693536.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77693536.lua) | 1 |
-| Invoked Elysium | `11270236` | [Scripts/c11270236.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11270236.lua) | 1 |
-| ...and 65 more |  |  |  |
+| ...and 69 more |  |  |  |
 
 ## Script Examples
+
+### Omega Vidolium the Power Patron of Heaven's End (`90917401`)
+
+Source: [Scripts/c90917401.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90917401.lua)
+
+```lua
+	e1:SetCode(EFFECT_SPSUMMON_CONDITION)
+	e1:SetRange(LOCATION_EXTRA)
+	e1:SetValue(aux.fuslimit)
+	c:RegisterEffect(e1)
+	--to extra
+```
 
 ### El Shaddoll Meshachrer (`32467459`)
 
@@ -84,16 +96,4 @@ Source: [Scripts/c12381100.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	e0:SetValue(aux.fuslimit)
 	c:RegisterEffect(e0)
 	local e1=Effect.CreateEffect(c)
-```
-
-### Divine Serpent Apophis (`97800311`)
-
-Source: [Scripts/c97800311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97800311.lua)
-
-```lua
-	e1:SetProperty(EFFECT_FLAG_CANNOT_DISABLE+EFFECT_FLAG_UNCOPYABLE)
-	e1:SetCode(EFFECT_SPSUMMON_CONDITION)
-	e1:SetValue(aux.fuslimit)
-	c:RegisterEffect(e1)
-	--spsummon
 ```

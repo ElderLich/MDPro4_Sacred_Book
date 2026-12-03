@@ -17,7 +17,7 @@ Changes target parameter data for Chain Link count to param.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4926`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4930`
 
 ## Guided Examples
 

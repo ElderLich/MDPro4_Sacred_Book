@@ -24,7 +24,7 @@ Location-specific Fusion material filter; cards outside loc pass, and cards in l
 
 ## Source
 
-- `Utilities/procedure.lua:1496`
+- `Utilities/procedure.lua:1491`
 
 ## Used By
 

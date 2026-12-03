@@ -4,7 +4,7 @@ Generated from ygopro-core bindings, `Define/def.lua`, `Utilities/utility.lua`, 
 
 ## Namespaces
 
-- [Auxiliary](Auxiliary/) (368)
+- [Auxiliary](Auxiliary/) (373)
 - [Card](Card/) (292)
 - [Debug](Debug/) (11)
 - [Duel](Duel/) (229)
@@ -292,6 +292,7 @@ Generated from ygopro-core bindings, `Define/def.lua`, `Utilities/utility.lua`, 
 - [Auxiliary.RegisterMergedDelayedEvent_ToSingleCard](Auxiliary/RegisterMergedDelayedEvent_ToSingleCard.md)
 - [Auxiliary.RegisterMergedDelayedEvent_ToSingleCard_AddOperation](Auxiliary/RegisterMergedDelayedEvent_ToSingleCard_AddOperation.md)
 - [Auxiliary.RegisterMergedDelayedEvent_ToSingleCard_RaiseEvent](Auxiliary/RegisterMergedDelayedEvent_ToSingleCard_RaiseEvent.md)
+- [Auxiliary.RegisterSynchroMaterialRequire](Auxiliary/RegisterSynchroMaterialRequire.md)
 - [Auxiliary.ritlimit](Auxiliary/ritlimit.md)
 - [Auxiliary.RitualCheck](Auxiliary/RitualCheck.md)
 - [Auxiliary.RitualCheckAdditional](Auxiliary/RitualCheckAdditional.md)
@@ -318,6 +319,10 @@ Generated from ygopro-core bindings, `Define/def.lua`, `Utilities/utility.lua`, 
 - [Auxiliary.SpiritReturnTargetOptional](Auxiliary/SpiritReturnTargetOptional.md)
 - [Auxiliary.Stringid](Auxiliary/Stringid.md)
 - [Auxiliary.sumreg](Auxiliary/sumreg.md)
+- [Auxiliary.SynchroRequireCheck](Auxiliary/SynchroRequireCheck.md)
+- [Auxiliary.SynchroRequireMaterialLimit](Auxiliary/SynchroRequireMaterialLimit.md)
+- [Auxiliary.SynchroRequireSummonLimit](Auxiliary/SynchroRequireSummonLimit.md)
+- [Auxiliary.SynchroRequireTunerLimit](Auxiliary/SynchroRequireTunerLimit.md)
 - [Auxiliary.SynCondition](Auxiliary/SynCondition.md)
 - [Auxiliary.SynGroupCheckLevelAddition](Auxiliary/SynGroupCheckLevelAddition.md)
 - [Auxiliary.synlimit](Auxiliary/synlimit.md)

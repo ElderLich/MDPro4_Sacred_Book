@@ -76,7 +76,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **19** indexed script(s).
+- Detected in **24** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RegisterUnionEffect) with `RushDuel.RegisterUnionEffect`.
 
 | Card | ID | Script | Detected Calls |
@@ -84,19 +84,24 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Lostream Polka | `120309040` | [Rush/Scripts/c120309040.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309040.lua) | 1 |
 | Arthenée the Defender of Sacred Silence | `120306033` | [Rush/Scripts/c120306033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306033.lua) | 1 |
 | Lostream Nepia | `120309038` | [Rush/Scripts/c120309038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309038.lua) | 1 |
+| Card 120312002 | `120312002` | [Rush/Scripts/c120312002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120312002.lua) | 1 |
 | Lauan Mapper Ivy | `120306013` | [Rush/Scripts/c120306013.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306013.lua) | 1 |
 | Lostream Nemora | `120309037` | [Rush/Scripts/c120309037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309037.lua) | 1 |
 | Lostream Nereides | `120109068` | [Rush/Scripts/c120109068.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120109068.lua) | 1 |
 | Attrac Charm Sowaru | `120309055` | [Rush/Scripts/c120309055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309055.lua) | 1 |
+| Jointech Brave Racer | `120310005` | [Rush/Scripts/c120310005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310005.lua) | 1 |
 | Lostream Myura | `120309041` | [Rush/Scripts/c120309041.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309041.lua) | 1 |
 | Powerful Machine Clockwork Walker | `120306030` | [Rush/Scripts/c120306030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306030.lua) | 1 |
+| The Royal Crown of Zeil | `120310021` | [Rush/Scripts/c120310021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310021.lua) | 1 |
 | The Sacred Shield of Arthenée | `120306032` | [Rush/Scripts/c120306032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306032.lua) | 1 |
 | SW - Asura Bat | `120305032` | [Rush/Scripts/c120305032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305032.lua) | 1 |
 | Lauan Macho Dex | `120306014` | [Rush/Scripts/c120306014.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306014.lua) | 1 |
+| The Royal Sword of Zeil | `120310022` | [Rush/Scripts/c120310022.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310022.lua) | 1 |
 | Z-Metal Tank | `120305058` | [Rush/Scripts/c120305058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305058.lua) | 1 |
 | Y-Dragon Head | `120305057` | [Rush/Scripts/c120305057.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305057.lua) | 1 |
 | Koitsu | `120305043` | [Rush/Scripts/c120305043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305043.lua) | 1 |
 | Doitsu | `120305044` | [Rush/Scripts/c120305044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305044.lua) | 1 |
+| Jointech Passion Puncher | `120310004` | [Rush/Scripts/c120310004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310004.lua) | 1 |
 | Attrac Charm Midi | `120309056` | [Rush/Scripts/c120309056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309056.lua) | 1 |
 | The Sacred Spear of Arthenée | `120306031` | [Rush/Scripts/c120306031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306031.lua) | 1 |
 | Leng Ling | `120308005` | [Rush/Scripts/c120308005.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120308005.lua) | 1 |

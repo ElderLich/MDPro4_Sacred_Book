@@ -55,13 +55,14 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **102** indexed script(s).
+- Detected in **115** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.EnableChangeCode) with `RushDuel.EnableChangeCode`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Major Breaking News!](/examples/rush-cards/120304060) | `120304060` | [Rush/Scripts/c120304060.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304060.lua) | 1 |
 | [YXZ-Cannon Dragon](/examples/rush-cards/120305004) | `120305004` | [Rush/Scripts/c120305004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120305004.lua) | 1 |
+| [Transfer Maintenance](/examples/rush-cards/120310050) | `120310050` | [Rush/Scripts/c120310050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310050.lua) | 1 |
 | [Red-Eyes Mars Dragon](/examples/rush-cards/120306034) | `120306034` | [Rush/Scripts/c120306034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306034.lua) | 1 |
 | [Botonaginata the Music Princess](/examples/rush-cards/120290009) | `120290009` | [Rush/Scripts/c120290009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290009.lua) | 1 |
 | Dark Hole Device | `120249050` | [Rush/Scripts/c120249050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249050.lua) | 1 |
@@ -83,8 +84,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | The Swordsman Who Doles Out Victory | `120290023` | [Rush/Scripts/c120290023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290023.lua) | 1 |
 | Super Princess of the Flock - Max Mutton \[R\] | `120293009` | [Rush/Scripts/c120293009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293009.lua) | 1 |
 | Etraynze the Sprinting Shadow Flower Ninja | `120285012` | [Rush/Scripts/c120285012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120285012.lua) | 1 |
-| Abysskite Violate Halo | `120254055` | [Rush/Scripts/c120254055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254055.lua) | 1 |
-| ...and 78 more |  |  |  |
+| ...and 91 more |  |  |  |
 
 ## Script Examples
 
@@ -112,14 +112,14 @@ Source: [Rush/Scripts/c120305004.lua](https://github.com/ElderLich/MDPro4_Sacred
 	local e1=Effect.CreateEffect(c)
 ```
 
-### Red-Eyes Mars Dragon (`120306034`)
+### Transfer Maintenance (`120310050`)
 
-Source: [Rush/Scripts/c120306034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306034.lua)
+Source: [Rush/Scripts/c120310050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310050.lua)
 
 ```lua
 	RD.AddCodeList(c,list)
 	--Change Code
-	RD.EnableChangeCode(c,list[1],LOCATION_HAND+LOCATION_GRAVE)
-	--Change Code
+	RD.EnableChangeCode(c,list[1],LOCATION_GRAVE)
+	--Activate
 	local e1=Effect.CreateEffect(c)
 ```

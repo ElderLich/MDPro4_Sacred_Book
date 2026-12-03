@@ -23,7 +23,7 @@ Returns the available Link Materials for tp, including regular Monster Zone mate
 
 ## Source
 
-- `Utilities/procedure.lua:2163`
+- `Utilities/procedure.lua:2158`
 
 ## Guided Examples
 

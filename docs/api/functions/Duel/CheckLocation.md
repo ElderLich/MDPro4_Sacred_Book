@@ -23,7 +23,7 @@ For Pendulum Zone checks, use LOCATION_PZONE with sequence 0 for the left Pendul
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4944`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4948`
 
 ## Guided Examples
 
@@ -35,7 +35,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **104** indexed script(s).
+- Detected in **105** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.CheckLocation) with `Duel.CheckLocation`.
 
 | Card | ID | Script | Detected Calls |
@@ -64,7 +64,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Majespecter Draco - Ryu | `3594985` | [Scripts/c3594985.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3594985.lua) | 2 |
 | Pendulum Witch | `43502497` | [Scripts/c43502497.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43502497.lua) | 2 |
 | Supreme King Z-ARC | `13331639` | [Scripts/c13331639.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13331639.lua) | 2 |
-| ...and 80 more |  |  |  |
+| ...and 81 more |  |  |  |
 
 ## Script Examples
 

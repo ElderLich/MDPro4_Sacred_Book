@@ -15,7 +15,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 ### Upstream source comment
 
 ```text
-创建效果: 选择效果
+创建效果: 选择效果 (3项)
 ```
 
 ## Parameters
@@ -39,7 +39,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:204`
+`Rush/Utilities/RDBase.lua:217`
 
 ```lua
 function RushDuel.CreateMultiChooseEffect3(card, condition, cost, hint1, target1, operation1, hint2, target2, operation2, hint3, target3, operation3)

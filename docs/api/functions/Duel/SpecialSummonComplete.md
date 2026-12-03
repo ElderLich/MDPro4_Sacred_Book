@@ -33,7 +33,7 @@ Without the complete call, the step Summons do not finish their event handling c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4875`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4879`
 
 ## Guided Examples
 
@@ -48,7 +48,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **786** indexed script(s).
+- Detected in **789** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SpecialSummonComplete) with `Duel.SpecialSummonComplete`.
 
 | Card | ID | Script | Detected Calls |
@@ -77,7 +77,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Trickstar Light Arena | `63492244` | [Scripts/c63492244.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63492244.lua) | 1 |
 | Soul of the Supreme King | `92428405` | [Scripts/c92428405.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92428405.lua) | 1 |
 | Black Dragon Ninja | `56562619` | [Scripts/c56562619.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56562619.lua) | 1 |
-| ...and 762 more |  |  |  |
+| ...and 765 more |  |  |  |
 
 ## Script Examples
 

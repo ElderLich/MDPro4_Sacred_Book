@@ -22,7 +22,7 @@ The core checks EFFECT_LEFT_SPSUMMON_COUNT effects and the player's Special Summ
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5053`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5057`
 
 ## Used By
 
@@ -42,9 +42,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Purrely Sharely!? | `10780049` | [Scripts/c10780049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10780049.lua) | 1 |
 | Gunkan Sushipyard Seaside Supper Spot | `62200831` | [Scripts/c62200831.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62200831.lua) | 1 |
 | Gagaga Girl - Cell Phone Subtraction | `48393693` | [Scripts/c48393693.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48393693.lua) | 1 |
+| Performapal Odd-Eyes Synchron | `82224646` | [Scripts/c82224646.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82224646.lua) | 1 |
 | Gunkan Suship Shari Red | `63748694` | [Scripts/c63748694.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63748694.lua) | 1 |
 | Daigusto Laplampilica | `76937326` | [Scripts/c76937326.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76937326.lua) | 2 |
-| Performapal Odd-Eyes Synchron | `82224646` | [Scripts/c82224646.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82224646.lua) | 1 |
 | Salamangreat Zebroid X | `44161893` | [Scripts/c44161893.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44161893.lua) | 1 |
 | Chronomaly Esperanza Glyph | `50797682` | [Scripts/c50797682.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50797682.lua) | 2 |
 | Numbers Last Hope | `4606229` | [Scripts/c4606229.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4606229.lua) | 1 |
@@ -52,11 +52,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cyber Jormungardr | `19715246` | [Scripts/c19715246.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19715246.lua) | 1 |
 | Gazer Shark | `23536866` | [Scripts/c23536866.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23536866.lua) | 1 |
 | Salamangreat Burning Shell | `28534130` | [Scripts/c28534130.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28534130.lua) | 1 |
-| Shining Hope Road | `62829077` | [Scripts/c62829077.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62829077.lua) | 1 |
-| Nibiru, the Primal Being | `27204311` | [Scripts/c27204311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27204311.lua) | 1 |
 | Crystron Rion | `66938505` | [Scripts/c66938505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66938505.lua) | 1 |
-| Magician Navigation | `7922915` | [Scripts/c7922915.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c7922915.lua) | 1 |
-| Crystron Tristaros | `99471856` | [Scripts/c99471856.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99471856.lua) | 1 |
+| Shining Hope Road | `62829077` | [Scripts/c62829077.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62829077.lua) | 1 |
+| Performapal Miss Director | `92932860` | [Scripts/c92932860.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92932860.lua) | 1 |
+| Nibiru, the Primal Being | `27204311` | [Scripts/c27204311.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27204311.lua) | 1 |
+| Junk Anchor | `25148255` | [Scripts/c25148255.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25148255.lua) | 1 |
 | ...and 26 more |  |  |  |
 
 ## Script Examples

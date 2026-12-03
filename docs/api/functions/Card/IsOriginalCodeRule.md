@@ -24,7 +24,7 @@ Nil code arguments are skipped. For double-code cards, the core checks both rule
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3531`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3534`
 
 ## Guided Examples
 
@@ -38,7 +38,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **56** indexed script(s).
+- Detected in **58** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsOriginalCodeRule) with `Card.IsOriginalCodeRule`.
 
 | Card | ID | Script | Detected Calls |
@@ -67,7 +67,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Three in One | `50838440` | [Scripts/c50838440.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50838440.lua) | 2 |
 | Fist of Fate | `79868386` | [Scripts/c79868386.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79868386.lua) | 3 |
 | Harpie Lady Elegance | `65664792` | [Scripts/c65664792.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65664792.lua) | 3 |
-| ...and 32 more |  |  |  |
+| ...and 34 more |  |  |  |
 
 ## Script Examples
 

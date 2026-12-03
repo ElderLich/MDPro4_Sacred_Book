@@ -27,7 +27,7 @@ Registers code1 as listed by c, then adds the Greater2 Ritual procedure restrict
 
 ## Source
 
-- `Utilities/procedure.lua:1937`
+- `Utilities/procedure.lua:1932`
 
 ## Used By
 

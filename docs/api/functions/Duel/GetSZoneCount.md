@@ -26,7 +26,7 @@ The additional use_player and reason parameters are used by effects that restric
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4937`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4941`
 
 ## Guided Examples
 
@@ -38,7 +38,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **18** indexed script(s).
+- Detected in **19** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetSZoneCount) with `Duel.GetSZoneCount`.
 
 | Card | ID | Script | Detected Calls |
@@ -46,7 +46,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Hrimnir the Divine Follower | `49904658` | [Scripts/c49904658.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49904658.lua) | 1 |
 | Paleozoic Cambroraster | `36346532` | [Scripts/c36346532.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36346532.lua) | 1 |
 | Parametalfoes Melcaster | `10024317` | [Scripts/c10024317.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10024317.lua) | 1 |
-| Zenetmes Nekhbet | `10884847` | [Scripts/c10884847.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10884847.lua) | 1 |
+| Mart, Knight of the Winter Raven | `79980427` | [Scripts/c79980427.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79980427.lua) | 1 |
+| Zenet-Mose Nekhbet | `10884847` | [Scripts/c10884847.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10884847.lua) | 1 |
 | Amazement Precious Park | `33773528` | [Scripts/c33773528.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33773528.lua) | 1 |
 | The Weather Painter Sun | `54895237` | [Scripts/c54895237.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54895237.lua) | 1 |
 | Sunvine Shrine | `27946124` | [Scripts/c27946124.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27946124.lua) | 1 |

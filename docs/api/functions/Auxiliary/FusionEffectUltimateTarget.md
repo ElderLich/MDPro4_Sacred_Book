@@ -20,7 +20,7 @@ Returns the target function for configurable Fusion Summon effects. It checks av
 
 ## Source
 
-- `Utilities/procedure.lua:1499`
+- `Utilities/procedure.lua:1494`
 
 ## Used By
 

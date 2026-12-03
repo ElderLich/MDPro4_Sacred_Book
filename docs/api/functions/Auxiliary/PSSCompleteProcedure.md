@@ -24,7 +24,7 @@ The operation checks Card.IsSummonType(SUMMON_TYPE_PENDULUM) before calling Card
 
 ## Source
 
-- `Utilities/procedure.lua:2114`
+- `Utilities/procedure.lua:2109`
 
 ## Guided Examples
 

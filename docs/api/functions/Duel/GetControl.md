@@ -47,7 +47,7 @@ The return value is the number of cards that actually changed control, so use `>
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4906`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4910`
 
 ## Guided Examples
 
@@ -61,7 +61,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **159** indexed script(s).
+- Detected in **163** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetControl) with `Duel.GetControl`.
 
 | Card | ID | Script | Detected Calls |
@@ -77,10 +77,11 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Fabled Levilazebul | `21281085` | [Scripts/c21281085.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21281085.lua) | 1 |
 | Primite Howl | `41488249` | [Scripts/c41488249.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41488249.lua) | 1 |
 | Vanquish Soul Hollie Sue | `93156774` | [Scripts/c93156774.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93156774.lua) | 1 |
+| Sun God Domination | `43266500` | [Scripts/c43266500.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43266500.lua) | 1 |
 | Distrust Paranoia | `81965543` | [Scripts/c81965543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81965543.lua) | 1 |
 | Amaze Attraction Viking Vortex | `97182396` | [Scripts/c97182396.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c97182396.lua) | 1 |
 | Hecahands Xeno | `94410955` | [Scripts/c94410955.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94410955.lua) | 1 |
-| Evil Lord - Zorc | `73320394` | [Scripts/c73320394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73320394.lua) | 1 |
+| Dark Lord Zorc | `73320394` | [Scripts/c73320394.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73320394.lua) | 1 |
 | Chaotic Elements | `92221402` | [Scripts/c92221402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92221402.lua) | 1 |
 | SPYRAL MISSION - Recapture | `39373426` | [Scripts/c39373426.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39373426.lua) | 1 |
 | Ancient Warriors Saga - Deception and Betrayal | `45115956` | [Scripts/c45115956.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c45115956.lua) | 1 |
@@ -89,8 +90,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Time Thief Double Barrel | `91135480` | [Scripts/c91135480.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91135480.lua) | 1 |
 | Borreload Liberator Dragon | `27096833` | [Scripts/c27096833.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27096833.lua) | 1 |
 | Metaphys Horus | `36898537` | [Scripts/c36898537.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36898537.lua) | 1 |
-| Tragoedia | `98777036` | [Scripts/c98777036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98777036.lua) | 1 |
-| ...and 135 more |  |  |  |
+| ...and 139 more |  |  |  |
 
 ## Script Examples
 

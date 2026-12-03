@@ -20,17 +20,18 @@ Returns c's previously recorded position value.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3516`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3519`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **20** indexed script(s).
+- Detected in **21** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetPreviousPosition) with `Card.GetPreviousPosition`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| Amazoness Swordmaster | `90139089` | [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua) | 1 |
 | Chevreuil, Hunting Scout of the Deep Forest | `13023431` | [Scripts/c13023431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13023431.lua) | 1 |
 | Loki, Lord of the Aesir | `67098114` | [Scripts/c67098114.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67098114.lua) | 1 |
 | Red-Eyes Retro Dragon | `53485634` | [Scripts/c53485634.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53485634.lua) | 3 |
@@ -54,6 +55,18 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 
 ## Script Examples
 
+### Amazoness Swordmaster (`90139089`)
+
+Source: [Scripts/c90139089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c90139089.lua)
+
+```lua
+			and bc:IsType(TYPE_MONSTER) and bc:IsSetCard(0x4)
+	else
+		return bc:GetPreviousPosition()&POS_FACEUP>0 and bc:GetPreviousLocation()&LOCATION_MZONE==LOCATION_MZONE and bc:IsPreviousControler(tp)
+			and bc:GetPreviousTypeOnField()&TYPE_MONSTER==TYPE_MONSTER and bc:IsPreviousSetCard(0x4)
+	end
+```
+
 ### Chevreuil, Hunting Scout of the Deep Forest (`13023431`)
 
 Source: [Scripts/c13023431.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13023431.lua)
@@ -76,16 +89,4 @@ function c67098114.regop(e,tp,eg,ep,ev,re,r,rp)
 	local pos=c:GetPreviousPosition()
 	if c:IsReason(REASON_BATTLE) then pos=c:GetBattlePosition() end
 	if rp==1-tp and c:IsPreviousControler(tp) and c:IsReason(REASON_DESTROY)
-```
-
-### Red-Eyes Retro Dragon (`53485634`)
-
-Source: [Scripts/c53485634.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53485634.lua)
-
-```lua
-		and (c:IsReason(REASON_EFFECT) and c:GetReasonPlayer()==1-tp or c:IsReason(REASON_BATTLE) and Duel.GetAttacker():IsControler(1-tp))
-		and c:IsSetCard(0x3b) and c:IsLevelBelow(7) and c:IsControler(tp)
-		and c:IsCanBeSpecialSummoned(e,0,tp,false,false,c:GetPreviousPosition())
-end
-function c53485634.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 ```

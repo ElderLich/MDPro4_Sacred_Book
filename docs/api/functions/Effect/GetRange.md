@@ -20,7 +20,7 @@ Returns e's range bitmask.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:638`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:641`
 
 ## Used By
 

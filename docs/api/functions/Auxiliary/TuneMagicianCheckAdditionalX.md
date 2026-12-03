@@ -20,7 +20,7 @@ Deprecated factory that returns a group check rejecting groups with an invalid E
 
 ## Source
 
-- `Utilities/procedure.lua:458`
+- `Utilities/procedure.lua:453`
 
 ## Used By
 

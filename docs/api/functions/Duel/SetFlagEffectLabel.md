@@ -22,7 +22,7 @@ Sets the first matching player flag effect's label to label and returns whether 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4856`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4860`
 
 ## Guided Examples
 
@@ -34,12 +34,13 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **6** indexed script(s).
+- Detected in **7** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SetFlagEffectLabel) with `Duel.SetFlagEffectLabel`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
-| Trirealm Rift Judgment | `65195679` | [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua) | 1 |
+| Trirealm Rift Verdict | `65195679` | [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua) | 1 |
+| Power of the Duelist | `71599345` | [Scripts/c71599345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71599345.lua) | 1 |
 | Mayakashi Mayhem | `41867019` | [Scripts/c41867019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41867019.lua) | 4 |
 | You and A.I. | `32056070` | [Scripts/c32056070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32056070.lua) | 1 |
 | Cairngorgon, Antiluminescent Knight | `21501505` | [Scripts/c21501505.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21501505.lua) | 1 |
@@ -48,7 +49,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 
 ## Script Examples
 
-### Trirealm Rift Judgment (`65195679`)
+### Trirealm Rift Verdict (`65195679`)
 
 Source: [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65195679.lua)
 
@@ -58,6 +59,18 @@ Source: [Scripts/c65195679.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 					Duel.SetFlagEffectLabel(tp,id,label|att)
 				else
 					Duel.RegisterFlagEffect(tp,id,RESET_PHASE+PHASE_END,0,1,att)
+```
+
+### Power of the Duelist (`71599345`)
+
+Source: [Scripts/c71599345.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c71599345.lua)
+
+```lua
+			local label=Duel.GetFlagEffectLabel(rp,id)
+			if label then
+				Duel.SetFlagEffectLabel(rp,id,label|attr)
+			else
+				Duel.RegisterFlagEffect(rp,id,RESET_PHASE+PHASE_END,0,1,attr)
 ```
 
 ### Mayakashi Mayhem (`41867019`)
@@ -70,16 +83,4 @@ Source: [Scripts/c41867019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 		Duel.SetFlagEffectLabel(tp,41867019,flag|0x1)
 	elseif sel==2 then
 		Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_SET)
-```
-
-### You and A.I. (`32056070`)
-
-Source: [Scripts/c32056070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32056070.lua)
-
-```lua
-	end
-	used=used|att
-	Duel.SetFlagEffectLabel(tp,32056070,used)
-	if att&(ATTRIBUTE_EARTH+ATTRIBUTE_WATER)>0 then
-		e:SetCategory(CATEGORY_ATKCHANGE)
 ```

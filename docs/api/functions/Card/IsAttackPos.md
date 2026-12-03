@@ -20,23 +20,23 @@ Checks whether c's current position contains POS_ATTACK.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3657`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3660`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **154** indexed script(s).
+- Detected in **155** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsAttackPos) with `Card.IsAttackPos`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | Hushed Psychic Cleric | `25343017` | [Scripts/c25343017.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c25343017.lua) | 2 |
 | Buerillabaisse de Nouvelles | `26223582` | [Scripts/c26223582.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26223582.lua) | 1 |
+| Lancea, Ancestral Dragon of the Ice Mountain | `96402918` | [Scripts/c96402918.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96402918.lua) | 1 |
 | Floowandereeze &amp; Empen | `80611581` | [Scripts/c80611581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80611581.lua) | 1 |
 | Angry Burger | `28306253` | [Scripts/c28306253.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28306253.lua) | 1 |
 | Goblin Freefall Squad | `85123771` | [Scripts/c85123771.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85123771.lua) | 2 |
-| Lancea, Ancestral Dragon of the Ice Mountain | `96402918` | [Scripts/c96402918.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96402918.lua) | 1 |
 | Baelgrill de Nouvelles | `88890658` | [Scripts/c88890658.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88890658.lua) | 1 |
 | Vylon Disigma | `39987164` | [Scripts/c39987164.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39987164.lua) | 2 |
 | Dinowrestler King T Wrextle | `77967790` | [Scripts/c77967790.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77967790.lua) | 3 |
@@ -55,7 +55,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Layer 19 "Sudden Incursion! Super Quantum Black!!" | `98349765` | [Scripts/c98349765.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98349765.lua) | 2 |
 | Puppet Rook | `77590412` | [Scripts/c77590412.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77590412.lua) | 2 |
 | Dual Avatar Fists - Armored Ah-Gyo | `60237530` | [Scripts/c60237530.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60237530.lua) | 3 |
-| ...and 130 more |  |  |  |
+| ...and 131 more |  |  |  |
 
 ## Script Examples
 
@@ -83,14 +83,14 @@ function s.relfilter(c,tp,ec)
 end
 ```
 
-### Floowandereeze & Empen (`80611581`)
+### Lancea, Ancestral Dragon of the Ice Mountain (`96402918`)
 
-Source: [Scripts/c80611581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80611581.lua)
+Source: [Scripts/c96402918.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96402918.lua)
 
 ```lua
-	local rc=re:GetHandler()
-	return rc:IsLocation(LOCATION_MZONE) and re:IsActiveType(TYPE_MONSTER)
-		and rc:IsAttackPos() and rc:IsSummonType(SUMMON_TYPE_SPECIAL)
 end
-function c80611581.atkcon(e,tp,eg,ep,ev,re,r,rp)
+function s.posfilter(c)
+	return c:IsAttackPos() and c:IsCanChangePosition()
+end
+function s.spop1(e,tp,eg,ep,ev,re,r,rp)
 ```

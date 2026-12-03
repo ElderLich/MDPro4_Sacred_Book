@@ -38,7 +38,7 @@ This is the usual read for lost-target or sent-from-field Equip Card triggers. I
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3575`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3578`
 
 ## Guided Examples
 
@@ -60,10 +60,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Execution of the Contract | `55976207` | [Scripts/c55976207.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55976207.lua) | 1 |
 | "Infernoble Arms - Durendal" | `37478723` | [Scripts/c37478723.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37478723.lua) | 1 |
 | Gemini Booster | `18096222` | [Scripts/c18096222.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18096222.lua) | 1 |
+| Parasomnia Pillow | `44092304` | [Scripts/c44092304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44092304.lua) | 2 |
 | Borrel Regenerator | `6556178` | [Scripts/c6556178.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c6556178.lua) | 1 |
 | Grief Tablet | `18046862` | [Scripts/c18046862.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18046862.lua) | 1 |
 | Archfiend's Staff of Despair | `21438286` | [Scripts/c21438286.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21438286.lua) | 1 |
-| Parasomnia Pillow | `44092304` | [Scripts/c44092304.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44092304.lua) | 2 |
 | Prevention Star | `94303232` | [Scripts/c94303232.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94303232.lua) | 1 |
 | Cyberdark Claw | `82562802` | [Scripts/c82562802.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82562802.lua) | 1 |
 | ZW - Sleipnir Mail | `2648201` | [Scripts/c2648201.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2648201.lua) | 1 |

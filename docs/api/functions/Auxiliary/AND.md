@@ -22,7 +22,7 @@ Returns a composed predicate that calls each function with the same arguments an
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **79** indexed script(s).
+- Detected in **83** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AND) with `Auxiliary.AND`.
 
 | Card | ID | Script | Detected Calls |
@@ -34,12 +34,15 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Defense of the Temple | `96687733` | [Scripts/c96687733.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c96687733.lua) | 1 |
 | Sinful Spoils of the White Forest | `3496543` | [Scripts/c3496543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3496543.lua) | 1 |
 | Dreaming Nemleria | `70155677` | [Scripts/c70155677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70155677.lua) | 1 |
+| Angelechy Opposition | `86457955` | [Scripts/c86457955.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c86457955.lua) | 1 |
 | Elfnotes: Rhapsodia of Madness | `24092792` | [Scripts/c24092792.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24092792.lua) | 1 |
 | Phara the Primordial Goddess | `82344137` | [Scripts/c82344137.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82344137.lua) | 1 |
+| Angelechy Verdict | `48340269` | [Scripts/c48340269.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c48340269.lua) | 1 |
 | Azamina Determination | `42201897` | [Scripts/c42201897.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42201897.lua) | 2 |
 | Possessed Destiny - Wynn | `60516416` | [Scripts/c60516416.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60516416.lua) | 1 |
 | Dream Tower of Princess Nemleria | `18458255` | [Scripts/c18458255.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18458255.lua) | 1 |
 | Sweet Dreams, Nemleria | `44843954` | [Scripts/c44843954.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44843954.lua) | 1 |
+| Reinzwurm Giriakarma | `65866932` | [Scripts/c65866932.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c65866932.lua) | 1 |
 | Amazement Abomination Arlekino | `31600845` | [Scripts/c31600845.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31600845.lua) | 1 |
 | Eidos the Underworld Monarch | `31596518` | [Scripts/c31596518.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31596518.lua) | 1 |
 | Wind Unicorn Parallel, the Dracoslayer | `39016067` | [Scripts/c39016067.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39016067.lua) | 2 |
@@ -48,10 +51,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Dragunity Lord - Georgius | `70522875` | [Scripts/c70522875.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70522875.lua) | 1 |
 | ASHLAN U1000 | `44376395` | [Scripts/c44376395.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44376395.lua) | 2 |
 | Twilight Rose Black Knight | `92595825` | [Scripts/c92595825.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92595825.lua) | 1 |
-| Cursed Copycat Noble Arms | `23249029` | [Scripts/c23249029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23249029.lua) | 1 |
-| R.B. Last Stand | `43450363` | [Scripts/c43450363.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43450363.lua) | 1 |
-| Arcana Force V - The Hierophant | `3376703` | [Scripts/c3376703.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3376703.lua) | 1 |
-| ...and 55 more |  |  |  |
+| ...and 59 more |  |  |  |
 
 ## Script Examples
 

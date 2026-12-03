@@ -54,7 +54,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **27** indexed script(s).
+- Detected in **29** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.SendToDeckTop) with `RushDuel.SendToDeckTop`.
 
 | Card | ID | Script | Detected Calls |
@@ -74,6 +74,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Black Dragon's Roar | `120203053` | [Rush/Scripts/c120203053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120203053.lua) | 1 |
 | Dice Key Kuu | `120261011` | [Rush/Scripts/c120261011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120261011.lua) | 1 |
 | The Imprisoned Dragon Princess | `120306009` | [Rush/Scripts/c120306009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306009.lua) | 1 |
+| Card 120313019 | `120313019` | [Rush/Scripts/c120313019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120313019.lua) | 1 |
 | Deep Space Impact | `120260023` | [Rush/Scripts/c120260023.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260023.lua) | 1 |
 | Sparkle the Super Assistant | `120254065` | [Rush/Scripts/c120254065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120254065.lua) | 2 |
 | Worker Warrior - Multitasking Manager | `120304028` | [Rush/Scripts/c120304028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120304028.lua) | 1 |
@@ -82,8 +83,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | The Connected Liliputians | `120309053` | [Rush/Scripts/c120309053.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309053.lua) | 1 |
 | Clean Beret - Colonel Mop | `120150021` | [Rush/Scripts/c120150021.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120150021.lua) | 1 |
 | Chemipet Purr | `120249009` | [Rush/Scripts/c120249009.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120249009.lua) | 1 |
-| Psychic Divergence | `120140037` | [Rush/Scripts/c120140037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120140037.lua) | 1 |
-| ...and 3 more |  |  |  |
+| ...and 5 more |  |  |  |
 
 ## Script Examples
 

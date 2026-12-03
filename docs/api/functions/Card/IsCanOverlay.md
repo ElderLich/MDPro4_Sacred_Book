@@ -22,7 +22,7 @@ player defaults to the current reason player. The core rejects Tokens, forbidden
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3693`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3696`
 
 ## Guided Examples
 
@@ -34,7 +34,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **177** indexed script(s).
+- Detected in **180** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsCanOverlay) with `Card.IsCanOverlay`.
 
 | Card | ID | Script | Detected Calls |
@@ -60,10 +60,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Zoodiac Combo | `73881652` | [Scripts/c73881652.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73881652.lua) | 1 |
 | Disaster, Dragon Ruler of All Apocalypses | `67359907` | [Scripts/c67359907.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67359907.lua) | 2 |
 | Doll House | `67331360` | [Scripts/c67331360.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67331360.lua) | 1 |
+| The Bright Lights of Raise Moon | `9362643` | [Scripts/c9362643.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9362643.lua) | 2 |
 | Stealth Kragen Spawn | `94942656` | [Scripts/c94942656.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94942656.lua) | 1 |
-| The Glitter of Raise Moon | `9362643` | [Scripts/c9362643.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9362643.lua) | 2 |
 | Magician of Hope | `67865534` | [Scripts/c67865534.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67865534.lua) | 2 |
-| ...and 153 more |  |  |  |
+| ...and 156 more |  |  |  |
 
 ## Script Examples
 

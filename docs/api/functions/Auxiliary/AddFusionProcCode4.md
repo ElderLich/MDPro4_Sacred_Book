@@ -22,7 +22,7 @@ Registers a fixed four-name Fusion procedure requiring code1, code2, code3, and 
 
 ## Source
 
-- `Utilities/procedure.lua:1230`
+- `Utilities/procedure.lua:1225`
 
 ## Guided Examples
 

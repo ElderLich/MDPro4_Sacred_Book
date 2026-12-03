@@ -42,7 +42,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **55** indexed script(s).
+- Detected in **56** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendSelfToGrave) with `RushDuel.CostSendSelfToGrave`.
 
 | Card | ID | Script | Detected Calls |
@@ -71,7 +71,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Contact Dark Matter Omega Voyager | `120264002` | [Rush/Scripts/c120264002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264002.lua) | 1 |
 | Voidvelg Meteon | `120227018` | [Rush/Scripts/c120227018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120227018.lua) | 1 |
 | Reporter Raccoon | `120199029` | [Rush/Scripts/c120199029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120199029.lua) | 1 |
-| ...and 31 more |  |  |  |
+| ...and 32 more |  |  |  |
 
 ## Script Examples
 

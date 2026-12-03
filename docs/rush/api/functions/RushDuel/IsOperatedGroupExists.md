@@ -30,7 +30,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:422`
+`Rush/Utilities/RDCondition.lua:426`
 
 ```lua
 function RushDuel.IsOperatedGroupExists(filter, count, expect)

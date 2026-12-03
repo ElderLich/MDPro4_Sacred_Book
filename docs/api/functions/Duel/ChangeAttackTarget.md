@@ -21,7 +21,7 @@ The current attacker must exist, be able to attack, and not have its attack canc
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4920`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4924`
 
 ## Used By
 
@@ -47,9 +47,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Shift | `59560625` | [Scripts/c59560625.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59560625.lua) | 1 |
 | White Night Dragon | `79473793` | [Scripts/c79473793.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c79473793.lua) | 1 |
 | Roulette Spider | `36708764` | [Scripts/c36708764.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c36708764.lua) | 1 |
+| Neo-Spacian Twinkle Moss | `13857930` | [Scripts/c13857930.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13857930.lua) | 1 |
 | Card Blocker | `42256406` | [Scripts/c42256406.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42256406.lua) | 1 |
 | Dark Angel | `28593329` | [Scripts/c28593329.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28593329.lua) | 1 |
-| Neo-Spacian Twinkle Moss | `13857930` | [Scripts/c13857930.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13857930.lua) | 1 |
 | Neo-Spacian Glow Moss | `17732278` | [Scripts/c17732278.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17732278.lua) | 1 |
 | Staunch Defender | `92854392` | [Scripts/c92854392.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92854392.lua) | 1 |
 | Ghost Gardna | `59965151` | [Scripts/c59965151.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59965151.lua) | 1 |

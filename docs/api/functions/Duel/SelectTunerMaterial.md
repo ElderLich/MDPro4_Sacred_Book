@@ -27,7 +27,7 @@ Lets player select Synchro Materials for scard using the fixed tuner, optional f
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4995`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4999`
 
 ## Guided Examples
 

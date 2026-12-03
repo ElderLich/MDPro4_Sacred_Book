@@ -21,7 +21,7 @@ Checks whether c's type while used as Synchro Material contains type.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3539`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3542`
 
 ## Used By
 

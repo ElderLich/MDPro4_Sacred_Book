@@ -26,7 +26,7 @@ Returns the target function for mixed Synchro Summon procedures; it guides mater
 
 ## Source
 
-- `Utilities/procedure.lua:225`
+- `Utilities/procedure.lua:224`
 
 ## Used By
 

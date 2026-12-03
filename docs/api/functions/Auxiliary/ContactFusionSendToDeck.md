@@ -20,7 +20,7 @@ Returns a Contact Fusion material operation that reveals face-down materials whe
 
 ## Source
 
-- `Utilities/procedure.lua:1734`
+- `Utilities/procedure.lua:1729`
 
 ## Used By
 

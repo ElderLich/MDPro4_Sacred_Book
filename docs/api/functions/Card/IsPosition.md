@@ -21,7 +21,7 @@ Checks whether c's current battle position includes pos.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3660`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3663`
 
 ## Guided Examples
 
@@ -33,7 +33,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **225** indexed script(s).
+- Detected in **230** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsPosition) with `Card.IsPosition`.
 
 | Card | ID | Script | Detected Calls |
@@ -42,10 +42,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [PSY-Framelord Zeta](/examples/cards/37192109) | `37192109` | [Scripts/c37192109.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37192109.lua) | 1 |
 | Magical Hats | `81210420` | [Scripts/c81210420.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81210420.lua) | 1 |
 | Performage Trapeze Magician | `17016362` | [Scripts/c17016362.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17016362.lua) | 1 |
+| Ghostrick Garden | `91488070` | [Scripts/c91488070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91488070.lua) | 3 |
 | Mimighoul Maker | `13204145` | [Scripts/c13204145.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13204145.lua) | 2 |
 | Performapal Corn | `33103459` | [Scripts/c33103459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33103459.lua) | 4 |
 | Arbitration of White | `57964143` | [Scripts/c57964143.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57964143.lua) | 1 |
 | VARefar, the Judge of Ball | `19743887` | [Scripts/c19743887.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c19743887.lua) | 1 |
+| Ghostrick Art | `27872075` | [Scripts/c27872075.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27872075.lua) | 1 |
 | Borrelguard Dragon | `68987122` | [Scripts/c68987122.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c68987122.lua) | 1 |
 | D/D/D Super Doom King Purple Armageddon | `84569886` | [Scripts/c84569886.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c84569886.lua) | 3 |
 | Mermail Abyssbalaen | `75180828` | [Scripts/c75180828.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75180828.lua) | 1 |
@@ -60,9 +62,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Zubababa Knight | `62006866` | [Scripts/c62006866.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c62006866.lua) | 1 |
 | GMX Chairman Kimridge | `56034579` | [Scripts/c56034579.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56034579.lua) | 2 |
 | Riot's Reason | `51612489` | [Scripts/c51612489.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51612489.lua) | 1 |
-| Mermail Abyssleed | `37781520` | [Scripts/c37781520.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37781520.lua) | 1 |
-| Heart of Gaia | `73129314` | [Scripts/c73129314.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73129314.lua) | 1 |
-| ...and 201 more |  |  |  |
+| ...and 206 more |  |  |  |
 
 ## Script Examples
 

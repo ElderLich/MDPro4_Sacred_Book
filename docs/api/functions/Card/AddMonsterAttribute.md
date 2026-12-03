@@ -23,13 +23,13 @@ The binding clears STATUS_NO_LEVEL, applies EFFECT_PRE_MONSTER with type, and ap
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3705`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3708`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **76** indexed script(s).
+- Detected in **77** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.AddMonsterAttribute) with `Card.AddMonsterAttribute`.
 
 | Card | ID | Script | Detected Calls |
@@ -47,18 +47,18 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | The Phantom Knights of Mist Claws | `9336190` | [Scripts/c9336190.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9336190.lua) | 1 |
 | Metamorphortress | `43959432` | [Scripts/c43959432.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43959432.lua) | 1 |
 | Tiki Soul | `49514333` | [Scripts/c49514333.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49514333.lua) | 1 |
-| Ashtra Divine Domain | `37839434` | [Scripts/c37839434.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37839434.lua) | 1 |
+| Ashtra's Domain | `37839434` | [Scripts/c37839434.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c37839434.lua) | 1 |
 | The Prime Monarch | `54241725` | [Scripts/c54241725.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54241725.lua) | 1 |
-| Ashtra Cursed Roar | `91444835` | [Scripts/c91444835.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91444835.lua) | 1 |
+| Ashtra's Howl | `91444835` | [Scripts/c91444835.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c91444835.lua) | 1 |
 | Prey of the Jirai Gumo | `33055499` | [Scripts/c33055499.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c33055499.lua) | 1 |
 | Destiny Board | `94212438` | [Scripts/c94212438.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94212438.lua) | 1 |
 | Eldlixir of the Glorious Golden Land | `22669793` | [Scripts/c22669793.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22669793.lua) | 1 |
 | Argostars - Slayer Eteo | `38379052` | [Scripts/c38379052.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c38379052.lua) | 1 |
 | Kuebiko | `20087414` | [Scripts/c20087414.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c20087414.lua) | 1 |
 | Statue of Anguish Pattern | `23626223` | [Scripts/c23626223.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c23626223.lua) | 1 |
-| Ashtra Insect Poison | `64455720` | [Scripts/c64455720.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64455720.lua) | 1 |
+| Ashtra's Web | `64455720` | [Scripts/c64455720.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c64455720.lua) | 1 |
 | Silhouhatte Trick | `24440742` | [Scripts/c24440742.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24440742.lua) | 1 |
-| ...and 52 more |  |  |  |
+| ...and 53 more |  |  |  |
 
 ## Script Examples
 

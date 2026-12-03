@@ -20,7 +20,7 @@ Returns c's current DEF. Unknown or negative DEF values are clamped to 0 by this
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3494`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3497`
 
 ## Guided Examples
 

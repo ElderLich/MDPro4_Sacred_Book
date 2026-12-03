@@ -16,7 +16,7 @@ Default operation for sending Fusion Materials to the Graveyard with Fusion reas
 
 ## Source
 
-- `Utilities/procedure.lua:1440`
+- `Utilities/procedure.lua:1435`
 
 ## Used By
 

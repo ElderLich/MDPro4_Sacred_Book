@@ -31,7 +31,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:136`
+`Rush/Utilities/RDBase.lua:149`
 
 ```lua
 function RushDuel.CreateFieldGlobalEffect(is_continuous, code, operation, limit)

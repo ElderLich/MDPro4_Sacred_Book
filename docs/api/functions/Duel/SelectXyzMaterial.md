@@ -27,7 +27,7 @@ Use this only after a matching Duel.CheckXyzMaterial check has succeeded. It yie
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5013`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5017`
 
 ## Guided Examples
 

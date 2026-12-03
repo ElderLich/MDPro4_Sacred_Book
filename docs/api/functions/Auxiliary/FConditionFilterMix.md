@@ -24,7 +24,7 @@ Material filter used by mixed Fusion procedures. It checks whether c can be used
 
 ## Source
 
-- `Utilities/procedure.lua:948`
+- `Utilities/procedure.lua:943`
 
 ## Used By
 

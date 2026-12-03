@@ -49,17 +49,30 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **4** indexed script(s).
+- Detected in **5** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendMZoneToDeckBottom) with `RushDuel.CostSendMZoneToDeckBottom`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Jointech Catapult](/examples/rush-cards/120310061) | `120310061` | [Rush/Scripts/c120310061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310061.lua) | 1 |
 | Kaien the Molten Martial Machine | `120294032` | [Rush/Scripts/c120294032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294032.lua) | 1 |
 | Power Meter | `120294054` | [Rush/Scripts/c120294054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294054.lua) | 1 |
 | Cyber Variation | `120278028` | [Rush/Scripts/c120278028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120278028.lua) | 1 |
 | Class-Change Mirror | `120238034` | [Rush/Scripts/c120238034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238034.lua) | 1 |
 
 ## Script Examples
+
+### Jointech Catapult (`120310061`)
+
+Source: [Rush/Scripts/c120310061.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310061.lua)
+
+```lua
+	return eg:IsExists(cm.confilter,1,nil,1-tp)
+end
+cm.cost=RD.CostSendMZoneToDeckBottom(cm.costfilter,1,1,false,nil,nil,function(g)
+	if g:IsExists(Card.IsType,1,nil,TYPE_FUSION) then
+		return 1
+```
 
 ### Kaien the Molten Martial Machine (`120294032`)
 
@@ -83,16 +96,4 @@ end
 cm.cost=RD.CostSendMZoneToDeckBottom(cm.costfilter,1,1)
 function cm.target(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(cm.thfilter,tp,LOCATION_GRAVE,0,1,nil) end
-```
-
-### Cyber Variation (`120278028`)
-
-Source: [Rush/Scripts/c120278028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120278028.lua)
-
-```lua
-	return Duel.GetFieldGroupCount(tp,LOCATION_DECK,0)>9
-end
-cm.cost=RD.CostSendMZoneToDeckBottom(cm.costfilter,1,1)
-function cm.target(e,tp,eg,ep,ev,re,r,rp,chk)
-	if chk==0 then return Duel.IsPlayerCanDraw(tp,2) end
 ```

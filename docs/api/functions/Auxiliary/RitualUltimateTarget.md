@@ -26,7 +26,7 @@ Returns the target function for configurable Ritual Summon effects. It checks Ri
 
 ## Source
 
-- `Utilities/procedure.lua:1845`
+- `Utilities/procedure.lua:1840`
 
 ## Guided Examples
 
@@ -38,13 +38,14 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **2** indexed script(s).
+- Detected in **3** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.RitualUltimateTarget) with `Auxiliary.RitualUltimateTarget`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Stars Align Above the Shrine](/examples/cards/15306543) | `15306543` | [Scripts/c15306543.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c15306543.lua) | 1 |
 | [Mitsurugi Magatama](/examples/cards/76725398) | `76725398` | [Scripts/c76725398.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76725398.lua) | 2 |
+| Marincess Reef Lagoon | `92322106` | [Scripts/c92322106.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92322106.lua) | 1 |
 
 ## Script Examples
 
@@ -70,4 +71,16 @@ Source: [Scripts/c76725398.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/
 	local b2=aux.RitualUltimateTarget(s.ritual_filter,Card.GetLevel,"Greater",LOCATION_HAND,nil,s.mfilter)(e,tp,eg,ep,ev,re,r,rp,0)
 	if chkc then
 		if e:GetLabel()~=1 then return false end
+```
+
+### Marincess Reef Lagoon (`92322106`)
+
+Source: [Scripts/c92322106.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92322106.lua)
+
+```lua
+	e3:SetRange(LOCATION_SZONE)
+	e3:SetCost(s.ritcost)
+	e3:SetTarget(aux.RitualUltimateTarget(s.ritfilter,Card.GetLevel,"Greater",LOCATION_HAND,s.gyfilter,s.nomat))
+	e3:SetOperation(aux.RitualUltimateOperation(s.ritfilter,Card.GetLevel,"Greater",LOCATION_HAND,s.gyfilter,s.nomat))
+	c:RegisterEffect(e3)
 ```

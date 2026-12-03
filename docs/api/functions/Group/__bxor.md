@@ -21,7 +21,7 @@ Returns a new Group containing cards present in exactly one operand.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:939`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:944`
 
 ## Used By
 

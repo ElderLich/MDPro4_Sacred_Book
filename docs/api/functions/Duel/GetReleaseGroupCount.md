@@ -22,7 +22,7 @@ Returns the number of cards player can Tribute/Release for effect purposes. If u
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4975`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4979`
 
 ## Used By
 

@@ -27,7 +27,7 @@ It chooses the regular or extra Pendulum Summon option, computes hand, Extra Dec
 
 ## Source
 
-- `Utilities/procedure.lua:2033`
+- `Utilities/procedure.lua:2028`
 
 ## Guided Examples
 

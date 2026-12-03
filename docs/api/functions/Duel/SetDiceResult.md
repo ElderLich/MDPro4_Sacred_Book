@@ -20,7 +20,7 @@ Sets the five stored dice-result slots; missing or out-of-range values are store
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5042`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5046`
 
 ## Used By
 

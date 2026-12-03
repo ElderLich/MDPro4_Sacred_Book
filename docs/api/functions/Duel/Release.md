@@ -45,7 +45,7 @@ The return value is the number of cards actually released.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4881`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4885`
 
 ## Guided Examples
 
@@ -59,7 +59,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **1075** indexed script(s).
+- Detected in **1087** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.Release) with `Duel.Release`.
 
 | Card | ID | Script | Detected Calls |
@@ -88,7 +88,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cyber Pharos | `29719112` | [Scripts/c29719112.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29719112.lua) | 1 |
 | Prank-Kids Rocket Ride | `18514525` | [Scripts/c18514525.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c18514525.lua) | 1 |
 | Vaylantz Genesis Grand Duke | `76075139` | [Scripts/c76075139.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76075139.lua) | 1 |
-| ...and 1051 more |  |  |  |
+| ...and 1063 more |  |  |  |
 
 ## Script Examples
 

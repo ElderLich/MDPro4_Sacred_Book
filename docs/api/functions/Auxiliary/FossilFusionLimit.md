@@ -23,7 +23,7 @@ Special Summon restriction value for Fossil Fusion effects; allows Fossil Fusion
 
 ## Source
 
-- `Utilities/procedure.lua:2327`
+- `Utilities/procedure.lua:2380`
 
 ## Used By
 

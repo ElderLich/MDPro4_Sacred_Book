@@ -49,7 +49,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **35** indexed script(s).
+- Detected in **36** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.CostSendHandToDeckBottom) with `RushDuel.CostSendHandToDeckBottom`.
 
 | Card | ID | Script | Detected Calls |
@@ -68,6 +68,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Star Restart | `120196045` | [Rush/Scripts/c120196045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120196045.lua) | 1 |
 | Gulflare, the Skysavior | `120253049` | [Rush/Scripts/c120253049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253049.lua) | 1 |
 | Sneezing Greedizauls | `120151008` | [Rush/Scripts/c120151008.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120151008.lua) | 1 |
+| Strong-Armed Hitotsu-Me Giant | `120310027` | [Rush/Scripts/c120310027.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310027.lua) | 1 |
 | Dragonic Progression | `120253050` | [Rush/Scripts/c120253050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120253050.lua) | 1 |
 | Galactica Amnesia | `120216004` | [Rush/Scripts/c120216004.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120216004.lua) | 1 |
 | Miginagi the Talismanic Warrior | `120222037` | [Rush/Scripts/c120222037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120222037.lua) | 1 |
@@ -77,8 +78,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Shitotsu the Talismanic Warrior | `120208029` | [Rush/Scripts/c120208029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120208029.lua) | 1 |
 | Abysslayer Vodyanoy | `120239031` | [Rush/Scripts/c120239031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120239031.lua) | 1 |
 | Scarechair Code | `120260072` | [Rush/Scripts/c120260072.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120260072.lua) | 1 |
-| Alpiris the Sower | `120228019` | [Rush/Scripts/c120228019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120228019.lua) | 1 |
-| ...and 11 more |  |  |  |
+| ...and 12 more |  |  |  |
 
 ## Script Examples
 

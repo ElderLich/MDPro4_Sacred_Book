@@ -18,17 +18,18 @@ Cards with the same nonzero spsummon_code share the limit for each player. The b
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3716`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3719`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **76** indexed script(s).
+- Detected in **77** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.SetSPSummonOnce) with `Card.SetSPSummonOnce`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| [Codaedalus](/examples/cards/95627840) | `95627840` | [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua) | 1 |
 | Odd-Eyes Rebellion Dragon Overlord | `98452268` | [Scripts/c98452268.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c98452268.lua) | 1 |
 | Veda Kalarcanum | `40785230` | [Scripts/c40785230.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40785230.lua) | 1 |
 | Dreaming Nemleria | `70155677` | [Scripts/c70155677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70155677.lua) | 1 |
@@ -43,7 +44,6 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Artemis, the Magistus Moon Maiden | `34755994` | [Scripts/c34755994.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34755994.lua) | 1 |
 | Nerva the Power Patron of Creation | `53589300` | [Scripts/c53589300.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53589300.lua) | 1 |
 | Sky Striker Ace - Camellia | `63013339` | [Scripts/c63013339.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63013339.lua) | 1 |
-| Repair Genex Controller | `8173184` | [Scripts/c8173184.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8173184.lua) | 1 |
 | Volcanic Emperor | `46412900` | [Scripts/c46412900.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46412900.lua) | 1 |
 | Sky Striker Ace - Zeke | `75147529` | [Scripts/c75147529.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c75147529.lua) | 1 |
 | Geistgrinder Golem | `26913989` | [Scripts/c26913989.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c26913989.lua) | 1 |
@@ -53,9 +53,21 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Darklord Amdusc | `51728779` | [Scripts/c51728779.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51728779.lua) | 1 |
 | Borreload Liberator Dragon | `27096833` | [Scripts/c27096833.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c27096833.lua) | 1 |
 | Darklord Ixchel | `52840267` | [Scripts/c52840267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c52840267.lua) | 1 |
-| ...and 52 more |  |  |  |
+| ...and 53 more |  |  |  |
 
 ## Script Examples
+
+### Codaedalus (`95627840`)
+
+Source: [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua)
+
+```lua
+	aux.AddCodeList(c,38391684,22702055)
+	aux.EnableChangeCode(c,22702055)
+	c:SetSPSummonOnce(id)
+	--link summon
+	c:EnableReviveLimit()
+```
 
 ### Odd-Eyes Rebellion Dragon Overlord (`98452268`)
 
@@ -79,16 +91,4 @@ function c40785230.initial_effect(c)
 	c:SetSPSummonOnce(40785230)
 	c:EnableCounterPermit(0x69,LOCATION_PZONE)
 	--pendulum summon
-```
-
-### Dreaming Nemleria (`70155677`)
-
-Source: [Scripts/c70155677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70155677.lua)
-
-```lua
-function c70155677.initial_effect(c)
-	c:EnableReviveLimit()
-	c:SetSPSummonOnce(70155677)
-	--pendulum summon
-	aux.EnablePendulumAttribute(c)
 ```

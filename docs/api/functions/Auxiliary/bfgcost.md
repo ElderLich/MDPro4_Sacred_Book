@@ -30,7 +30,7 @@ Shared cost function that checks whether the handler can be banished as cost, th
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **780** indexed script(s).
+- Detected in **806** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.bfgcost) with `Auxiliary.bfgcost`.
 
 | Card | ID | Script | Detected Calls |
@@ -59,7 +59,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ojamassimilation | `2390019` | [Scripts/c2390019.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2390019.lua) | 1 |
 | Sacred Beasts Combined Assault | `50147815` | [Scripts/c50147815.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50147815.lua) | 1 |
 | Relinquished Fusion | `78063197` | [Scripts/c78063197.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78063197.lua) | 1 |
-| ...and 756 more |  |  |  |
+| ...and 782 more |  |  |  |
 
 ## Script Examples
 

@@ -20,13 +20,13 @@ Checks whether c's current position contains POS_DEFENSE.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3659`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3662`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **121** indexed script(s).
+- Detected in **122** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsDefensePos) with `Card.IsDefensePos`.
 
 | Card | ID | Script | Detected Calls |
@@ -55,7 +55,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Number 22: Zombiestein | `73445448` | [Scripts/c73445448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73445448.lua) | 1 |
 | Scareclaw Reichheart | `82361809` | [Scripts/c82361809.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82361809.lua) | 1 |
 | Superheavy Samurai Soulbuster Gauntlet | `35800511` | [Scripts/c35800511.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c35800511.lua) | 1 |
-| ...and 97 more |  |  |  |
+| ...and 98 more |  |  |  |
 
 ## Script Examples
 

@@ -22,13 +22,13 @@ Cards with unknown ATK return false because the core requires the current ATK to
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3673`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3676`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **174** indexed script(s).
+- Detected in **177** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsAttackBelow) with `Card.IsAttackBelow`.
 
 | Card | ID | Script | Detected Calls |
@@ -39,6 +39,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [Enneacraft - Aiza.LEON](/examples/cards/82359538) | `82359538` | [Scripts/c82359538.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c82359538.lua) | 1 |
 | [DoSolfachord Coolia](/examples/cards/80776622) | `80776622` | [Scripts/c80776622.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80776622.lua) | 1 |
 | Enneacraft - Atori.MAR | `54842941` | [Scripts/c54842941.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c54842941.lua) | 1 |
+| Marincess Azuri | `30656940` | [Scripts/c30656940.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30656940.lua) | 1 |
+| Final Journey of the Soul | `85121747` | [Scripts/c85121747.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85121747.lua) | 1 |
 | Drytron Meteonis DA Draconids | `56863746` | [Scripts/c56863746.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56863746.lua) | 1 |
 | Madolche Dessert | `51650038` | [Scripts/c51650038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51650038.lua) | 1 |
 | Helping Robo for Underwater Combat | `77856460` | [Scripts/c77856460.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77856460.lua) | 1 |
@@ -55,9 +57,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Xyz Double Back | `57836546` | [Scripts/c57836546.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57836546.lua) | 1 |
 | Odd-Eyes Rebellion Xyz Dragon | `30095833` | [Scripts/c30095833.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30095833.lua) | 1 |
 | Officiator of Doom Samuel | `76213610` | [Scripts/c76213610.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76213610.lua) | 1 |
-| Sky Striker Ace - Azalea Temperance | `56741506` | [Scripts/c56741506.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56741506.lua) | 1 |
-| Steel Star Regulator | `32986898` | [Scripts/c32986898.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c32986898.lua) | 1 |
-| ...and 150 more |  |  |  |
+| ...and 153 more |  |  |  |
 
 ## Script Examples
 

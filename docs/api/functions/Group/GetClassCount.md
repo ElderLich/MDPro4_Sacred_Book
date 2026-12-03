@@ -22,7 +22,7 @@ Counts distinct classes among cards in g according to f. Cards with the same ret
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:927`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:932`
 
 ## Guided Examples
 
@@ -37,7 +37,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **323** indexed script(s).
+- Detected in **329** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.GetClassCount) with `Group.GetClassCount`.
 
 | Card | ID | Script | Detected Calls |
@@ -66,7 +66,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Super Quantal Mech Ship Magnacarrier | `10424147` | [Scripts/c10424147.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c10424147.lua) | 1 |
 | Awakening of the Sacred Beasts | `53701259` | [Scripts/c53701259.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53701259.lua) | 2 |
 | Arktos XII - Chronochasm Vaylantz | `50687050` | [Scripts/c50687050.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50687050.lua) | 1 |
-| ...and 299 more |  |  |  |
+| ...and 305 more |  |  |  |
 
 ## Script Examples
 

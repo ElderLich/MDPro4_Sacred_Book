@@ -24,7 +24,7 @@ reset defaults to RESETS_STANDARD when 0. count defaults to 1; phase resets with
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3621`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3624`
 
 ## Used By
 
@@ -47,8 +47,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Supreme King Dragon Starving Venom | `43387895` | [Scripts/c43387895.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43387895.lua) | 1 |
 | Dragon Knight Draco-Equiste | `14017402` | [Scripts/c14017402.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c14017402.lua) | 1 |
 | Number 8: Heraldic King Genom-Heritage | `47387961` | [Scripts/c47387961.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47387961.lua) | 1 |
-| CXyz Barian Hope | `67926903` | [Scripts/c67926903.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67926903.lua) | 1 |
 | Symphonic Warrior Synthess | `49919798` | [Scripts/c49919798.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49919798.lua) | 1 |
+| CXyz Barian Hope | `67926903` | [Scripts/c67926903.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c67926903.lua) | 1 |
 | Elemental HERO Divine Neos | `31111109` | [Scripts/c31111109.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31111109.lua) | 1 |
 | The Tyrant Neptune | `88071625` | [Scripts/c88071625.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c88071625.lua) | 1 |
 | Phantom of Chaos | `30312361` | [Scripts/c30312361.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c30312361.lua) | 1 |

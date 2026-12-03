@@ -39,7 +39,7 @@ Every batch must end with `Duel.SpecialSummonComplete`. For ordinary effects tha
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4874`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4878`
 
 ## Guided Examples
 
@@ -54,7 +54,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **785** indexed script(s).
+- Detected in **788** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.SpecialSummonStep) with `Duel.SpecialSummonStep`.
 
 | Card | ID | Script | Detected Calls |
@@ -83,7 +83,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Trickstar Light Arena | `63492244` | [Scripts/c63492244.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63492244.lua) | 1 |
 | Soul of the Supreme King | `92428405` | [Scripts/c92428405.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92428405.lua) | 1 |
 | Black Dragon Ninja | `56562619` | [Scripts/c56562619.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56562619.lua) | 2 |
-| ...and 761 more |  |  |  |
+| ...and 764 more |  |  |  |
 
 ## Script Examples
 

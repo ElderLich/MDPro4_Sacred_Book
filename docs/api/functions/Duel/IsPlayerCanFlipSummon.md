@@ -21,7 +21,7 @@ Checks whether player can Flip Summon at all, or whether player can Flip Summon 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5051`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5055`
 
 ## Used By
 

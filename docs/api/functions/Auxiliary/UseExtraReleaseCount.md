@@ -23,7 +23,7 @@ Consumes count limits for opponent's cards in g that were released through EFFEC
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **53** indexed script(s).
+- Detected in **54** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.UseExtraReleaseCount) with `Auxiliary.UseExtraReleaseCount`.
 
 | Card | ID | Script | Detected Calls |
@@ -36,6 +36,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Ursarctic Grand Chariot | `80086070` | [Scripts/c80086070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c80086070.lua) | 1 |
 | Kuribeh | `34419588` | [Scripts/c34419588.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34419588.lua) | 1 |
 | Theia, the Primal Being | `85687952` | [Scripts/c85687952.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85687952.lua) | 1 |
+| Relinquished the Wicked Eye of Illusion | `63250533` | [Scripts/c63250533.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63250533.lua) | 1 |
 | Token Support | `53545926` | [Scripts/c53545926.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53545926.lua) | 1 |
 | Dawn Angel Kambi | `12500059` | [Scripts/c12500059.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c12500059.lua) | 1 |
 | Hrimnir the Divine Follower | `49904658` | [Scripts/c49904658.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c49904658.lua) | 1 |
@@ -51,8 +52,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Aron, the Ogdoadic King | `34172284` | [Scripts/c34172284.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c34172284.lua) | 1 |
 | Kuribah | `44632120` | [Scripts/c44632120.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44632120.lua) | 1 |
 | Amunessia, the Ogdoadic Queen | `61160289` | [Scripts/c61160289.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c61160289.lua) | 1 |
-| Citadel Whale | `46290741` | [Scripts/c46290741.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46290741.lua) | 1 |
-| ...and 29 more |  |  |  |
+| ...and 30 more |  |  |  |
 
 ## Script Examples
 

@@ -22,20 +22,20 @@ When countertype is 0, this core returns the number of different counter types c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3685`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3688`
 
 ## Guided Examples
 
 Learn how to use this function in context:
 
 - [Counters](/learn/counters)
-- [Applying The Latest Engine And Script Changes](/learn/engine-updates)
+- [Applying the October 2026 Engine and Script Changes](/learn/engine-updates)
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **123** indexed script(s).
+- Detected in **124** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.GetCounter) with `Card.GetCounter`.
 
 | Card | ID | Script | Detected Calls |
@@ -64,7 +64,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Summer Schoolwork Successful! | `77751766` | [Scripts/c77751766.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c77751766.lua) | 1 |
 | Endymion, the Master Magician | `40732515` | [Scripts/c40732515.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c40732515.lua) | 1 |
 | Aiza the Dragoness of Deranged Devotion | `63378869` | [Scripts/c63378869.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c63378869.lua) | 2 |
-| ...and 99 more |  |  |  |
+| ...and 100 more |  |  |  |
 
 ## Script Examples
 

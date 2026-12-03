@@ -21,7 +21,7 @@ Returns a new Group containing cards from the left operand that are not in the r
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:937`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:942`
 
 ## Used By
 

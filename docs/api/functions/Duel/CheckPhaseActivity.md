@@ -16,7 +16,7 @@ Returns whether an action has been recorded for the current phase.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5067`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5071`
 
 ## Used By
 

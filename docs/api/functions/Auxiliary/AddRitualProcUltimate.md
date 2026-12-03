@@ -31,7 +31,7 @@ Use wrapper helpers for ordinary Ritual Spells, and call this directly when a sc
 
 ## Source
 
-- `Utilities/procedure.lua:1750`
+- `Utilities/procedure.lua:1745`
 
 ## Guided Examples
 

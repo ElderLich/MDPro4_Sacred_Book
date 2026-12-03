@@ -16,7 +16,7 @@ Returns the number of chains whose Target function has already been executed.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4946`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4950`
 
 ## Used By
 

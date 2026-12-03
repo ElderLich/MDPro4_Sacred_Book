@@ -26,7 +26,7 @@ min and max default to 1 and 12 and are swapped if min is greater than max. Extr
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5031`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5035`
 
 ## Used By
 

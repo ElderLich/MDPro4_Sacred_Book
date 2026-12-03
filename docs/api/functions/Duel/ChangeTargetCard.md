@@ -17,7 +17,7 @@ Replaces the target card group recorded for Chain Link chainc with g.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4924`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4928`
 
 ## Used By
 

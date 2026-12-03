@@ -32,7 +32,7 @@ When you only need the number of cards, use `#g` or `g:GetCount()` instead of it
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:908`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:913`
 
 ## Guided Examples
 
@@ -45,7 +45,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **781** indexed script(s).
+- Detected in **783** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.GetNext) with `Group.GetNext`.
 
 | Card | ID | Script | Detected Calls |
@@ -74,7 +74,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Cyberse Reminder | `56337500` | [Scripts/c56337500.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56337500.lua) | 1 |
 | Grandpa Demetto | `44190146` | [Scripts/c44190146.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44190146.lua) | 1 |
 | Flame Swordsrealm | `73714736` | [Scripts/c73714736.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c73714736.lua) | 1 |
-| ...and 757 more |  |  |  |
+| ...and 759 more |  |  |  |
 
 ## Script Examples
 

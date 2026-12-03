@@ -37,7 +37,7 @@ The returned Group can be empty. It is built from the current Chain's target car
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4950`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4954`
 
 ## Guided Examples
 
@@ -50,7 +50,7 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **177** indexed script(s).
+- Detected in **184** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.GetTargetsRelateToChain) with `Duel.GetTargetsRelateToChain`.
 
 | Card | ID | Script | Detected Calls |
@@ -78,8 +78,8 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Possessed Destiny - Wynn | `60516416` | [Scripts/c60516416.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c60516416.lua) | 1 |
 | White Circle Reef | `21579049` | [Scripts/c21579049.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c21579049.lua) | 1 |
 | Unchained Firelord of Yama | `94014327` | [Scripts/c94014327.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94014327.lua) | 1 |
-| Zefra Metaltron | `85216896` | [Scripts/c85216896.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85216896.lua) | 1 |
-| ...and 153 more |  |  |  |
+| Bunnillin Soft | `4104784` | [Scripts/c4104784.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c4104784.lua) | 1 |
+| ...and 160 more |  |  |  |
 
 ## Script Examples
 

@@ -26,7 +26,7 @@ Returns a predicate that checks whether an Effect has property flag.
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **11** indexed script(s).
+- Detected in **12** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.EffectPropertyFilter) with `Auxiliary.EffectPropertyFilter`.
 
 | Card | ID | Script | Detected Calls |
@@ -36,9 +36,10 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Armor Wizard Pazoo | `56779694` | [Scripts/c56779694.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56779694.lua) | 1 |
 | Heosvarog the Mechanical Dawn | `8963089` | [Scripts/c8963089.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8963089.lua) | 1 |
 | Goddess of the Two Sides | `50915474` | [Scripts/c50915474.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c50915474.lua) | 1 |
-| Candelato, the Beast of Light | `8315896` | [Scripts/c8315896.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8315896.lua) | 1 |
+| Candelato, the Phantom Beast of Light | `8315896` | [Scripts/c8315896.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c8315896.lua) | 1 |
 | Arcana Force XIX - The Sun | `39761418` | [Scripts/c39761418.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c39761418.lua) | 2 |
 | Arcana Spread | `76302448` | [Scripts/c76302448.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76302448.lua) | 2 |
+| Knight of Twin Swords | `13450581` | [Scripts/c13450581.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13450581.lua) | 1 |
 | Arcana Reading | `11819473` | [Scripts/c11819473.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11819473.lua) | 1 |
 | Dimension Dice | `47292920` | [Scripts/c47292920.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47292920.lua) | 1 |
 | Diced Dice | `93078761` | [Scripts/c93078761.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c93078761.lua) | 1 |

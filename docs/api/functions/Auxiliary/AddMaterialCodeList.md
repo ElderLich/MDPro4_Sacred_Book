@@ -24,7 +24,7 @@ Fusion Monsters normally do not need this helper.
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **48** indexed script(s).
+- Detected in **47** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Auxiliary.AddMaterialCodeList) with `Auxiliary.AddMaterialCodeList`.
 
 | Card | ID | Script | Detected Calls |
@@ -53,7 +53,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | The Dragon that Devours the Dogma | `76666602` | [Scripts/c76666602.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c76666602.lua) | 1 |
 | Union Controller | `2133971` | [Scripts/c2133971.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2133971.lua) | 1 |
 | Cyber Dragon Sieger | `46724542` | [Scripts/c46724542.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c46724542.lua) | 1 |
-| ...and 24 more |  |  |  |
+| ...and 23 more |  |  |  |
 
 ## Script Examples
 

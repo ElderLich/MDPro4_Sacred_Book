@@ -22,7 +22,7 @@ Returns the number of available Tribute candidates for target, optionally restri
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4981`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4985`
 
 ## Guided Examples
 

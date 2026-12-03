@@ -25,7 +25,7 @@ Checks whether a subset of g, including any must-select cards, can make the f-su
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:920`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:925`
 
 ## Guided Examples
 
@@ -39,13 +39,14 @@ Learn how to use this function in context:
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **37** indexed script(s).
+- Detected in **38** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Group.CheckWithSumEqual) with `Group.CheckWithSumEqual`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
 | [Levia-Dragoon - Daedalus](/examples/cards/78579058) | `78579058` | [Scripts/c78579058.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c78579058.lua) | 2 |
 | [Azure Ocean Dragon Lord - Neo-Daedalus Rage](/examples/cards/41570943) | `41570943` | [Scripts/c41570943.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c41570943.lua) | 2 |
+| [Codaedalus](/examples/cards/95627840) | `95627840` | [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua) | 2 |
 | [Meteoroa Drytron](/examples/cards/24166324) | `24166324` | [Scripts/c24166324.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24166324.lua) | 1 |
 | [Nekroz Kaleidoscope](/examples/cards/51124303) | `51124303` | [Scripts/c51124303.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51124303.lua) | 2 |
 | [Flower Cardian Peony with Butterfly](/examples/cards/57261568) | `57261568` | [Scripts/c57261568.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c57261568.lua) | 2 |
@@ -67,8 +68,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Vendread Reunion | `2266498` | [Scripts/c2266498.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c2266498.lua) | 1 |
 | Block Dragon | `94689206` | [Scripts/c94689206.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c94689206.lua) | 1 |
 | Tatsunoko | `55863245` | [Scripts/c55863245.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c55863245.lua) | 1 |
-| Tatsunecro | `3096468` | [Scripts/c3096468.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3096468.lua) | 1 |
-| ...and 13 more |  |  |  |
+| ...and 14 more |  |  |  |
 
 ## Script Examples
 
@@ -96,14 +96,14 @@ function s.LCheckGoal(sg,tp,lc,gf,lmat)
 		and Duel.GetLocationCountFromEx(tp,tp,sg,lc)>0 and (not gf or gf(sg,lc,tp))
 ```
 
-### Meteoroa Drytron (`24166324`)
+### Codaedalus (`95627840`)
 
-Source: [Scripts/c24166324.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c24166324.lua)
+Source: [Scripts/c95627840.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c95627840.lua)
 
 ```lua
-function s.RitualCheckEqual(g,c,atk)
-	if atk==0 then return false end
-	return g:CheckWithSumEqual(aux.GetCappedAttack,atk,#g,#g)
-end
-function s.RitualCheck(g,tp,c,atk,greater_or_equal)
+function s.LCheckGoal(sg,tp,lc,gf,lmat)
+	return (Duel.IsPlayerAffectedByEffect(tp,38391684)
+		and sg:CheckWithSumEqual(s.GetLinkCount,1,#sg,#sg)
+		or sg:CheckWithSumEqual(s.GetLinkCount,lc:GetLink(),#sg,#sg))
+		and Duel.GetLocationCountFromEx(tp,tp,sg,lc)>0 and (not gf or gf(sg,lc,tp))
 ```

@@ -43,7 +43,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **48** indexed script(s).
+- Detected in **51** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.AddRitualProcedure) with `RushDuel.AddRitualProcedure`.
 
 | Card | ID | Script | Detected Calls |
@@ -58,11 +58,11 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Twin Blaze Fiend Angel Lunael | `120287032` | [Rush/Scripts/c120287032.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287032.lua) | 1 |
 | Necromaid Re:D | `120294045` | [Rush/Scripts/c120294045.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294045.lua) | 1 |
 | Zerato, Angel of the Sanctuary | `120290035` | [Rush/Scripts/c120290035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290035.lua) | 1 |
+| Isyria, Deity of the Monumenthes | `120300037` | [Rush/Scripts/c120300037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300037.lua) | 1 |
 | Hungreed Burger | `120290033` | [Rush/Scripts/c120290033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290033.lua) | 1 |
 | Luna Moonforce Alba | `120300038` | [Rush/Scripts/c120300038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300038.lua) | 1 |
 | Yae the Secret Special Investigations Mermaid | `120306043` | [Rush/Scripts/c120306043.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306043.lua) | 1 |
 | Necromaid Lurker | `120294044` | [Rush/Scripts/c120294044.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120294044.lua) | 1 |
-| Isyria, Deity of the Monumenthes | `120300037` | [Rush/Scripts/c120300037.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300037.lua) | 1 |
 | Mazera, Devil of the Den | `120290036` | [Rush/Scripts/c120290036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290036.lua) | 1 |
 | Sparkhearts Passion Girl | `120298018` | [Rush/Scripts/c120298018.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298018.lua) | 1 |
 | Luna Moonforce Mochi | `120300039` | [Rush/Scripts/c120300039.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300039.lua) | 1 |
@@ -72,7 +72,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Zera the Evil Fiend | `120287002` | [Rush/Scripts/c120287002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287002.lua) | 1 |
 | Twin Blaze Fiend Angel Archel | `120287031` | [Rush/Scripts/c120287031.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120287031.lua) | 1 |
 | Sparkhearts Passion Makma | `120298020` | [Rush/Scripts/c120298020.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298020.lua) | 1 |
-| ...and 24 more |  |  |  |
+| ...and 27 more |  |  |  |
 
 ## Script Examples
 

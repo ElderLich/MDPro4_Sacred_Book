@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:441`
+`Rush/Utilities/RDRitual.lua:477`
 
 ```lua
 function RushDuel.RitualToGrave(tp, mat)
@@ -41,11 +41,13 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **18** indexed script(s).
+- Detected in **21** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.RitualToGrave) with `RushDuel.RitualToGrave`.
 
 | Card | ID | Script | Detected Calls |
 | --- | ---: | --- | ---: |
+| Lena's Mushroom Soup | `120310055` | [Rush/Scripts/c120310055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310055.lua) | 1 |
+| Pastel Finder Vivi | `120310034` | [Rush/Scripts/c120310034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310034.lua) | 1 |
 | Jeweled Tusk Ritual | `120290056` | [Rush/Scripts/c120290056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290056.lua) | 1 |
 | Skullrise Squall | `120298011` | [Rush/Scripts/c120298011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298011.lua) | 1 |
 | Dimension Pair Link L | `120309030` | [Rush/Scripts/c120309030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309030.lua) | 1 |
@@ -53,6 +55,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Healthy's High! | `120306051` | [Rush/Scripts/c120306051.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306051.lua) | 1 |
 | I'm Having Trouble with My Fields Being Destroyed! | `120298028` | [Rush/Scripts/c120298028.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298028.lua) | 1 |
 | I Need Holy Water to Ward Off Evil Spirits! | `120298029` | [Rush/Scripts/c120298029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298029.lua) | 1 |
+| Ritual of Sennen Genjin | `120310056` | [Rush/Scripts/c120310056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310056.lua) | 1 |
 | Ninjitsu Art of Ultimate Transformation | `120306056` | [Rush/Scripts/c120306056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120306056.lua) | 1 |
 | Plasmatic Model Another Play | `120301070` | [Rush/Scripts/c120301070.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120301070.lua) | 1 |
 | Skullrise Violent | `120298012` | [Rush/Scripts/c120298012.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298012.lua) | 1 |
@@ -67,6 +70,30 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
 ## Script Examples
 
+### Lena's Mushroom Soup (`120310055`)
+
+Source: [Rush/Scripts/c120310055.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310055.lua)
+
+```lua
+		RD.AttachAtkDef(e,tc,-700,0,RESET_EVENT+RESETS_STANDARD)
+		if tc:IsControler(tp) and tc:IsCode(list[1]) then
+			RD.CanRitualSummonWithMaterial(aux.Stringid(m,2),RITUAL_ORIGINAL_LEVEL_GREATER,tc,cm.spfilter,RD.RitualToGrave,e,tp,POS_FACEUP,true)
+		end
+	end)
+```
+
+### Pastel Finder Vivi (`120310034`)
+
+Source: [Rush/Scripts/c120310034.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120310034.lua)
+
+```lua
+		RD.AttachLevel(e,c,4,RESET_EVENT+RESETS_STANDARD+RESET_PHASE+PHASE_END)
+		if c:IsLevelAbove(8) then
+			RD.CanRitualSummonWithMaterial(aux.Stringid(m,1),RITUAL_ORIGINAL_LEVEL_GREATER,c,cm.spfilter,RD.RitualToGrave,e,tp,POS_FACEUP,true)
+		end
+	end
+```
+
 ### Jeweled Tusk Ritual (`120290056`)
 
 Source: [Rush/Scripts/c120290056.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120290056.lua)
@@ -76,29 +103,5 @@ Source: [Rush/Scripts/c120290056.lua](https://github.com/ElderLich/MDPro4_Sacred
 	--Activate
 	local e1=RD.CreateRitualEffect(c,RITUAL_ORIGINAL_LEVEL_GREATER,cm.matfilter,cm.spfilter,nil,0,0,nil,RD.RitualToGrave,nil,cm.operation)
 	e1:SetCategory(CATEGORY_SPECIAL_SUMMON)
-	e1:SetType(EFFECT_TYPE_ACTIVATE)
-```
-
-### Skullrise Squall (`120298011`)
-
-Source: [Rush/Scripts/c120298011.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120298011.lua)
-
-```lua
-	RD.AddCodeList(c,list)
-	--Activate
-	local e1=RD.CreateRitualEffect(c,RITUAL_ORIGINAL_LEVEL_GREATER,cm.matfilter,cm.spfilter,nil,0,0,nil,RD.RitualToGrave,nil,cm.operation)
-	e1:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_DESTROY)
-	e1:SetType(EFFECT_TYPE_ACTIVATE)
-```
-
-### Dimension Pair Link L (`120309030`)
-
-Source: [Rush/Scripts/c120309030.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120309030.lua)
-
-```lua
-	RD.AddCodeList(c,list)
-	--Activate
-	local e1=RD.CreateRitualEffect(c,RITUAL_ORIGINAL_LEVEL_GREATER,cm.matfilter,cm.spfilter,nil,0,0,nil,RD.RitualToGrave,nil,cm.operation)
-	e1:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_TOGRAVE+CATEGORY_GRAVE_SPSUMMON)
 	e1:SetType(EFFECT_TYPE_ACTIVATE)
 ```

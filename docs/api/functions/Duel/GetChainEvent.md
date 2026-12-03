@@ -25,7 +25,7 @@ Returns the event group, event player, event value, reason effect, reason, and r
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4948`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4952`
 
 ## Used By
 

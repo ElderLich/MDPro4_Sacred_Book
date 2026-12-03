@@ -29,11 +29,11 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:624`
+`Rush/Utilities/RDFusion.lua:628`
 
 ```lua
 function RushDuel.FusionToDeck(tp, mat)
-    local g = mat:Filter(Card.IsFacedown, nil)
+    local g = mat:Filter(RushDuel.FusionConfirmFilter, nil)
     if #g > 0 then
         Duel.ConfirmCards(1 - tp, g)
     end
@@ -45,7 +45,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **34** indexed script(s).
+- Detected in **35** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.FusionToDeck) with `RushDuel.FusionToDeck`.
 
 | Card | ID | Script | Detected Calls |
@@ -74,7 +74,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Princess Cosmos Stirs | `120293054` | [Rush/Scripts/c120293054.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120293054.lua) | 1 |
 | Cyber Rush Fusion | `120278029` | [Rush/Scripts/c120278029.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120278029.lua) | 1 |
 | Elemental HERO Voltic Wingman | `120277065` | [Rush/Scripts/c120277065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277065.lua) | 1 |
-| ...and 10 more |  |  |  |
+| ...and 11 more |  |  |  |
 
 ## Script Examples
 

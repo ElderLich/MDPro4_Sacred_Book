@@ -28,7 +28,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:87`
+`Rush/Utilities/RDBase.lua:88`
 
 ```lua
 function RushDuel.OnlyFusionSummon(card)
@@ -51,7 +51,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **10** indexed script(s).
+- Detected in **12** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.OnlyFusionSummon) with `RushDuel.OnlyFusionSummon`.
 
 | Card | ID | Script | Detected Calls |
@@ -60,7 +60,9 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Elemental HERO Thunder Giant | `120263003` | [Rush/Scripts/c120263003.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263003.lua) | 1 |
 | Elemental HERO Plasma Vice | `120300066` | [Rush/Scripts/c120300066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120300066.lua) | 1 |
 | Elemental HERO Burst Wingman | `120263002` | [Rush/Scripts/c120263002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120263002.lua) | 1 |
+| Elemental HERO Wild Wingman | `120311035` | [Rush/Scripts/c120311035.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311035.lua) | 1 |
 | Elemental HERO Mariner | `120272047` | [Rush/Scripts/c120272047.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120272047.lua) | 1 |
+| Elemental HERO Tempest | `120311036` | [Rush/Scripts/c120311036.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120311036.lua) | 1 |
 | Elemental HERO Voltic Wingman | `120277065` | [Rush/Scripts/c120277065.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120277065.lua) | 1 |
 | Elemental HERO Shining Flare Wingman | `120264000` | [Rush/Scripts/c120264000.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264000.lua) | 1 |
 | Five-Headed Dragon | `120238001` | [Rush/Scripts/c120238001.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120238001.lua) | 1 |

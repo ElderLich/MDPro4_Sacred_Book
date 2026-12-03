@@ -20,7 +20,7 @@ Returns c's current position value.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3515`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3518`
 
 ## Used By
 

@@ -29,7 +29,7 @@ Final mixed Synchro Material group check. It validates count, Extra Monster Zone
 
 ## Source
 
-- `Utilities/procedure.lua:413`
+- `Utilities/procedure.lua:410`
 
 ## Used By
 

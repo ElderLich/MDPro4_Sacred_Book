@@ -20,13 +20,13 @@ Checks whether c can be returned to the Extra Deck by the current reason player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3641`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3644`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **78** indexed script(s).
+- Detected in **84** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Card.IsAbleToExtra) with `Card.IsAbleToExtra`.
 
 | Card | ID | Script | Detected Calls |
@@ -35,10 +35,12 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | [The Gaze of Timaeus](/examples/cards/22283204) | `22283204` | [Scripts/c22283204.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c22283204.lua) | 1 |
 | Plunder Patrollship Jord | `85969517` | [Scripts/c85969517.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c85969517.lua) | 1 |
 | Clock Lizard | `51476410` | [Scripts/c51476410.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51476410.lua) | 1 |
+| Abyss Vagrada the Abyssal Cubic Lord | `28395288` | [Scripts/c28395288.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28395288.lua) | 1 |
 | Exosisters Magnifica | `59242457` | [Scripts/c59242457.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c59242457.lua) | 1 |
 | Malefic Paradigm Dragon | `16958382` | [Scripts/c16958382.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16958382.lua) | 1 |
 | Galaxy-Eyes Cipher X Dragon | `28346136` | [Scripts/c28346136.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28346136.lua) | 1 |
 | Angelechy Problem | `17782288` | [Scripts/c17782288.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17782288.lua) | 1 |
+| Alditia Hell Blaze the Burning Cubic Lord | `92990170` | [Scripts/c92990170.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c92990170.lua) | 1 |
 | Madolche Dessert | `51650038` | [Scripts/c51650038.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c51650038.lua) | 1 |
 | Lunalight Perfume Dancer | `81196066` | [Scripts/c81196066.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c81196066.lua) | 2 |
 | Joyous Melffys | `53054164` | [Scripts/c53054164.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c53054164.lua) | 1 |
@@ -53,9 +55,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Super All In! | `16780318` | [Scripts/c16780318.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c16780318.lua) | 1 |
 | Crimson Dragon Quetzalcoatl | `29053656` | [Scripts/c29053656.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c29053656.lua) | 1 |
 | Branded Retribution | `17751597` | [Scripts/c17751597.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c17751597.lua) | 2 |
-| Salamangreat Burning Shell | `28534130` | [Scripts/c28534130.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c28534130.lua) | 1 |
-| Performapal Odd-Eyes Butler | `56677752` | [Scripts/c56677752.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c56677752.lua) | 1 |
-| ...and 54 more |  |  |  |
+| ...and 60 more |  |  |  |
 
 ## Script Examples
 

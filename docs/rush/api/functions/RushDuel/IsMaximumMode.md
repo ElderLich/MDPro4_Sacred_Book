@@ -34,7 +34,7 @@ end
 
 Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 
-- Detected in **40** indexed script(s).
+- Detected in **41** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=rush&mode=code&q=RushDuel.IsMaximumMode) with `RushDuel.IsMaximumMode`.
 
 | Card | ID | Script | Detected Calls |
@@ -63,7 +63,7 @@ Generated from the local `Rush/Scripts/` folder and `rush_cards.cdb`.
 | Red-Eyes Maxi-Flare Dragon | `120274002` | [Rush/Scripts/c120274002.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274002.lua) | 1 |
 | Freshberry Swimming | `120264063` | [Rush/Scripts/c120264063.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120264063.lua) | 1 |
 | Dynamail Dino Dynamix \[R\] | `120274033` | [Rush/Scripts/c120274033.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Rush/Scripts/c120274033.lua) | 1 |
-| ...and 16 more |  |  |  |
+| ...and 17 more |  |  |  |
 
 ## Script Examples
 

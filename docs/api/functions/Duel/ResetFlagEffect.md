@@ -33,7 +33,7 @@ This only removes player flag effects for the requested player and code. Card ma
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4855`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4859`
 
 ## Guided Examples
 
@@ -64,7 +64,7 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Numeron Wall | `42352091` | [Scripts/c42352091.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c42352091.lua) | 2 |
 | PenduLuMoon | `66150724` | [Scripts/c66150724.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c66150724.lua) | 1 |
 | Dragonroid | `9069157` | [Scripts/c9069157.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c9069157.lua) | 1 |
-| Raise Moon Starter Squeeze | `47605577` | [Scripts/c47605577.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47605577.lua) | 2 |
+| Squeeze, the New Moon of Raise Moon | `47605577` | [Scripts/c47605577.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c47605577.lua) | 2 |
 | Arcana Force V - The Hierophant | `3376703` | [Scripts/c3376703.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3376703.lua) | 2 |
 | The Legendary Fisherman III | `44968687` | [Scripts/c44968687.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c44968687.lua) | 1 |
 | Trap Tracks | `70825459` | [Scripts/c70825459.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c70825459.lua) | 1 |

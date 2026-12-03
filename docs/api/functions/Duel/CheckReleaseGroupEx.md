@@ -27,13 +27,13 @@ Extra arguments after ex are passed to f after the Card argument.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4978`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4982`
 
 ## Used By
 
 Generated from the local `Scripts/` folder and `cards.cdb`.
 
-- Detected in **119** indexed script(s).
+- Detected in **121** indexed script(s).
 - Search this function in the [Script Explorer](/tools/script-explorer?format=standard&mode=code&q=Duel.CheckReleaseGroupEx) with `Duel.CheckReleaseGroupEx`.
 
 | Card | ID | Script | Detected Calls |
@@ -60,9 +60,9 @@ Generated from the local `Scripts/` folder and `cards.cdb`.
 | Hieratic Dragon of Nebthet | `31516413` | [Scripts/c31516413.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c31516413.lua) | 2 |
 | Blue-Eyes Tyrant Dragon | `11443677` | [Scripts/c11443677.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c11443677.lua) | 1 |
 | Hieratic Dragon of Su | `3300267` | [Scripts/c3300267.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c3300267.lua) | 2 |
+| Silent Magician, the Silent Fighter | `99522650` | [Scripts/c99522650.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c99522650.lua) | 1 |
 | Gizmek Yata, the Gleaming Vanguard | `13224603` | [Scripts/c13224603.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c13224603.lua) | 1 |
-| Fallen Angel of the Golden Land | `43143567` | [Scripts/c43143567.lua](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Scripts/c43143567.lua) | 1 |
-| ...and 95 more |  |  |  |
+| ...and 97 more |  |  |  |
 
 ## Script Examples
 

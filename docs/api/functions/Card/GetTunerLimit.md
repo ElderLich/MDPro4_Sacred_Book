@@ -24,7 +24,7 @@ Returns the tuner-material-limit effect affecting c, that effect's target functi
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3601`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3604`
 
 ## Used By
 

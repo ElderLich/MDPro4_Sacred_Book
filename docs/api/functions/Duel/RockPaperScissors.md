@@ -20,7 +20,7 @@ Runs the Rock-Paper-Scissors selector and returns the winning player; repeat def
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5038`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5042`
 
 ## Used By
 

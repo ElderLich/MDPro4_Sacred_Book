@@ -22,7 +22,7 @@ Supported fields include SUMMON_INFO_CODE, SUMMON_INFO_CODE2, SUMMON_INFO_TYPE, 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3525`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3528`
 
 ## Used By
 
