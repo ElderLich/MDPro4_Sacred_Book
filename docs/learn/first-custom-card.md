@@ -85,7 +85,7 @@ Start with `initial_effect`:
 | `SetCategory(CATEGORY_POSITION+CATEGORY_DRAW)` | The effect announces both possible actions. |
 | `SetType(EFFECT_TYPE_ACTIVATE)` | This is the card activation. |
 | `SetProperty(EFFECT_FLAG_CARD_TARGET)` | The chosen monster is an official Chain target. |
-| `SetCode(EVENT_FREE_CHAIN)` | The Spell can be activated in a free-chain window. |
+| `SetCode(EVENT_FREE_CHAIN)` | The effect has no specific triggering event. The Normal Spell's type still limits activation to an open game state in your Main Phase. |
 | `SetTarget` and `SetOperation` | The script has one legality/prompt callback and one resolution callback. |
 
 Then read the filter:
@@ -170,7 +170,8 @@ Before testing a custom script, check:
 7. Resolution rechecks relation and current state.
 8. Categories and operation info match the action.
 
-Next, wire the script to real card data: [Card Data and Script Wiring](card-data-and-script-wiring).
+Continue with [Card Data and Script Wiring](card-data-and-script-wiring) or
+[install the Spell and test three duel states](../guides/test-a-custom-card).
 
 Useful API pages:
 

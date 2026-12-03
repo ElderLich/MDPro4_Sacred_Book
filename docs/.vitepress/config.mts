@@ -192,6 +192,7 @@ export default defineConfig({
             { text: 'Overview', link: '/guides/' },
             { text: 'Effect Anatomy', link: '/guides/effect-anatomy' },
             { text: 'Card Database', link: '/guides/card-database' },
+            { text: 'Install and Test a Custom Card', link: '/guides/test-a-custom-card' },
             { text: 'Common Patterns', link: '/guides/common-patterns' },
           ],
         },

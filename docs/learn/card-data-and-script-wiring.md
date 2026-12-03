@@ -6,8 +6,9 @@ file gives that card behavior. If those two halves drift apart, the script can
 be correct and the card will still feel broken in the client.
 
 Use this page after [Write Your First Custom Card](first-custom-card). It is a
-small checklist for making one card exist cleanly in `cards.cdb` and matching it
-to `Scripts/c<ID>.lua`.
+checklist for matching a database row to its script. Sacred Book keeps Standard
+examples in `Scripts/`. For a playable MDPro4 project, put the custom database
+in `Expansions/` and its Lua file in `Expansions/script/`.
 
 For Rush cards, also check [Rush database and runtime wiring](../guides/card-database#rush-card-data-and-runtime-rules).
 The card's pool label, special type bits, and the duel's Rush mode have separate
@@ -35,7 +36,7 @@ The database ID and script file name must match:
 | Piece | Example |
 | --- | --- |
 | Database `datas.id` and `texts.id` | `12345678` |
-| Script file | `Scripts/c12345678.lua` |
+| Script file in a custom project | `Expansions/script/c12345678.lua` |
 | Script header | `local s,id=GetID()` |
 | Prompt strings | `aux.Stringid(id,0)`, `aux.Stringid(id,1)`, ... |
 
@@ -155,13 +156,13 @@ database side should look like this:
 
 | Field | Value shape |
 | --- | --- |
-| `id` | The same number used in `Scripts/c<ID>.lua`. |
+| `id` | The same number used in `Expansions/script/c<ID>.lua`. |
 | `alias` | `0` unless the card really is treated as another card name. |
 | `type` | Spell, with no Quick-Play/Continuous/Equip/Field subtype. |
 | `atk`, `def`, `level`, `race`, `attribute` | `0` or blank-style defaults for a Spell. |
 | `category` | Position and Draw-style labels. |
 | `desc` | The full card text. |
-| `str1` | A short prompt such as "Change a monster to face-down Defense Position". |
+| `str1` | The sample uses the built-in `HINTMSG_FACEUP` prompt, so this slot can stay empty. To display your own effect description, fill this slot and call `e1:SetDescription(aux.Stringid(id,0))`. |
 | `setcode` | `0` unless the card belongs to a real local family. |
 
 Then check the Lua side:
@@ -172,6 +173,8 @@ Then check the Lua side:
 4. Data type matches the script pattern.
 5. Database category labels match the effect's visible action.
 6. Set code and alias are deliberate, not guessed.
+
+To play the example, follow [Install and Test Your First Custom Card](../guides/test-a-custom-card).
 
 Useful API pages:
 
