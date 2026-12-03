@@ -21,4 +21,4 @@ Returns true if at least one requested TYPE_* bit is present in the previous on-
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3535`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3538`

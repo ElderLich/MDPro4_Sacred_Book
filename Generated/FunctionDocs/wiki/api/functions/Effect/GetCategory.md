@@ -20,4 +20,4 @@ Returns e's category bitmask.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:637`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:640`

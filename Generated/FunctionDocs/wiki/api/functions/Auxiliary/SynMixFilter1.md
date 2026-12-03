@@ -32,4 +32,4 @@ First fixed-material candidate filter for mixed Synchro procedures.
 
 ## Source
 
-- `Utilities/procedure.lua:322`
+- `Utilities/procedure.lua:319`

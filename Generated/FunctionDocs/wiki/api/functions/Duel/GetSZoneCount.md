@@ -26,4 +26,4 @@ The additional use_player and reason parameters are used by effects that restric
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4937`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4941`

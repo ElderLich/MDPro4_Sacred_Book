@@ -16,4 +16,4 @@ Shuffles player's Deck and resets shuffle-check state.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4915`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4919`

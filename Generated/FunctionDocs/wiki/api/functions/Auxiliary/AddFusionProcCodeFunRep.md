@@ -22,4 +22,4 @@ Registers a Fusion procedure requiring code1 plus between minc and maxc material
 
 ## Source
 
-- `Utilities/procedure.lua:1324`
+- `Utilities/procedure.lua:1319`

@@ -24,4 +24,4 @@ The returned function reads the selected group from the effect label object, rec
 
 ## Source
 
-- `Utilities/procedure.lua:2263`
+- `Utilities/procedure.lua:2258`

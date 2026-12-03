@@ -21,4 +21,4 @@ Asks player a yes/no prompt using description id desc and returns true for Yes.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5023`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5027`

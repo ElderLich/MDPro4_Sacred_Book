@@ -23,4 +23,4 @@ With c, checks whether player can banish c for reason; reason defaults to REASON
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5055`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5059`

@@ -16,4 +16,4 @@ Checks whether the game is currently resolving a Chain or resolving an effect th
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5060`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5064`

@@ -23,4 +23,4 @@ The core processes instant events after raising the event and yields without ret
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4895`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4899`

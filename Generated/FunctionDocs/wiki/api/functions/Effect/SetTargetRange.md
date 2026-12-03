@@ -37,4 +37,4 @@ The local binding writes `s_range` and `o_range` and clears `EFFECT_FLAG_ABSOLUT
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:615`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:618`

@@ -21,4 +21,4 @@ Returns a Group containing up to count cards from the top of player's Extra Deck
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4968`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4972`

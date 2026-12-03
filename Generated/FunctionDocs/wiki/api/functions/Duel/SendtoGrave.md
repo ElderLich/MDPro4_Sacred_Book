@@ -41,4 +41,4 @@ This is not the same as destroying. A card sent to the Graveyard by `Duel.Sendto
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4860`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4864`

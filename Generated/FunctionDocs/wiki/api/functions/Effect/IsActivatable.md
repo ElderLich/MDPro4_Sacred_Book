@@ -23,4 +23,4 @@ Checks whether e can currently be activated by player, with optional booleans to
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:654`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:657`

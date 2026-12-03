@@ -20,4 +20,4 @@ Returns true if c belongs to the Shaddoll Fusion set 0x9d.
 
 ## Source
 
-- `Utilities/procedure.lua:1357`
+- `Utilities/procedure.lua:1352`

@@ -17,4 +17,4 @@ Calling this on an ordinary Group has no effect.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:902`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:907`

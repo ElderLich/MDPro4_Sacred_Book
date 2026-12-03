@@ -22,4 +22,4 @@ Checks whether the card group satisfies mandatory material requirements.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4988`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4992`

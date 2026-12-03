@@ -16,4 +16,4 @@ Registers a chain-limit callback that persists until the current chain ends.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4888`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4892`

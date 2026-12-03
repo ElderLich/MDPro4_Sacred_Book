@@ -22,4 +22,4 @@ After collecting the group, still apply the script's own race, card text, and Ri
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4998`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5002`

@@ -17,4 +17,4 @@ Sets player's LP to lp, clamping negative lp values to 0, and sends the LP updat
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4847`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4851`

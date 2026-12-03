@@ -44,4 +44,4 @@ MDPro4 normalizes some type combinations. Spell/Trap activation effects become f
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:619`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:622`

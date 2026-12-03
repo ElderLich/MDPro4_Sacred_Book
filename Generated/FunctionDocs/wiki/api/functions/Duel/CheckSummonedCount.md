@@ -20,4 +20,4 @@ Checks whether the current reason player has a Normal Summon/Set count available
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4934`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4938`

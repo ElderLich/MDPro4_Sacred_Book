@@ -22,4 +22,4 @@ use_player defaults to the current reason player and is used for zone-limit chec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4939`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4943`

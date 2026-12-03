@@ -20,4 +20,4 @@ Registers a fixed-count Fusion Material procedure requiring cc monsters with car
 
 ## Source
 
-- `Utilities/procedure.lua:1239`
+- `Utilities/procedure.lua:1234`

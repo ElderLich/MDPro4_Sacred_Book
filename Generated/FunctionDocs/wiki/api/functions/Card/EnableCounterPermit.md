@@ -20,4 +20,4 @@ If location is omitted, monsters default to LOCATION_MZONE and non-monsters defa
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3686`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3689`

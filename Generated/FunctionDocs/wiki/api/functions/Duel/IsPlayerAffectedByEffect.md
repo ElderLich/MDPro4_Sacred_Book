@@ -22,4 +22,4 @@ Returns an effect affecting player with code, or nil if no matching effect exist
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5043`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5047`

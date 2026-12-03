@@ -30,4 +30,4 @@ Without this call, the reserved damage/recovery batch is not completed. Use ordi
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4903`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4907`

@@ -32,4 +32,4 @@ Optional arguments override the loaded card data, then pos, target_player, and s
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5052`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5056`

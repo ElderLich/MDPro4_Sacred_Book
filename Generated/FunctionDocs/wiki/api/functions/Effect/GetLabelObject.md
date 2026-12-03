@@ -20,4 +20,4 @@ Returns e's stored label object, or nil if none is stored or the object is no lo
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:636`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:639`

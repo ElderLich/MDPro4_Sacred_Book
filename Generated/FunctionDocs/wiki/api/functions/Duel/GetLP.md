@@ -20,4 +20,4 @@ Returns player's current LP.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4846`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4850`

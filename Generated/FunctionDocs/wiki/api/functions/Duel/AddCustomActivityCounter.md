@@ -19,4 +19,4 @@ For Summon and attack counters, f is called with a Card and the counter increase
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5068`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5072`

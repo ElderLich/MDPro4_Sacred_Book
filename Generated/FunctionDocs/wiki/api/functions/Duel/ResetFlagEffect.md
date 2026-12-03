@@ -33,4 +33,4 @@ This only removes player flag effects for the requested player and code. Card ma
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4855`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4859`

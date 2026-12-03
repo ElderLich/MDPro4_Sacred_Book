@@ -20,4 +20,4 @@ Returns the player stored as e's owner player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:648`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:651`

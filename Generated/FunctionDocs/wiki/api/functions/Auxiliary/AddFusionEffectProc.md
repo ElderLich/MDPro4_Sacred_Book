@@ -26,4 +26,4 @@ It builds a params table from the common Fusion Summon arguments: Extra Deck fil
 
 ## Source
 
-- `Utilities/procedure.lua:1677`
+- `Utilities/procedure.lua:1672`

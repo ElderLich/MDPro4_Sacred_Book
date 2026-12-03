@@ -20,4 +20,4 @@ Returns e's cost function, or nil when no cost function is set.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:643`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:646`

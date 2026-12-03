@@ -18,4 +18,4 @@ It copies chain-link monster effects, skips Xyz Material effects, converts manda
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5073`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5077`

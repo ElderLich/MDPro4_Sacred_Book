@@ -21,4 +21,4 @@ Returns true if every bit in type is present in c:GetCardType(). A zero mask mat
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3534`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3537`

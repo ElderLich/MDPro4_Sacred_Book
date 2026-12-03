@@ -21,4 +21,4 @@ Returns e's two property flag fields, flag1 and flag2.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:634`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:637`

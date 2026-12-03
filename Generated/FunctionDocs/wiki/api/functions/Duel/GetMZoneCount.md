@@ -26,4 +26,4 @@ use_player, reason, and zone are used by effects that restrict where monsters ca
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4936`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4940`

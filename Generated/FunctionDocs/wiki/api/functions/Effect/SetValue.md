@@ -42,4 +42,4 @@ When a function is supplied, the core marks the effect as using a function value
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:628`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:631`

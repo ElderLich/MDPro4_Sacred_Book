@@ -25,4 +25,4 @@ Supported built-in activity types are ACTIVITY_SUMMON, ACTIVITY_NORMALSUMMON, AC
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5066`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5070`

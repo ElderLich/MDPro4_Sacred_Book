@@ -23,4 +23,4 @@ It checks the two Pendulum Zones, current scales, hand and face-up Extra Deck ca
 
 ## Source
 
-- `Utilities/procedure.lua:2004`
+- `Utilities/procedure.lua:1999`

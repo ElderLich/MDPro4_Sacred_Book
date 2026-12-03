@@ -33,4 +33,4 @@ Without the complete call, the step Summons do not finish their event handling c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4875`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4879`

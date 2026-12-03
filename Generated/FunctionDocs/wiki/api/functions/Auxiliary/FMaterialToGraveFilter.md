@@ -22,4 +22,4 @@ Default Fusion Material filter for effects that send materials to the Graveyard;
 
 ## Source
 
-- `Utilities/procedure.lua:1437`
+- `Utilities/procedure.lua:1432`

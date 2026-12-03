@@ -17,4 +17,4 @@ Use this before operations that intentionally preserve Deck order or hand order.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4912`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4916`

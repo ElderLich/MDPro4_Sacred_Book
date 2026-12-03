@@ -24,4 +24,4 @@ Extra arguments after ex are passed to f after the Card argument.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:913`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:918`

@@ -27,4 +27,4 @@ Cards previously set with Duel.SetSelectedCard are forced into the sum, removed 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:921`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:926`

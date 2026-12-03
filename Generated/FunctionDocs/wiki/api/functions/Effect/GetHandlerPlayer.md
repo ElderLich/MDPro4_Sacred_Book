@@ -20,4 +20,4 @@ Returns the current controller of e's handler.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:649`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:652`

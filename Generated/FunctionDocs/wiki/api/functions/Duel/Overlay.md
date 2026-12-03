@@ -38,4 +38,4 @@ Leave `adjust` omitted for normal scripts. Pass `false` only inside a larger pro
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5014`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5018`

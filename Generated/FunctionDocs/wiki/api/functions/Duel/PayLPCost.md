@@ -19,4 +19,4 @@ Call this only in the real Cost branch after the chk==0 branch has used Duel.Che
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4909`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4913`

@@ -22,4 +22,4 @@ Face-down cards in the Monster Zone are omitted unless facedown is true.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4992`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4996`

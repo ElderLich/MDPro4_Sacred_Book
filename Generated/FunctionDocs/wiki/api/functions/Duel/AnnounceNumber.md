@@ -25,4 +25,4 @@ Returns the selected number and the core's 0-based option index for that number.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5034`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5038`

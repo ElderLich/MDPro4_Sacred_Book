@@ -34,4 +34,4 @@ Descriptions are commonly shown for optional triggers, selectable effects, and e
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:612`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:615`

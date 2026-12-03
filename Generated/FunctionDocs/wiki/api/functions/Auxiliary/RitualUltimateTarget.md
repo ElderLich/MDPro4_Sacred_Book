@@ -26,4 +26,4 @@ Returns the target function for configurable Ritual Summon effects. It checks Ri
 
 ## Source
 
-- `Utilities/procedure.lua:1845`
+- `Utilities/procedure.lua:1840`

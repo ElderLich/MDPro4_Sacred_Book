@@ -23,4 +23,4 @@ Returns true when c is not compatible with the other selected Link Materials.
 
 ## Source
 
-- `Utilities/procedure.lua:2181`
+- `Utilities/procedure.lua:2176`

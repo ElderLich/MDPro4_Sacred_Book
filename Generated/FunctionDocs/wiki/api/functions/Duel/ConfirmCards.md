@@ -19,4 +19,4 @@ If skip_panel is true, the client skips the extra confirmation panel when possib
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4892`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4896`

@@ -22,4 +22,4 @@ The returned Token is not placed on the field automatically; scripts normally pa
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4872`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4876`

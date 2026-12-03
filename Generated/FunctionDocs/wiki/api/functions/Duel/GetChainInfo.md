@@ -40,4 +40,4 @@ For official card targets, prefer relation-aware helpers such as `Duel.GetFirstT
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4947`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4951`

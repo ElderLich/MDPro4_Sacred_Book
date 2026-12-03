@@ -26,4 +26,4 @@ When desc is supplied, the core shows it as a selection hint. The return value i
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5027`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5031`

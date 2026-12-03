@@ -16,4 +16,4 @@ Default operation for banishing Fusion Materials with Fusion reason flags.
 
 ## Source
 
-- `Utilities/procedure.lua:1443`
+- `Utilities/procedure.lua:1438`

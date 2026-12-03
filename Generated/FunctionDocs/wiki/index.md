@@ -10,9 +10,9 @@ Core-specific Lua scripting reference for MDPro4/YGOPro card scripts.
 
 ## Current Snapshot
 
-- Functions: 1009
+- Functions: 1014
 - Core-bound functions: 616
-- Lua helper/procedure functions: 381
-- Constants: 864
+- Lua helper/procedure functions: 386
+- Constants: 867
 
 Generated from the local core bindings, function stubs, utility scripts, and DataEditorX locale data.

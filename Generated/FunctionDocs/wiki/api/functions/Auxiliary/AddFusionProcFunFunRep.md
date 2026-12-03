@@ -21,4 +21,4 @@ Registers a Fusion procedure requiring f1 plus between minc and maxc materials t
 
 ## Source
 
-- `Utilities/procedure.lua:1313`
+- `Utilities/procedure.lua:1308`

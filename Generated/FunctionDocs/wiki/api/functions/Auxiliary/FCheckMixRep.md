@@ -29,4 +29,4 @@ Checks a selected mixed-repeat Fusion Material group. The repeated material func
 
 ## Source
 
-- `Utilities/procedure.lua:1088`
+- `Utilities/procedure.lua:1083`

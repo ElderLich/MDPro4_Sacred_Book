@@ -26,4 +26,4 @@ Checks whether tuner can be used with scard under the supplied tuner/non-tuner f
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4996`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5000`

@@ -21,4 +21,4 @@ Checks whether c is a valid card related to chainc.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5064`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5068`

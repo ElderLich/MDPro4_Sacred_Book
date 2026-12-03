@@ -22,4 +22,4 @@ Material filter for Contact Fusion procedures. The card must be usable as Fusion
 
 ## Source
 
-- `Utilities/procedure.lua:1702`
+- `Utilities/procedure.lua:1697`

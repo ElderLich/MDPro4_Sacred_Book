@@ -18,4 +18,4 @@ The core raises move events for the swapped cards when the swap occurs.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4885`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4889`

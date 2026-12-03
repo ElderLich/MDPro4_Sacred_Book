@@ -32,4 +32,4 @@ Second fixed-material candidate filter for mixed Synchro procedures, or the tran
 
 ## Source
 
-- `Utilities/procedure.lua:325`
+- `Utilities/procedure.lua:322`

@@ -28,4 +28,4 @@ Checks whether c is a valid Ritual Monster that can be Ritual Summoned with the 
 
 ## Source
 
-- `Utilities/procedure.lua:1825`
+- `Utilities/procedure.lua:1820`

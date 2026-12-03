@@ -16,4 +16,4 @@ Returns the core summon-cancelable flag for the current Summon selection.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5001`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5005`

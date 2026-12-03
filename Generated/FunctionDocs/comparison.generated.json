@@ -857,6 +857,7 @@
     "Auxiliary.RegisterMergedDelayedEvent_ToSingleCard",
     "Auxiliary.RegisterMergedDelayedEvent_ToSingleCard_AddOperation",
     "Auxiliary.RegisterMergedDelayedEvent_ToSingleCard_RaiseEvent",
+    "Auxiliary.RegisterSynchroMaterialRequire",
     "Auxiliary.RitualCheck",
     "Auxiliary.RitualCheckAdditional",
     "Auxiliary.RitualCheckAdditionalLevel",
@@ -901,6 +902,10 @@
     "Auxiliary.SynMixTarget",
     "Auxiliary.SynOperation",
     "Auxiliary.SynTarget",
+    "Auxiliary.SynchroRequireCheck",
+    "Auxiliary.SynchroRequireMaterialLimit",
+    "Auxiliary.SynchroRequireSummonLimit",
+    "Auxiliary.SynchroRequireTunerLimit",
     "Auxiliary.TRUE",
     "Auxiliary.TargetBoolFunction",
     "Auxiliary.TargetEqualFunction",
@@ -1021,27 +1026,25 @@
   ],
   "core_bound_missing_stub_docs": [],
   "constants": {
-    "dataeditorx_constant_count": 864,
-    "local_constant_count": 864,
+    "dataeditorx_constant_count": 867,
+    "local_constant_count": 867,
     "missing_in_dataeditorx": [],
     "removed_from_local": [],
     "changed_values": [],
-    "effect_creator_effect_count": 290,
+    "effect_creator_effect_count": 293,
     "effect_creator_commented_count": 6,
-    "effect_creator_effect_code_count": 257,
+    "effect_creator_effect_code_count": 260,
     "effect_creator_property_count": 33,
-    "local_effect_constant_count": 324,
-    "local_effect_code_constant_count": 265,
+    "local_effect_constant_count": 326,
+    "local_effect_code_constant_count": 267,
     "local_effect_property_constant_count": 40,
     "effect_creator_missing_effects": [
-      "EFFECT_ADD_CARD_TYPE",
-      "EFFECT_CHANGE_CARD_TYPE",
-      "EFFECT_REMOVE_CARD_TYPE"
+      "EFFECT_OPPO_SELECT_SPSUMMON_ZONE",
+      "EFFECT_SYNCHRO_MATERIAL_REQUIRE"
     ],
     "effect_creator_missing_effect_codes": [
-      "EFFECT_ADD_CARD_TYPE",
-      "EFFECT_CHANGE_CARD_TYPE",
-      "EFFECT_REMOVE_CARD_TYPE"
+      "EFFECT_OPPO_SELECT_SPSUMMON_ZONE",
+      "EFFECT_SYNCHRO_MATERIAL_REQUIRE"
     ],
     "effect_creator_missing_properties": [],
     "effect_creator_ignored_effect_codes": [
@@ -1063,11 +1066,11 @@
     "effect_creator_unknown_effects": [],
     "effect_creator_unknown_effect_codes": [],
     "effect_creator_unknown_properties": [],
-    "generated_constant_count": 864,
+    "generated_constant_count": 867,
     "english_status_counts": {
       "existing_english": 4,
-      "from_project_cache": 790,
-      "reviewed_english": 15,
+      "from_project_cache": 789,
+      "reviewed_english": 19,
       "translated_exact": 28,
       "translated_name": 27
     }

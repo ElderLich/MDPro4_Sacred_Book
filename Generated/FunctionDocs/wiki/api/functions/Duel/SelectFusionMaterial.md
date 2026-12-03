@@ -26,4 +26,4 @@ gc, when supplied, must be included. The returned Group also contains gc, matchi
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4989`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4993`

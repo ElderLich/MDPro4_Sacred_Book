@@ -26,4 +26,4 @@ Returns the target function for standard Xyz Summon procedures; it chooses betwe
 
 ## Source
 
-- `Utilities/procedure.lua:576`
+- `Utilities/procedure.lua:571`

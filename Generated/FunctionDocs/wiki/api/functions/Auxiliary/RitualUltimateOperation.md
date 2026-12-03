@@ -26,4 +26,4 @@ Returns the operation function for configurable Ritual Summon effects. It select
 
 ## Source
 
-- `Utilities/procedure.lua:1865`
+- `Utilities/procedure.lua:1860`

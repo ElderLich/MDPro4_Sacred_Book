@@ -22,4 +22,4 @@ If e is nil, regular Normal Summon rules are used. If ignore_count is true, the 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4865`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4869`

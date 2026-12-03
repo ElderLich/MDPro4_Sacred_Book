@@ -38,4 +38,4 @@ Other common flags include `EFFECT_FLAG_DELAY` for missed-timing-sensitive trigg
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:620`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:623`

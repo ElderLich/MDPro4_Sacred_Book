@@ -23,4 +23,4 @@ Special Summon condition helper that returns true only when st contains SUMMON_T
 
 ## Source
 
-- `Utilities/procedure.lua:2305`
+- `Utilities/procedure.lua:2358`

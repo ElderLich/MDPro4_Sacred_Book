@@ -16,4 +16,4 @@ Creates and returns a new empty Group.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:900`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:905`

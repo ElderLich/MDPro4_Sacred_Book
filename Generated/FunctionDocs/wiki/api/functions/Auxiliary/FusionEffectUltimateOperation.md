@@ -20,4 +20,4 @@ Returns the operation function for configurable Fusion Summon effects. It builds
 
 ## Source
 
-- `Utilities/procedure.lua:1575`
+- `Utilities/procedure.lua:1570`

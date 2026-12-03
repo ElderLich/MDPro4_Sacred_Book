@@ -18,4 +18,4 @@ This function records the selection only; it does not move the materials or retu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4990`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4994`

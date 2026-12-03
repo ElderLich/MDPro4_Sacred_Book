@@ -40,4 +40,4 @@ Ordinary activated effects usually let the engine manage the count limit. Reach 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:660`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:663`

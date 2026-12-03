@@ -26,4 +26,4 @@ Extra arguments after ex are passed to f after the card argument.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4970`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4974`

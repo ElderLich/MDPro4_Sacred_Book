@@ -23,4 +23,4 @@ Makes player Set targets to target_player's Spell & Trap Zone. If targets is a G
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4871`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4875`

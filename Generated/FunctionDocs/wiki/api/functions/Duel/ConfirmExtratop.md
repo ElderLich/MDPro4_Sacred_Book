@@ -17,4 +17,4 @@ Reveals count cards from the top of player's Extra Deck to the client, skipping 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4891`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4895`

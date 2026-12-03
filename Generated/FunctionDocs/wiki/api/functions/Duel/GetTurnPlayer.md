@@ -16,4 +16,4 @@ Returns the current turn player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4849`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4853`

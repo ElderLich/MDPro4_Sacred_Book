@@ -21,4 +21,4 @@ Returns the group of cards that must be used as material.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4987`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4991`

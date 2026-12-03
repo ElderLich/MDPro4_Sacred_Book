@@ -25,4 +25,4 @@ Checks whether a subset of g, including any must-select cards, can make the f-su
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:920`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:925`

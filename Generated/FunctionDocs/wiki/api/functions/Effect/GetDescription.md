@@ -20,4 +20,4 @@ Returns e's description id.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:631`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:634`

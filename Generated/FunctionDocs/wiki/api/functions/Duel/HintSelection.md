@@ -16,4 +16,4 @@ Displays the selection animation for g and records those cards as selected for c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5021`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5025`

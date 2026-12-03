@@ -16,4 +16,4 @@ Returns whether the current phase is the Battle Phase.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4953`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4957`

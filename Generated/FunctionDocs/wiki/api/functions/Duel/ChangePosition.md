@@ -45,4 +45,4 @@ For mixed current positions, pass the destination for face-up Attack, face-down 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4880`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4884`

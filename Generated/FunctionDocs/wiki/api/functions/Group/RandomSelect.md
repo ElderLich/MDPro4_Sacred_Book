@@ -23,4 +23,4 @@ count is clamped to g's size. The player argument is written to the random-selec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:917`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:922`

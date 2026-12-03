@@ -27,4 +27,4 @@ While a Chain is resolving, this asks the core whether that Chain link can curre
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5062`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5066`

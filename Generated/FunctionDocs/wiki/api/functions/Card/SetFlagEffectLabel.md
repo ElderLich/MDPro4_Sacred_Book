@@ -22,4 +22,4 @@ Sets the first matching flag effect label for code on c to label and returns whe
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3610`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3613`

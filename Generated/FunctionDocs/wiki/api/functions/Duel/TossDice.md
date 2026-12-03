@@ -24,4 +24,4 @@ Valid dice results are integers from 1 to 6. Normal script use should keep count
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5037`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5041`

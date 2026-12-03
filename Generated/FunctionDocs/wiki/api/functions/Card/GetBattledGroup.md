@@ -20,4 +20,4 @@ Returns the Group of cards that c has battled.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3587`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3590`

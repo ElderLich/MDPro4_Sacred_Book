@@ -20,4 +20,4 @@ Returns e's value field. For function-valued effects this is the stored callback
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:644`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:647`

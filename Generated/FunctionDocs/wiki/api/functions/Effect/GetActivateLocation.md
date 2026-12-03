@@ -20,4 +20,4 @@ Returns the location from which effect e was activated.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:658`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:661`

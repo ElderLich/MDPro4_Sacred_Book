@@ -16,4 +16,4 @@ Removes e from its registered card or field effect list when e is still attached
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:610`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:613`

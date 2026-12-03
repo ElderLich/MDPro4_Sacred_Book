@@ -50,4 +50,4 @@ This announces intent; the operation still has to recheck legality and perform t
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5008`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5012`

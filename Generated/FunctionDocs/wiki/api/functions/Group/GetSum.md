@@ -22,4 +22,4 @@ Calls f for each card in g, forwards any extra arguments, and returns the sum of
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:926`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:931`

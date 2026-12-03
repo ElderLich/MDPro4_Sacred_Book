@@ -23,4 +23,4 @@ The core rejects this during the Damage Step, yields while the Summon is process
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4869`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4873`

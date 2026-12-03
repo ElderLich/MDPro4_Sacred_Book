@@ -13,4 +13,4 @@ If the same handler requests readjustment more than three times in the current t
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4962`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4966`

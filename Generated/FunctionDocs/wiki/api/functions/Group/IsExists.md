@@ -37,4 +37,4 @@ The `count` parameter is useful for requirements such as "2 or more monsters wit
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:919`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:924`

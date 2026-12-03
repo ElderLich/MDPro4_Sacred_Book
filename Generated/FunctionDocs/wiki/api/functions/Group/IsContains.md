@@ -21,4 +21,4 @@ Checks whether g contains card c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:932`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:937`

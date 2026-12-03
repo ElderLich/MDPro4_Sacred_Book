@@ -23,4 +23,4 @@ location defaults to LOCATION_HAND + LOCATION_MZONE. Extra Fusion Material effec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5000`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5004`

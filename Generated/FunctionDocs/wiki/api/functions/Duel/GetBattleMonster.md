@@ -22,4 +22,4 @@ Each return can be nil if there is no attacker or attack target for that control
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4959`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4963`

@@ -36,4 +36,4 @@ Read it during resolution with `Duel.GetChainInfo(0,CHAININFO_TARGET_PLAYER)`. T
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5006`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5010`

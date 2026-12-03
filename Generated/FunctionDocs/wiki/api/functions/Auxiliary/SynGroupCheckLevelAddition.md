@@ -20,4 +20,4 @@ Returns a group check for Synchro material selection that keeps the sum of the s
 
 ## Source
 
-- `Utilities/procedure.lua:463`
+- `Utilities/procedure.lua:458`

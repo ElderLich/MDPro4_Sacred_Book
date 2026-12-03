@@ -38,4 +38,4 @@ The core stores the ranges with `EFFECT_FLAG_ABSOLUTE_TARGET` set. If `playerid`
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:616`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:619`

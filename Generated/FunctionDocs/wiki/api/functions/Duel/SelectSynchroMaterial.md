@@ -28,4 +28,4 @@ f1 filters the Tuner material, f2 filters non-Tuner materials, min and max restr
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4993`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4997`

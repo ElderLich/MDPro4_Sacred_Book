@@ -33,4 +33,4 @@ Do not use it for simultaneous damage/recovery. Simultaneous LP batches use step
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4927`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4931`

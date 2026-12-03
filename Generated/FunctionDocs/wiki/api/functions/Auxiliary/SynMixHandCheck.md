@@ -22,4 +22,4 @@ Checks whether selected hand Synchro Materials are allowed by a material that gr
 
 ## Source
 
-- `Utilities/procedure.lua:396`
+- `Utilities/procedure.lua:393`

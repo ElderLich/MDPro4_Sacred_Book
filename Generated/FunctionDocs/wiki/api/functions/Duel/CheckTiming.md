@@ -39,4 +39,4 @@ This checks the current hint-timing masks from the duel state. `Effect.SetHintTi
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4897`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4901`

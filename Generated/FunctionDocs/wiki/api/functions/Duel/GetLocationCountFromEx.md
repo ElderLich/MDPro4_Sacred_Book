@@ -26,4 +26,4 @@ reason_player defaults to the current reason player. targets are treated as leav
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4938`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4942`

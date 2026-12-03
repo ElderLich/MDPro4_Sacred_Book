@@ -19,4 +19,4 @@ new_attack is optional and is passed to the damage-step processor. If attacker a
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4921`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4925`

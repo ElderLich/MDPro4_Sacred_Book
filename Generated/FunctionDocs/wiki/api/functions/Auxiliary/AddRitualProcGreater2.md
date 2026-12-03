@@ -27,4 +27,4 @@ Adds a Ritual Summon effect for c that uses the Ritual Monster's current Level a
 
 ## Source
 
-- `Utilities/procedure.lua:1934`
+- `Utilities/procedure.lua:1929`

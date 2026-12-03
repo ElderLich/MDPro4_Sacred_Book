@@ -44,4 +44,4 @@ When the card came from a hidden location and must be shown, reveal the result w
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4861`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4865`

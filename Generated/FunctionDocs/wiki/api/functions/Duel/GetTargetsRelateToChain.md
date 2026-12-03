@@ -37,4 +37,4 @@ The returned Group can be empty. It is built from the current Chain's target car
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4950`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4954`

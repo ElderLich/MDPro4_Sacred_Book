@@ -41,4 +41,4 @@ The optional `forced` argument is passed to the core disable-chain check. Activa
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4930`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4934`

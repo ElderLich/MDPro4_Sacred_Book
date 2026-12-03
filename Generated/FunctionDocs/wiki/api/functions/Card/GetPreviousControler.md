@@ -20,4 +20,4 @@ Returns c's previous controller value.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3509`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3512`

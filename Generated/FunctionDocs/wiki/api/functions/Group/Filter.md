@@ -42,4 +42,4 @@ Extra arguments after `ex` are passed to the filter after the card. The original
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:912`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:917`

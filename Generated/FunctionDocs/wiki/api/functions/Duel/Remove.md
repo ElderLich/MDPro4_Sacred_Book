@@ -43,4 +43,4 @@ For temporary banish effects, scripts commonly include `REASON_TEMPORARY`; those
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4859`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4863`

@@ -32,4 +32,4 @@ When you only need the number of cards, use `#g` or `g:GetCount()` instead of it
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:908`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:913`

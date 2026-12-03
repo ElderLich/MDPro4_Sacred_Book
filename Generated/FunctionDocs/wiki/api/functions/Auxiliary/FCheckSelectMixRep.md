@@ -30,4 +30,4 @@ Checks whether a mixed-repeat Fusion Material selection can be completed from th
 
 ## Source
 
-- `Utilities/procedure.lua:1156`
+- `Utilities/procedure.lua:1151`

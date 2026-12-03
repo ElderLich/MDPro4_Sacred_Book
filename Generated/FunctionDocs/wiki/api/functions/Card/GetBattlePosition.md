@@ -20,4 +20,4 @@ Returns c's temporary battle-position snapshot.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3517`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3520`

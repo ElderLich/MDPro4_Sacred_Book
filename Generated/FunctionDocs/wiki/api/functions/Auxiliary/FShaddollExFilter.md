@@ -23,4 +23,4 @@ Opponent-field Shaddoll Fusion Material filter used with effect code 81788994; c
 
 ## Source
 
-- `Utilities/procedure.lua:1354`
+- `Utilities/procedure.lua:1349`

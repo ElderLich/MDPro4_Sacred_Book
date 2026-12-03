@@ -18,4 +18,4 @@ This records the selected group for the core. It does not move those cards and r
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4991`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4995`

@@ -20,4 +20,4 @@ Returns the number of operation categories recorded for chainc.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5010`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5014`

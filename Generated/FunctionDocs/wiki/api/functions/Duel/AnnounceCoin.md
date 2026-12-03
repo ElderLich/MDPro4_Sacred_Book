@@ -20,4 +20,4 @@ Lets player choose one of the built-in coin-side options and returns the zero-ba
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5035`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5039`

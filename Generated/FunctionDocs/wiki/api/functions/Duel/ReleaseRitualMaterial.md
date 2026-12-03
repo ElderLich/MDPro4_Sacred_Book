@@ -18,4 +18,4 @@ Call Card.SetMaterial before this function, then Special Summon with SUMMON_TYPE
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4999`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5003`

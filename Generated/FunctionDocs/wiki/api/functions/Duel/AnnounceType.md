@@ -21,4 +21,4 @@ The return value is the selected option index, not a TYPE_* bitmask.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5033`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5037`

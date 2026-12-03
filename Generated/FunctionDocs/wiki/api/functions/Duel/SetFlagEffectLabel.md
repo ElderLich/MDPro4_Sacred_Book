@@ -22,4 +22,4 @@ Sets the first matching player flag effect's label to label and returns whether 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4856`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4860`

@@ -20,4 +20,4 @@ Returns whether playerid is the current turn player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4848`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4852`

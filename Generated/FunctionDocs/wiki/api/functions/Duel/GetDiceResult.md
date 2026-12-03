@@ -20,4 +20,4 @@ Returns the five stored dice-result slots for the current dice event.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5040`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5044`

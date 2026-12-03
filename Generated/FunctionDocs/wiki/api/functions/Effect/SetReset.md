@@ -46,4 +46,4 @@ If the count is omitted or 0, MDPro4 stores 1. If a phase reset does not specify
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:618`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:621`

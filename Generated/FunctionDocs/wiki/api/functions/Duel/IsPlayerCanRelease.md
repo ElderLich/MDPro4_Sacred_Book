@@ -23,4 +23,4 @@ When c is supplied and reason is omitted, the core uses REASON_COST.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5054`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5058`

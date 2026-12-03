@@ -20,4 +20,4 @@ Additional Xyz material group check that rejects invalid EFFECT_TUNE_MAGICIAN_X 
 
 ## Source
 
-- `Utilities/procedure.lua:454`
+- `Utilities/procedure.lua:449`

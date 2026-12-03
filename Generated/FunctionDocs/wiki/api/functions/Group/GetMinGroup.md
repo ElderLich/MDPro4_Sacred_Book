@@ -44,4 +44,4 @@ The return values are the tied Group and the minimum score. If the source Group 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:924`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:929`

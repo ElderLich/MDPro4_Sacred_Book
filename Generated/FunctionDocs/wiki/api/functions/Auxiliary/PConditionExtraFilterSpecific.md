@@ -25,4 +25,4 @@ Checks whether one extra Pendulum Summon effect allows c for the current scales.
 
 ## Source
 
-- `Utilities/procedure.lua:1980`
+- `Utilities/procedure.lua:1975`

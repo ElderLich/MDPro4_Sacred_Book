@@ -20,4 +20,4 @@ Returns player's current rule draw count for the Draw Phase.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4851`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4855`

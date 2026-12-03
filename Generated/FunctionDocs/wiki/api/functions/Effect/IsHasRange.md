@@ -21,4 +21,4 @@ Checks whether the effect includes range.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:653`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:656`

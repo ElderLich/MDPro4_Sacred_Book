@@ -20,4 +20,4 @@ Returns a Group containing the cards currently attached to c as Xyz Materials.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3579`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3582`

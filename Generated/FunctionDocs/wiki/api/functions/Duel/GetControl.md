@@ -47,4 +47,4 @@ The return value is the number of cards that actually changed control, so use `>
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4906`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4910`

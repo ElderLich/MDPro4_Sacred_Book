@@ -16,4 +16,4 @@ Returns the current phase constant.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4954`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4958`

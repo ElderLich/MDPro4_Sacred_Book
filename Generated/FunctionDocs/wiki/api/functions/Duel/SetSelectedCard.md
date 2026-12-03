@@ -16,4 +16,4 @@ Sets the core must-select list to a Card or all cards in a Group for later selec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5002`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5006`

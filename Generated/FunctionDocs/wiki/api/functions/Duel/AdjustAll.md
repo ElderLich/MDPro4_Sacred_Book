@@ -12,4 +12,4 @@ Immediately refreshes field information.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4964`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4968`

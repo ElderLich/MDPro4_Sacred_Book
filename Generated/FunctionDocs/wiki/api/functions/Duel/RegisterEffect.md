@@ -17,4 +17,4 @@ Registers e as a player/global effect for player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4852`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4856`

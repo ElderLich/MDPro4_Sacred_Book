@@ -44,4 +44,4 @@ The return value is the actual recovery applied. If recovery is reversed into da
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4902`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4906`

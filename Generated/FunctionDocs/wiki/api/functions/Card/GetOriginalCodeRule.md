@@ -22,4 +22,4 @@ Double-code cards return two codes: the printed original code and the second rul
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3438`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3441`

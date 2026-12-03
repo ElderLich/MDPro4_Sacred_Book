@@ -22,4 +22,4 @@ Returns the number of cards in the specified locations from player's viewpoint.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4966`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4970`

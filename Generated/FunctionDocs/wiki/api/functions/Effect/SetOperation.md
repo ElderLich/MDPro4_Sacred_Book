@@ -41,4 +41,4 @@ Passing nil to `SetOperation` clears the operation. That is occasionally useful 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:629`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:632`

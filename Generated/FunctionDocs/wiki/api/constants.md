@@ -536,7 +536,7 @@ Generated from `Utilities/constant.lua`, with English comments carried forward f
 | `EFFECT_REFLECT_DAMAGE` | `83` | Reflects damage | 反射伤害 |
 | `EFFECT_CANNOT_ATTACK` | `85` | Cannot attack | 不能攻击 |
 | `EFFECT_CANNOT_ATTACK_ANNOUNCE` | `86` | Cannot declare an attack | 不能攻击宣言 |
-| `EFFECT_CANNOT_CHANGE_POS_E` | `87` | Cannot be changed to Defense Position by effects (e.g., Aggro Cloud) | 不会被卡的效果变成守备表示（攻击性云魔物） |
+| `EFFECT_CANNOT_CHANGE_POS_E` | `87` | Blocks effect-driven changes to the battle positions in its value mask. Omitting the value blocks all positions. | 不会被卡的效果改变表示形式（攻击性云魔物） |
 | `EFFECT_ACTIVATE_COST` | `90` | Activation cost (e.g., Magical Shackles) | 发动代价（魔力之枷） |
 | `EFFECT_SUMMON_COST` | `91` | Summon cost | 召唤代价 |
 | `EFFECT_SPSUMMON_COST` | `92` | Special Summon cost (e.g., Tyrant Dragon) | 特殊召唤代价（暴君龙） |
@@ -722,6 +722,8 @@ Generated from `Utilities/constant.lua`, with English comments carried forward f
 | `EFFECT_ADD_CARD_TYPE` | `377` | Adds TYPE_* bits to the card type used by Card.GetCardType (distinct from ordinary EFFECT_ADD_TYPE) | 增加卡片种类（当作通常怪兽与当作通常怪兽卡是不同的，CARD_TYPE系列EFFECT为后者） |
 | `EFFECT_REMOVE_CARD_TYPE` | `378` | Removes TYPE_* bits from the card type used by Card.GetCardType | 删除卡片种类 |
 | `EFFECT_CHANGE_CARD_TYPE` | `379` | Replaces the card type used by Card.GetCardType with the supplied TYPE_* bitmask | 改变卡片种类 |
+| `EFFECT_OPPO_SELECT_SPSUMMON_ZONE` | `380` | Lets the opponent choose the destination zone for an affected Special Summon | 特殊召唤到的区域改为对手选择 |
+| `EFFECT_SYNCHRO_MATERIAL_REQUIRE` | `381` | Requires the Synchro Material group to include a monster matching the effect's filter | 同调素材必须包含特定卡 |
 | `EFFECT_FLAG_EFFECT` | `0x20000000` | Flag effect created by RegisterFlagEffect() | 标记类效果，即RegisterFlagEffect()创建的效果 |
 
 ## Events
@@ -845,6 +847,7 @@ Generated from `Utilities/constant.lua`, with English comments carried forward f
 | `CATEGORY_SSET` | `0x200000000` | Effect that includes Setting a Spell/Trap | 包含盖放魔陷的效果 |
 | `CATEGORY_HANDES_OPPO` | `0x400000000` | Effect that discards the opponent's hand | 捨棄對方手牌效果 |
 | `CATEGORY_HANDES` | `CATEGORY_HANDES_SELF+CATEGORY_HANDES_OPPO` | Discard hand effect |  |
+| `CATEGORY_DECK_SPSUMMON` | `0x800000000` | The effect includes a Special Summon from the Deck | 包含从卡组特殊召唤的效果 |
 
 ## Hint
 

@@ -16,4 +16,4 @@ Returns the group of cards actually processed by the most recent card operation.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4864`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4868`

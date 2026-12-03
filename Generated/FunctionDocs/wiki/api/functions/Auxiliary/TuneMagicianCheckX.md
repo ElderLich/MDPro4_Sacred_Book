@@ -22,4 +22,4 @@ Checks whether c has an ecode effect whose value rejects at least one other card
 
 ## Source
 
-- `Utilities/procedure.lua:447`
+- `Utilities/procedure.lua:442`

@@ -47,4 +47,4 @@ Do not use this as a generic field-placement helper. Use `Duel.SpecialSummon`, `
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4883`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4887`

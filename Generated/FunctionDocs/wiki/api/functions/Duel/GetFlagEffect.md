@@ -40,4 +40,4 @@ The return value is a count. Use `Duel.GetFlagEffectLabel` when the marker's lab
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4854`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4858`

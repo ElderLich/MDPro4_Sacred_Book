@@ -21,4 +21,4 @@ With no player argument, this returns the duel-wide turn number; with player 0 o
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4850`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4854`

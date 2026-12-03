@@ -22,4 +22,4 @@ Lets player choose one of the allowed positions for c and returns the selected P
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5026`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5030`

@@ -20,4 +20,4 @@ This controls prompting and display timing only; it does not replace activation 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:624`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:627`

@@ -20,4 +20,4 @@ Returns the card-type bitmask after EFFECT_ADD_CARD_TYPE, EFFECT_REMOVE_CARD_TYP
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3449`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3452`

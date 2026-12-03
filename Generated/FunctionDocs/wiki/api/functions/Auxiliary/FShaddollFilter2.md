@@ -21,4 +21,4 @@ Returns true if c has the required Fusion Attribute or effect code 4904633.
 
 ## Source
 
-- `Utilities/procedure.lua:1360`
+- `Utilities/procedure.lua:1355`

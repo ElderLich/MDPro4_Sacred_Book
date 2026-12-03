@@ -25,4 +25,4 @@ Checks whether c is a Fusion Monster that can be Fusion Summoned by e using mg a
 
 ## Source
 
-- `Utilities/procedure.lua:1482`
+- `Utilities/procedure.lua:1477`

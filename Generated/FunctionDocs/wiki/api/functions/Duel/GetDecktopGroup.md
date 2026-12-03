@@ -22,4 +22,4 @@ If count is larger than the remaining Deck size, only the available cards are in
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4967`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4971`

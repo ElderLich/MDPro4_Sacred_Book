@@ -1,6 +1,6 @@
 # Function Docs Refresh Report
 
-Generated: 2026-10-11T18:32:52+00:00
+Generated: 2026-12-03T19:14:35+00:00
 
 ## Outputs
 
@@ -22,19 +22,19 @@ Generated: 2026-10-11T18:32:52+00:00
 
 ## Function Sources
 
-- Generated functions: 1009
+- Generated functions: 1014
 - Core-bound functions: 616
-- Lua helper functions: 381
+- Lua helper functions: 386
 - Stub-only functions: 12
 - Core-bound functions without stub docs: 0
-- Existing DataEditorX `_functions.txt`: 1009
-- Existing DataEditorX `_function_english.txt`: 1009
+- Existing DataEditorX `_functions.txt`: 1014
+- Existing DataEditorX `_function_english.txt`: 1014
 - Added versus DataEditorX `_functions.txt`: 0
 - Dropped versus DataEditorX `_functions.txt`: 0
 
 ## Namespaces
 
-- `Auxiliary`: 368
+- `Auxiliary`: 373
 - `Card`: 292
 - `Debug`: 11
 - `Duel`: 229
@@ -45,7 +45,7 @@ Generated: 2026-10-11T18:32:52+00:00
 
 ## English Coverage
 
-- `translated_exact`: 1009
+- `translated_exact`: 1014
 
 ## Core Binding Gaps
 
@@ -86,30 +86,30 @@ Lua helper docs that still render as `void` while their source body contains a `
 
 ## Constant Findings
 
-- DataEditorX constants: 864
-- Local utility constants: 864
+- DataEditorX constants: 867
+- Local utility constants: 867
 - Missing in DataEditorX: 0
 - Changed values: 0
 - Removed from local: 0
-- Effect creator active `EFFECT_*` names: 290
+- Effect creator active `EFFECT_*` names: 293
 - Effect creator commented `EFFECT_*` names: 6
-- Effect creator effect-code names: 257
+- Effect creator effect-code names: 260
 - Effect creator property names: 33
-- Local `EFFECT_*` constants: 324
-- Local effect-code constants: 265
+- Local `EFFECT_*` constants: 326
+- Local effect-code constants: 267
 - Local effect-property constants: 40
-- `effect_creator_settings.txt` missing effect-code constants: 3
+- `effect_creator_settings.txt` missing effect-code constants: 2
 - `effect_creator_settings.txt` missing effect-property constants: 0
 - Reserved/internal effect-code constants intentionally ignored: 5
 - Internal property constants intentionally ignored: 7
 - Unknown active effect creator names: 0
-- Generated constant docs: 864
+- Generated constant docs: 867
 
 Constant English status:
 
 - `existing_english`: 4
-- `from_project_cache`: 790
-- `reviewed_english`: 15
+- `from_project_cache`: 789
+- `reviewed_english`: 19
 - `translated_exact`: 28
 - `translated_name`: 27
 

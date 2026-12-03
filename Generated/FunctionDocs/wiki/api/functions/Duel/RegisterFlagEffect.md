@@ -45,4 +45,4 @@ The local binding creates a field-only player-target flag effect. Like card flag
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4853`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4857`

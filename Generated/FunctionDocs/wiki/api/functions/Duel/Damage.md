@@ -44,4 +44,4 @@ The return value is the actual damage applied. If damage is reversed, prevented,
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4901`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4905`

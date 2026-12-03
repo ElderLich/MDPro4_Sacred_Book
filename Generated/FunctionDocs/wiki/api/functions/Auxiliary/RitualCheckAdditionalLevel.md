@@ -21,4 +21,4 @@ Returns the smaller usable Ritual Level value for c when its Ritual Level packs 
 
 ## Source
 
-- `Utilities/procedure.lua:1800`
+- `Utilities/procedure.lua:1795`

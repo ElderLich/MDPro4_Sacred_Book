@@ -22,4 +22,4 @@ Pruning check for mixed Synchro searches; returns true once the selected materia
 
 ## Source
 
-- `Utilities/procedure.lua:376`
+- `Utilities/procedure.lua:373`

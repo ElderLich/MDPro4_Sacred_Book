@@ -39,4 +39,4 @@ Effects with the same nonzero code share the same count. Special flags such as `
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:617`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:620`

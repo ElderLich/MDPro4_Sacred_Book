@@ -20,4 +20,4 @@ Checks whether e has one of the EFFECT_TYPES_CHAIN_LINK type bits.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:655`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:658`

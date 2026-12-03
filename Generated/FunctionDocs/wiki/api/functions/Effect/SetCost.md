@@ -37,4 +37,4 @@ Do not perform irreversible actions during the `chk==0` check. The engine may ca
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:627`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:630`

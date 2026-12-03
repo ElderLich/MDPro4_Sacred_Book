@@ -20,4 +20,4 @@ Returns e's stored integer labels. If no label was set, returns 0.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:635`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:638`

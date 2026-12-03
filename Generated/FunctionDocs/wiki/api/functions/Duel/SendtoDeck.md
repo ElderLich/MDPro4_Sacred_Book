@@ -47,4 +47,4 @@ Check the return value when a later part of the effect depends on a card actuall
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4862`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4866`

@@ -37,4 +37,4 @@ The optional count defaults to 1. With `oath_only=true`, the local binding spend
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:661`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:664`

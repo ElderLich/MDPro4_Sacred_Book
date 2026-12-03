@@ -19,4 +19,4 @@ Unless reg is false, the helper also registers the simple Pendulum Card activati
 
 ## Source
 
-- `Utilities/procedure.lua:1948`
+- `Utilities/procedure.lua:1943`

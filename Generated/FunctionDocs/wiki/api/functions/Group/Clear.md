@@ -16,4 +16,4 @@ Clears g unless it is a read-only group.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:905`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:910`

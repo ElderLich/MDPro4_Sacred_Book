@@ -22,4 +22,4 @@ Raises a single-card event for ec with code, re, r, rp, ep, and ev, then process
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4896`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4900`

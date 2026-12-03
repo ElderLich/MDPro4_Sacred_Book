@@ -18,4 +18,4 @@ Sets c's stored summon information to summon_type plus optional summon_location 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:205`
+- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:208`

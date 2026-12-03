@@ -52,4 +52,4 @@ Use `nocheck=true` only when the effect intentionally ignores the monster's usua
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4873`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4877`

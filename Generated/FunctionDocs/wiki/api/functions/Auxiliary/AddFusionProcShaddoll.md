@@ -17,4 +17,4 @@ Registers the Shaddoll Fusion Material procedure requiring one Shaddoll material
 
 ## Source
 
-- `Utilities/procedure.lua:1342`
+- `Utilities/procedure.lua:1337`

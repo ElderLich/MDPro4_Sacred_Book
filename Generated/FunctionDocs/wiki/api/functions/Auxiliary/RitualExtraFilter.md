@@ -21,4 +21,4 @@ Graveyard Ritual Material filter; c must be a Level monster accepted by f and ab
 
 ## Source
 
-- `Utilities/procedure.lua:1842`
+- `Utilities/procedure.lua:1837`

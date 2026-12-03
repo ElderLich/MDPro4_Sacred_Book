@@ -20,4 +20,4 @@ Returns the card-type bitmask saved in the previous on-field state, before the c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3498`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3501`

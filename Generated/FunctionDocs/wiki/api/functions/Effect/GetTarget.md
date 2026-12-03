@@ -20,4 +20,4 @@ Returns e's target callback, or nil if no target callback is set.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:642`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:645`

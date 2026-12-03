@@ -26,4 +26,4 @@ alterf, alterdesc, and alterop define an optional one-card alternate Xyz Summon 
 
 ## Source
 
-- `Utilities/procedure.lua:485`
+- `Utilities/procedure.lua:480`

@@ -22,4 +22,4 @@ Calls f for each card in g, ORs the returned integer values together, and return
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:934`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:939`

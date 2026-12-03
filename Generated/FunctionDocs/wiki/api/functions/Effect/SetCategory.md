@@ -33,4 +33,4 @@ The category is not the actual operation. If the affected cards, player, or coun
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:623`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:626`

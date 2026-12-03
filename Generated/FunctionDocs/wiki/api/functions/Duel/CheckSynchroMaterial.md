@@ -26,4 +26,4 @@ Checks whether scard has a legal Synchro Material selection with optional tuner/
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4994`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4998`

@@ -21,4 +21,4 @@ Pre-equips equip_card to target during field setup and returns whether the relat
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:206`
+- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:209`

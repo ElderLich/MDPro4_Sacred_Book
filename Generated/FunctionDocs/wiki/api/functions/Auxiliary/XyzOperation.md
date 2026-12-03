@@ -26,4 +26,4 @@ Returns the operation function for standard Xyz Summon procedures; it handles al
 
 ## Source
 
-- `Utilities/procedure.lua:637`
+- `Utilities/procedure.lua:632`

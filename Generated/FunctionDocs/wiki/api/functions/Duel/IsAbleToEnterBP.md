@@ -17,4 +17,4 @@ The core requires the duel to allow first-turn attacks or not be turn 1, the cur
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5071`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5075`

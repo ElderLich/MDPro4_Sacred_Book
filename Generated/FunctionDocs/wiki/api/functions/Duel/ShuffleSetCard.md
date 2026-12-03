@@ -16,4 +16,4 @@ Randomly reorders the Set cards in g, used for effects such as Magical Hats.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4918`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4922`

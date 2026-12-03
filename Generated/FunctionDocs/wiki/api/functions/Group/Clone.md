@@ -20,4 +20,4 @@ Creates and returns a new Group containing the same cards as g.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:903`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:908`

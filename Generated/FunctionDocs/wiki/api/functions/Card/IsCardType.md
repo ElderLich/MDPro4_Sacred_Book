@@ -21,4 +21,4 @@ Returns true if at least one bit in type is present in c:GetCardType(). Use IsAl
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3533`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3536`

@@ -17,4 +17,4 @@ Removes c from g. The function mutates g unless g is read-only and returns no Lu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:907`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:912`

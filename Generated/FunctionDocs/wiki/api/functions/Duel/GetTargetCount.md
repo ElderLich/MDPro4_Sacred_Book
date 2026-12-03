@@ -25,4 +25,4 @@ Counts cards matching filter in the given field locations that can be used as ef
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4984`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4988`

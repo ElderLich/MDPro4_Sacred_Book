@@ -23,4 +23,4 @@ The returned function counts selected Extra Deck cards separately from non-Extra
 
 ## Source
 
-- `Utilities/procedure.lua:2026`
+- `Utilities/procedure.lua:2021`

@@ -23,4 +23,4 @@ The selected description id is also announced to the client.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5024`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5028`

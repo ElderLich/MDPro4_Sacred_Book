@@ -22,4 +22,4 @@ Lets player declare count Races from available and returns the selected RACE_* b
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5029`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5033`

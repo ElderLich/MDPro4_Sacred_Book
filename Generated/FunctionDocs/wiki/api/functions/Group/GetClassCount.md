@@ -22,4 +22,4 @@ Counts distinct classes among cards in g according to f. Cards with the same ret
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:927`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:932`

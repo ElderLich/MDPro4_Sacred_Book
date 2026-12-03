@@ -39,4 +39,4 @@ In the current MDPro4 core binding this function returns true for any chain coun
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5061`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5065`

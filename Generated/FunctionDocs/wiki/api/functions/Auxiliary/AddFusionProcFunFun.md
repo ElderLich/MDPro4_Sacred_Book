@@ -20,4 +20,4 @@ Registers a Fusion procedure requiring one material satisfying f1 and cc materia
 
 ## Source
 
-- `Utilities/procedure.lua:1305`
+- `Utilities/procedure.lua:1300`

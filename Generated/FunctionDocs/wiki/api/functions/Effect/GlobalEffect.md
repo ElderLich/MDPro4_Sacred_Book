@@ -16,4 +16,4 @@ Creates a new effect owned by the duel temporary card with effect owner player 0
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:608`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:611`

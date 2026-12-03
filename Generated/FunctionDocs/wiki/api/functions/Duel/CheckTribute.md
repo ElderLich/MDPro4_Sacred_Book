@@ -26,4 +26,4 @@ max defaults to min, mg can restrict the candidate pool, toplayer defaults to c'
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4982`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4986`

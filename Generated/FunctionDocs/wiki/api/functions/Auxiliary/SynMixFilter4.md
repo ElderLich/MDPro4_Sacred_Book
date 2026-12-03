@@ -32,4 +32,4 @@ Variable-slot candidate filter for mixed Synchro procedures; after adding c it c
 
 ## Source
 
-- `Utilities/procedure.lua:343`
+- `Utilities/procedure.lua:340`

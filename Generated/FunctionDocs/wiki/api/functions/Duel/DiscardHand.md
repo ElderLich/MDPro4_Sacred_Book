@@ -27,4 +27,4 @@ Cards in ex are excluded. Extra arguments after ex are passed to filter f.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4911`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4915`

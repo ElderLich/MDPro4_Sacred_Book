@@ -21,4 +21,4 @@ Checks whether player can draw count cards.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5044`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5048`

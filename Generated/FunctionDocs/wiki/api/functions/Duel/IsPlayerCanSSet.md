@@ -21,4 +21,4 @@ Checks whether player can Set Spell/Trap Cards at all, or whether player can Set
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5049`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5053`

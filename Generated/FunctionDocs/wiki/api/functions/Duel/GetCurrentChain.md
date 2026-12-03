@@ -35,4 +35,4 @@ For data about a specific Chain Link, use `Duel.GetChainInfo` instead of treatin
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4945`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4949`

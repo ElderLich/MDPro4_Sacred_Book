@@ -23,4 +23,4 @@ For Pendulum Zone checks, use LOCATION_PZONE with sequence 0 for the left Pendul
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4944`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4948`

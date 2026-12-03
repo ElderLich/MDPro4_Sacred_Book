@@ -23,4 +23,4 @@ available should be a bitwise combination of ATTRIBUTE_* constants.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5030`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5034`

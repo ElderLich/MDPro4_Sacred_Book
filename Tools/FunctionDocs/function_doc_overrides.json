@@ -11,6 +11,46 @@
     }
   },
   "functions": {
+    "Auxiliary.RegisterSynchroMaterialRequire": {
+      "summary_en": ["Restricts tp's Extra Deck summons to Synchro Summons until reset. Each Synchro Material group must include a monster matching f. For core-managed Synchro procedures the Tuner must match."],
+      "summary_zh": ["在重置前，tp从额外卡组只能同调召唤，且同调素材中必须包含符合f的怪兽。由核心处理的同调手续要求调整符合f。"],
+      "params": [
+        {"name": "c", "type": "Card"},
+        {"name": "tp", "type": "int"},
+        {"name": "f", "type": "function", "description": "Predicate receiving one candidate material."},
+        {"name": "reset", "type": "int", "description": "Reset mask for all three registered effects."}
+      ],
+      "returns": []
+    },
+    "Auxiliary.SynchroRequireCheck": {
+      "summary_en": ["Checks that g includes at least one monster matching each active Synchro Material requirement for tp. An empty set of requirements always passes."],
+      "summary_zh": ["检查g是否分别包含至少一只符合tp的每个同调素材限制的怪兽。没有限制时返回真。"],
+      "params": [{"name": "tp", "type": "int"}, {"name": "g", "type": "Group|nil"}],
+      "returns": [{"type": "bool"}]
+    },
+    "Auxiliary.SynchroRequireTunerLimit": {
+      "summary_en": ["Returns an effect target callback that selects Tuners failing material predicate f."],
+      "summary_zh": ["返回效果的对象函数，选出不符合素材条件f的调整。"],
+      "params": [{"name": "f", "type": "function"}],
+      "returns": [{"type": "function"}]
+    },
+    "Auxiliary.SynchroRequireMaterialLimit": {
+      "summary_en": ["Applies the fallback material restriction when the registering player controls the Synchro Monster and the Lua mixed-material procedure has no active requirement cache."],
+      "summary_zh": ["同调怪兽由效果玩家控制且Lua混合同调手续没有缓存素材限制时，适用调整素材限制。"],
+      "params": [{"name": "e", "type": "Effect"}, {"name": "sc", "type": "Card"}],
+      "returns": [{"type": "bool"}]
+    },
+    "Auxiliary.SynchroRequireSummonLimit": {
+      "summary_en": ["Target callback for EFFECT_CANNOT_SPECIAL_SUMMON. It blocks a summon from the Extra Deck when the summon type lacks the Synchro Summon mask."],
+      "summary_zh": ["EFFECT_CANNOT_SPECIAL_SUMMON的对象函数。禁止从额外卡组进行同调召唤以外的特殊召唤。"],
+      "params": [
+        {"name": "e", "type": "Effect"}, {"name": "c", "type": "Card"},
+        {"name": "sump", "type": "int"}, {"name": "sumtype", "type": "int"},
+        {"name": "sumpos", "type": "int"}, {"name": "targetp", "type": "int"},
+        {"name": "se", "type": "Effect|nil"}
+      ],
+      "returns": [{"type": "bool"}]
+    },
     "Auxiliary.AND": {
       "summary_en": [
         "Returns a composed predicate that calls each function with the same arguments and stops at the first falsy result."

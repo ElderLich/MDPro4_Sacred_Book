@@ -23,4 +23,4 @@ Use this in a Cost callback's chk==0 branch. The core returns false for nonposit
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4908`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4912`

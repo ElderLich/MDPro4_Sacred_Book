@@ -20,4 +20,4 @@ Returns e's effect code.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:632`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:635`

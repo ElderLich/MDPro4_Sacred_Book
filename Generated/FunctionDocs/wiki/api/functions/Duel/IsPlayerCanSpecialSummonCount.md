@@ -22,4 +22,4 @@ The core checks EFFECT_LEFT_SPSUMMON_COUNT effects and the player's Special Summ
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5053`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5057`

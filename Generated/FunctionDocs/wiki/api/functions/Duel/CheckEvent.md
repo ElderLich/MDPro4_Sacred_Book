@@ -28,4 +28,4 @@ With get_info true, returns true plus event cards, event player, event value, re
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4894`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4898`

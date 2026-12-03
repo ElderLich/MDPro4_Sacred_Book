@@ -27,4 +27,4 @@ Lets player select min to max cards that can be Tributed/Released for effect pur
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4979`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4983`

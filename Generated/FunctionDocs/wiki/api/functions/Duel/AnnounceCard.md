@@ -22,4 +22,4 @@ Lets player declare a card code matching the optional opcode/filter expression a
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5032`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5036`

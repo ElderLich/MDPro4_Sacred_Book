@@ -28,4 +28,4 @@ The selected materials' Ritual Levels must exactly equal the Ritual Monster's or
 
 ## Source
 
-- `Utilities/procedure.lua:1917`
+- `Utilities/procedure.lua:1912`

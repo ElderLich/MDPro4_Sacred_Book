@@ -45,4 +45,4 @@ The return value is the number of cards actually released.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4881`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4885`

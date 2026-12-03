@@ -17,4 +17,4 @@ Adds c to g if g is mutable.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:906`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:911`

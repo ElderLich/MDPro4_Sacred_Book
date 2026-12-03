@@ -17,4 +17,4 @@ Adds every card from g2 into g1. g2 itself is not changed.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:929`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:934`

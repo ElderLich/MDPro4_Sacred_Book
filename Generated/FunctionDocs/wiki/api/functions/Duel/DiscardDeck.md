@@ -22,4 +22,4 @@ Sends count cards from the top of player's Deck to the Graveyard for reason, and
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4910`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4914`

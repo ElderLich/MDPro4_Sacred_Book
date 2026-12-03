@@ -22,4 +22,4 @@ Returns the number of Xyz Materials attached to cards in player-relative locatio
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5016`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5020`

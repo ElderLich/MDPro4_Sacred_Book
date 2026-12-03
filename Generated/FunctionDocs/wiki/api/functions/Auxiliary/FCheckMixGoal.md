@@ -25,4 +25,4 @@ Final group check for mixed Fusion Materials. It validates mandatory Fusion Mate
 
 ## Source
 
-- `Utilities/procedure.lua:972`
+- `Utilities/procedure.lua:967`

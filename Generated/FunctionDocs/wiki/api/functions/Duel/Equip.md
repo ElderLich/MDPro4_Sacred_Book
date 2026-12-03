@@ -54,4 +54,4 @@ When several cards are equipped as one procedure with `is_step=true`, call `Duel
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4904`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4908`

@@ -16,4 +16,4 @@ Shuffles player's hand and resets shuffle-check state.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4917`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4921`

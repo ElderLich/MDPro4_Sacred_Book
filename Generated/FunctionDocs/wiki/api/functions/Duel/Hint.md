@@ -19,4 +19,4 @@ For HINT_SELECTMSG, desc is also stored as that player's last selection hint. HI
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5019`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5023`

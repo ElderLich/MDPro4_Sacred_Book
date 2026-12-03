@@ -17,4 +17,4 @@ Use this when a selected Group is stored on an Effect with SetLabelObject or oth
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:901`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:906`

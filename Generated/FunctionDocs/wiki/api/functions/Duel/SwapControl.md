@@ -24,4 +24,4 @@ reset_phase and reset_count are optional temporary-control reset settings.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4907`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4911`

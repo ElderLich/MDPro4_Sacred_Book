@@ -22,4 +22,4 @@ Returns the first card in g that satisfies f with any extra arguments, or nil if
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:933`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:938`

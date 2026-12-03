@@ -23,4 +23,4 @@ The generated effect checks Fusion Monsters in the Extra Deck, gathers and filte
 
 ## Source
 
-- `Utilities/procedure.lua:1453`
+- `Utilities/procedure.lua:1448`

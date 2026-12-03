@@ -20,4 +20,4 @@ Returns c's attack declaration count.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3589`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3592`

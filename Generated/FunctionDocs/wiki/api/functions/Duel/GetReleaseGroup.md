@@ -22,4 +22,4 @@ Returns the cards player can Tribute/Release for effect purposes. If use_hand is
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4974`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4978`

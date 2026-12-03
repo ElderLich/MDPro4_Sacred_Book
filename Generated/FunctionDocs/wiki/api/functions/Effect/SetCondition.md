@@ -39,4 +39,4 @@ For activated effects, costs and targets still get their own legality checks. Th
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:625`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:628`

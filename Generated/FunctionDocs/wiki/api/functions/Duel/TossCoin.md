@@ -23,4 +23,4 @@ Results are 0 or 1. Normal script use passes a positive count up to MAX_COIN_COU
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5036`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5040`

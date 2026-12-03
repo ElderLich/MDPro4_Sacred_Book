@@ -21,4 +21,4 @@ Fusion-style scripts use the returned effect's target and operation callbacks to
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4889`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4893`

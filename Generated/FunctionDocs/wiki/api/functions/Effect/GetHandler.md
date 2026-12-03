@@ -20,4 +20,4 @@ Returns the card currently handling e, usually the card that registered it with 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:640`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:643`

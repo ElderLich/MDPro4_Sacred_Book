@@ -18,4 +18,4 @@ The core raises EVENT_MOVE for the moved card and returns no Lua values.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4884`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4888`

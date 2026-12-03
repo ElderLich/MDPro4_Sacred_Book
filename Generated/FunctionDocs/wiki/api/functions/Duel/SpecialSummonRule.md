@@ -19,4 +19,4 @@ Most ordinary card scripts register an EFFECT_SPSUMMON_PROC instead of calling t
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4866`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4870`

@@ -18,4 +18,4 @@ The generated disable effect resets with RESET_CHAIN, RESET_EVENT, and the suppl
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4931`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4935`

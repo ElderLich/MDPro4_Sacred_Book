@@ -16,4 +16,4 @@ Returns whether the current phase is a Main Phase.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4952`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4956`

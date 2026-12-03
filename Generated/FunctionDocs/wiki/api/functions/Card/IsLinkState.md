@@ -20,4 +20,4 @@ Checks whether c is currently in linked state.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3476`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3479`

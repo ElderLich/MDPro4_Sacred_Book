@@ -44,4 +44,4 @@ If you still need to filter while selecting, use `Group.FilterSelect` or `Duel.S
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:915`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:920`

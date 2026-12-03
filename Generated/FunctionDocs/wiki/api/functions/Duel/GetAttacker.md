@@ -16,4 +16,4 @@ Returns the monster that is currently attacking, or nil if there is no current a
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4957`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4961`

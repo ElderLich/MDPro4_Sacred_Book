@@ -2136,7 +2136,7 @@ SETCODE_EFFECT_GROUPS = [
     ("LP, phases, attacking, damage, and randomness", 170, 229),
     ("Fusion, Synchro, Xyz, Link materials, and zones", 230, 269),
     ("Player rules, Deck state, and material requirements", 270, 319),
-    ("Advanced procedures, materials, and modern rules", 320, 379),
+    ("Advanced procedures, materials, and modern rules", 320, 381),
 ]
 
 
@@ -2318,12 +2318,12 @@ def setcode_reference_lines(
             "",
             "### Engine sources",
             "",
-            "- [Current `SetCode` binding](https://github.com/Fluorohydride/ygopro-core/blob/8b020270e752c56a5df52a8f827f094837be5b64/libeffect.cpp#L120-L128)",
-            "- [Event-code classification and continuous-only rules](https://github.com/Fluorohydride/ygopro-core/blob/8b020270e752c56a5df52a8f827f094837be5b64/effect.cpp#L21-L32)",
-            "- [Code-family layout and continuous-event set](https://github.com/Fluorohydride/ygopro-core/blob/8b020270e752c56a5df52a8f827f094837be5b64/effect.h#L626-L641)",
-            "- [Registration check that rejects Trigger/Quick effects on continuous-only events](https://github.com/Fluorohydride/ygopro-core/blob/8b020270e752c56a5df52a8f827f094837be5b64/card.cpp#L1752-L1760)",
-            "- [Effect registration indexes the current code](https://github.com/Fluorohydride/ygopro-core/blob/8b020270e752c56a5df52a8f827f094837be5b64/field.cpp#L1166-L1176)",
-            "- [Named script constants](https://github.com/Fluorohydride/ygopro-scripts/blob/b605741f9bcf114bdc9087e264de2130736e27e0/constant.lua#L351-L692)",
+            "- [`SetCode` binding](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L123-L130)",
+            "- [Event-code classification and continuous-only rules](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/effect.cpp#L23-L33)",
+            "- [Code-family layout and continuous-event set](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/effect.h#L633-L646)",
+            "- [Registration check for continuous-only events](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/card.cpp#L1757-L1771)",
+            "- [Effect registration indexes the current code](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/field.cpp#L1180-L1208)",
+            "- [Named script constants](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/constant.lua#L351-L697)",
             "- [Generated constants reference](/api/constants)",
         ]
     )
@@ -2779,6 +2779,10 @@ REVIEWED_CONSTANT_TRANSLATIONS = {
     "EFFECT_ADD_CARD_TYPE": "Adds TYPE_* bits to the card type used by Card.GetCardType (distinct from ordinary EFFECT_ADD_TYPE)",
     "EFFECT_REMOVE_CARD_TYPE": "Removes TYPE_* bits from the card type used by Card.GetCardType",
     "EFFECT_CHANGE_CARD_TYPE": "Replaces the card type used by Card.GetCardType with the supplied TYPE_* bitmask",
+    "EFFECT_CANNOT_CHANGE_POS_E": "Blocks effect-driven changes to the battle positions in its value mask. Omitting the value blocks all positions.",
+    "EFFECT_OPPO_SELECT_SPSUMMON_ZONE": "Lets the opponent choose the destination zone for an affected Special Summon",
+    "EFFECT_SYNCHRO_MATERIAL_REQUIRE": "Requires the Synchro Material group to include a monster matching the effect's filter",
+    "CATEGORY_DECK_SPSUMMON": "The effect includes a Special Summon from the Deck",
     "HINTMSG_NUMBER": "Select a number",
     "HINTMSG_LVRANK": "Declare a Level",
     "HINGMSG_NUMBER": "Deprecated spelling retained for compatibility; use HINTMSG_NUMBER",
@@ -2916,7 +2920,7 @@ def parse_constant_docs(path: Path, workspace: Path, origin: str) -> OrderedDict
         return docs
 
     current_section = "General"
-    const_re = re.compile(r"^\s*([A-Z][A-Z0-9_]*)\s*=\s*(.*?)\s*(?:--(.*))?$")
+    const_re = re.compile(r"^\s*(CARD_CODE_[A-Za-z0-9_]+|[A-Z][A-Z0-9_]*)\s*=\s*(.*?)\s*(?:--(.*))?$")
     for line_number, raw in enumerate(read_text(path).splitlines(), start=1):
         stripped = raw.strip()
         if not stripped:

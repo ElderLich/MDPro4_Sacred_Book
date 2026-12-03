@@ -46,4 +46,4 @@ The first return value is false when that category was not recorded. The remaini
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5009`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5013`

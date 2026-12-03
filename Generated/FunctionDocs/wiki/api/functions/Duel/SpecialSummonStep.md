@@ -39,4 +39,4 @@ Every batch must end with `Duel.SpecialSummonComplete`. For ordinary effects tha
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4874`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4878`

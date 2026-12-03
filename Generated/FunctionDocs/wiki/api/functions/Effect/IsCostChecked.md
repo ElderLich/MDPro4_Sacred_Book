@@ -20,4 +20,4 @@ Checks whether e's cost has already been checked, which indicates whether it was
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:656`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:659`

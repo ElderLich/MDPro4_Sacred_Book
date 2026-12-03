@@ -18,4 +18,4 @@ Only player values 0 and 1 are accepted; any other value leaves the effect uncha
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:630`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:633`

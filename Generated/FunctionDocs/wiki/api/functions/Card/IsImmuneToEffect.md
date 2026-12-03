@@ -21,4 +21,4 @@ Checks whether c is unaffected by effect e.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3701`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3704`

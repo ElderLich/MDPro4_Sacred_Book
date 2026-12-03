@@ -27,4 +27,4 @@ The count can be negative, so scripts that free a zone as a cost sometimes check
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4935`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4939`

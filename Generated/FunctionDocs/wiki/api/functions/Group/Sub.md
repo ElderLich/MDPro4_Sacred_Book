@@ -17,4 +17,4 @@ Removes every card in g2 from g1. g1 is mutated unless it is read-only; g2 is no
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:930`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:935`

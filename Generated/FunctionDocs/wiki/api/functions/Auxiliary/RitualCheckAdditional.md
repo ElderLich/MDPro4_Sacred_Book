@@ -22,4 +22,4 @@ Returns an additional subgroup check used while selecting Ritual Materials for E
 
 ## Source
 
-- `Utilities/procedure.lua:1810`
+- `Utilities/procedure.lua:1805`

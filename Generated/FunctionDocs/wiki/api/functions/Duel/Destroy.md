@@ -46,4 +46,4 @@ Use `Duel.SetOperationInfo(0,CATEGORY_DESTROY,...)` in the Target callback when 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4858`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4862`

@@ -21,4 +21,4 @@ The phase must be one of PHASE_DRAW, PHASE_STANDBY, PHASE_MAIN1, PHASE_BATTLE, P
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4955`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4959`

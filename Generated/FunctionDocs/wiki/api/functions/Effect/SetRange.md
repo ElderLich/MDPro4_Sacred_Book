@@ -37,4 +37,4 @@ e1:SetTargetRange(LOCATION_MZONE,0)
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:614`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:617`

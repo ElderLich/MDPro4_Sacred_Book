@@ -21,4 +21,4 @@ Checks whether player can send c to the Graveyard.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5057`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5061`

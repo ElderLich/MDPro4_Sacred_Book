@@ -20,4 +20,4 @@ Returns e's internal field ID.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:611`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:614`

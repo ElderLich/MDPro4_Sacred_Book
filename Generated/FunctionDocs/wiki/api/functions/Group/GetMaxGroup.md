@@ -44,4 +44,4 @@ The score function receives each candidate card first, then any extra arguments.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:925`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:930`

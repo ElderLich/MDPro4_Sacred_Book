@@ -40,4 +40,4 @@ It is lower-level than `Group.Select` and is mostly useful inside helper procedu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:916`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:921`

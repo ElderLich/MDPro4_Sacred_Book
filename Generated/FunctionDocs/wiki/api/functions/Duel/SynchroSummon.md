@@ -23,4 +23,4 @@ minc and maxc can restrict the number of non-Tuner materials used by the procedu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4867`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4871`

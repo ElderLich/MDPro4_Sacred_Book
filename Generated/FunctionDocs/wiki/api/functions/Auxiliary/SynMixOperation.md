@@ -26,4 +26,4 @@ Returns the operation function for mixed Synchro Summon procedures; it sets mate
 
 ## Source
 
-- `Utilities/procedure.lua:314`
+- `Utilities/procedure.lua:311`

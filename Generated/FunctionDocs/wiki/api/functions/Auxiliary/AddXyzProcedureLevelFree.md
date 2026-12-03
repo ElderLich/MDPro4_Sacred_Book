@@ -25,4 +25,4 @@ The local helper still checks Card.IsCanBeXyzMaterial, zone availability, and EF
 
 ## Source
 
-- `Utilities/procedure.lua:700`
+- `Utilities/procedure.lua:695`

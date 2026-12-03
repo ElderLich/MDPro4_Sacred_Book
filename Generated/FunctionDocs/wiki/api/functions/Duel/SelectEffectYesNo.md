@@ -22,4 +22,4 @@ Asks player whether to use c's effect with description id desc, defaulting to 95
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5022`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5026`

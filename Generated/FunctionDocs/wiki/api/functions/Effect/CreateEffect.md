@@ -20,4 +20,4 @@ Creates a new empty Effect object owned by card c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:607`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:610`

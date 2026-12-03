@@ -20,4 +20,4 @@ Returns whether the current phase is phase.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4951`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4955`

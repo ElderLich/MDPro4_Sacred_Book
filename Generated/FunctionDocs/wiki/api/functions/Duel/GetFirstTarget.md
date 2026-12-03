@@ -40,4 +40,4 @@ For multiple targets, use `Duel.GetTargetsRelateToChain()` when you need the gro
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4949`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4953`

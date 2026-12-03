@@ -20,4 +20,4 @@ Returns the battle damage currently recorded for player.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4922`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4926`

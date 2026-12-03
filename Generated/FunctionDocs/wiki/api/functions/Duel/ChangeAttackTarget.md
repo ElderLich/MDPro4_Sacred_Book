@@ -21,4 +21,4 @@ The current attacker must exist, be able to attack, and not have its attack canc
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4920`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4924`

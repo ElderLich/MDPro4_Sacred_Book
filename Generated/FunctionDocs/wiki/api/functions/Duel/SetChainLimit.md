@@ -17,4 +17,4 @@ The callback is stored with the current reason player and is later called as f(e
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4887`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4891`

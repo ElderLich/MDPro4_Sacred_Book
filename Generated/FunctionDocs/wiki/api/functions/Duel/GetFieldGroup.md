@@ -22,4 +22,4 @@ Returns the cards in the specified locations from player's viewpoint; s is playe
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4965`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4969`

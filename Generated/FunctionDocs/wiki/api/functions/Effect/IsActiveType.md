@@ -21,4 +21,4 @@ Checks whether e's active card type contains at least one flag from type.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:647`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:650`

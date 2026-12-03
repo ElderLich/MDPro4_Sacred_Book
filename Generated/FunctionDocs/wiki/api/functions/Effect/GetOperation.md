@@ -20,4 +20,4 @@ Returns e's operation callback, or nil if no operation callback is set.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:645`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:648`

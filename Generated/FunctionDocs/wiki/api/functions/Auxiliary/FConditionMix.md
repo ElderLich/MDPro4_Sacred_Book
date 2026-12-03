@@ -22,4 +22,4 @@ Returns the condition function for fixed mixed Fusion Material procedures.
 
 ## Source
 
-- `Utilities/procedure.lua:907`
+- `Utilities/procedure.lua:902`

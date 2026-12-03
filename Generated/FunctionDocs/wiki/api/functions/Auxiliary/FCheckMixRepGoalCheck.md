@@ -23,4 +23,4 @@ Shared precheck for mixed-repeat Fusion Material goals. It rejects invalid Tune 
 
 ## Source
 
-- `Utilities/procedure.lua:1107`
+- `Utilities/procedure.lua:1102`

@@ -17,4 +17,4 @@ The core fails if there is no valid current attacker, if the attacker moved or c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4960`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4964`

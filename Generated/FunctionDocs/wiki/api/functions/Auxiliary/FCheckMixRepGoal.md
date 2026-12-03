@@ -28,4 +28,4 @@ Final goal check for mixed-repeat Fusion Materials. It validates selected count 
 
 ## Source
 
-- `Utilities/procedure.lua:1114`
+- `Utilities/procedure.lua:1109`

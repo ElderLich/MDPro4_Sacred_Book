@@ -20,4 +20,4 @@ Returns e's effect type mask, such as EFFECT_TYPE_SINGLE, EFFECT_TYPE_FIELD, or 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:633`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:636`

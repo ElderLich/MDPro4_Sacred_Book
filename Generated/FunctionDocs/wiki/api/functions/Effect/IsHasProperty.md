@@ -23,4 +23,4 @@ prop1 is checked against the first property word and optional prop2 against the 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:650`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:653`

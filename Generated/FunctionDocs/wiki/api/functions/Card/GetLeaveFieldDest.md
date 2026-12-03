@@ -20,4 +20,4 @@ Returns the location c would be redirected to by leave-field effects for REASON_
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3527`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3530`

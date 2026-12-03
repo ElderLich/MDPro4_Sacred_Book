@@ -25,4 +25,4 @@ Checks whether any extra Pendulum Summon effect in eset allows c for the current
 
 ## Source
 
-- `Utilities/procedure.lua:1985`
+- `Utilities/procedure.lua:1980`

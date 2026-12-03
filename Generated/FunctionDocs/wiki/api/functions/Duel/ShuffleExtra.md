@@ -16,4 +16,4 @@ Shuffles player's Extra Deck.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4916`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4920`

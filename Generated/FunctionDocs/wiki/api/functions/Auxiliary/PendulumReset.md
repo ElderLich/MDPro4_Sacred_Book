@@ -23,4 +23,4 @@ Resets the shared Pendulum Summon checklist at the start of the Draw Phase.
 
 ## Source
 
-- `Utilities/procedure.lua:1977`
+- `Utilities/procedure.lua:1972`

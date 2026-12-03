@@ -20,4 +20,4 @@ Returns the sequence where e was activated.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:659`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:662`

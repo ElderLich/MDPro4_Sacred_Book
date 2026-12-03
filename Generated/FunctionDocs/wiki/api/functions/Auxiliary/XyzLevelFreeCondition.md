@@ -26,4 +26,4 @@ Returns the condition function for Level-free Xyz Summon procedures with optiona
 
 ## Source
 
-- `Utilities/procedure.lua:728`
+- `Utilities/procedure.lua:723`

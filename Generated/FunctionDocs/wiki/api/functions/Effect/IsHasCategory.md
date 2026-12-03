@@ -21,4 +21,4 @@ Checks whether e's category bitmask contains cate.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:651`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:654`

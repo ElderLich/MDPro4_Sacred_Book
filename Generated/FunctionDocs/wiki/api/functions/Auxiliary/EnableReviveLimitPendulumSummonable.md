@@ -18,4 +18,4 @@ The helper calls Card.EnableReviveLimit, stores loc on c's metatable as psummona
 
 ## Source
 
-- `Utilities/procedure.lua:2097`
+- `Utilities/procedure.lua:2092`

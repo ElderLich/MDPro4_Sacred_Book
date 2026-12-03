@@ -25,4 +25,4 @@ Alternate Xyz Summon candidate filter. It checks alterf, Xyz Material legality, 
 
 ## Source
 
-- `Utilities/procedure.lua:471`
+- `Utilities/procedure.lua:466`

@@ -19,4 +19,4 @@ Registers a Fusion Summon procedure on c that requires one material satisfying f
 
 ## Source
 
-- `Utilities/procedure.lua:1275`
+- `Utilities/procedure.lua:1270`

@@ -40,4 +40,4 @@ Gate follow-up actions behind the boolean return. Use `Duel.NegateEffect` when t
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4929`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4933`

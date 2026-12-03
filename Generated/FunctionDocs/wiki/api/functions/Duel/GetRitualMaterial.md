@@ -22,4 +22,4 @@ This is only the starting pool. After a Ritual Monster is chosen, filter the gro
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4997`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5001`

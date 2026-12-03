@@ -16,4 +16,4 @@ Consumes the current reason player's Normal Summon/Set count, or invokes c's ext
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4933`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4937`

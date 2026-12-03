@@ -39,4 +39,4 @@ end
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4969`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4973`

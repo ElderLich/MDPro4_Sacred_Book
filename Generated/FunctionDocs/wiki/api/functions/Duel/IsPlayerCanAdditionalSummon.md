@@ -20,4 +20,4 @@ Returns true when player has no pending extra Normal Summon marker in core.extra
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5059`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5063`

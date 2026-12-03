@@ -24,4 +24,4 @@ The returned function rejects face-up Pendulum Link Monsters in the Extra Deck, 
 
 ## Source
 
-- `Utilities/procedure.lua:2204`
+- `Utilities/procedure.lua:2199`

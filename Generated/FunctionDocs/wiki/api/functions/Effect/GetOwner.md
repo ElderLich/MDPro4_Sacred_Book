@@ -20,4 +20,4 @@ Returns the card that owns e.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:639`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:642`

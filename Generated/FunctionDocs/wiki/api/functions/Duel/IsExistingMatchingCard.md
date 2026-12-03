@@ -45,4 +45,4 @@ Use `Duel.IsExistingTarget` instead when the card must become an official target
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4972`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4976`

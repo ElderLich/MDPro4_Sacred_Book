@@ -39,4 +39,4 @@ If no marker exists, this returns nil. If several matching markers exist, the lo
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4857`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4861`

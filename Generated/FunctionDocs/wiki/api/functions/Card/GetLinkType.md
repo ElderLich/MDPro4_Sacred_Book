@@ -20,4 +20,4 @@ Returns c's Link Material Type mask used by Link Material checks.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3455`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3458`

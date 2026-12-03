@@ -26,4 +26,4 @@ The helper creates an Extra Deck EFFECT_SPSUMMON_PROC with SUMMON_TYPE_LINK, use
 
 ## Source
 
-- `Utilities/procedure.lua:2128`
+- `Utilities/procedure.lua:2123`

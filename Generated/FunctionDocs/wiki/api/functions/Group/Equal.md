@@ -21,4 +21,4 @@ Checks whether g1 and g2 contain exactly the same cards in the same internal ord
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:931`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:936`

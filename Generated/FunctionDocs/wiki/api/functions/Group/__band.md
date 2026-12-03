@@ -21,4 +21,4 @@ Returns a new Group containing cards present in both operands.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:938`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:943`

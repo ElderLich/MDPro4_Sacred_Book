@@ -20,4 +20,4 @@ Creates and returns a new Effect object copied from e.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:609`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:612`

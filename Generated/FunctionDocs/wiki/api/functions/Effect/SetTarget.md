@@ -42,4 +42,4 @@ Use `Duel.SelectTarget` for cards that are official targets. Use `Duel.SetOperat
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:626`
+- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:629`

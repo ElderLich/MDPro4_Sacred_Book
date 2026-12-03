@@ -21,4 +21,4 @@ In this MDPro4/YGOPro core, that helper returns false for Link Monsters and true
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3688`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3691`

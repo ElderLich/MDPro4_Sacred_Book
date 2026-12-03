@@ -20,4 +20,4 @@ Returns the number of cards in g.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:911`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:916`

@@ -35,4 +35,4 @@ If the amount should be recalculated at resolution, do not freeze it here; annou
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5007`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5011`

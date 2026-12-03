@@ -16,4 +16,4 @@ For Exchange of the Spirit-style effects, swaps player's Deck and Graveyard.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5072`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5076`

@@ -23,4 +23,4 @@ The binding also returns nil while the card at that slot is in Summoning or Spec
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4943`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4947`

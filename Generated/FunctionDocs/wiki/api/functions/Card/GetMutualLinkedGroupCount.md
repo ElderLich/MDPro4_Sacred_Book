@@ -20,4 +20,4 @@ Returns the number of cards mutually linked with c.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3474`
+- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3477`

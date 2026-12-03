@@ -24,4 +24,4 @@ Ritual material group predicate that checks zone availability, the requested Gre
 
 ## Source
 
-- `Utilities/procedure.lua:1786`
+- `Utilities/procedure.lua:1781`

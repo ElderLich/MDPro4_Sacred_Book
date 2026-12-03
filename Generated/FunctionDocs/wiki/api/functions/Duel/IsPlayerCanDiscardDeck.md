@@ -21,4 +21,4 @@ Checks whether player can send count cards from the top of the Deck to the Grave
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5045`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5049`

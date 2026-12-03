@@ -51,4 +51,4 @@ Use `Duel.SelectTarget` in a Target callback when later resolution must re-check
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4973`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4977`

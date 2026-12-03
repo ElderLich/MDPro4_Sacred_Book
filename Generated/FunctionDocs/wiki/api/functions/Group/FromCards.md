@@ -20,4 +20,4 @@ Creates and returns a new Group containing the non-nil Card arguments.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:904`
+- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:909`

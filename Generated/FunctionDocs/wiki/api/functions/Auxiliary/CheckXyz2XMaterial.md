@@ -25,4 +25,4 @@ Checks whether c can be Xyz Summoned using materials from mg while allowing vali
 
 ## Source
 
-- `Utilities/procedure.lua:565`
+- `Utilities/procedure.lua:560`

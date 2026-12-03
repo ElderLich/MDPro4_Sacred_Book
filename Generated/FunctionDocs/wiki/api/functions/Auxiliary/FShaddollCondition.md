@@ -20,4 +20,4 @@ Returns the condition function for Shaddoll Fusion procedures. It checks for one
 
 ## Source
 
-- `Utilities/procedure.lua:1377`
+- `Utilities/procedure.lua:1372`

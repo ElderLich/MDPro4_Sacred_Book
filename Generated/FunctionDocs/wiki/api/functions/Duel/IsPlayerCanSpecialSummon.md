@@ -25,4 +25,4 @@ With the optional card-specific arguments, checks whether player can Special Sum
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5050`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5054`

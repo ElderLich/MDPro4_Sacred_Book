@@ -26,4 +26,4 @@ f may be nil. ex may be a Card, a Group, or nil, and extra arguments after ex ar
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4971`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4975`

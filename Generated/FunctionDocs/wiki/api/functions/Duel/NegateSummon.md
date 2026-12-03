@@ -36,4 +36,4 @@ This is separate from Chain negation. It expects the Card or Group being Summone
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4932`
+- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4936`

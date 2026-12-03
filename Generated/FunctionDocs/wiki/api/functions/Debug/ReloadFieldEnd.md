@@ -12,4 +12,4 @@ Finishes a field reload by disabling pending shuffle checks and rebuilding field
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:210`
+- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:213`
