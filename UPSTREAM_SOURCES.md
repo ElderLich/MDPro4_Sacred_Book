@@ -62,9 +62,12 @@ records the source hash and row count for each language and format.
 
 The editor's bundled English `strings.conf` comes from the same en-US locale.
 Its last-change commit is `02019d6b686b348dff1a25d9cec375af8c08ed58`.
-The shared reference generator produced 1,014 Standard functions, 454 Rush
-helpers and 67 Rush constants. The six editor exports match the Sacred Book
-outputs byte-for-byte. The [paired update workflow](AGENTS.md) lists the
+The December import produced 1,014 Standard entries. The reference now indexes
+two more existing Lua aliases, `Auxiliary.disfilter1` and `Auxiliary.tdcfop`,
+bringing the total to 1,016. All 454 Rush helpers have English descriptions,
+including 66 with reviewed parameter and return contracts. All 67 Rush
+constants have English definitions. The six editor exports match the Sacred
+Book outputs byte-for-byte. The [paired update workflow](AGENTS.md) lists the
 commands, and the [changelog](docs/changelog.md) shows the changes in card scripts.
 
 ## Historical locale import (2026-10-14)

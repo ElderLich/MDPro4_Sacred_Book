@@ -74,6 +74,30 @@ end
 
 **Keeping a Maximum Monster's pieces together.** `RDMaximum.lua` handles what happens to the left and right pieces when the center leaves the field in Maximum Mode. When a battle effect sends the destroyed Maximum Monster to the bottom of the Deck, the helper now sends all three pieces there and lets them be ordered. [Maximum procedure change](https://git.moenext.com/mycard/ygopro-rush-duel/-/commit/686a95a850ebe5f75508e1f9da15490b5342eed2)
 
+### Card authoring and reference updates
+
+The [custom-card walkthrough](./guides/test-a-custom-card) takes Practice Flip
+from its database row to a duel. Try it once against a face-up monster, then
+chain Book of Moon. The draw depends on Practice Flip turning its target
+face-down during resolution.
+
+The [zone-count guide](./learn/field-zones-and-sequences) now shows how to turn
+the second return from a zone-count call into a placement mask. In Rush Duel,
+[`RD.CanDraw`](./rush/api/functions/RushDuel/CanDraw) can prompt the player
+and perform the draw. Its page includes a card example for using it during
+resolution. The [Rush reference](./rush/api/) also explains the helpers used
+inside costs and summon procedures.
+
+**Finding a script to learn from.** The
+[homepage](./) follows Pot of Greed from “Draw 2 cards” to the engine call.
+Function pages now distinguish a card reading its own passcode from an effect
+reading its effect code. Compare the examples for
+[`Card.GetCode`](./api/functions/Card/GetCode) and
+[`Effect.GetCode`](./api/functions/Effect/GetCode).
+When a Rush helper is called inside the library, its page links to the caller.
+For example, [`RD.RitualOperation`](./rush/api/functions/RushDuel/RitualOperation#used-by)
+shows where the Ritual procedure installs its resolution callback.
+
 ## October 14, 2026
 
 Card Explorer gained Standard and Rush catalogs in 11 languages. You can search card text, inspect alternate artwork entries, and look up cards without a standalone Lua script. [Open Card Explorer](./tools/card-explorer) · [Catalog update](https://github.com/ElderLich/MDPro4_Sacred_Book/commit/5f5f6c51640b851b2fe3dafc4728975293a30998)
