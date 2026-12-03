@@ -1,9 +1,11 @@
-# Applying The Latest Engine And Script Changes
+# Applying the October 2026 Engine and Script Changes
 
-This lesson turns the imported changes into rules you can apply to your own
-cards. The source snapshot advances main scripts from `b605741` to
-`14745a5a`, core from `8b020270` to `c4ccbab4`, and adds the Rush library at
-`6916047c`. The define repository has no new commits in this update.
+The October 11 update changed how scripts check a card's type and select cards.
+For subsequent updates, see the [changelog](/changelog).
+
+This lesson follows the snapshot that advanced main scripts from `b605741` to
+`14745a5a`, core from `8b020270` to `c4ccbab4`, and added the Rush library at
+`6916047c`. The definitions stayed at their previous revision.
 
 ## Card Type And Current Type
 

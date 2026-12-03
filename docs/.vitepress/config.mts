@@ -43,6 +43,7 @@ export default defineConfig({
         items: [
           { text: 'Script Explorer', link: '/tools/script-explorer' },
           { text: 'Card Explorer', link: '/tools/card-explorer' },
+          { text: 'Changelog', link: '/changelog' },
         ],
       },
     ],
@@ -168,6 +169,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: 'Engine and Script Updates', link: '/learn/engine-updates' },
+            { text: 'Changelog', link: '/changelog' },
             { text: 'Common Script Errors', link: '/learn/common-script-errors-and-debugging' },
           ],
         },

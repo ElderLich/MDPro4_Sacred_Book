@@ -91,6 +91,7 @@ activation-flow and debugging stages.
 
 ## Reference
 
+- [Changelog for core, scripts, and card data](changelog)
 - [Function reference](api/functions/)
 - [Constant reference](api/constants)
 - [Featured card examples](examples/)

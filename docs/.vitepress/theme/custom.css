@@ -143,6 +143,58 @@
   line-height: 1.55;
 }
 
+.changelog-page .vp-doc h2 {
+  border-top: 2px solid var(--vp-c-divider);
+  font-variant-numeric: tabular-nums;
+}
+
+.changelog-page .vp-doc h2:first-of-type {
+  border-top-color: #2f8f83;
+}
+
+.changelog-page .vp-doc code {
+  overflow-wrap: anywhere;
+}
+
+.changelog-catalogs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 12px;
+  margin: 20px 0 32px;
+}
+
+.changelog-catalogs a {
+  display: grid;
+  gap: 4px;
+  border: 1px solid var(--vp-c-divider);
+  border-inline-start: 4px solid #2f8f83;
+  border-radius: 8px;
+  padding: 18px 20px;
+  color: var(--vp-c-text-1);
+  background: var(--vp-c-bg-soft);
+  text-decoration: none;
+}
+
+.changelog-catalogs a:nth-child(2) {
+  border-inline-start-color: #b66f2a;
+}
+
+.changelog-catalogs a:hover,
+.changelog-catalogs a:focus-visible {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.changelog-catalogs strong {
+  font-size: 30px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.changelog-catalogs small {
+  color: var(--vp-c-text-2);
+}
+
 .script-flow {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
