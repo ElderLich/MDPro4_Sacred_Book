@@ -21,4 +21,4 @@ Release filter condition for Ritual Monsters.
 
 ## Source
 
-- `Define/def.lua:29`
+- [`Define/def.lua:29`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L29)

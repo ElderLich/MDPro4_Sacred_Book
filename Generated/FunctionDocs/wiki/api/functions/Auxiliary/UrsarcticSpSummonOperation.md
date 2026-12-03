@@ -23,4 +23,4 @@ Operation for the shared Ursarctic Special Summon effect. It Special Summons the
 
 ## Source
 
-- `Utilities/utility.lua:984`
+- [`Utilities/utility.lua:984`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L984)

@@ -19,4 +19,4 @@ It calls Auxiliary.AddSynchroProcedure(c, f1, f2, 1, 1).
 
 ## Source
 
-- `Utilities/procedure.lua:123`
+- [`Utilities/procedure.lua:123`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L123)

@@ -21,4 +21,4 @@ Returns true if g contains c.
 
 ## Source
 
-- `Utilities/utility.lua:600`
+- [`Utilities/utility.lua:600`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L600)

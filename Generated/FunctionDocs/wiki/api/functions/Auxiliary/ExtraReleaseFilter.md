@@ -17,4 +17,4 @@ Returns true for an opponent's card that has EFFECT_EXTRA_RELEASE_NONSUM availab
 
 ## Source
 
-- `Utilities/utility.lua:1518`
+- [`Utilities/utility.lua:1518`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1518)

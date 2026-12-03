@@ -22,4 +22,4 @@ Registers a Fusion procedure requiring code1 plus between minc and maxc material
 
 ## Source
 
-- `Utilities/procedure.lua:1319`
+- [`Utilities/procedure.lua:1319`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1319)

@@ -25,4 +25,4 @@ Checks whether c can be Xyz Summoned using materials from mg while allowing vali
 
 ## Source
 
-- `Utilities/procedure.lua:560`
+- [`Utilities/procedure.lua:560`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L560)

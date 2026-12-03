@@ -18,4 +18,4 @@ Equips this card as an Equip Card for ZW - monsters.
 
 ## Source
 
-- `Define/def.lua:83`
+- [`Define/def.lua:83`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L83)

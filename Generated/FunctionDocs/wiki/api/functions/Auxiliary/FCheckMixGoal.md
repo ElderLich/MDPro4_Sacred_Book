@@ -25,4 +25,4 @@ Final group check for mixed Fusion Materials. It validates mandatory Fusion Mate
 
 ## Source
 
-- `Utilities/procedure.lua:967`
+- [`Utilities/procedure.lua:967`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L967)

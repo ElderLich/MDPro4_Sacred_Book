@@ -21,4 +21,4 @@ Returns true if c's stored material type mask contains type.
 
 ## Source
 
-- `Utilities/utility.lua:526`
+- [`Utilities/utility.lua:526`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L526)

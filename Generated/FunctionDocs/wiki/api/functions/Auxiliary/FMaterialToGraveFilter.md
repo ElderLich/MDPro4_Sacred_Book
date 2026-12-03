@@ -22,4 +22,4 @@ Default Fusion Material filter for effects that send materials to the Graveyard;
 
 ## Source
 
-- `Utilities/procedure.lua:1432`
+- [`Utilities/procedure.lua:1432`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1432)

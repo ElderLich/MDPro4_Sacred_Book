@@ -23,4 +23,4 @@ Internal callback for Auxiliary.RegisterMergedDelayedEvent. It collects event ca
 
 ## Source
 
-- `Utilities/utility.lua:1668`
+- [`Utilities/utility.lua:1668`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1668)

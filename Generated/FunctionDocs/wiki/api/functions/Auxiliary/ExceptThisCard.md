@@ -20,4 +20,4 @@ Returns e's handler while that card is still related to the current Chain; other
 
 ## Source
 
-- `Utilities/utility.lua:1179`
+- [`Utilities/utility.lua:1179`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1179)

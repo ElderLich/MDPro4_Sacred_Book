@@ -19,4 +19,4 @@ Registers a Fusion Summon procedure on c that requires cc materials satisfying t
 
 ## Source
 
-- `Utilities/procedure.lua:1278`
+- [`Utilities/procedure.lua:1278`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1278)

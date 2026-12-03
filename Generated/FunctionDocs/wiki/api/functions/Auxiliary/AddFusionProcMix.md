@@ -20,4 +20,4 @@ Each extra argument is a required material slot and may be a card code, filter f
 
 ## Source
 
-- `Utilities/procedure.lua:857`
+- [`Utilities/procedure.lua:857`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L857)

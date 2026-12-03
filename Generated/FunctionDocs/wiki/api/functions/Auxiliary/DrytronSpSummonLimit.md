@@ -22,4 +22,4 @@ Oath target for the shared Drytron cost; it prevents Special Summoning monsters 
 
 ## Source
 
-- `Utilities/utility.lua:1057`
+- [`Utilities/utility.lua:1057`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1057)

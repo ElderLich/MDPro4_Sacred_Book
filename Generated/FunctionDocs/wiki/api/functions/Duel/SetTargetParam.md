@@ -35,4 +35,5 @@ If the amount should be recalculated at resolution, do not freeze it here; annou
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5011`
+- [`libduel.cpp:5011`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5011)
+- [`Define/def.lua:3049`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3049)

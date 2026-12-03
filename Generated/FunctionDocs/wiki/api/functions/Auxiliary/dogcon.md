@@ -27,4 +27,4 @@ EVENT_TO_GRAVE condition helper that checks whether the handler was previously c
 
 ## Source
 
-- `Utilities/utility.lua:794`
+- [`Utilities/utility.lua:794`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L794)

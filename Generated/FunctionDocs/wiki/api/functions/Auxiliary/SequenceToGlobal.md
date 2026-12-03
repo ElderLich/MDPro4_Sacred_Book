@@ -23,4 +23,4 @@ Monster Zone bits are shifted by 16*p+seq; Spell & Trap Zone bits are shifted by
 
 ## Source
 
-- `Utilities/utility.lua:1490`
+- [`Utilities/utility.lua:1490`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1490)

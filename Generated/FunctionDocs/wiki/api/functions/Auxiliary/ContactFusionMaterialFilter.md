@@ -22,4 +22,4 @@ Material filter for Contact Fusion procedures. The card must be usable as Fusion
 
 ## Source
 
-- `Utilities/procedure.lua:1697`
+- [`Utilities/procedure.lua:1697`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1697)

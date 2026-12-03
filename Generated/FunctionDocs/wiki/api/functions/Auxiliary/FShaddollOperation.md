@@ -20,4 +20,4 @@ Returns the operation function for Shaddoll Fusion procedures; it selects the tw
 
 ## Source
 
-- `Utilities/procedure.lua:1391`
+- [`Utilities/procedure.lua:1391`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1391)

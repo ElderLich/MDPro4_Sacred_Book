@@ -22,4 +22,4 @@ Pruning check for mixed Synchro searches; returns true once the selected materia
 
 ## Source
 
-- `Utilities/procedure.lua:373`
+- [`Utilities/procedure.lua:373`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L373)

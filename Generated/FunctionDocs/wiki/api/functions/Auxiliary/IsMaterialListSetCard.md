@@ -21,4 +21,4 @@ Checks whether c lists setcode in its material_setcode metadata, including packe
 
 ## Source
 
-- `Utilities/utility.lua:515`
+- [`Utilities/utility.lua:515`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L515)

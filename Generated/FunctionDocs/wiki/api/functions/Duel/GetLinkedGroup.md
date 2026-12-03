@@ -23,4 +23,5 @@ Use the Card.GetLinkedGroup method when checking one Link Monster; use this Duel
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4944`
+- [`libduel.cpp:4944`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4944)
+- [`Define/def.lua:2547`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2547)

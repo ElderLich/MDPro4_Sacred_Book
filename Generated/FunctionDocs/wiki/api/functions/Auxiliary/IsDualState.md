@@ -20,4 +20,4 @@ Condition helper that is true when e's handler is not disabled and is in Dual St
 
 ## Source
 
-- `Utilities/procedure.lua:10`
+- [`Utilities/procedure.lua:10`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L10)

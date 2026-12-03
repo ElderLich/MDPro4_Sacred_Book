@@ -27,4 +27,4 @@ Condition for the mandatory Spirit Monster End Phase return effect. It returns t
 
 ## Source
 
-- `Utilities/utility.lua:200`
+- [`Utilities/utility.lua:200`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L200)

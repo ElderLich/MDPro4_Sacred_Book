@@ -22,4 +22,4 @@ Checks whether g's Ritual Levels are greater than or equal to lv for c.
 
 ## Source
 
-- `Utilities/procedure.lua:1762`
+- [`Utilities/procedure.lua:1762`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1762)

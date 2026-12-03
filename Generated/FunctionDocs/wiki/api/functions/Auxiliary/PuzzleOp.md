@@ -17,4 +17,4 @@ Puzzle-mode End Phase operation that sets player 0's LP to 0.
 
 ## Source
 
-- `Utilities/utility.lua:144`
+- [`Utilities/utility.lua:144`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L144)

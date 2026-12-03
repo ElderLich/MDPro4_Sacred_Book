@@ -23,4 +23,5 @@ minc and maxc can restrict the number of non-Tuner materials used by the procedu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4871`
+- [`libduel.cpp:4871`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4871)
+- [`Define/def.lua:2008`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2008)

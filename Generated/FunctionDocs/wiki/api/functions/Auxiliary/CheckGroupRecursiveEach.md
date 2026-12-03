@@ -21,4 +21,4 @@ Internal recursive helper for Group.CheckSubGroupEach and Group.SelectSubGroupEa
 
 ## Source
 
-- `Utilities/utility.lua:1317`
+- [`Utilities/utility.lua:1317`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1317)

@@ -17,4 +17,4 @@ Target filter for Dimensional Fissure-style replacement effects. It matches card
 
 ## Source
 
-- `Utilities/utility.lua:1998`
+- [`Utilities/utility.lua:1998`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1998)

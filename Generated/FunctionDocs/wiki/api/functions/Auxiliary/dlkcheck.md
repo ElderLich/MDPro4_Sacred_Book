@@ -16,4 +16,4 @@ Returns true if every card in g has a different Link Rating.
 
 ## Source
 
-- `Utilities/utility.lua:1141`
+- [`Utilities/utility.lua:1141`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1141)

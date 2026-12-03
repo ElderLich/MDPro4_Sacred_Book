@@ -16,4 +16,4 @@ Activity-counter filter for the shared Drytron Special Summon effect. It returns
 
 ## Source
 
-- `Utilities/utility.lua:1013`
+- [`Utilities/utility.lua:1013`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1013)

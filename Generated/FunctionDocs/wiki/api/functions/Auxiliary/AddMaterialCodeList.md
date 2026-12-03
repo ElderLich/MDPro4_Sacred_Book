@@ -18,4 +18,4 @@ Fusion Monsters normally do not need this helper.
 
 ## Source
 
-- `Utilities/utility.lua:498`
+- [`Utilities/utility.lua:498`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L498)

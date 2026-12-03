@@ -27,4 +27,4 @@ Battle-destroying condition helper that returns true while the handler is still 
 
 ## Source
 
-- `Utilities/utility.lua:767`
+- [`Utilities/utility.lua:767`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L767)

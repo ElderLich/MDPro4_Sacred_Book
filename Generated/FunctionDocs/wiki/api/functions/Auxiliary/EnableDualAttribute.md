@@ -17,4 +17,4 @@ The card can be Normal Summoned again, and while face-up in the Monster Zone or 
 
 ## Source
 
-- `Utilities/procedure.lua:22`
+- [`Utilities/procedure.lua:22`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L22)

@@ -18,4 +18,4 @@ Material check for Red-Eyes Fusion.
 
 ## Source
 
-- `Define/def.lua:65`
+- [`Define/def.lua:65`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L65)

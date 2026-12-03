@@ -22,4 +22,4 @@ Returns an effect target-value function that calls f on the target card and extr
 
 ## Source
 
-- `Utilities/utility.lua:448`
+- [`Utilities/utility.lua:448`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L448)

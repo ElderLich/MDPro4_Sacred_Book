@@ -12,4 +12,4 @@ Initializes the shared Extra Deck Summon count table with one count for each pla
 
 ## Source
 
-- `Utilities/utility.lua:482`
+- [`Utilities/utility.lua:482`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L482)

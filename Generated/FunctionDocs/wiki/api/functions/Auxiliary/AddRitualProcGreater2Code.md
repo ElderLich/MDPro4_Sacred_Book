@@ -27,4 +27,4 @@ Registers code1 as listed by c, then adds the Greater2 Ritual procedure restrict
 
 ## Source
 
-- `Utilities/procedure.lua:1932`
+- [`Utilities/procedure.lua:1932`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1932)

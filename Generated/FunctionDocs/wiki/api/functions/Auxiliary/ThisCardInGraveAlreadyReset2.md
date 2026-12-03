@@ -16,4 +16,4 @@ Clears the stored responsible effect through the paired reset effect, then reset
 
 ## Source
 
-- `Utilities/utility.lua:1597`
+- [`Utilities/utility.lua:1597`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1597)

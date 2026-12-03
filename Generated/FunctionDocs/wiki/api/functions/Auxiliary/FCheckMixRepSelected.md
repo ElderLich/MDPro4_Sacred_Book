@@ -21,4 +21,4 @@ Selection-recursion helper for mixed-repeat Fusion Materials; it delegates to Au
 
 ## Source
 
-- `Utilities/procedure.lua:1148`
+- [`Utilities/procedure.lua:1148`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1148)

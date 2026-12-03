@@ -28,4 +28,4 @@ Target-selection helper that first offers matching on-field effect targets with 
 
 ## Source
 
-- `Utilities/utility.lua:1398`
+- [`Utilities/utility.lua:1398`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1398)

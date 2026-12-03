@@ -32,4 +32,4 @@ Recursive helper for mixed-repeat Fusion selection when field-space constraints 
 
 ## Source
 
-- `Utilities/procedure.lua:1161`
+- [`Utilities/procedure.lua:1161`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1161)

@@ -18,4 +18,4 @@ The effect uses the common Drytron release cost, target, operation wrapper, and 
 
 ## Source
 
-- `Utilities/utility.lua:1002`
+- [`Utilities/utility.lua:1002`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1002)

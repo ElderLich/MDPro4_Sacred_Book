@@ -22,4 +22,5 @@ Checks whether player can Set monsters at all, or whether player can Set c with 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5052`
+- [`libduel.cpp:5052`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5052)
+- [`Define/def.lua:3371`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3371)

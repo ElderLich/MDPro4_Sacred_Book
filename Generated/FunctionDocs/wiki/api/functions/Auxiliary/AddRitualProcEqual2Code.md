@@ -23,4 +23,4 @@ Adds code1 to c's listed codes, then creates an equal-Level Ritual Summon proced
 
 ## Source
 
-- `Utilities/procedure.lua:1920`
+- [`Utilities/procedure.lua:1920`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1920)

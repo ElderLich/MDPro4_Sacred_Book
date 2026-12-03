@@ -20,4 +20,4 @@ Returns a filter for modern Union equip effects. The target must be face-up, con
 
 ## Source
 
-- `Utilities/utility.lua:385`
+- [`Utilities/utility.lua:385`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L385)

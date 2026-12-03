@@ -20,4 +20,4 @@ Returns the zone mask of tp's Monster Zones that are linked by at least two face
 
 ## Source
 
-- `Utilities/utility.lua:1184`
+- [`Utilities/utility.lua:1184`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1184)

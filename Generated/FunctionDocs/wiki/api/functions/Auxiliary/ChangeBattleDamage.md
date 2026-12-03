@@ -17,4 +17,4 @@ Returns a value function for EFFECT_CHANGE_BATTLE_DAMAGE. player=0 changes damag
 
 ## Source
 
-- `Utilities/utility.lua:729`
+- [`Utilities/utility.lua:729`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L729)

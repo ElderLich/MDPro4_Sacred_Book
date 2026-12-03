@@ -21,4 +21,4 @@ Returns the operation function for Contact Fusion procedures. It sets the select
 
 ## Source
 
-- `Utilities/procedure.lua:1720`
+- [`Utilities/procedure.lua:1720`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1720)

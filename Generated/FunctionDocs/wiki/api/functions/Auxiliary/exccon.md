@@ -20,4 +20,4 @@ Condition helper for effects that cannot be activated during the same turn their
 
 ## Source
 
-- `Utilities/utility.lua:805`
+- [`Utilities/utility.lua:805`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L805)

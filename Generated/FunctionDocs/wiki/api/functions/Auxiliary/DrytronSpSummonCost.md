@@ -25,4 +25,4 @@ The player must not have Special Summoned a monster that can be Normal Summoned/
 
 ## Source
 
-- `Utilities/utility.lua:1023`
+- [`Utilities/utility.lua:1023`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1023)

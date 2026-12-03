@@ -20,4 +20,4 @@ Deprecated factory that returns a group check rejecting groups with an invalid E
 
 ## Source
 
-- `Utilities/procedure.lua:453`
+- [`Utilities/procedure.lua:453`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L453)

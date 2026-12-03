@@ -17,4 +17,4 @@ Calls the effect's value function as f(e, c) and returns that result.
 
 ## Source
 
-- `Utilities/procedure.lua:438`
+- [`Utilities/procedure.lua:438`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L438)

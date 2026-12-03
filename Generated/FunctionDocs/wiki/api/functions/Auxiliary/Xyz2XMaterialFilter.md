@@ -23,4 +23,4 @@ Xyz Material filter for double-material handling; c must be face-up or public, u
 
 ## Source
 
-- `Utilities/procedure.lua:524`
+- [`Utilities/procedure.lua:524`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L524)

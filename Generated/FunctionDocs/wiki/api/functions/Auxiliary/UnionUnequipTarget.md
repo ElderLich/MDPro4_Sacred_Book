@@ -28,4 +28,4 @@ Target function for the shared modern Union unequip effect. It checks the Union 
 
 ## Source
 
-- `Utilities/utility.lua:421`
+- [`Utilities/utility.lua:421`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L421)

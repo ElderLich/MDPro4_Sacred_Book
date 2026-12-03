@@ -23,4 +23,4 @@ Operation for the shared modern Union unequip effect; Special Summons the handle
 
 ## Source
 
-- `Utilities/utility.lua:428`
+- [`Utilities/utility.lua:428`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L428)

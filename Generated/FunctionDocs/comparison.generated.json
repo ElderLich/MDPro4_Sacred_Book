@@ -958,6 +958,7 @@
     "Auxiliary.covcheck",
     "Auxiliary.dabcheck",
     "Auxiliary.damcon1",
+    "Auxiliary.disfilter1",
     "Auxiliary.dlkcheck",
     "Auxiliary.dlvcheck",
     "Auxiliary.dncheck",
@@ -989,6 +990,7 @@
     "Auxiliary.ritlimit",
     "Auxiliary.sumreg",
     "Auxiliary.synlimit",
+    "Auxiliary.tdcfop",
     "Auxiliary.tgoval",
     "Auxiliary.tgsval",
     "Auxiliary.tkfcon",
@@ -1007,9 +1009,7 @@
     "bit.replace",
     "bit.rshift"
   ],
-  "default_void_helpers_with_return": [
-    "Auxiliary.AddFusionProcMix"
-  ],
+  "default_void_helpers_with_return": [],
   "stub_only_functions": [
     "Card.Metallization_material",
     "Card.branded_fusion_check",
@@ -1024,28 +1024,31 @@
     "Card.zw_equip_monster",
     "Group.ForEach"
   ],
-  "core_bound_missing_stub_docs": [],
+  "core_bound_missing_stub_docs": [
+    "Card.GetPreviousCardTypeOnField",
+    "Card.IsPreviousCardTypeOnField",
+    "Group.__add",
+    "Group.__band",
+    "Group.__bor",
+    "Group.__bxor",
+    "Group.__len",
+    "Group.__sub"
+  ],
   "constants": {
     "dataeditorx_constant_count": 867,
     "local_constant_count": 867,
     "missing_in_dataeditorx": [],
     "removed_from_local": [],
     "changed_values": [],
-    "effect_creator_effect_count": 293,
+    "effect_creator_effect_count": 295,
     "effect_creator_commented_count": 6,
-    "effect_creator_effect_code_count": 260,
+    "effect_creator_effect_code_count": 262,
     "effect_creator_property_count": 33,
     "local_effect_constant_count": 326,
     "local_effect_code_constant_count": 267,
     "local_effect_property_constant_count": 40,
-    "effect_creator_missing_effects": [
-      "EFFECT_OPPO_SELECT_SPSUMMON_ZONE",
-      "EFFECT_SYNCHRO_MATERIAL_REQUIRE"
-    ],
-    "effect_creator_missing_effect_codes": [
-      "EFFECT_OPPO_SELECT_SPSUMMON_ZONE",
-      "EFFECT_SYNCHRO_MATERIAL_REQUIRE"
-    ],
+    "effect_creator_missing_effects": [],
+    "effect_creator_missing_effect_codes": [],
     "effect_creator_missing_properties": [],
     "effect_creator_ignored_effect_codes": [
       "EFFECT_ACTIVATION_COUNT_LIMIT",

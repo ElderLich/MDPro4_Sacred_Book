@@ -24,4 +24,4 @@ Target function for the shared Drytron self-Summon effect. It checks the Monster
 
 ## Source
 
-- `Utilities/utility.lua:1060`
+- [`Utilities/utility.lua:1060`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1060)

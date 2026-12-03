@@ -23,4 +23,4 @@ Returns r with width bits starting at field replaced by the low width bits of v.
 
 ## Source
 
-- `Utilities/utility.lua:45`
+- [`Utilities/utility.lua:45`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L45)

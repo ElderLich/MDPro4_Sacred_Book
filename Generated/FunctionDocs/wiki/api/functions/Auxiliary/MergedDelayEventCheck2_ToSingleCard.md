@@ -23,4 +23,4 @@ Internal Chain End callback for single-card merged delayed events. It clears sta
 
 ## Source
 
-- `Utilities/utility.lua:1771`
+- [`Utilities/utility.lua:1771`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1771)

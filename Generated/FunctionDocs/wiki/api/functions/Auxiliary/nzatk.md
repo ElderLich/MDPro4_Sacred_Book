@@ -20,4 +20,4 @@ Filter helper that is true for face-up cards with current ATK greater than 0.
 
 ## Source
 
-- `Utilities/utility.lua:843`
+- [`Utilities/utility.lua:843`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L843)

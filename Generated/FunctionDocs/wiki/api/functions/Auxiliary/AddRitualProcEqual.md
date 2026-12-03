@@ -23,4 +23,4 @@ Creates a Ritual Summon activation effect whose selected materials' Ritual Level
 
 ## Source
 
-- `Utilities/procedure.lua:1909`
+- [`Utilities/procedure.lua:1909`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1909)

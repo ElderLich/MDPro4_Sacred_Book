@@ -20,4 +20,4 @@ Returns the bitwise NOT of a.
 
 ## Source
 
-- `Utilities/utility.lua:30`
+- [`Utilities/utility.lua:30`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L30)

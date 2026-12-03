@@ -23,4 +23,4 @@ Registers the temporary End Phase return effects created by Auxiliary.EnableSpir
 
 ## Source
 
-- `Utilities/utility.lua:180`
+- [`Utilities/utility.lua:180`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L180)

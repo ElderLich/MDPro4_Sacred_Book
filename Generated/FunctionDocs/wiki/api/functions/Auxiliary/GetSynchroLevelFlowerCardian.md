@@ -20,4 +20,4 @@ Returns the fixed Synchro Level value used by Flower Cardian helpers.
 
 ## Source
 
-- `Utilities/procedure.lua:161`
+- [`Utilities/procedure.lua:161`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L161)

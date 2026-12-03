@@ -566,4 +566,5 @@ These codes identify continuous rules, modifiers, restrictions, procedures, and 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:616`
+- [`libeffect.cpp:616`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L616)
+- [`Define/def.lua:3562`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3562)

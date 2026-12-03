@@ -28,4 +28,4 @@ Selection helper that first offers matching on-field cards with HINTMSG_FIELD_FI
 
 ## Source
 
-- `Utilities/utility.lua:1382`
+- [`Utilities/utility.lua:1382`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1382)

@@ -23,4 +23,4 @@ Internal callback for Auxiliary.RegisterMergedDelayedEvent. At Chain End, it rai
 
 ## Source
 
-- `Utilities/utility.lua:1677`
+- [`Utilities/utility.lua:1677`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1677)

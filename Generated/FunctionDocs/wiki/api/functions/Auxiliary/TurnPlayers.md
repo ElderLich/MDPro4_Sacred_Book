@@ -16,4 +16,4 @@ Returns an iterator that yields the current turn player first, then the other pl
 
 ## Source
 
-- `Utilities/utility.lua:68`
+- [`Utilities/utility.lua:68`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L68)

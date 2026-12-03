@@ -20,4 +20,4 @@ If location is omitted, monsters use the Monster Zone and non-monsters use the S
 
 ## Source
 
-- `Utilities/utility.lua:433`
+- [`Utilities/utility.lua:433`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L433)

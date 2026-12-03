@@ -23,4 +23,4 @@ Final group check for Level-free Xyz Summons. It validates Extra Monster Zone av
 
 ## Source
 
-- `Utilities/procedure.lua:712`
+- [`Utilities/procedure.lua:712`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L712)

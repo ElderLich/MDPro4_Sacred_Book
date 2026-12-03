@@ -21,4 +21,4 @@ Returns the bitwise OR of a and b.
 
 ## Source
 
-- `Utilities/utility.lua:18`
+- [`Utilities/utility.lua:18`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L18)

@@ -20,4 +20,4 @@ Returns true for original Orcust cards that are Link Monsters on the field or mo
 
 ## Source
 
-- `Utilities/utility.lua:1967`
+- [`Utilities/utility.lua:1967`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1967)

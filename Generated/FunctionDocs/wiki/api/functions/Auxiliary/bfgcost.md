@@ -24,4 +24,4 @@ Shared cost function that checks whether the handler can be banished as cost, th
 
 ## Source
 
-- `Utilities/utility.lua:1124`
+- [`Utilities/utility.lua:1124`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1124)

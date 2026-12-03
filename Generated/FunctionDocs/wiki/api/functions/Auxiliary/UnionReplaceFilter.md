@@ -23,4 +23,4 @@ Destroy-substitute value function for modern Union monsters; returns true for de
 
 ## Source
 
-- `Utilities/utility.lua:342`
+- [`Utilities/utility.lua:342`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L342)

@@ -16,4 +16,4 @@ Returns true for a non-Link Monster whose ATK equals DEF, using current values o
 
 ## Source
 
-- `Utilities/utility.lua:1118`
+- [`Utilities/utility.lua:1118`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1118)

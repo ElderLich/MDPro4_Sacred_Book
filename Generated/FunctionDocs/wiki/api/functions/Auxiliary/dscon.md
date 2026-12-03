@@ -23,4 +23,4 @@ Condition for Quick Effects that change ATK/DEF; true outside the Damage Phase, 
 
 ## Source
 
-- `Utilities/utility.lua:813`
+- [`Utilities/utility.lua:813`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L813)

@@ -22,4 +22,4 @@ Default Fusion Material filter for Fusion effects; returns whether c can be used
 
 ## Source
 
-- `Utilities/procedure.lua:1426`
+- [`Utilities/procedure.lua:1426`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1426)

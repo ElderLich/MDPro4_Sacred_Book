@@ -28,4 +28,4 @@ Checks and pays the shared Ursarctic Special Summon cost. The player releases a 
 
 ## Source
 
-- `Utilities/utility.lua:964`
+- [`Utilities/utility.lua:964`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L964)

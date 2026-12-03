@@ -19,4 +19,4 @@ Restricts tp's Extra Deck summons to Synchro Summons until reset. Each Synchro M
 
 ## Source
 
-- `Utilities/procedure.lua:2291`
+- [`Utilities/procedure.lua:2291`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2291)

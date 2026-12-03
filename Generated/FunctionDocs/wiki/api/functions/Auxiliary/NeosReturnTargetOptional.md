@@ -20,4 +20,4 @@ Returns the optional End Phase return target function for Elemental HERO Neos Fu
 
 ## Source
 
-- `Utilities/utility.lua:255`
+- [`Utilities/utility.lua:255`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L255)

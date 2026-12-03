@@ -47,4 +47,4 @@ Use the matching `Group.CheckSubGroup` shape in `chk==0` legality checks so the 
 
 ## Source
 
-- `Utilities/utility.lua:1258`
+- [`Utilities/utility.lua:1258`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1258)

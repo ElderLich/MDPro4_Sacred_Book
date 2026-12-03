@@ -17,4 +17,4 @@ The cost releases a Level 7 or higher monster from the hand, or banishes a valid
 
 ## Source
 
-- `Utilities/utility.lua:941`
+- [`Utilities/utility.lua:941`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L941)

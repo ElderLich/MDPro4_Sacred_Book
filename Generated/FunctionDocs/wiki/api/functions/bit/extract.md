@@ -22,4 +22,4 @@ Extracts width bits from r starting at bit field. width defaults to 1.
 
 ## Source
 
-- `Utilities/utility.lua:40`
+- [`Utilities/utility.lua:40`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L40)

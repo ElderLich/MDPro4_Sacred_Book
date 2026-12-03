@@ -4,7 +4,7 @@ Generated from ygopro-core bindings, `Define/def.lua`, `Utilities/utility.lua`, 
 
 ## Namespaces
 
-- [Auxiliary](Auxiliary/) (373)
+- [Auxiliary](Auxiliary/) (375)
 - [Card](Card/) (292)
 - [Debug](Debug/) (11)
 - [Duel](Duel/) (229)
@@ -100,6 +100,7 @@ Generated from ygopro-core bindings, `Define/def.lua`, `Utilities/utility.lua`, 
 - [Auxiliary.damcon1](Auxiliary/damcon1.md)
 - [Auxiliary.DarkFusionLimit](Auxiliary/DarkFusionLimit.md)
 - [Auxiliary.DimensionalFissureTarget](Auxiliary/DimensionalFissureTarget.md)
+- [Auxiliary.disfilter1](Auxiliary/disfilter1.md)
 - [Auxiliary.dlkcheck](Auxiliary/dlkcheck.md)
 - [Auxiliary.dlvcheck](Auxiliary/dlvcheck.md)
 - [Auxiliary.dncheck](Auxiliary/dncheck.md)
@@ -346,6 +347,7 @@ Generated from ygopro-core bindings, `Define/def.lua`, `Utilities/utility.lua`, 
 - [Auxiliary.SZoneSequence](Auxiliary/SZoneSequence.md)
 - [Auxiliary.TargetBoolFunction](Auxiliary/TargetBoolFunction.md)
 - [Auxiliary.TargetEqualFunction](Auxiliary/TargetEqualFunction.md)
+- [Auxiliary.tdcfop](Auxiliary/tdcfop.md)
 - [Auxiliary.tgoval](Auxiliary/tgoval.md)
 - [Auxiliary.tgsval](Auxiliary/tgsval.md)
 - [Auxiliary.ThisCardInGraveAlreadyCheckReg](Auxiliary/ThisCardInGraveAlreadyCheckReg.md)

@@ -26,4 +26,4 @@ except is removed from both groups before selection. The result can be nil if mi
 
 ## Source
 
-- `Utilities/utility.lua:1424`
+- [`Utilities/utility.lua:1424`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1424)

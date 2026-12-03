@@ -16,4 +16,4 @@ Sets up puzzle-duel handling by skipping player 0's Draw and Standby Phases and 
 
 ## Source
 
-- `Utilities/utility.lua:124`
+- [`Utilities/utility.lua:124`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L124)

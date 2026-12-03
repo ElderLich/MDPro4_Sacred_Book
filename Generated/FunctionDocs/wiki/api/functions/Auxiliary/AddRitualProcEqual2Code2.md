@@ -24,4 +24,4 @@ Adds code1 and code2 to c's listed codes, then creates an equal-Level Ritual Sum
 
 ## Source
 
-- `Utilities/procedure.lua:1924`
+- [`Utilities/procedure.lua:1924`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1924)

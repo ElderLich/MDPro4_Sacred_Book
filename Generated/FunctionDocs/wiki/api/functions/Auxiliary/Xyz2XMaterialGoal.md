@@ -23,4 +23,4 @@ Final group check for Xyz Summons that may use EFFECT_DOUBLE_XMATERIAL. It valid
 
 ## Source
 
-- `Utilities/procedure.lua:535`
+- [`Utilities/procedure.lua:535`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L535)

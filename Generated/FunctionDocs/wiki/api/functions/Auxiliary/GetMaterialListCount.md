@@ -21,4 +21,4 @@ Returns c's stored minimum and maximum material counts. If c has no material_cou
 
 ## Source
 
-- `Utilities/utility.lua:529`
+- [`Utilities/utility.lua:529`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L529)

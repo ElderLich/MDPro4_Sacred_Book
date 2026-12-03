@@ -18,4 +18,4 @@ Material check for Ultimate Fusion.
 
 ## Source
 
-- `Define/def.lua:77`
+- [`Define/def.lua:77`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L77)

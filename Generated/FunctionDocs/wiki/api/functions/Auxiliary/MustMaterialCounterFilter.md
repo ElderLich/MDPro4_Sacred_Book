@@ -17,4 +17,4 @@ Returns true when c is not contained in g; used to detect mandatory materials mi
 
 ## Source
 
-- `Utilities/procedure.lua:2278`
+- [`Utilities/procedure.lua:2278`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2278)

@@ -12,4 +12,4 @@ Resets the shared Extra Deck Summon count table to one count for each player.
 
 ## Source
 
-- `Utilities/utility.lua:493`
+- [`Utilities/utility.lua:493`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L493)

@@ -21,4 +21,4 @@ Returns true if c has the required Fusion Attribute or effect code 4904633.
 
 ## Source
 
-- `Utilities/procedure.lua:1355`
+- [`Utilities/procedure.lua:1355`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1355)

@@ -22,4 +22,4 @@ Returns true for a hand material that is being used because another card enables
 
 ## Source
 
-- `Utilities/procedure.lua:380`
+- [`Utilities/procedure.lua:380`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L380)

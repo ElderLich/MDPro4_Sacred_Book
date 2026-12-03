@@ -24,4 +24,4 @@ Checks whether the recursive mixed-repeat selection can continue from the curren
 
 ## Source
 
-- `Utilities/procedure.lua:1141`
+- [`Utilities/procedure.lua:1141`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1141)

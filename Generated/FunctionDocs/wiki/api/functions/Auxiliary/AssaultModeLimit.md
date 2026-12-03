@@ -23,4 +23,4 @@ Special Summon restriction value for /Assault Mode monsters; allows the Assault 
 
 ## Source
 
-- `Utilities/procedure.lua:2366`
+- [`Utilities/procedure.lua:2366`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2366)

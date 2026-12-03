@@ -22,4 +22,4 @@ Default Graveyard-material filter for Fusion effects that banish materials; retu
 
 ## Source
 
-- `Utilities/procedure.lua:1429`
+- [`Utilities/procedure.lua:1429`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1429)

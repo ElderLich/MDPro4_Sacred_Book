@@ -16,4 +16,4 @@ Registers the shared B.E.S. maintenance trigger on c. After c battles, it remove
 
 ## Source
 
-- `Utilities/utility.lua:1796`
+- [`Utilities/utility.lua:1796`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1796)

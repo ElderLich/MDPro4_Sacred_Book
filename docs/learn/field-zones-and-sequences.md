@@ -19,12 +19,30 @@ Trap Zone right now:
 if Duel.GetLocationCount(tp,LOCATION_MZONE)<=0 then return end
 ```
 
-The MDPro4/YGOPro core returns two values: the count and the usable zone mask.
-Most scripts only store the first value:
+The first result is the available count. Most scripts only need that number.
 
 ```lua
 local ft=Duel.GetLocationCount(tp,LOCATION_MZONE)
 ```
+
+The second result marks **blocked** positions with a 1. The input `zone`
+argument uses a 1 for each position the effect allows. Codebreaker Virus
+Berserker starts with the zones Link Monsters point to, then converts the
+returned mask back into candidate destinations for player `p`.
+
+```lua
+zone[p]=Duel.GetLinkedZone(p)&0xff
+local _,flag_tmp=Duel.GetLocationCount(p,LOCATION_MZONE,tp,LOCATION_REASON_TOFIELD,zone[p])
+flag[p]=(~flag_tmp)&0x7f
+```
+
+The complement flips blocked positions to zero. The final `&0x7f` keeps
+only the seven Monster Zone bits. For example, with just the middle Main
+Monster Zone open, `flag_tmp` is `0x7b` and the result is `0x04`.
+The card also checks the count and whether the individual monster can be
+summoned before offering a zone. A field-wide limit can reduce the count
+even when the mask shows an empty slot.
+[Codebreaker Virus Berserker in Script Explorer](/tools/script-explorer?q=48736598)
 
 The core comment for `GetLocationCount` says the count can be negative. That
 matters when a cost or effect will free a zone. In `c1003840.lua`, the cost can
@@ -54,7 +72,7 @@ could change the field before the effect resolves.
 
 Use `Duel.GetMZoneCount` or `Duel.GetSZoneCount` when a chosen card or group is
 expected to leave the field before the new card is placed. The core temporarily
-counts `targets` as gone, then returns the count and usable mask.
+counts `targets` as gone, then returns the count and blocked-position mask.
 
 `c10186633.lua` checks whether returning a monster to the Deck will free enough
 Monster Zone space for the later Special Summon:

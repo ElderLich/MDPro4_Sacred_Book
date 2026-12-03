@@ -27,4 +27,4 @@ Condition for the mandatory Elemental HERO Neos Fusion End Phase return effect; 
 
 ## Source
 
-- `Utilities/utility.lua:242`
+- [`Utilities/utility.lua:242`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L242)

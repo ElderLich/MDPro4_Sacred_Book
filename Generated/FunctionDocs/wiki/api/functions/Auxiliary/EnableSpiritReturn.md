@@ -19,4 +19,4 @@ When any listed event happens, it creates End Phase return-to-hand effects in th
 
 ## Source
 
-- `Utilities/utility.lua:167`
+- [`Utilities/utility.lua:167`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L167)

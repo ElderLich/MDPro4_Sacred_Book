@@ -23,4 +23,5 @@ When reason includes REASON_RULE, effects that prevent drawing are ignored.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4904`
+- [`libduel.cpp:4904`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4904)
+- [`Define/def.lua:2283`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2283)

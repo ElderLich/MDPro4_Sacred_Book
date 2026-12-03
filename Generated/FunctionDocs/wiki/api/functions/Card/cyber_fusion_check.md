@@ -18,4 +18,4 @@ Material check for Cyberload Fusion.
 
 ## Source
 
-- `Define/def.lua:47`
+- [`Define/def.lua:47`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L47)

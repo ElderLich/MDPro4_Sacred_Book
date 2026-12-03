@@ -22,4 +22,4 @@ Value helper for self-protection from effect destruction; it returns true when t
 
 ## Source
 
-- `Utilities/utility.lua:827`
+- [`Utilities/utility.lua:827`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L827)

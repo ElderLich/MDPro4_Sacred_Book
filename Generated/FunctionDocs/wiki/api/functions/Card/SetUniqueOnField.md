@@ -20,4 +20,5 @@ Sets a uniqueness rule for c so only one card with unique_code can exist on the 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3715`
+- [`libcard.cpp:3715`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3715)
+- [`Define/def.lua:1812`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1812)

@@ -37,4 +37,5 @@ The optional count defaults to 1. With `oath_only=true`, the local binding spend
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:664`
+- [`libeffect.cpp:664`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L664)
+- [`Define/def.lua:3839`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3839)

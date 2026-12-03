@@ -22,4 +22,5 @@ After collecting the group, still apply the script's own race, card text, and Ri
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5002`
+- [`libduel.cpp:5002`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5002)
+- [`Define/def.lua:3010`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3010)

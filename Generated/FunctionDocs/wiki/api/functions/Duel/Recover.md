@@ -44,4 +44,5 @@ The return value is the actual recovery applied. If recovery is reversed into da
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4906`
+- [`libduel.cpp:4906`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4906)
+- [`Define/def.lua:2303`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2303)

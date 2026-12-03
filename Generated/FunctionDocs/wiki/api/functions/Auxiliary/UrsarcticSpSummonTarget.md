@@ -28,4 +28,4 @@ Target function for the shared Ursarctic Special Summon effect. It requires an o
 
 ## Source
 
-- `Utilities/utility.lua:979`
+- [`Utilities/utility.lua:979`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L979)

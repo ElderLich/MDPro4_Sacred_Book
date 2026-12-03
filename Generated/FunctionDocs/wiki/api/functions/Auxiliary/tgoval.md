@@ -19,4 +19,4 @@ It returns true when the reason player rp is the opponent of e's handler player.
 
 ## Source
 
-- `Utilities/utility.lua:839`
+- [`Utilities/utility.lua:839`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L839)

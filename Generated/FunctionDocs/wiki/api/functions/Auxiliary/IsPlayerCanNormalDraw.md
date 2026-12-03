@@ -20,4 +20,4 @@ Checks whether tp can perform a normal draw: draw count is positive, the Deck is
 
 ## Source
 
-- `Utilities/utility.lua:1859`
+- [`Utilities/utility.lua:1859`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1859)

@@ -20,4 +20,4 @@ Returns an iterator over g for generic for loops, using Group.GetFirst and Group
 
 ## Source
 
-- `Utilities/utility.lua:82`
+- [`Utilities/utility.lua:82`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L82)

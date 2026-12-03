@@ -21,4 +21,4 @@ Returns true if c's text-registered type mask contains type.
 
 ## Source
 
-- `Utilities/utility.lua:584`
+- [`Utilities/utility.lua:584`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L584)

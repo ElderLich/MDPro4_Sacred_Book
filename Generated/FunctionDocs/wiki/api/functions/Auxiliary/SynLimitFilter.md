@@ -23,4 +23,4 @@ Returns true when limiter function f exists and rejects c for syncard.
 
 ## Source
 
-- `Utilities/procedure.lua:158`
+- [`Utilities/procedure.lua:158`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L158)

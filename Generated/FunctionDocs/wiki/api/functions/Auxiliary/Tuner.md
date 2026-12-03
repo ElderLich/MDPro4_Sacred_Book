@@ -21,4 +21,4 @@ Returns a material filter that accepts cards that are Tuners for syncard and als
 
 ## Source
 
-- `Utilities/procedure.lua:42`
+- [`Utilities/procedure.lua:42`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L42)

@@ -24,4 +24,4 @@ The returned function selects a Link Material subgroup with Group.SelectSubGroup
 
 ## Source
 
-- `Utilities/procedure.lua:2227`
+- [`Utilities/procedure.lua:2227`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2227)

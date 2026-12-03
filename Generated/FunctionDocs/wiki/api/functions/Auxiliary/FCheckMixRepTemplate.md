@@ -32,4 +32,4 @@ Generic recursive template for mixed-repeat Fusion Material checks. It tries ass
 
 ## Source
 
-- `Utilities/procedure.lua:1118`
+- [`Utilities/procedure.lua:1118`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1118)

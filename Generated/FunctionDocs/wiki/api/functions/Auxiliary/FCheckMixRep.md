@@ -29,4 +29,4 @@ Checks a selected mixed-repeat Fusion Material group. The repeated material func
 
 ## Source
 
-- `Utilities/procedure.lua:1083`
+- [`Utilities/procedure.lua:1083`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1083)

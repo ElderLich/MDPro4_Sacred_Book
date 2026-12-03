@@ -20,4 +20,4 @@ Returns whether c is a Special Summon procedure monster, used by Triamid Special
 
 ## Source
 
-- `Utilities/utility.lua:1095`
+- [`Utilities/utility.lua:1095`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1095)

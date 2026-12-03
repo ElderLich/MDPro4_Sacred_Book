@@ -18,4 +18,4 @@ Registers the shared Elemental HERO Neos Fusion End Phase return effects on c. I
 
 ## Source
 
-- `Utilities/utility.lua:222`
+- [`Utilities/utility.lua:222`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L222)

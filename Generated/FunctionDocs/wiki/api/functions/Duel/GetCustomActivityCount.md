@@ -23,4 +23,5 @@ Counts are reset each turn. In this core, most card-based custom counters only r
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5073`
+- [`libduel.cpp:5073`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5073)
+- [`Define/def.lua:3509`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3509)

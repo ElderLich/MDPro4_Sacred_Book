@@ -26,4 +26,4 @@ Returns the operation function for Level-free Xyz Summon procedures; it handles 
 
 ## Source
 
-- `Utilities/procedure.lua:813`
+- [`Utilities/procedure.lua:813`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L813)

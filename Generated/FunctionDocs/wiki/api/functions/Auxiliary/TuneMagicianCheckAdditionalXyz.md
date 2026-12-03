@@ -20,4 +20,4 @@ Additional Xyz material group check that rejects invalid EFFECT_TUNE_MAGICIAN_X 
 
 ## Source
 
-- `Utilities/procedure.lua:449`
+- [`Utilities/procedure.lua:449`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L449)

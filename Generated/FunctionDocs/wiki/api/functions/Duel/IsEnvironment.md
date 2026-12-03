@@ -23,4 +23,5 @@ player defaults to PLAYER_ALL and loc defaults to LOCATION_ONFIELD. The core che
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4902`
+- [`libduel.cpp:4902`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4902)
+- [`Define/def.lua:2270`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2270)

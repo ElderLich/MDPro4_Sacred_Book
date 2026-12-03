@@ -23,4 +23,4 @@ Resolves the shared B.E.S. maintenance effect by removing one 0x1f counter from 
 
 ## Source
 
-- `Utilities/utility.lua:1818`
+- [`Utilities/utility.lua:1818`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1818)

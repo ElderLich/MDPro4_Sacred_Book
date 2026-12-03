@@ -24,4 +24,5 @@ Nil code arguments are skipped. For double-code cards, the core checks both rule
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3534`
+- [`libcard.cpp:3534`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3534)
+- [`Define/def.lua:626`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L626)

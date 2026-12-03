@@ -23,4 +23,4 @@ The default implementation returns true. Summon and selection procedures tempora
 
 ## Source
 
-- `Utilities/utility.lua:56`
+- [`Utilities/utility.lua:56`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L56)

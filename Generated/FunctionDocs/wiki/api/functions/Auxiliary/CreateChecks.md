@@ -21,4 +21,4 @@ Returns a table of one-card check functions where each function calls f(c, list\
 
 ## Source
 
-- `Utilities/utility.lua:1310`
+- [`Utilities/utility.lua:1310`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1310)

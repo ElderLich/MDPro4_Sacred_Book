@@ -20,4 +20,5 @@ Sets the five stored dice-result slots; missing or out-of-range values are store
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5046`
+- [`libduel.cpp:5046`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5046)
+- [`Define/def.lua:3329`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3329)

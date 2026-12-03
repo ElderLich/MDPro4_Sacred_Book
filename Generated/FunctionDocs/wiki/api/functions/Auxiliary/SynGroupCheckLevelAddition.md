@@ -20,4 +20,4 @@ Returns a group check for Synchro material selection that keeps the sum of the s
 
 ## Source
 
-- `Utilities/procedure.lua:458`
+- [`Utilities/procedure.lua:458`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L458)

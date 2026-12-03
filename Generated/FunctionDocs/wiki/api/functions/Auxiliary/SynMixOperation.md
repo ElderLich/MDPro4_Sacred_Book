@@ -26,4 +26,4 @@ Returns the operation function for mixed Synchro Summon procedures; it sets mate
 
 ## Source
 
-- `Utilities/procedure.lua:311`
+- [`Utilities/procedure.lua:311`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L311)

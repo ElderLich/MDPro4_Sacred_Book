@@ -20,4 +20,4 @@ Returns true for a printed Monster Card, or for a non-monster whose recorded Spe
 
 ## Source
 
-- `Utilities/utility.lua:2070`
+- [`Utilities/utility.lua:2070`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2070)

@@ -26,4 +26,4 @@ Returns the target function for standard Xyz Summon procedures; it chooses betwe
 
 ## Source
 
-- `Utilities/procedure.lua:571`
+- [`Utilities/procedure.lua:571`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L571)

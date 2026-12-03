@@ -22,4 +22,4 @@ Sends g to the top of the Deck by reason, lets p order cards that reached either
 
 ## Source
 
-- `Utilities/utility.lua:1604`
+- [`Utilities/utility.lua:1604`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1604)

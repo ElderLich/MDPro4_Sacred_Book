@@ -24,4 +24,5 @@ Cards previously set with Duel.SetSelectedCard are forced into the sum and the m
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:927`
+- [`libgroup.cpp:927`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L927)
+- [`Define/def.lua:4023`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L4023)

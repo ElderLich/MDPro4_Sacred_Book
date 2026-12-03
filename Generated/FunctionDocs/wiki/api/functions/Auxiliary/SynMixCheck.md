@@ -29,4 +29,4 @@ Checks whether the remaining mixed Synchro Material pool can complete the select
 
 ## Source
 
-- `Utilities/procedure.lua:353`
+- [`Utilities/procedure.lua:353`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L353)

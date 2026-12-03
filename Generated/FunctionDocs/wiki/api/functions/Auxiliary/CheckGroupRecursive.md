@@ -22,4 +22,4 @@ Internal recursive helper for Group.CheckSubGroup. It tries adding c to sg, resp
 
 ## Source
 
-- `Utilities/utility.lua:1199`
+- [`Utilities/utility.lua:1199`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1199)

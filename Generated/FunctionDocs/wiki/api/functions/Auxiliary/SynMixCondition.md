@@ -26,4 +26,4 @@ Returns the condition function for mixed Synchro Summon procedures with up to th
 
 ## Source
 
-- `Utilities/procedure.lua:181`
+- [`Utilities/procedure.lua:181`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L181)

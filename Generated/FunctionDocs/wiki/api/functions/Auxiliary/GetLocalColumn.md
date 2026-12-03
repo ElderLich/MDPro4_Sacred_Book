@@ -21,4 +21,4 @@ Returns the local column index for a Spell & Trap Zone or Monster Zone sequence.
 
 ## Source
 
-- `Utilities/utility.lua:636`
+- [`Utilities/utility.lua:636`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L636)

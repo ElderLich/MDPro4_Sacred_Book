@@ -18,4 +18,4 @@ Use this when another API expects a one-argument Card filter but the real filter
 
 ## Source
 
-- `Utilities/utility.lua:466`
+- [`Utilities/utility.lua:466`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L466)

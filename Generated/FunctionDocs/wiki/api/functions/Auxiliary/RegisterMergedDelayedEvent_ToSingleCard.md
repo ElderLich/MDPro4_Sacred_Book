@@ -22,4 +22,4 @@ Registers single-card merged delayed event listeners for one event or a table of
 
 ## Source
 
-- `Utilities/utility.lua:1687`
+- [`Utilities/utility.lua:1687`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1687)

@@ -16,4 +16,4 @@ Default operation for returning Fusion Materials to the Deck with Fusion reason 
 
 ## Source
 
-- `Utilities/procedure.lua:1441`
+- [`Utilities/procedure.lua:1441`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1441)

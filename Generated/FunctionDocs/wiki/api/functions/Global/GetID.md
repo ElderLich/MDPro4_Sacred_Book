@@ -18,4 +18,4 @@ Returns the current script's table, card code, and string offset. The offset is 
 
 ## Source
 
-- `Utilities/utility.lua:8`
+- [`Utilities/utility.lua:8`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L8)

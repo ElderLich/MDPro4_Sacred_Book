@@ -21,4 +21,4 @@ Returns the bitwise AND of a and b.
 
 ## Source
 
-- `Utilities/utility.lua:15`
+- [`Utilities/utility.lua:15`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L15)

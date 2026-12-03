@@ -21,4 +21,5 @@ Returns c's Link Material codes: current code, second code when present, then EF
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3443`
+- [`libcard.cpp:3443`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3443)
+- [`Define/def.lua:121`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L121)

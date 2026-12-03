@@ -16,4 +16,4 @@ Gemini helper condition that returns true when the handler is face-up and not cu
 
 ## Source
 
-- `Utilities/procedure.lua:18`
+- [`Utilities/procedure.lua:18`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L18)

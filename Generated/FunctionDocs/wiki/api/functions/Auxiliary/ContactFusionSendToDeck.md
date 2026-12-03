@@ -20,4 +20,4 @@ Returns a Contact Fusion material operation that reveals face-down materials whe
 
 ## Source
 
-- `Utilities/procedure.lua:1729`
+- [`Utilities/procedure.lua:1729`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1729)

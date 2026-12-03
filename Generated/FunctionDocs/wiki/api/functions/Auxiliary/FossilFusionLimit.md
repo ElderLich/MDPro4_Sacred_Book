@@ -23,4 +23,4 @@ Special Summon restriction value for Fossil Fusion effects; allows Fossil Fusion
 
 ## Source
 
-- `Utilities/procedure.lua:2380`
+- [`Utilities/procedure.lua:2380`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2380)

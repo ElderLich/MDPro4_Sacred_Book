@@ -33,4 +33,4 @@ Recursive mixed Synchro Material search helper. It temporarily adds c, checks th
 
 ## Source
 
-- `Utilities/procedure.lua:361`
+- [`Utilities/procedure.lua:361`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L361)

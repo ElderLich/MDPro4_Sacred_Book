@@ -18,4 +18,4 @@ Makes tp give up the normal draw for the current Draw Phase by setting EFFECT_DR
 
 ## Source
 
-- `Utilities/utility.lua:1867`
+- [`Utilities/utility.lua:1867`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1867)

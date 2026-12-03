@@ -20,4 +20,4 @@ Registers a Fusion procedure requiring one material satisfying f1 and cc materia
 
 ## Source
 
-- `Utilities/procedure.lua:1300`
+- [`Utilities/procedure.lua:1300`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1300)

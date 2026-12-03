@@ -20,4 +20,4 @@ Returns Lua's type string for ordinary values, or Card, Group, or Effect for tho
 
 ## Source
 
-- `Utilities/utility.lua:472`
+- [`Utilities/utility.lua:472`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L472)

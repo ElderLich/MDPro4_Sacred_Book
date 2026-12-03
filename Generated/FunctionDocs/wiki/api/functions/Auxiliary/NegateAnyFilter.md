@@ -20,4 +20,4 @@ Filter for effects that negate a face-up card. Trap Monsters only need to be fac
 
 ## Source
 
-- `Utilities/utility.lua:755`
+- [`Utilities/utility.lua:755`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L755)

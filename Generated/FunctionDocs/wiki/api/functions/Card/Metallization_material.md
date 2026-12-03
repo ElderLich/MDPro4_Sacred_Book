@@ -24,4 +24,4 @@ Eligible monster scripts assign this callback on their card table. The procedure
 
 ## Source
 
-- `Define/def.lua:90`
+- [`Define/def.lua:90`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L90)

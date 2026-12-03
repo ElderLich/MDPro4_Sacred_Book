@@ -24,4 +24,4 @@ The returned function reads the selected group from the effect label object, rec
 
 ## Source
 
-- `Utilities/procedure.lua:2258`
+- [`Utilities/procedure.lua:2258`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2258)

@@ -24,4 +24,4 @@ Final Link Material group check. It verifies Link Rating total, Extra Monster Zo
 
 ## Source
 
-- `Utilities/procedure.lua:2180`
+- [`Utilities/procedure.lua:2180`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2180)

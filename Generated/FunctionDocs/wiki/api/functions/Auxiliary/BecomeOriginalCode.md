@@ -22,4 +22,4 @@ Registers an EFFECT_CHANGE_CODE effect on c so its code becomes tc's original ru
 
 ## Source
 
-- `Utilities/utility.lua:2010`
+- [`Utilities/utility.lua:2010`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2010)

@@ -24,4 +24,4 @@ Location-specific Fusion material filter; cards outside loc pass, and cards in l
 
 ## Source
 
-- `Utilities/procedure.lua:1491`
+- [`Utilities/procedure.lua:1491`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1491)

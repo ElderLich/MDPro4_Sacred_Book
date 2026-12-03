@@ -19,4 +19,5 @@ new_attack is optional and is passed to the damage-step processor. If attacker a
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4925`
+- [`libduel.cpp:4925`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4925)
+- [`Define/def.lua:2425`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2425)

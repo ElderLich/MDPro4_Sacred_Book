@@ -39,4 +39,5 @@ This checks the Equip Card's local equip-limit rules. It does not by itself rese
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3579`
+- [`libcard.cpp:3579`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3579)
+- [`Define/def.lua:901`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L901)

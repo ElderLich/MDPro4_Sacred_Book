@@ -22,4 +22,4 @@ Returns the condition function for Contact Fusion procedures. It collects valid 
 
 ## Source
 
-- `Utilities/procedure.lua:1700`
+- [`Utilities/procedure.lua:1700`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1700)

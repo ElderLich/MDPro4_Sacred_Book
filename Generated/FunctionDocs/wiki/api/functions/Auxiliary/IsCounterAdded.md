@@ -21,4 +21,4 @@ Returns true if counter is registered in c.counter_add_list.
 
 ## Source
 
-- `Utilities/utility.lua:574`
+- [`Utilities/utility.lua:574`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L574)

@@ -22,4 +22,4 @@ Returns an additional subgroup check used while selecting Ritual Materials for E
 
 ## Source
 
-- `Utilities/procedure.lua:1805`
+- [`Utilities/procedure.lua:1805`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1805)

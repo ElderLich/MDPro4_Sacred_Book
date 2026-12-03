@@ -26,4 +26,4 @@ alterf, alterdesc, and alterop define an optional one-card alternate Xyz Summon 
 
 ## Source
 
-- `Utilities/procedure.lua:480`
+- [`Utilities/procedure.lua:480`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L480)

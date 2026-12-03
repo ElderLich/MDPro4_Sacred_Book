@@ -23,4 +23,4 @@ It checks the two Pendulum Zones, current scales, hand and face-up Extra Deck ca
 
 ## Source
 
-- `Utilities/procedure.lua:1999`
+- [`Utilities/procedure.lua:1999`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1999)

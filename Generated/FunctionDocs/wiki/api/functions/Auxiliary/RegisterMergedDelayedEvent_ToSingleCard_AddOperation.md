@@ -19,4 +19,4 @@ Internal helper that registers one event listener and its Chain End companion fo
 
 ## Source
 
-- `Utilities/utility.lua:1732`
+- [`Utilities/utility.lua:1732`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1732)

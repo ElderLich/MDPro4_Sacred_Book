@@ -21,4 +21,4 @@ Registers a Fusion Material procedure requiring between minc and maxc copies of 
 
 ## Source
 
-- `Utilities/procedure.lua:1248`
+- [`Utilities/procedure.lua:1248`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1248)

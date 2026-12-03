@@ -22,4 +22,4 @@ Registers a fixed four-name Fusion procedure requiring code1, code2, code3, and 
 
 ## Source
 
-- `Utilities/procedure.lua:1225`
+- [`Utilities/procedure.lua:1225`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1225)

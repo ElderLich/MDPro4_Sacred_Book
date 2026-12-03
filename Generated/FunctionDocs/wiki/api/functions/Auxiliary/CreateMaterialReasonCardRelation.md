@@ -17,4 +17,4 @@ Registers an EVENT_BE_MATERIAL continuous effect on c so that, when c is used as
 
 ## Source
 
-- `Utilities/utility.lua:862`
+- [`Utilities/utility.lua:862`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L862)

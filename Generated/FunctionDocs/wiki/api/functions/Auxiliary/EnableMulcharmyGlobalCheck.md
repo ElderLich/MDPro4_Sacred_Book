@@ -14,4 +14,4 @@ Mulcharmy monster scripts call this from initial_effect, then check Duel.GetFlag
 
 ## Source
 
-- `Utilities/utility.lua:2053`
+- [`Utilities/utility.lua:2053`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2053)

@@ -40,4 +40,5 @@ It is lower-level than `Group.Select` and is mostly useful inside helper procedu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:921`
+- [`libgroup.cpp:921`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L921)
+- [`Define/def.lua:3959`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3959)

@@ -21,4 +21,4 @@ Condition helper for effects that negate an activation and return the activating
 
 ## Source
 
-- `Utilities/utility.lua:1485`
+- [`Utilities/utility.lua:1485`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1485)

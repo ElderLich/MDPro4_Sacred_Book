@@ -24,4 +24,4 @@ Checks a 2-card group against two filters in either order: one card must satisfy
 
 ## Source
 
-- `Utilities/utility.lua:1160`
+- [`Utilities/utility.lua:1160`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1160)

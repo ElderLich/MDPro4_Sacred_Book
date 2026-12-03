@@ -21,4 +21,4 @@ Checks whether c has an equipped card carrying flag effect id, which marks equip
 
 ## Source
 
-- `Utilities/utility.lua:1958`
+- [`Utilities/utility.lua:1958`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1958)

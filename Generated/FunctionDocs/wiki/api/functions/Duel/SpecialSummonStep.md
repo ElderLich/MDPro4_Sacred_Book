@@ -39,4 +39,5 @@ Every batch must end with `Duel.SpecialSummonComplete`. For ordinary effects tha
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4878`
+- [`libduel.cpp:4878`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4878)
+- [`Define/def.lua:2081`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2081)

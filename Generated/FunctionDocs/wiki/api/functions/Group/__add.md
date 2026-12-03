@@ -21,4 +21,4 @@ Returns a new Group containing cards from both operands, where each operand may 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:940`
+- [`libgroup.cpp:940`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L940)

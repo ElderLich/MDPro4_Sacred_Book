@@ -23,4 +23,4 @@ Special Summon condition helper that returns true only when the Summon Type cont
 
 ## Source
 
-- `Utilities/procedure.lua:2346`
+- [`Utilities/procedure.lua:2346`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2346)

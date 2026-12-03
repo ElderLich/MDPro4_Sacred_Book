@@ -24,4 +24,4 @@ Sets destruction operation info for the shared B.E.S. maintenance effect when th
 
 ## Source
 
-- `Utilities/utility.lua:1812`
+- [`Utilities/utility.lua:1812`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1812)

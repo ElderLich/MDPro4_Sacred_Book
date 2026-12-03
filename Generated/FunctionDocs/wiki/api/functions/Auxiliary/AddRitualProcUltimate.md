@@ -31,4 +31,4 @@ Use wrapper helpers for ordinary Ritual Spells, and call this directly when a sc
 
 ## Source
 
-- `Utilities/procedure.lua:1745`
+- [`Utilities/procedure.lua:1745`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1745)

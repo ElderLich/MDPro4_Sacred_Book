@@ -18,4 +18,4 @@ Material check for Destruction Swordsman Fusion.
 
 ## Source
 
-- `Define/def.lua:53`
+- [`Define/def.lua:53`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L53)

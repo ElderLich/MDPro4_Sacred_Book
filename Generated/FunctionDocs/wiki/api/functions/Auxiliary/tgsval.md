@@ -22,4 +22,4 @@ Value helper for self-targeting protection; it returns true when the reason play
 
 ## Source
 
-- `Utilities/utility.lua:835`
+- [`Utilities/utility.lua:835`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L835)

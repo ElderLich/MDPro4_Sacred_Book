@@ -28,4 +28,4 @@ Checks whether c is a valid Ritual Monster that can be Ritual Summoned with the 
 
 ## Source
 
-- `Utilities/procedure.lua:1820`
+- [`Utilities/procedure.lua:1820`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1820)

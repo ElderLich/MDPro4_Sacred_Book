@@ -21,4 +21,4 @@ Returns c's global row and column indexes from player 0's field viewpoint.
 
 ## Source
 
-- `Utilities/utility.lua:673`
+- [`Utilities/utility.lua:673`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L673)

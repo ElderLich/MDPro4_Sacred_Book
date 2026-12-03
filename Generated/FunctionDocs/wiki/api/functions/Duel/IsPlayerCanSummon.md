@@ -23,4 +23,5 @@ With sumtype and c, checks player EFFECT_CANNOT_SUMMON restrictions for Normal S
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:5051`
+- [`libduel.cpp:5051`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L5051)
+- [`Define/def.lua:3363`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3363)

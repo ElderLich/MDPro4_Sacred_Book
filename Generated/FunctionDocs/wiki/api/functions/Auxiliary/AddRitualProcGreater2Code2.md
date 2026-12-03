@@ -28,4 +28,4 @@ Registers code1 and code2 as listed by c, then adds the Greater2 Ritual procedur
 
 ## Source
 
-- `Utilities/procedure.lua:1936`
+- [`Utilities/procedure.lua:1936`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1936)

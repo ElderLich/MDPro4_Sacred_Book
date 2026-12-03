@@ -17,4 +17,4 @@ Registers set codes of monsters listed by c, so Auxiliary.IsSetNameMonsterListed
 
 ## Source
 
-- `Utilities/utility.lua:553`
+- [`Utilities/utility.lua:553`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L553)

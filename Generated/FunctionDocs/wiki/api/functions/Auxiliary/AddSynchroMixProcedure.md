@@ -25,4 +25,4 @@ The maximum count is capped by c's Level after subtracting any required fixed ma
 
 ## Source
 
-- `Utilities/procedure.lua:135`
+- [`Utilities/procedure.lua:135`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L135)

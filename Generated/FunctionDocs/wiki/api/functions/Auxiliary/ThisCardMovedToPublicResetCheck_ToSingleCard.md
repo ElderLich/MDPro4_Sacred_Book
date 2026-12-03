@@ -23,4 +23,4 @@ Reset check used by single-card merged delayed events. If the owner card is now 
 
 ## Source
 
-- `Utilities/utility.lua:1749`
+- [`Utilities/utility.lua:1749`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1749)

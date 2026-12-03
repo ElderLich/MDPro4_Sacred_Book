@@ -20,4 +20,4 @@ Arcana Force condition helper that checks whether the handler has a stored Arcan
 
 ## Source
 
-- `Utilities/utility.lua:304`
+- [`Utilities/utility.lua:304`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L304)

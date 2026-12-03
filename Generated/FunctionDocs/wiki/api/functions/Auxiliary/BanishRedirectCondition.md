@@ -16,4 +16,4 @@ Default condition for banish-redirect effects; returns true while the handler is
 
 ## Source
 
-- `Utilities/utility.lua:1951`
+- [`Utilities/utility.lua:1951`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1951)

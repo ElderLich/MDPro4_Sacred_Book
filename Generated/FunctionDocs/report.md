@@ -1,6 +1,6 @@
 # Function Docs Refresh Report
 
-Generated: 2026-12-03T19:14:35+00:00
+Generated: 2026-12-03T19:52:15+00:00
 
 ## Outputs
 
@@ -22,19 +22,19 @@ Generated: 2026-12-03T19:14:35+00:00
 
 ## Function Sources
 
-- Generated functions: 1014
+- Generated functions: 1016
 - Core-bound functions: 616
-- Lua helper functions: 386
+- Lua helper functions: 388
 - Stub-only functions: 12
-- Core-bound functions without stub docs: 0
-- Existing DataEditorX `_functions.txt`: 1014
-- Existing DataEditorX `_function_english.txt`: 1014
+- Native bindings without a declaration in `Define/def.lua`: 8
+- Existing DataEditorX `_functions.txt`: 1016
+- Existing DataEditorX `_function_english.txt`: 1016
 - Added versus DataEditorX `_functions.txt`: 0
 - Dropped versus DataEditorX `_functions.txt`: 0
 
 ## Namespaces
 
-- `Auxiliary`: 373
+- `Auxiliary`: 375
 - `Card`: 292
 - `Debug`: 11
 - `Duel`: 229
@@ -45,13 +45,21 @@ Generated: 2026-12-03T19:14:35+00:00
 
 ## English Coverage
 
+- `source_alias`: 2
 - `translated_exact`: 1014
 
 ## Core Binding Gaps
 
-Core-bound functions that were not documented by `Define/def.lua`:
+These native functions have no declaration in `Define/def.lua`. Their generated pages can still carry reviewed signatures and explanations from Sacred Book.
 
-- None
+- `Card.GetPreviousCardTypeOnField`
+- `Card.IsPreviousCardTypeOnField`
+- `Group.__add`
+- `Group.__band`
+- `Group.__bor`
+- `Group.__bxor`
+- `Group.__len`
+- `Group.__sub`
 
 Documented stubs that do not appear in this core binding scan:
 
@@ -70,35 +78,36 @@ Documented stubs that do not appear in this core binding scan:
 
 ## Return Signature Audit
 
-Lua helper docs that still render as `void` while their source body contains a `return`:
+The audit lists helpers documented as `void` when the helper itself returns a value. Returns inside callbacks belong to those callbacks.
 
-- Count: 1
+- Count: 0
 
-- `Auxiliary.AddFusionProcMix`
+- None
 
 ## Compatibility Findings
 
 - DataEditorX currently consumes `_functions.txt` through `CodeConfig.AddFunction()`, so the generated bullet text keeps that format.
-- The structured JSON is the better source for a future wiki or richer editor integration.
+- The VitePress reference uses the generated function and constant data. The site generator adds card-script usage and links to the authored lessons.
 - Reviewed function summaries, signatures, parameters, and returns are loaded from `Tools/FunctionDocs/function_doc_overrides.json` instead of being embedded in the generator.
 - DataEditorX `MySyntaxHighlighter.cs` receives function names from `CodeConfig.LongTooltipDic`, so highlighting follows the generated `_functions` or `_function_english` file after tooltips are loaded.
-- The old hardcoded highlighter lists remain only as a startup fallback and should eventually be removed once generated function data is loaded before the first highlight pass.
 
 ## Constant Findings
+
+Effect Creator counts describe the shipped `effect_creator_settings.txt` catalog.
 
 - DataEditorX constants: 867
 - Local utility constants: 867
 - Missing in DataEditorX: 0
 - Changed values: 0
 - Removed from local: 0
-- Effect creator active `EFFECT_*` names: 293
+- Effect creator active `EFFECT_*` names: 295
 - Effect creator commented `EFFECT_*` names: 6
-- Effect creator effect-code names: 260
+- Effect creator effect-code names: 262
 - Effect creator property names: 33
 - Local `EFFECT_*` constants: 326
 - Local effect-code constants: 267
 - Local effect-property constants: 40
-- `effect_creator_settings.txt` missing effect-code constants: 2
+- `effect_creator_settings.txt` missing effect-code constants: 0
 - `effect_creator_settings.txt` missing effect-property constants: 0
 - Reserved/internal effect-code constants intentionally ignored: 5
 - Internal property constants intentionally ignored: 7
@@ -131,9 +140,8 @@ Examples changed constant values:
 ## Dropped DataEditorX Function Examples
 
 
-## Recommended Next Steps
+## Updating the reference and editor
 
-1. Review the generated compatibility text files and copy them into DataEditorX only after spot-checking tooltips.
-2. Finish DataEditorX autocomplete/highlighting cleanup by removing the startup fallback lists once generated Lua data is loaded before the first highlight pass.
-3. Translate missing English entries from the JSON source instead of editing `_function_english.txt` by hand.
-4. Use the generated markdown tree as the seed for the VitePress API reference while keeping this project's core-specific API separate.
+The [paired update workflow](../../AGENTS.md) lists the commands for refreshing source pins, generating the public site, synchronizing all six DataEditorX exports and checking them with `--check`.
+
+Correct Standard function contracts in `Tools/FunctionDocs/function_doc_overrides.json`. Rush contracts and module summaries live in `Tools/FunctionDocs/rush_doc_overrides.json` and `Tools/FunctionDocs/rush_summaries/`. Regenerate the reference again after editor sync so this comparison reflects the promoted data.

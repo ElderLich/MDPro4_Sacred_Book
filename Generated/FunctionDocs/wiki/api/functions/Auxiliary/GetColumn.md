@@ -22,4 +22,4 @@ The local helper maps ordinary Monster Zones and Spell & Trap Zones to columns 0
 
 ## Source
 
-- `Utilities/utility.lua:705`
+- [`Utilities/utility.lua:705`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L705)

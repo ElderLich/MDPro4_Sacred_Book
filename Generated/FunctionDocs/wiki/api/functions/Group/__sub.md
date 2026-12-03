@@ -21,4 +21,4 @@ Returns a new Group containing cards from the left operand that are not in the r
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:942`
+- [`libgroup.cpp:942`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L942)

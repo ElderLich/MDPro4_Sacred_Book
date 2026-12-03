@@ -23,4 +23,4 @@ fun1 is the repeated material requirement used minc to maxc times; additional ar
 
 ## Source
 
-- `Utilities/procedure.lua:986`
+- [`Utilities/procedure.lua:986`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L986)

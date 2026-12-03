@@ -20,4 +20,4 @@ Returns whether c is a Special Summon procedure monster, used by Phantasm Specia
 
 ## Source
 
-- `Utilities/utility.lua:2049`
+- [`Utilities/utility.lua:2049`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2049)

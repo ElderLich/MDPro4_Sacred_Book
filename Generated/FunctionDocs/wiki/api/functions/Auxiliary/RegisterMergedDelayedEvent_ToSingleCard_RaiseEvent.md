@@ -23,4 +23,4 @@ Global Chain End helper for single-card merged delayed events. It raises each pe
 
 ## Source
 
-- `Utilities/utility.lua:1786`
+- [`Utilities/utility.lua:1786`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1786)

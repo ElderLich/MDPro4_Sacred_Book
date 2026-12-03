@@ -18,4 +18,4 @@ Shared extra destroy operation for the Labrynth field effect. After a non-hand-a
 
 ## Source
 
-- `Utilities/utility.lua:1099`
+- [`Utilities/utility.lua:1099`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1099)

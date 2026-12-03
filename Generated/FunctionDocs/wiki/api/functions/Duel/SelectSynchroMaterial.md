@@ -28,4 +28,5 @@ f1 filters the Tuner material, f2 filters non-Tuner materials, min and max restr
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4997`
+- [`libduel.cpp:4997`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4997)
+- [`Define/def.lua:2961`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L2961)

@@ -19,4 +19,4 @@ The shared operation records the coin result as FLAG_ID_ARCANA_COIN; Reversal of
 
 ## Source
 
-- `Utilities/utility.lua:266`
+- [`Utilities/utility.lua:266`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L266)

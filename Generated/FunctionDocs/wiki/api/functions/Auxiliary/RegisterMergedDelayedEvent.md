@@ -19,4 +19,4 @@ Registers global listeners that merge multiple occurrences of event into one EVE
 
 ## Source
 
-- `Utilities/utility.lua:1650`
+- [`Utilities/utility.lua:1650`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1650)

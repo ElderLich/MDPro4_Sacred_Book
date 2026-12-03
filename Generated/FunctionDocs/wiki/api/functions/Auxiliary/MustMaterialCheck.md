@@ -23,4 +23,4 @@ When v is nil, the helper succeeds only if Duel.GetMustMaterial(tp, code) is emp
 
 ## Source
 
-- `Utilities/procedure.lua:2269`
+- [`Utilities/procedure.lua:2269`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2269)

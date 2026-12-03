@@ -30,4 +30,4 @@ Checks whether a mixed-repeat Fusion Material selection can be completed from th
 
 ## Source
 
-- `Utilities/procedure.lua:1151`
+- [`Utilities/procedure.lua:1151`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1151)

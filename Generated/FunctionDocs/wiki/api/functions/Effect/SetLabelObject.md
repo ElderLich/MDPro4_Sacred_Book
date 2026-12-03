@@ -17,4 +17,5 @@ Stores a Card, Group, Effect, or nil as e's label object.
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:625`
+- [`libeffect.cpp:625`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L625)
+- [`Define/def.lua:3627`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3627)

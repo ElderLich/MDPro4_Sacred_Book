@@ -16,4 +16,4 @@ Returns a wrapper filter that requires f(target, ...) and also rejects cards cur
 
 ## Source
 
-- `Utilities/utility.lua:923`
+- [`Utilities/utility.lua:923`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L923)

@@ -12,4 +12,4 @@ Empty helper function that intentionally does nothing.
 
 ## Source
 
-- `Utilities/utility.lua:89`
+- [`Utilities/utility.lua:89`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L89)

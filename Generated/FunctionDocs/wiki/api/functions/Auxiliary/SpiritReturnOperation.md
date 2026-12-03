@@ -23,4 +23,4 @@ Operation for the shared Spirit Monster End Phase return effect. If the handler 
 
 ## Source
 
-- `Utilities/utility.lua:216`
+- [`Utilities/utility.lua:216`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L216)

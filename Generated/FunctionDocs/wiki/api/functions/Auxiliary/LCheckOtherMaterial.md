@@ -23,4 +23,4 @@ Checks whether c is compatible with the other selected Link Materials through EF
 
 ## Source
 
-- `Utilities/procedure.lua:2164`
+- [`Utilities/procedure.lua:2164`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2164)

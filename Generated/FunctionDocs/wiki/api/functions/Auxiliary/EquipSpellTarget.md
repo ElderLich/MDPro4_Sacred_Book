@@ -34,4 +34,4 @@ The generated target callback calls `Duel.SelectTarget` and announces `CATEGORY_
 
 ## Source
 
-- `Utilities/utility.lua:1914`
+- [`Utilities/utility.lua:1914`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1914)

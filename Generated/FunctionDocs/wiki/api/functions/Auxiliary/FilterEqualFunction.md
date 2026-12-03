@@ -22,4 +22,4 @@ Returns a card filter that calls f on the card and extra arguments, then checks 
 
 ## Source
 
-- `Utilities/utility.lua:460`
+- [`Utilities/utility.lua:460`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L460)

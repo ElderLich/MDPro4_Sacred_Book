@@ -18,4 +18,4 @@ The helper adds equipped-card destruction substitution, an EFFECT_UNION_LIMIT us
 
 ## Source
 
-- `Utilities/utility.lua:348`
+- [`Utilities/utility.lua:348`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L348)

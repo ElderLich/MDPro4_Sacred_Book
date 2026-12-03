@@ -25,4 +25,4 @@ Returns the condition function for mixed Fusion Material procedures with a repea
 
 ## Source
 
-- `Utilities/procedure.lua:1031`
+- [`Utilities/procedure.lua:1031`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1031)

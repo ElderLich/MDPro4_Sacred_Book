@@ -16,4 +16,4 @@ Returns true if every card in g has a different card code.
 
 ## Source
 
-- `Utilities/utility.lua:1129`
+- [`Utilities/utility.lua:1129`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1129)

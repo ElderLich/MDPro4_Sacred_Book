@@ -26,4 +26,4 @@ Checks whether c can be paired with another valid Shaddoll Fusion Material from 
 
 ## Source
 
-- `Utilities/procedure.lua:1358`
+- [`Utilities/procedure.lua:1358`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1358)

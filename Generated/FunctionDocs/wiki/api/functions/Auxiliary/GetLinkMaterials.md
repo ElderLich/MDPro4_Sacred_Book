@@ -23,4 +23,4 @@ Returns the available Link Materials for tp, including regular Monster Zone mate
 
 ## Source
 
-- `Utilities/procedure.lua:2158`
+- [`Utilities/procedure.lua:2158`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2158)

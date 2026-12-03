@@ -25,4 +25,4 @@ Checks whether c has a valid EFFECT_DOUBLE_XMATERIAL effect for xyzc, optionally
 
 ## Source
 
-- `Utilities/procedure.lua:527`
+- [`Utilities/procedure.lua:527`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L527)

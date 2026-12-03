@@ -22,4 +22,4 @@ The Lua helper returns true for a listed code and nil otherwise, so it is normal
 
 ## Source
 
-- `Utilities/utility.lua:547`
+- [`Utilities/utility.lua:547`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L547)

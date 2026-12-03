@@ -20,4 +20,4 @@ Returns the target function for configurable Fusion Summon effects. It checks av
 
 ## Source
 
-- `Utilities/procedure.lua:1494`
+- [`Utilities/procedure.lua:1494`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1494)

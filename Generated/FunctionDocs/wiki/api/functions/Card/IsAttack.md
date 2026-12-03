@@ -24,4 +24,5 @@ Nil atk arguments are skipped. Non-monsters that are not treated as monsters ret
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3548`
+- [`libcard.cpp:3548`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3548)
+- [`Define/def.lua:719`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L719)

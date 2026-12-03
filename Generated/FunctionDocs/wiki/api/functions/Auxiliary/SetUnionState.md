@@ -17,4 +17,4 @@ If c has an EFFECT_UNION_LIMIT effect, this registers the matching EFFECT_EQUIP_
 
 ## Source
 
-- `Utilities/utility.lua:312`
+- [`Utilities/utility.lua:312`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L312)

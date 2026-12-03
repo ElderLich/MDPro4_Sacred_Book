@@ -20,4 +20,4 @@ Cost filter for the shared Ursarctic Special Summon effect. It accepts Level 7 o
 
 ## Source
 
-- `Utilities/utility.lua:958`
+- [`Utilities/utility.lua:958`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L958)

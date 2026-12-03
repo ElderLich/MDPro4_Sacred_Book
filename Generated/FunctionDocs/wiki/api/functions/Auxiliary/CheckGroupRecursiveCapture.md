@@ -22,4 +22,4 @@ Internal recursive helper for Group.SelectSubGroup. It searches like Auxiliary.C
 
 ## Source
 
-- `Utilities/utility.lua:1210`
+- [`Utilities/utility.lua:1210`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1210)

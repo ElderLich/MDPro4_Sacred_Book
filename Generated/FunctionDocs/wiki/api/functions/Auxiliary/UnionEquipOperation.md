@@ -20,4 +20,4 @@ Returns the operation function for the shared modern Union equip effect. It equi
 
 ## Source
 
-- `Utilities/utility.lua:408`
+- [`Utilities/utility.lua:408`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L408)

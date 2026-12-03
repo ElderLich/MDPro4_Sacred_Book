@@ -25,4 +25,4 @@ Pendulum Summon candidate filter. It checks location, Level or pendulum_level, s
 
 ## Source
 
-- `Utilities/procedure.lua:1986`
+- [`Utilities/procedure.lua:1986`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1986)

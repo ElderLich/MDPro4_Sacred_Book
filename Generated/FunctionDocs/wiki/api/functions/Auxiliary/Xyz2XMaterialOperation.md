@@ -20,4 +20,4 @@ Consumes the count limits for selected EFFECT_DOUBLE_XMATERIAL cards needed for 
 
 ## Source
 
-- `Utilities/procedure.lua:670`
+- [`Utilities/procedure.lua:670`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L670)

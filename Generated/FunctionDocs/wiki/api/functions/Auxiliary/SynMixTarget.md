@@ -26,4 +26,4 @@ Returns the target function for mixed Synchro Summon procedures; it guides mater
 
 ## Source
 
-- `Utilities/procedure.lua:224`
+- [`Utilities/procedure.lua:224`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L224)

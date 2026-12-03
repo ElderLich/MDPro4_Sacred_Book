@@ -46,4 +46,5 @@ If the count is omitted or 0, MDPro4 stores 1. If a phase reset does not specify
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libeffect.cpp:621`
+- [`libeffect.cpp:621`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libeffect.cpp#L621)
+- [`Define/def.lua:3606`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3606)

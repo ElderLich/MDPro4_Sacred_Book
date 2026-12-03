@@ -23,4 +23,5 @@ Use bit helpers such as bit.extract or bit.band when checking whether a specific
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3475`
+- [`libcard.cpp:3475`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3475)
+- [`Define/def.lua:288`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L288)

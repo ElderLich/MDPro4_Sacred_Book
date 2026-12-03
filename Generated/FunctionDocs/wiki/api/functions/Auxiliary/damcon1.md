@@ -28,4 +28,4 @@ It checks the operation info for damage to tp, or recovery to tp that is reverse
 
 ## Source
 
-- `Utilities/utility.lua:882`
+- [`Utilities/utility.lua:882`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L882)

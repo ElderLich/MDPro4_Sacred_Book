@@ -22,4 +22,4 @@ Level-free Xyz Material filter; c must be face-up if on the field, usable as Xyz
 
 ## Source
 
-- `Utilities/procedure.lua:709`
+- [`Utilities/procedure.lua:709`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L709)

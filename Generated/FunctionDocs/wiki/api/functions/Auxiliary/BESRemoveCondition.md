@@ -23,4 +23,4 @@ Condition for the shared B.E.S. maintenance effect after battle; returns true if
 
 ## Source
 
-- `Utilities/utility.lua:1808`
+- [`Utilities/utility.lua:1808`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1808)

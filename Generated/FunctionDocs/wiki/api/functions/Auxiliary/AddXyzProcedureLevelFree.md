@@ -25,4 +25,4 @@ The local helper still checks Card.IsCanBeXyzMaterial, zone availability, and EF
 
 ## Source
 
-- `Utilities/procedure.lua:695`
+- [`Utilities/procedure.lua:695`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L695)

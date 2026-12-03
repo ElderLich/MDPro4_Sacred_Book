@@ -23,4 +23,4 @@ Special Summon condition helper that returns true when summon type st contains S
 
 ## Source
 
-- `Utilities/procedure.lua:2342`
+- [`Utilities/procedure.lua:2342`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2342)

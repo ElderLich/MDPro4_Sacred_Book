@@ -24,4 +24,4 @@ Declares that the shared Arcana Force effect will perform one coin toss for tp.
 
 ## Source
 
-- `Utilities/utility.lua:281`
+- [`Utilities/utility.lua:281`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L281)

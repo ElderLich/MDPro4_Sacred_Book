@@ -24,4 +24,4 @@ It tosses a coin, or lets the player choose the result while affected by the rel
 
 ## Source
 
-- `Utilities/utility.lua:285`
+- [`Utilities/utility.lua:285`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L285)

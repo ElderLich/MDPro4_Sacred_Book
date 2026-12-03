@@ -23,4 +23,4 @@ Special Summon restriction value for Masked HERO/Mask Change effects; allows the
 
 ## Source
 
-- `Utilities/procedure.lua:2370`
+- [`Utilities/procedure.lua:2370`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2370)

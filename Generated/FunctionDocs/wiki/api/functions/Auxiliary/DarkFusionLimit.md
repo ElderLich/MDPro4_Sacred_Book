@@ -23,4 +23,4 @@ Special Summon restriction value for Evil HERO/Dark Fusion effects; allows Dark 
 
 ## Source
 
-- `Utilities/procedure.lua:2374`
+- [`Utilities/procedure.lua:2374`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2374)

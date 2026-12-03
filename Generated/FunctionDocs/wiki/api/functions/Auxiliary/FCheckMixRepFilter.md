@@ -30,4 +30,4 @@ Recursive helper for Auxiliary.FCheckMixRep. It temporarily assigns c to one rem
 
 ## Source
 
-- `Utilities/procedure.lua:1092`
+- [`Utilities/procedure.lua:1092`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1092)

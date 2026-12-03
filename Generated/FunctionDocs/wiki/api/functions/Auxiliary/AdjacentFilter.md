@@ -22,4 +22,4 @@ Returns whether c's global field coordinate is directly adjacent to (i, j), shar
 
 ## Source
 
-- `Utilities/utility.lua:684`
+- [`Utilities/utility.lua:684`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L684)

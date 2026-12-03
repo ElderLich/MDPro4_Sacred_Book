@@ -32,4 +32,4 @@ Third fixed-material candidate filter for mixed Synchro procedures, or the trans
 
 ## Source
 
-- `Utilities/procedure.lua:331`
+- [`Utilities/procedure.lua:331`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L331)

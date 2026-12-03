@@ -22,4 +22,4 @@ Value helper for indestructibility against opponent's effects; it returns true w
 
 ## Source
 
-- `Utilities/utility.lua:831`
+- [`Utilities/utility.lua:831`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L831)

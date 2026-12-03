@@ -27,4 +27,4 @@ Battle-destroying condition helper for a handler whose battle target is a monste
 
 ## Source
 
-- `Utilities/utility.lua:777`
+- [`Utilities/utility.lua:777`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L777)

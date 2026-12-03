@@ -18,4 +18,4 @@ Material check for Miracle Synchro Fusion.
 
 ## Source
 
-- `Define/def.lua:71`
+- [`Define/def.lua:71`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L71)

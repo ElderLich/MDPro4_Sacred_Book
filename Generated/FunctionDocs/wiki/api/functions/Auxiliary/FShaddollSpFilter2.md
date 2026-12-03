@@ -25,4 +25,4 @@ Checks whether c and mc form the required Shaddoll Fusion Material pair while re
 
 ## Source
 
-- `Utilities/procedure.lua:1362`
+- [`Utilities/procedure.lua:1362`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1362)

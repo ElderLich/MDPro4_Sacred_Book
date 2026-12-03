@@ -26,4 +26,4 @@ Returns the condition function for standard Xyz Summon procedures, including opt
 
 ## Source
 
-- `Utilities/procedure.lua:494`
+- [`Utilities/procedure.lua:494`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L494)

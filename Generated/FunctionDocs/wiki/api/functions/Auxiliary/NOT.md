@@ -20,4 +20,4 @@ Returns a predicate that negates f's result.
 
 ## Source
 
-- `Utilities/utility.lua:119`
+- [`Utilities/utility.lua:119`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L119)

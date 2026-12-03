@@ -16,4 +16,4 @@ Default operation for sending Fusion Materials to the Graveyard with Fusion reas
 
 ## Source
 
-- `Utilities/procedure.lua:1435`
+- [`Utilities/procedure.lua:1435`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1435)

@@ -16,4 +16,4 @@ Returns true if every card in g has a different Rank.
 
 ## Source
 
-- `Utilities/utility.lua:1137`
+- [`Utilities/utility.lua:1137`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1137)

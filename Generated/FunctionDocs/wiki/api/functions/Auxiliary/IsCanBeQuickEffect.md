@@ -22,4 +22,4 @@ Checks whether player tp is affected by code, code has a registered quick-effect
 
 ## Source
 
-- `Utilities/utility.lua:1993`
+- [`Utilities/utility.lua:1993`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1993)

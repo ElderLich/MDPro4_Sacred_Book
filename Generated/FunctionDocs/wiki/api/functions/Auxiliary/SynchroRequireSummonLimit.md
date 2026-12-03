@@ -26,4 +26,4 @@ Target callback for EFFECT_CANNOT_SPECIAL_SUMMON. It blocks a summon from the Ex
 
 ## Source
 
-- `Utilities/procedure.lua:2318`
+- [`Utilities/procedure.lua:2318`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2318)

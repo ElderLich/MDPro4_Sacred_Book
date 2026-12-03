@@ -21,4 +21,4 @@ Ordinary materials and Link-1 monsters count as 1. A Link Monster with Link Rati
 
 ## Source
 
-- `Utilities/procedure.lua:2153`
+- [`Utilities/procedure.lua:2153`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2153)

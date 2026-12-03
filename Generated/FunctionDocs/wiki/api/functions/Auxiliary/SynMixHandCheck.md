@@ -22,4 +22,4 @@ Checks whether selected hand Synchro Materials are allowed by a material that gr
 
 ## Source
 
-- `Utilities/procedure.lua:393`
+- [`Utilities/procedure.lua:393`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L393)

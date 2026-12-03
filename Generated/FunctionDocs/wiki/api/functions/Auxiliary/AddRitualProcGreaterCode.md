@@ -28,4 +28,4 @@ The helper also adds code1 to c's code/material list and returns the created pro
 
 ## Source
 
-- `Utilities/procedure.lua:1904`
+- [`Utilities/procedure.lua:1904`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1904)

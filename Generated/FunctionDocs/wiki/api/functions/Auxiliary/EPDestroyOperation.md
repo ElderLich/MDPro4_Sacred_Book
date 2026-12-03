@@ -23,4 +23,4 @@ Operation for delayed End Phase destruction effects. It destroys the Card or Gro
 
 ## Source
 
-- `Utilities/utility.lua:1829`
+- [`Utilities/utility.lua:1829`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1829)

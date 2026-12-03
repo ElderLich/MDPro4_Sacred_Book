@@ -20,4 +20,4 @@ Registers a fixed-count Fusion Material procedure requiring cc monsters with car
 
 ## Source
 
-- `Utilities/procedure.lua:1234`
+- [`Utilities/procedure.lua:1234`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1234)

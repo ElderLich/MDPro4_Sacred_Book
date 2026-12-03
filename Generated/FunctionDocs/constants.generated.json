@@ -1,10 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03T19:14:31+00:00",
+    "generated_at": "2026-12-03T19:52:12+00:00",
     "workspace": "D:\\Programs\\GitHub\\MDPro4_Sacred_Book",
     "dataeditorx_data": "D:\\Programs\\GitHub\\DataEditorX\\DataEditorX\\data",
     "mdpro4_locales": "D:\\Programs\\GitHub\\MDPro4_Data\\Data\\locales",
     "ygopro_core": "D:\\Programs\\GitHub\\ygopro-core",
+    "ygopro_core_commit": "5b97f8c4fb567c4e71716f5e11ba0e2a172b1981",
     "source_files": [
       "D:\\Programs\\GitHub\\ygopro-core\\libcard.cpp",
       "D:\\Programs\\GitHub\\ygopro-core\\libduel.cpp",

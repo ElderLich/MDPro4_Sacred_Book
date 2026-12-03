@@ -23,4 +23,4 @@ Checks whether g can supply one card for each filter in checks. If f is omitted,
 
 ## Source
 
-- `Utilities/utility.lua:1341`
+- [`Utilities/utility.lua:1341`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1341)

@@ -17,4 +17,4 @@ Registers one or more card codes as codes listed by c, so later checks such as A
 
 ## Source
 
-- `Utilities/utility.lua:533`
+- [`Utilities/utility.lua:533`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L533)

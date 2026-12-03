@@ -23,4 +23,4 @@ Use exclude_modern_count when a replacement-style effect will remove an already 
 
 ## Source
 
-- `Utilities/utility.lua:335`
+- [`Utilities/utility.lua:335`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L335)

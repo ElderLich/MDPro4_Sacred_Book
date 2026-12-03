@@ -16,4 +16,4 @@ Clears the stored responsible effect from the tracking effect and resets this te
 
 ## Source
 
-- `Utilities/utility.lua:1592`
+- [`Utilities/utility.lua:1592`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1592)

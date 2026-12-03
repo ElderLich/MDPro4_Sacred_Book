@@ -21,4 +21,4 @@ The Lua expression returns a truthy Card on success, false when the status effec
 
 ## Source
 
-- `Utilities/utility.lua:307`
+- [`Utilities/utility.lua:307`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L307)

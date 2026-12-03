@@ -20,4 +20,4 @@ Returns the local column for a Spell & Trap Zone sequence from the controller's 
 
 ## Source
 
-- `Utilities/utility.lua:725`
+- [`Utilities/utility.lua:725`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L725)

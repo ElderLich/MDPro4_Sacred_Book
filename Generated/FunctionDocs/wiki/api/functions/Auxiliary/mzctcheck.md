@@ -21,4 +21,4 @@ Returns true if tp would have an open Monster Zone after releasing g.
 
 ## Source
 
-- `Utilities/utility.lua:1166`
+- [`Utilities/utility.lua:1166`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1166)

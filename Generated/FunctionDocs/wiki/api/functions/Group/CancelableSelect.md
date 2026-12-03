@@ -24,4 +24,5 @@ Lets player select min to max cards from g, excluding ex; the selection can be c
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libgroup.cpp:923`
+- [`libgroup.cpp:923`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libgroup.cpp#L923)
+- [`Define/def.lua:3976`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L3976)

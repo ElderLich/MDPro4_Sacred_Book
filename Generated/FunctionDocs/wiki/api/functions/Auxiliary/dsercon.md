@@ -23,4 +23,4 @@ Condition for EVENT_DAMAGE_STEP_END effects; true if the handler is still relate
 
 ## Source
 
-- `Utilities/utility.lua:789`
+- [`Utilities/utility.lua:789`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L789)

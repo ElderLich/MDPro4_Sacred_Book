@@ -23,4 +23,4 @@ For each card in eg whose original code equals e's label, registers a same-code 
 
 ## Source
 
-- `Utilities/utility.lua:851`
+- [`Utilities/utility.lua:851`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L851)

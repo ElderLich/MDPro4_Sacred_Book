@@ -25,4 +25,4 @@ Lets tp select one card for each filter in checks, optionally cancelable. If f i
 
 ## Source
 
-- `Utilities/utility.lua:1356`
+- [`Utilities/utility.lua:1356`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1356)

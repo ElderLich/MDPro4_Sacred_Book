@@ -22,4 +22,4 @@ Use this when SetTarget or similar APIs expect a function with parameters (effec
 
 ## Source
 
-- `Utilities/utility.lua:454`
+- [`Utilities/utility.lua:454`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L454)

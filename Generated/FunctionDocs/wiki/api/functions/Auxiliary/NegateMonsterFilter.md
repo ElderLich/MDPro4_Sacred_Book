@@ -20,4 +20,4 @@ Filter for effects that negate a face-up monster, such as Infinite Impermanence:
 
 ## Source
 
-- `Utilities/utility.lua:747`
+- [`Utilities/utility.lua:747`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L747)

@@ -26,4 +26,4 @@ Returns the target function for Level-free Xyz Summon procedures; it chooses bet
 
 ## Source
 
-- `Utilities/procedure.lua:756`
+- [`Utilities/procedure.lua:756`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L756)

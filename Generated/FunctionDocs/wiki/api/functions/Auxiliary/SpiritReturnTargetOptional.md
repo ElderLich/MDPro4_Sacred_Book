@@ -28,4 +28,4 @@ Target function for the optional Spirit Monster End Phase return effect. During 
 
 ## Source
 
-- `Utilities/utility.lua:212`
+- [`Utilities/utility.lua:212`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L212)

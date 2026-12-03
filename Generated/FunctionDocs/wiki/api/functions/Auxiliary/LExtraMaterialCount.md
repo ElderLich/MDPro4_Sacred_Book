@@ -18,4 +18,4 @@ Consumes count limits for selected Link Materials that were used through valid E
 
 ## Source
 
-- `Utilities/procedure.lua:2186`
+- [`Utilities/procedure.lua:2186`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2186)

@@ -18,4 +18,4 @@ Extra arguments are captured now and passed to f after the Card argument.
 
 ## Source
 
-- `Utilities/procedure.lua:48`
+- [`Utilities/procedure.lua:48`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L48)

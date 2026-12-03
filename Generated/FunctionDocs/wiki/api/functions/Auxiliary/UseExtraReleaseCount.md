@@ -17,4 +17,4 @@ Consumes count limits for opponent's cards in g that were released through EFFEC
 
 ## Source
 
-- `Utilities/utility.lua:1511`
+- [`Utilities/utility.lua:1511`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1511)

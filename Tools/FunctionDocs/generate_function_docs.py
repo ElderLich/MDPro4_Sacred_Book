@@ -6,9 +6,10 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 import sys
 from collections import Counter, OrderedDict
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Iterable
@@ -17,6 +18,8 @@ from typing import Iterable
 DEFAULT_DATAEDITORX_DATA = Path(r"D:\Programs\GitHub\DataEditorX\DataEditorX\data")
 DEFAULT_MDPRO4_LOCALES = Path(r"D:\Programs\GitHub\MDPro4_Data\Data\locales")
 DEFAULT_YGOPRO_CORE = Path(r"D:\Programs\GitHub\ygopro-core")
+BOOK_BLOB_URL = "https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main"
+CORE_URL = "https://github.com/Fluorohydride/ygopro-core"
 
 FUNCTION_RE = re.compile(
     r"^\s*function\s+([A-Za-z_]\w*(?:[.:][A-Za-z_]\w*)?)\s*\(([^)]*)\)"
@@ -24,10 +27,11 @@ FUNCTION_RE = re.compile(
 ASSIGNED_FUNCTION_RE = re.compile(
     r"^\s*([A-Za-z_]\w*(?:[.:][A-Za-z_]\w*)?)\s*=\s*function\s*\(([^)]*)\)"
 )
-LUA_FUNCTION_START_RE = re.compile(
-    r"^\s*(?:local\s+)?function\s+[A-Za-z_]\w*(?:[.:][A-Za-z_]\w*)?\s*\("
-    r"|^\s*[A-Za-z_]\w*(?:[.:][A-Za-z_]\w*)?\s*=\s*function\s*\("
-)
+HELPER_ALIAS_RE = re.compile(r"^(Auxiliary\.\w+)\s*=\s*(Auxiliary\.\w+)\s*(?:--.*)?$")
+LUA_AUDIT_TOKEN = re.compile(
+    r"--\[(?P<comment>=*)\[.*?(?:\](?P=comment)\]|\Z)|--[^\n]*"
+    r"|\[(?P<string>=*)\[.*?(?:\](?P=string)\]|\Z)"
+    r"|\"(?:\\.|[^\"\\])*\"|'(?:\\.|[^'\\])*'|[A-Za-z_]\w*|\S", re.DOTALL)
 BULLET_RE = re.compile(r"^.(?:[^\s]+\s+)*([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)?)\s*\(")
 SETCODE_METHOD_RE = re.compile(r":\s*SetCode\s*\(\s*([^\r\n)]*)")
 SETCODE_STATIC_RE = re.compile(
@@ -132,6 +136,35 @@ def display_path(path: Path, workspace: Path) -> str:
         return str(path.resolve().relative_to(workspace.resolve())).replace("\\", "/")
     except ValueError:
         return str(path)
+
+
+def markdown_source(source: SourceRef, core_commit: str | None = None) -> str:
+    path = source.path.replace("\\", "/")
+    if source.origin == "core":
+        path = path.rsplit("/", 1)[-1]
+        if not core_commit:
+            return f"`{path}:{source.line}`"
+        base = f"{CORE_URL}/blob/{core_commit}"
+    else:
+        base = BOOK_BLOB_URL
+    return f"[`{path}:{source.line}`]({base}/{path}#L{source.line})"
+
+
+def core_source_commit(core_root: Path) -> str | None:
+    if not (core_root / ".git").exists():
+        return None
+    root = core_root.resolve()
+    git = ["git", "--no-optional-locks", "-c", f"safe.directory={root.as_posix()}", "-C", str(root)]
+    try:
+        binding_files = [f"lib{key}.cpp" for key in LIB_NAMESPACE]
+        status = subprocess.run([*git, "status", "--porcelain", "--untracked-files=all", "--", *binding_files],
+                                capture_output=True, check=True)
+        if status.stdout:
+            return None
+        sha = subprocess.run([*git, "rev-parse", "--verify", "HEAD"], capture_output=True, text=True, check=True)
+        return sha.stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
 
 
 def split_args(raw: str) -> list[str]:
@@ -405,19 +438,28 @@ def parse_core_bindings(core_root: Path, workspace: Path) -> OrderedDict[str, Fu
     return docs
 
 
-def load_all_function_docs(workspace: Path, core_root: Path) -> OrderedDict[str, FunctionDoc]:
+def load_all_function_docs(
+    workspace: Path, core_root: Path, core_metadata: dict[str, str | None] | None = None,
+) -> OrderedDict[str, FunctionDoc]:
     sources = [
         ("def", workspace / "Define" / "def.lua"),
         ("utility", workspace / "Utilities" / "utility.lua"),
         ("procedure", workspace / "Utilities" / "procedure.lua"),
     ]
     all_docs: OrderedDict[str, FunctionDoc] = parse_core_bindings(core_root, workspace)
-    if not all_docs:
+    commit = None
+    if all_docs:
+        commit = core_source_commit(core_root)
+    else:
         # CI does not check out the external core. Keep its versioned bindings,
         # including new APIs not yet present in the upstream EmmyLua stubs.
         cache = workspace / "Generated" / "FunctionDocs" / "api_functions.generated.json"
         if cache.exists():
-            for entry in json.loads(read_text(cache)).get("functions", []):
+            cached = json.loads(read_text(cache))
+            cached_commit = cached.get("metadata", {}).get("ygopro_core_commit")
+            if isinstance(cached_commit, str) and re.fullmatch(r"[a-f0-9]{40}", cached_commit):
+                commit = cached_commit
+            for entry in cached.get("functions", []):
                 if not entry.get("core_binding"):
                     continue
                 raw = dict(entry)
@@ -425,6 +467,8 @@ def load_all_function_docs(workspace: Path, core_root: Path) -> OrderedDict[str,
                 raw["returns"] = [ReturnDoc(**ret) for ret in raw["returns"]]
                 raw["source_files"] = [SourceRef(**source) for source in raw["source_files"] if source["origin"] == "core"]
                 all_docs[raw["name"]] = FunctionDoc(**raw)
+    if core_metadata is not None:
+        core_metadata["ygopro_core_commit"] = commit
     for origin, path in sources:
         parsed = parse_lua_functions(path, workspace, origin)
         for name, doc in parsed.items():
@@ -434,6 +478,26 @@ def load_all_function_docs(workspace: Path, core_root: Path) -> OrderedDict[str,
                 all_docs[name] = doc
     apply_core_doc_overrides(all_docs)
     apply_function_zh_overrides(all_docs)
+    for origin, path in sources:
+        if origin not in {"utility", "procedure"} or not path.is_file():
+            continue
+        for line, raw in enumerate(read_text(path).splitlines(), start=1):
+            match = HELPER_ALIAS_RE.fullmatch(raw)
+            if not match:
+                continue
+            alias, canonical = match.groups()
+            if canonical not in all_docs:
+                continue
+            target = all_docs[canonical]
+            namespace, short = namespace_for(alias)
+            all_docs[alias] = replace(
+                target, name=alias, namespace=namespace, short_name=short,
+                aliases=[f"aux.{short}"],
+                source_files=[SourceRef(display_path(path, workspace), line, origin), *target.source_files],
+                description_zh=[f"{canonical}的别名。", *target.description_zh],
+                description_en=[f"Alias for {canonical}.", *FUNCTION_EN_OVERRIDES.get(canonical, [])],
+                english_status="source_alias",
+            )
 
     return OrderedDict(
         sorted(
@@ -653,6 +717,8 @@ def attach_english(
     ]
 
     for doc in docs:
+        if doc.english_status == "source_alias":
+            continue
         if doc.name in FUNCTION_EN_OVERRIDES:
             doc.description_en = FUNCTION_EN_OVERRIDES[doc.name]
             doc.english_status = "translated_exact"
@@ -710,6 +776,18 @@ def lua_signature(doc: FunctionDoc) -> str:
     return f"{format_returns(doc.returns)} {doc.name}({params})"
 
 FUNCTION_RELATED_GUIDES = {
+    "Auxiliary.disfilter1": ["Auxiliary.NegateAnyFilter", "Duel.SelectTarget"],
+    "Auxiliary.tdcfop": ["Auxiliary.ContactFusionSendToDeck", "Auxiliary.AddContactFusionProcedure"],
+    "Card.RegisterEffect": ["Effect.CreateEffect", "Effect.Clone", "Effect.GetHandler", "Duel.RegisterEffect"],
+    "Effect.Clone": ["Effect.CreateEffect", "Card.RegisterEffect", "Effect.SetCountLimit"],
+    "Effect.CreateEffect": ["Card.RegisterEffect", "Effect.Clone", "Duel.RegisterEffect"],
+    "Effect.GetHandler": ["Effect.GetOwner", "Card.RegisterEffect"],
+    "Duel.GetLocationCount": ["Duel.GetMZoneCount", "Duel.GetSZoneCount", "Duel.GetLocationCountFromEx"],
+    "Duel.GetMZoneCount": ["Duel.GetLocationCount", "Duel.GetLocationCountFromEx"],
+    "Duel.GetSZoneCount": ["Duel.GetLocationCount", "Duel.CheckLocation"],
+    "Duel.GetLocationCountFromEx": ["Duel.GetMZoneCount", "Card.IsCanBeSpecialSummoned"],
+    "Duel.IsPlayerAffectedByEffect": ["Effect.GetValue", "Duel.RegisterEffect"],
+    "Group.ForEach": ["Auxiliary.Next", "Group.GetFirst", "Group.GetNext"],
     "Auxiliary.AddEquipSpellEffect": ["Auxiliary.EquipSpellTarget", "Auxiliary.EquipSpellOperation", "Duel.Equip", "Card.CheckEquipTarget"],
     "Auxiliary.EquipSpellOperation": ["Auxiliary.AddEquipSpellEffect", "Duel.Equip", "Card.IsRelateToEffect"],
     "Auxiliary.EquipSpellTarget": ["Auxiliary.AddEquipSpellEffect", "Duel.SelectTarget", "Duel.SetOperationInfo"],
@@ -788,6 +866,75 @@ FUNCTION_RELATED_GUIDES = {
 
 
 FUNCTION_DETAIL_GUIDES = {
+    "Duel.GetLocationCount": [
+        "Codebreaker Virus Berserker can summon to linked zones on either field. For each destination player `p`, its operation restricts the query to linked zones and converts the blocked-position mask to candidate destinations:",
+        "",
+        "```lua",
+        "zone[p]=Duel.GetLinkedZone(p)&0xff",
+        "local _,flag_tmp=Duel.GetLocationCount(p,LOCATION_MZONE,tp,LOCATION_REASON_TOFIELD,zone[p])",
+        "flag[p]=(~flag_tmp)&0x7f",
+        "```",
+        "",
+        "The first argument selects the field. The third argument identifies the player placing the monster. The card checks the count and the monster's summon eligibility before offering the choice. A zone-count limit can reduce the count even with an empty slot. [Codebreaker Virus Berserker](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c48736598.lua#L49-L80)",
+    ],
+    "Duel.GetMZoneCount": [
+        "EN Shuffle returns one of your monsters to the Deck before summoning its replacement. Its selection filter checks `c:IsAbleToDeck() and Duel.GetMZoneCount(tp,c)>0`. Treating that specific monster as gone allows a legal choice even on a full field.",
+        "",
+        "During resolution the script checks that the monster actually reached the Deck or Extra Deck, then calls `Duel.GetLocationCount(tp,LOCATION_MZONE)>0` on the real field before summoning. [EN Shuffle](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c10186633.lua#L25-L49)",
+    ],
+    "Duel.GetSZoneCount": [
+        "Parametalfoes Melcaster destroys a face-up card before setting a card from the Deck. Its selection filter tests `Duel.GetSZoneCount(tp,c)>0`. With all five ordinary Spell & Trap Zones occupied, destroying a card in one of those slots can free space. Destroying a monster in a Monster Zone leaves all five occupied. [Parametalfoes Melcaster](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c10024317.lua#L29-L36)",
+    ],
+    "Duel.GetLocationCountFromEx": [
+        "Beta Evolution Pill - Ultranscendance can summon from the Deck or Extra Deck. While choosing the two Tributes, its candidate filter uses the zone query that matches the candidate's origin:",
+        "",
+        "```lua",
+        "if c:IsLocation(LOCATION_DECK) then",
+        "    check=Duel.GetMZoneCount(tp,g)>0",
+        "elseif c:IsLocation(LOCATION_EXTRA) then",
+        "    check=Duel.GetLocationCountFromEx(tp,tp,g,c)>0",
+        "end",
+        "```",
+        "",
+        "`g` contains the proposed Tributes. In the Extra Deck branch, `c` is the candidate monster, so its applicable Extra Deck placement rules enter the calculation. The cost selection still has to satisfy the card's material and summon filters. [Beta Evolution Pill - Ultranscendance](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c23969415.lua#L18-L35)",
+    ],
+    "Effect.CreateEffect": [
+        "Junk Changer's Level modifier is created with `Effect.CreateEffect(c)`, where `c` is Junk Changer. The operation sets its type, code, reset and value, then calls `tc:RegisterEffect(e1)` on the selected monster. This gives the modifier Junk Changer as its owner and the monster whose Level changes as its handler. [Junk Changer's operation](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c1006081.lua#L34-L50)",
+    ],
+    "Card.RegisterEffect": [
+        "Choose the receiver based on which card should carry the effect. Junk Changer uses `c:RegisterEffect(e1)` for its own Summon trigger. In that trigger's operation, it creates a fresh Level modifier and calls `tc:RegisterEffect(e1)` on the targeted monster. Later checks on that modifier's handler refer to `tc`. [Junk Changer](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c1006081.lua)",
+    ],
+    "Effect.Clone": [
+        "Junk Changer uses the same target and operation for its Normal and Special Summon triggers. Having registered the first trigger for `EVENT_SUMMON_SUCCESS`, it copies the configured effect, changes one event code and registers the copy:",
+        "",
+        "```lua",
+        "local e2=e1:Clone()",
+        "e2:SetCode(EVENT_SPSUMMON_SUCCESS)",
+        "c:RegisterEffect(e2)",
+        "```",
+        "",
+        "Both triggers retain the original card-code count limit, so either summon can trigger the effect and both share the same once-per-turn use. [Junk Changer's initial effects](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c1006081.lua#L4-L17)",
+    ],
+    "Effect.GetHandler": [
+        "In Junk Changer's operation, `e:GetHandler()` retrieves the monster carrying the Summon trigger. `Duel.GetFirstTarget()` retrieves the selected monster. The script creates the Level modifier using the first card and registers it on the second. [Junk Changer's operation](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c1006081.lua#L34-L50)",
+    ],
+    "Duel.IsPlayerAffectedByEffect": [
+        "Double Summon checks the highest Normal Summon count already granted to the player. It collects the matching effects, then reads each value:",
+        "",
+        "```lua",
+        "local ct=0",
+        "local ce={Duel.IsPlayerAffectedByEffect(tp,EFFECT_SET_SUMMON_COUNT_LIMIT)}",
+        "for _,te in ipairs(ce) do",
+        "    ct=math.max(ct,te:GetValue())",
+        "end",
+        "return ct<2",
+        "```",
+        "",
+        "With no matching effects, the loop runs zero times. An existing value of 2 or higher prevents activation. Assigning the call to one local would discard any later matches. [Double Summon](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c43422537.lua#L11-L19)",
+    ],
+    "Group.ForEach": [
+        "The declaration appears in `Define/def.lua`. The shipped Standard helper library supplies `aux.Next(g)` for iteration. War Rock Meteoragon uses `for tc in aux.Next(g) do` and registers a separate 200 ATK increase on each matching monster. [War Rock Meteoragon](https://github.com/Fluorohydride/ygopro-scripts/blob/032545d1b1911be036e1017202eba4fdca112fe7/c10497636.lua)",
+    ],
     "Duel.IsExistingMatchingCard": [
         "Use this for activation checks that only need to know whether matching cards exist.",
         "",
@@ -2377,6 +2524,7 @@ def write_wiki_pages(
     docs: Iterable[FunctionDoc],
     constant_docs: list[ConstantDoc],
     workspace: Path,
+    core_commit: str | None = None,
 ) -> None:
     index_by_namespace: dict[str, list[FunctionDoc]] = {}
     docs = list(docs)
@@ -2439,8 +2587,9 @@ def write_wiki_pages(
                 lines.append(f"- `{clean_type(ret.type)}`{desc}")
             lines.append("")
         if doc.source_files:
-            source = doc.source_files[0]
-            lines.extend(["## Source", "", f"- `{source.path}:{source.line}`", ""])
+            lines.extend(["## Source", ""])
+            lines.extend(dict.fromkeys(f"- {markdown_source(source, core_commit)}" for source in doc.source_files))
+            lines.append("")
         write_text(page, "\n".join(lines).rstrip() + "\n")
 
     core_count = sum(1 for doc in docs if doc.core_binding)
@@ -2484,10 +2633,10 @@ def write_wiki_pages(
         "",
         "## Sources",
         "",
-        "- `D:\\Programs\\GitHub\\ygopro-core\\lib*.cpp`",
-        "- `Define/def.lua`",
-        "- `Utilities/utility.lua`",
-        "- `Utilities/procedure.lua`",
+        f"- [Native core bindings at `{core_commit[:8]}`]({CORE_URL}/tree/{core_commit})" if core_commit else "- `ygopro-core/lib*.cpp`",
+        f"- [`Define/def.lua`]({BOOK_BLOB_URL}/Define/def.lua)",
+        f"- [`Utilities/utility.lua`]({BOOK_BLOB_URL}/Utilities/utility.lua)",
+        f"- [`Utilities/procedure.lua`]({BOOK_BLOB_URL}/Utilities/procedure.lua)",
         "",
     ]
     write_text(base / "api" / "index.md", "\n".join(api_lines).rstrip() + "\n")
@@ -3360,17 +3509,26 @@ def source_span_contains_return(source: SourceRef, workspace: Path) -> bool:
         return False
     lines = read_text(path).splitlines()
     start = max(source.line - 1, 0)
-    for index in range(start, len(lines)):
-        line = lines[index]
-        if index > start and LUA_FUNCTION_START_RE.match(line):
-            break
-        code = line.split("--", 1)[0]
-        match = re.search(r"\breturn\b(.*)", code)
-        if not match:
+    if start >= len(lines) or not (FUNCTION_RE.match(lines[start]) or ASSIGNED_FUNCTION_RE.match(lines[start])):
+        return False
+    blocks: list[str] = []
+    after_return = False
+    for match in LUA_AUDIT_TOKEN.finditer("\n".join(lines[start:])):
+        token = match[0]
+        if token.startswith("--"):
             continue
-        tail = match.group(1).strip()
-        if tail and not tail.startswith(("end", "else")):
-            return True
+        if after_return:
+            if token not in {"end", "else", "elseif", "until", ";"}:
+                return True
+            after_return = False
+        if token in {"function", "if", "do", "repeat"}:
+            blocks.append(token)
+        elif token in {"end", "until"}:
+            blocks.pop()
+            if not blocks:
+                break
+        elif token == "return" and blocks.count("function") == 1:
+            after_return = True
     return False
 
 
@@ -3383,6 +3541,11 @@ def default_void_helpers_with_return(docs: list[FunctionDoc], workspace: Path) -
         if source and source_span_contains_return(source, workspace):
             names.append(doc.name)
     return sorted(names)
+
+
+def native_functions_without_stubs(docs: Iterable[FunctionDoc]) -> list[str]:
+    return sorted(doc.name for doc in docs if doc.core_binding
+                  and all(source.origin != "def" for source in doc.source_files))
 
 
 def write_report(
@@ -3409,20 +3572,12 @@ def write_report(
         for doc in docs
         if not doc.core_binding and all(src.origin == "def" for src in doc.source_files)
     }
-    undocumented_core = sorted(
-        doc.name
-        for doc in docs
-        if doc.core_binding
-        and doc.description_zh
-        and doc.description_zh[0].startswith("TODO document core binding")
-    )
+    native_without_stubs = native_functions_without_stubs(docs)
     old_zh_names = {normalize_api_name(name) for name in old_zh}
     namespace_counts = Counter(doc.namespace for doc in docs)
     english_counts = Counter(doc.english_status for doc in docs)
     added = sorted(generated_compare_names - old_zh_names)
     dropped = sorted(old_zh_names - generated_compare_names)
-    suspicious_void_helpers = default_void_helpers_with_return(docs, workspace)
-
     lines = [
         "# Function Docs Refresh Report",
         "",
@@ -3442,7 +3597,7 @@ def write_report(
             f"- Core-bound functions: {len(core_names)}",
             f"- Lua helper functions: {len(helper_names)}",
             f"- Stub-only functions: {len(stub_only_names)}",
-            f"- Core-bound functions without stub docs: {len(undocumented_core)}",
+            f"- Native bindings without a declaration in `Define/def.lua`: {len(native_without_stubs)}",
             f"- Existing DataEditorX `_functions.txt`: {len(old_zh)}",
             f"- Existing DataEditorX `_function_english.txt`: {len(old_en)}",
             f"- Added versus DataEditorX `_functions.txt`: {len(added)}",
@@ -3460,10 +3615,10 @@ def write_report(
         lines.append(f"- `{status}`: {count}")
 
     lines.extend(["", "## Core Binding Gaps", ""])
-    lines.append("Core-bound functions that were not documented by `Define/def.lua`:")
+    lines.append("These native functions have no declaration in `Define/def.lua`. Their generated pages can still carry reviewed signatures and explanations from Sacred Book.")
     lines.append("")
-    if undocumented_core:
-        for name in limited_list(undocumented_core, 40):
+    if native_without_stubs:
+        for name in limited_list(native_without_stubs, 40):
             lines.append(f"- `{name}`")
     else:
         lines.append("- None")
@@ -3479,7 +3634,7 @@ def write_report(
             "",
             "## Return Signature Audit",
             "",
-            "Lua helper docs that still render as `void` while their source body contains a `return`:",
+            "The audit lists helpers documented as `void` when the helper itself returns a value. Returns inside callbacks belong to those callbacks.",
             "",
             f"- Count: {len(suspicious_void_helpers)}",
             "",
@@ -3497,12 +3652,13 @@ def write_report(
             "## Compatibility Findings",
             "",
             "- DataEditorX currently consumes `_functions.txt` through `CodeConfig.AddFunction()`, so the generated bullet text keeps that format.",
-            "- The structured JSON is the better source for a future wiki or richer editor integration.",
+            "- The VitePress reference uses the generated function and constant data. The site generator adds card-script usage and links to the authored lessons.",
             "- Reviewed function summaries, signatures, parameters, and returns are loaded from `Tools/FunctionDocs/function_doc_overrides.json` instead of being embedded in the generator.",
             "- DataEditorX `MySyntaxHighlighter.cs` receives function names from `CodeConfig.LongTooltipDic`, so highlighting follows the generated `_functions` or `_function_english` file after tooltips are loaded.",
-            "- The old hardcoded highlighter lists remain only as a startup fallback and should eventually be removed once generated function data is loaded before the first highlight pass.",
             "",
             "## Constant Findings",
+            "",
+            "Effect Creator counts describe the shipped `effect_creator_settings.txt` catalog.",
             "",
             f"- DataEditorX constants: {constants['dataeditorx_constant_count']}",
             f"- Local utility constants: {constants['local_constant_count']}",
@@ -3567,12 +3723,11 @@ def write_report(
     lines.extend(
         [
             "",
-            "## Recommended Next Steps",
+            "## Updating the reference and editor",
             "",
-            "1. Review the generated compatibility text files and copy them into DataEditorX only after spot-checking tooltips.",
-            "2. Finish DataEditorX autocomplete/highlighting cleanup by removing the startup fallback lists once generated Lua data is loaded before the first highlight pass.",
-            "3. Translate missing English entries from the JSON source instead of editing `_function_english.txt` by hand.",
-            "4. Use the generated markdown tree as the seed for the VitePress API reference while keeping this project's core-specific API separate.",
+            "The [paired update workflow](../../AGENTS.md) lists the commands for refreshing source pins, generating the public site, synchronizing all six DataEditorX exports and checking them with `--check`.",
+            "",
+            "Correct Standard function contracts in `Tools/FunctionDocs/function_doc_overrides.json`. Rush contracts and module summaries live in `Tools/FunctionDocs/rush_doc_overrides.json` and `Tools/FunctionDocs/rush_summaries/`. Regenerate the reference again after editor sync so this comparison reflects the promoted data.",
         ]
     )
 
@@ -3612,7 +3767,8 @@ def main() -> int:
     mdpro4_locales = args.mdpro4_locales
     ygopro_core = args.ygopro_core
 
-    docs_by_name = load_all_function_docs(workspace, ygopro_core)
+    core_metadata: dict[str, str | None] = {}
+    docs_by_name = load_all_function_docs(workspace, ygopro_core, core_metadata)
     old_zh = parse_bullet_file(dataeditorx_data / "lua" / "_functions.txt")
     old_en = parse_bullet_file(dataeditorx_data / "lua" / "_function_english.txt")
     docs = list(docs_by_name.values())
@@ -3647,6 +3803,7 @@ def main() -> int:
         "dataeditorx_data": str(dataeditorx_data),
         "mdpro4_locales": str(mdpro4_locales),
         "ygopro_core": str(ygopro_core),
+        **core_metadata,
         "source_files": [
             str(ygopro_core / "libcard.cpp"),
             str(ygopro_core / "libduel.cpp"),
@@ -3664,7 +3821,7 @@ def main() -> int:
     write_json(json_path, docs, metadata)
     write_compat_file(zh_path, docs, "zh")
     write_compat_file(en_path, docs, "en")
-    write_wiki_pages(wiki_path, docs, constant_docs, workspace)
+    write_wiki_pages(wiki_path, docs, constant_docs, workspace, core_metadata["ygopro_core_commit"])
     write_constant_json(constant_json_path, constant_docs, metadata)
     write_constant_english_lua(constant_lua_path, constant_docs)
     write_constant_markdown(constant_md_path, constant_docs)
@@ -3693,13 +3850,7 @@ def main() -> int:
         "lua_helper_functions": sorted(helper_names),
         "default_void_helpers_with_return": suspicious_void_helpers,
         "stub_only_functions": sorted(stub_only_names),
-        "core_bound_missing_stub_docs": sorted(
-            doc.name
-            for doc in docs
-            if doc.core_binding
-            and doc.description_zh
-            and doc.description_zh[0].startswith("TODO document core binding")
-        ),
+        "core_bound_missing_stub_docs": native_functions_without_stubs(docs),
         "constants": constants,
         "categories": categories,
     }

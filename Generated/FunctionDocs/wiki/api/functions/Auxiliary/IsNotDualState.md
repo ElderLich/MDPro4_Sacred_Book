@@ -16,4 +16,4 @@ Gemini helper condition that returns true when the effect is disabled or its han
 
 ## Source
 
-- `Utilities/procedure.lua:14`
+- [`Utilities/procedure.lua:14`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L14)

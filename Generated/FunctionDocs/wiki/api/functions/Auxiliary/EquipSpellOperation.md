@@ -31,4 +31,4 @@ Use the manual pattern when the equip target is created during resolution or whe
 
 ## Source
 
-- `Utilities/utility.lua:1925`
+- [`Utilities/utility.lua:1925`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1925)

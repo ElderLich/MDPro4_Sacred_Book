@@ -22,4 +22,4 @@ The helper builds cc copies of f and forwards them to Auxiliary.AddFusionProcMix
 
 ## Source
 
-- `Utilities/procedure.lua:1258`
+- [`Utilities/procedure.lua:1258`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1258)

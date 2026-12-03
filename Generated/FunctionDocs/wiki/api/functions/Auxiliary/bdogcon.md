@@ -27,4 +27,4 @@ Condition helper for a battle-destroying monster: the handler is still related t
 
 ## Source
 
-- `Utilities/utility.lua:783`
+- [`Utilities/utility.lua:783`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L783)

@@ -22,4 +22,5 @@ If the previous state had a second code, that code is returned as a second value
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libcard.cpp:3500`
+- [`libcard.cpp:3500`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libcard.cpp#L3500)
+- [`Define/def.lua:434`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L434)

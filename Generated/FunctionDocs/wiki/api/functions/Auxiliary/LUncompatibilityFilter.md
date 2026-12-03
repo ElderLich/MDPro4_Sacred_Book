@@ -23,4 +23,4 @@ Returns true when c is not compatible with the other selected Link Materials.
 
 ## Source
 
-- `Utilities/procedure.lua:2176`
+- [`Utilities/procedure.lua:2176`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2176)

@@ -26,4 +26,4 @@ Returns the target function for configurable Ritual Summon effects. It checks Ri
 
 ## Source
 
-- `Utilities/procedure.lua:1840`
+- [`Utilities/procedure.lua:1840`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1840)

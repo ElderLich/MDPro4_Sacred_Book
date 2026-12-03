@@ -24,4 +24,4 @@ Checks whether g has a subgroup with size between min and max that satisfies f, 
 
 ## Source
 
-- `Utilities/utility.lua:1233`
+- [`Utilities/utility.lua:1233`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1233)

@@ -21,4 +21,4 @@ Returns a shifted left by b bits.
 
 ## Source
 
-- `Utilities/utility.lua:24`
+- [`Utilities/utility.lua:24`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L24)

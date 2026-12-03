@@ -21,4 +21,4 @@ Release group check condition for Ritual Monsters.
 
 ## Source
 
-- `Define/def.lua:35`
+- [`Define/def.lua:35`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L35)

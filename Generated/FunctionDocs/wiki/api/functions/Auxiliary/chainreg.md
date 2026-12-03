@@ -24,4 +24,4 @@ The flag resets by the standard event reset, except turn Set reset, and also at 
 
 ## Source
 
-- `Utilities/utility.lua:817`
+- [`Utilities/utility.lua:817`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L817)

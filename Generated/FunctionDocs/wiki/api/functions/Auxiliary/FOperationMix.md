@@ -22,4 +22,4 @@ Returns the operation function for fixed mixed Fusion Material procedures; it se
 
 ## Source
 
-- `Utilities/procedure.lua:924`
+- [`Utilities/procedure.lua:924`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L924)

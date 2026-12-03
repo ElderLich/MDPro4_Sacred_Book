@@ -19,4 +19,4 @@ Unless reg is false, the helper also registers the simple Pendulum Card activati
 
 ## Source
 
-- `Utilities/procedure.lua:1943`
+- [`Utilities/procedure.lua:1943`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1943)

@@ -21,4 +21,4 @@ Returns the available Synchro Materials for tp and syncard, including valid hand
 
 ## Source
 
-- `Utilities/procedure.lua:173`
+- [`Utilities/procedure.lua:173`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L173)

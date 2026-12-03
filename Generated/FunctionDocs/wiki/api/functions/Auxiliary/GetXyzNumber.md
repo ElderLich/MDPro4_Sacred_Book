@@ -20,4 +20,4 @@ Returns the stored Xyz Number value for v, where v can be a Card or a numeric ca
 
 ## Source
 
-- `Utilities/utility.lua:60`
+- [`Utilities/utility.lua:60`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L60)

@@ -23,4 +23,4 @@ The returned function counts selected Extra Deck cards separately from non-Extra
 
 ## Source
 
-- `Utilities/procedure.lua:2021`
+- [`Utilities/procedure.lua:2021`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2021)

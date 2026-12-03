@@ -18,4 +18,4 @@ Material check for Branded Fusion.
 
 ## Source
 
-- `Define/def.lua:41`
+- [`Define/def.lua:41`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L41)

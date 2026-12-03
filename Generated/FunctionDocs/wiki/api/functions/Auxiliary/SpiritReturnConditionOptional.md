@@ -27,4 +27,4 @@ Condition for the optional Spirit Monster End Phase return effect. It returns tr
 
 ## Source
 
-- `Utilities/utility.lua:208`
+- [`Utilities/utility.lua:208`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L208)

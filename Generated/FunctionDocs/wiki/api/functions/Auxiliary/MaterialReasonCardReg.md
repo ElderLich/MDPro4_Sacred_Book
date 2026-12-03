@@ -23,4 +23,4 @@ EVENT_BE_MATERIAL callback used by Auxiliary.CreateMaterialReasonCardRelation. I
 
 ## Source
 
-- `Utilities/utility.lua:871`
+- [`Utilities/utility.lua:871`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L871)

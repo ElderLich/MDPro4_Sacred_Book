@@ -23,4 +23,4 @@ Returns the condition function for basic Synchro Summon procedures, including op
 
 ## Source
 
-- `Utilities/procedure.lua:75`
+- [`Utilities/procedure.lua:75`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L75)

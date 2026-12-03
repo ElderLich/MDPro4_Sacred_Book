@@ -22,4 +22,4 @@ Each option is {condition, option\[, value\]}. If no condition is true, the help
 
 ## Source
 
-- `Utilities/utility.lua:152`
+- [`Utilities/utility.lua:152`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L152)

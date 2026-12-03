@@ -21,4 +21,4 @@ Special Summon restriction target applied after the shared Ursarctic effect reso
 
 ## Source
 
-- `Utilities/utility.lua:998`
+- [`Utilities/utility.lua:998`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L998)

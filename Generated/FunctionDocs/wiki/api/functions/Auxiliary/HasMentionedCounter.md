@@ -21,4 +21,4 @@ Checks c.mentioned_counter\[counter\], returning that entry when present and fal
 
 ## Source
 
-- `Utilities/utility.lua:581`
+- [`Utilities/utility.lua:581`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L581)

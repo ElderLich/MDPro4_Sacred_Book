@@ -16,4 +16,4 @@ Returns the shared Drytron operation wrapper. It Special Summons the handler in 
 
 ## Source
 
-- `Utilities/utility.lua:1069`
+- [`Utilities/utility.lua:1069`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1069)

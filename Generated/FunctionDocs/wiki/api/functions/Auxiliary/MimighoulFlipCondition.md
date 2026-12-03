@@ -27,4 +27,4 @@ Returns true during either Main Phase.
 
 ## Source
 
-- `Utilities/utility.lua:2002`
+- [`Utilities/utility.lua:2002`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2002)

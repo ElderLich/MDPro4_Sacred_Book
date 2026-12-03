@@ -21,4 +21,4 @@ Returns the card-string id for card code and string index id. The index starts a
 
 ## Source
 
-- `Utilities/utility.lua:79`
+- [`Utilities/utility.lua:79`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L79)

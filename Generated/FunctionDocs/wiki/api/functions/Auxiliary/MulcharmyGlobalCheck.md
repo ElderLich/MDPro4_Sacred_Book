@@ -25,4 +25,4 @@ Card scripts should call Auxiliary.EnableMulcharmyGlobalCheck instead of registe
 
 ## Source
 
-- `Utilities/utility.lua:2062`
+- [`Utilities/utility.lua:2062`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L2062)

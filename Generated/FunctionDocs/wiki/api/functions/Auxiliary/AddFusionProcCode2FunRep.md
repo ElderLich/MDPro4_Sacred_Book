@@ -23,4 +23,4 @@ Registers a Fusion Material procedure requiring code1, code2, and between minc a
 
 ## Source
 
-- `Utilities/procedure.lua:1331`
+- [`Utilities/procedure.lua:1331`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1331)

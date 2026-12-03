@@ -27,4 +27,4 @@ Recursive mixed Fusion Material checker. It tests one required material function
 
 ## Source
 
-- `Utilities/procedure.lua:951`
+- [`Utilities/procedure.lua:951`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L951)

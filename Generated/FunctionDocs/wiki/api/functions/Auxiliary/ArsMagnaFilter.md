@@ -20,4 +20,4 @@ Checks whether c originally belongs to set 0x1e6. Used by the Ars Magna field ef
 
 ## Source
 
-- `Utilities/utility.lua:1980`
+- [`Utilities/utility.lua:1980`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1980)

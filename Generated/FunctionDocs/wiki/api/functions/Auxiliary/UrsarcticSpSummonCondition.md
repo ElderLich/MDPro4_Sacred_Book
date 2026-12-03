@@ -27,4 +27,4 @@ Condition for the shared Ursarctic hand Quick Effect; returns true during either
 
 ## Source
 
-- `Utilities/utility.lua:955`
+- [`Utilities/utility.lua:955`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L955)

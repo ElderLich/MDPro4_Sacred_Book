@@ -23,4 +23,4 @@ Returns true if the player can enter the Battle Phase, or if the current phase i
 
 ## Source
 
-- `Utilities/utility.lua:809`
+- [`Utilities/utility.lua:809`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L809)

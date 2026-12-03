@@ -21,4 +21,4 @@ Synchro Material filter; c must be face-up or public and usable as Synchro Mater
 
 ## Source
 
-- `Utilities/procedure.lua:155`
+- [`Utilities/procedure.lua:155`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L155)

@@ -21,4 +21,4 @@ Applies the fallback material restriction when the registering player controls t
 
 ## Source
 
-- `Utilities/procedure.lua:2327`
+- [`Utilities/procedure.lua:2327`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2327)

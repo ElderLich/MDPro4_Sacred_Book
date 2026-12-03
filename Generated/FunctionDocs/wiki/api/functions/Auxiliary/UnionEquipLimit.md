@@ -20,4 +20,4 @@ Returns an Equip Limit value function for modern Union monsters. It allows cards
 
 ## Source
 
-- `Utilities/utility.lua:391`
+- [`Utilities/utility.lua:391`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L391)

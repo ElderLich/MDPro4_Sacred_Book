@@ -21,4 +21,4 @@ Returns true if c has a flag with id, used by Auxiliary.IsSelfEquip to identify 
 
 ## Source
 
-- `Utilities/utility.lua:1961`
+- [`Utilities/utility.lua:1961`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1961)

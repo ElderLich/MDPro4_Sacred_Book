@@ -28,4 +28,4 @@ The selected materials' Ritual Levels must exactly equal the Ritual Monster's or
 
 ## Source
 
-- `Utilities/procedure.lua:1912`
+- [`Utilities/procedure.lua:1912`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1912)

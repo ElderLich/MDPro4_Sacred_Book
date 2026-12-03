@@ -27,4 +27,4 @@ Condition helper for EVENT_BATTLE_DESTROYING effects; it returns true when the h
 
 ## Source
 
-- `Utilities/utility.lua:772`
+- [`Utilities/utility.lua:772`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L772)

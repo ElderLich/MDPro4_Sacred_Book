@@ -27,4 +27,4 @@ Special Summon condition helper for Gladiator Beast-style returns and set 0x1019
 
 ## Source
 
-- `Utilities/utility.lua:911`
+- [`Utilities/utility.lua:911`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L911)

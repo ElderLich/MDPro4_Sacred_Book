@@ -46,4 +46,5 @@ Use `Duel.SetOperationInfo(0,CATEGORY_DESTROY,...)` in the Target callback when 
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libduel.cpp:4862`
+- [`libduel.cpp:4862`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libduel.cpp#L4862)
+- [`Define/def.lua:1924`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L1924)

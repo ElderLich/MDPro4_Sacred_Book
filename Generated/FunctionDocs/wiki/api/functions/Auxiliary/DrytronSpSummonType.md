@@ -20,4 +20,4 @@ Returns whether c is a Special Summon procedure monster, used by Drytron Special
 
 ## Source
 
-- `Utilities/utility.lua:1082`
+- [`Utilities/utility.lua:1082`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L1082)

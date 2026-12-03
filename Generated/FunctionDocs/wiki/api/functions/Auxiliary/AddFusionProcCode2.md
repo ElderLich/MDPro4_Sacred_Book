@@ -21,4 +21,4 @@ The helper forwards sub and insf unchanged to Auxiliary.AddFusionProcMix.
 
 ## Source
 
-- `Utilities/procedure.lua:1204`
+- [`Utilities/procedure.lua:1204`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1204)

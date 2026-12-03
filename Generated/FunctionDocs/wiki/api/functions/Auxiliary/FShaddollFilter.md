@@ -22,4 +22,4 @@ Standard Shaddoll Fusion Material filter. The card must be either a Shaddoll mon
 
 ## Source
 
-- `Utilities/procedure.lua:1346`
+- [`Utilities/procedure.lua:1346`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1346)

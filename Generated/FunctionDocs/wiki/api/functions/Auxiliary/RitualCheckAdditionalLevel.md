@@ -21,4 +21,4 @@ Returns the smaller usable Ritual Level value for c when its Ritual Level packs 
 
 ## Source
 
-- `Utilities/procedure.lua:1795`
+- [`Utilities/procedure.lua:1795`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1795)

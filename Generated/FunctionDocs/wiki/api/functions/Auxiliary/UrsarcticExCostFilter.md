@@ -21,4 +21,4 @@ Replacement-cost filter for the shared Ursarctic Special Summon effect. It accep
 
 ## Source
 
-- `Utilities/utility.lua:961`
+- [`Utilities/utility.lua:961`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L961)

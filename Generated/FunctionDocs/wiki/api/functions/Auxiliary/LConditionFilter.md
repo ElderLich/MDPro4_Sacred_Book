@@ -23,4 +23,4 @@ Regular Link Material filter. The card must be visible or selectable by e, usabl
 
 ## Source
 
-- `Utilities/procedure.lua:2138`
+- [`Utilities/procedure.lua:2138`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L2138)

@@ -20,4 +20,4 @@ Returns the operation function for configurable Fusion Summon effects. It builds
 
 ## Source
 
-- `Utilities/procedure.lua:1570`
+- [`Utilities/procedure.lua:1570`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1570)

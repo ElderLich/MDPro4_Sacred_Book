@@ -20,4 +20,4 @@ Filter for effects that negate an Effect Monster, such as Effect Veiler: c must 
 
 ## Source
 
-- `Utilities/utility.lua:751`
+- [`Utilities/utility.lua:751`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L751)

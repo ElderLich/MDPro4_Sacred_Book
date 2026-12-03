@@ -25,4 +25,4 @@ Registers a Contact Fusion Special Summon procedure on c, using material filter 
 
 ## Source
 
-- `Utilities/procedure.lua:1682`
+- [`Utilities/procedure.lua:1682`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L1682)

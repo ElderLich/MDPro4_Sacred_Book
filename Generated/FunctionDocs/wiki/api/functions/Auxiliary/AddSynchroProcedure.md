@@ -22,4 +22,4 @@ The created procedure lives in the Extra Deck, checks materials through the core
 
 ## Source
 
-- `Utilities/procedure.lua:60`
+- [`Utilities/procedure.lua:60`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/procedure.lua#L60)

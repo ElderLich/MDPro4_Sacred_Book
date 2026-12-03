@@ -16,4 +16,5 @@ Writes tostring(msg) as a local show-hint message, truncated to the core hint bu
 
 ## Source
 
-- `D:\Programs\GitHub\ygopro-core\libdebug.cpp:215`
+- [`libdebug.cpp:215`](https://github.com/Fluorohydride/ygopro-core/blob/5b97f8c4fb567c4e71716f5e11ba0e2a172b1981/libdebug.cpp#L215)
+- [`Define/def.lua:4180`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Define/def.lua#L4180)

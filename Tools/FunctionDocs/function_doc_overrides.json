@@ -17203,8 +17203,12 @@
     },
     "Card.RegisterEffect": {
       "summary_en": [
-        "Registers effect e to card c and returns the generated effect field ID.",
-        "Registration also makes c the effect handler. If the card is unaffected by the current reason effect, registration can fail unless forced is true."
+        "Registers e on c and makes c its handler. On success the return value is the effect's field ID.",
+        "An effect that already has a handler returns -1. A registration rejected by the card can return 0. If c is unaffected by the current reason effect and forced is false, the call returns no value."
+      ],
+      "summary_zh": [
+        "把效果e登记给c并将c设为其Handler。成功时返回效果的场上编号。",
+        "e已有Handler时返回-1。卡片拒绝登记时可能返回0。若c不受当前原因效果影响且forced为假，则不返回任何值。"
       ],
       "core_summary_en": [
         "Registers effect e to card c and returns the generated effect field ID."
@@ -17229,7 +17233,9 @@
       ],
       "returns": [
         {
-          "type": "int|nil"
+          "type": "int|nil",
+          "description": "Field ID on success. A boolean test also accepts 0 and -1 in Lua.",
+          "description_zh": "成功时为场上编号。Lua的布尔判断也会把0和-1视为真。"
         }
       ]
     },
@@ -20007,20 +20013,20 @@
     },
     "Duel.GetLocationCount": {
       "summary_en": [
-        "Returns how many zones of location are available on player's field and the corresponding usable zone mask.",
+        "Counts the usable Main Monster Zones or ordinary Spell & Trap Zones on player's field. In the second return value, a set bit marks a blocked position.",
         "location is normally LOCATION_MZONE or LOCATION_SZONE. use_player, reason, and zone are used by effects that restrict where cards can be placed, such as Kaiser Colosseum-style restrictions.",
         "The count can be negative, so scripts that free a zone as a cost sometimes check ft > -1 instead of ft > 0."
       ],
       "summary_zh": [
-        "返回player场上location中可用区域数量以及对应的可用区域掩码。",
+        "统计player场上可用的主怪兽区域或通常的魔法与陷阱区域。第二个返回值中置1的位表示不能使用的区域。",
         "location通常为LOCATION_MZONE或LOCATION_SZONE。use_player、reason和zone用于会限制放置区域的效果，例如类似凯撒斗技场的限制。",
         "数量可能为负数；因此会把区域作为Cost腾出的脚本有时检查ft > -1，而不是ft > 0。"
       ],
       "core_summary_en": [
-        "Returns the available zone count and usable zone mask for location on player's field."
+        "Returns the available zone count and blocked-position mask for location on player's field."
       ],
       "core_summary_zh": [
-        "返回玩家player场上location可用区域数量以及对应的可用区域mask。"
+        "返回玩家player场上location的可用区域数量和不可用位置的掩码。"
       ],
       "params": [
         {
@@ -20065,18 +20071,18 @@
         },
         {
           "type": "int",
-          "description": "Usable zone mask.",
-          "description_zh": "可用区域掩码。"
+          "description": "Blocked positions. For the five ordinary slots, (~blocked) & 0x1f selects the open positions.",
+          "description_zh": "不可用位置的掩码。对于五个通常区域，(~blocked) & 0x1f 取出空位。"
         }
       ]
     },
     "Duel.GetLocationCountFromEx": {
       "summary_en": [
-        "Returns the usable Monster Zone count for Special Summoning from the Extra Deck, followed by the usable zone mask.",
+        "Returns the usable Monster Zone count for a Special Summon from the Extra Deck, followed by a mask whose set bits mark blocked destinations.",
         "reason_player defaults to the current reason player. targets are treated as leaving the field before the count is checked."
       ],
       "summary_zh": [
-        "返回从额外卡组特殊召唤时可用的怪兽区域数量，并额外返回可用区域掩码。",
+        "返回从额外卡组特殊召唤时可用的怪兽区域数量。第二个返回值中置1的位表示不能使用的区域。",
         "reason_player省略时使用当前原因玩家。targets会在检查数量前视为将离场。"
       ],
       "core_summary_en": [
@@ -20100,7 +20106,9 @@
         {
           "name": "sc",
           "type": "Card|int|nil",
-          "optional": true
+          "optional": true,
+          "description": "Extra Deck monster being summoned, or its type mask. A numeric type containing TYPE_PENDULUM represents a face-up Pendulum Monster.",
+          "description_zh": "要特殊召唤的额外卡组怪兽或其种类掩码。数值含有TYPE_PENDULUM时按表侧灵摆怪兽处理。"
         },
         {
           "name": "zone",
@@ -20115,17 +20123,18 @@
         },
         {
           "type": "int",
-          "description": "Usable zone mask."
+          "description": "Blocked Monster Zone positions. Bits 0 through 6 correspond to the destination player's sequences.",
+          "description_zh": "不可用的怪兽区域位置。第0至6位对应目标玩家的区域序号。"
         }
       ]
     },
     "Duel.GetMZoneCount": {
       "summary_en": [
-        "Returns the number of usable Monster Zones for player after targets leave, plus the usable zone mask.",
+        "Counts usable Main Monster Zones as if targets had left. The second return value sets a bit for each blocked position.",
         "use_player, reason, and zone are used by effects that restrict where monsters can be placed."
       ],
       "summary_zh": [
-        "返回targets离场后player可用的怪兽区域数量，并额外返回可用区域掩码。",
+        "把targets视为已离场，统计player可用的主怪兽区域数量。第二个返回值中置1的位表示不能使用的区域。",
         "use_player、reason和zone用于会限制怪兽可放置区域的效果。"
       ],
       "core_summary_en": [
@@ -20178,8 +20187,8 @@
         },
         {
           "type": "int",
-          "description": "Usable Monster Zone mask.",
-          "description_zh": "可用怪兽区域掩码。"
+          "description": "Blocked Monster Zone positions after accounting for targets. Bits 5 and 6 are always set for this Main Monster Zone query.",
+          "description_zh": "忽略targets后不可用的怪兽区域位置。此查询只统计主怪兽区域，因此第5位和第6位恒为1。"
         }
       ]
     },
@@ -20431,11 +20440,11 @@
     },
     "Duel.GetSZoneCount": {
       "summary_en": [
-        "Returns the number of available Spell & Trap Zones for player after targets leave, optionally restricted by zone. The Field Zone is not included.",
+        "Counts the five ordinary Spell & Trap Zones available to player as if targets had left. The second return value sets a bit for each blocked position.",
         "The additional use_player and reason parameters are used by effects that restrict zones, such as Kaiser Colosseum."
       ],
       "summary_zh": [
-        "返回targets离场后player可用的魔法与陷阱区域数量，并可用zone限制统计范围；不包含场地区域。",
+        "把targets视为已离场，在五个通常的魔法与陷阱区域内统计空位。第二个返回值中置1的位表示不能使用的区域。",
         "额外的use_player和reason参数用于会限制区域的效果，例如凯撒斗技场。"
       ],
       "core_summary_en": [
@@ -20488,8 +20497,8 @@
         },
         {
           "type": "int",
-          "description": "Usable Spell & Trap Zone mask.",
-          "description_zh": "可用魔法与陷阱区域掩码。"
+          "description": "Blocked Spell & Trap Zone positions, using bits 0 through 4.",
+          "description_zh": "不可用的魔法与陷阱区域位置，使用第0至4位。"
         }
       ]
     },
@@ -21040,7 +21049,12 @@
     },
     "Duel.IsPlayerAffectedByEffect": {
       "summary_en": [
-        "Returns an effect affecting player with code, or nil if no matching effect exists. Some effects may return additional values."
+        "Returns each Effect with this code currently applying to player that passes its count-limit check, as separate Lua return values. Returns nil if none qualify.",
+        "A single assignment receives the first matching Effect. Use {Duel.IsPlayerAffectedByEffect(player,code)} to collect every match and iterate with ipairs."
+      ],
+      "summary_zh": [
+        "以多个Lua返回值分别返回当前对player适用、效果代码为code且通过次数限制检查的每个Effect。没有符合条件的效果时返回nil。",
+        "单个变量只接收第一个效果。用{Duel.IsPlayerAffectedByEffect(player,code)}收集全部效果并用ipairs遍历。"
       ]
     },
     "Duel.IsPlayerCanAdditionalSummon": {
@@ -23794,12 +23808,18 @@
     },
     "Effect.Clone": {
       "summary_en": [
-        "Creates and returns a new Effect object copied from e."
+        "Copies e's owner, settings and callbacks into a separate Effect with no handler. Set any values that differ, then register the clone. The original keeps its own configuration."
+      ],
+      "summary_zh": [
+        "复制e的Owner、设定和回调，得到尚未设置Handler的独立Effect。更改需要区分的值后再登记副本，原效果保留原来的设定。"
       ]
     },
     "Effect.CreateEffect": {
       "summary_en": [
-        "Creates a new empty Effect object owned by card c."
+        "Creates an unregistered Effect owned by c. Configure its type, code and callbacks, then use Card.RegisterEffect or Duel.RegisterEffect to register it."
+      ],
+      "summary_zh": [
+        "创建尚未登记且由卡片c持有的Effect。设置种类、代码和回调后，使用Card.RegisterEffect或Duel.RegisterEffect登记。"
       ],
       "core_summary_en": [
         "Creates a new empty Effect object owned by card c."
@@ -23977,7 +23997,10 @@
     },
     "Effect.GetHandler": {
       "summary_en": [
-        "Returns the card currently handling e, usually the card that registered it with Card.RegisterEffect."
+        "Returns the card currently handling e. For an ordinary single-card effect, this is the card it was registered on. A newly created ordinary effect has no handler until registration."
+      ],
+      "summary_zh": [
+        "返回当前承载e的卡。对于通常的单体效果，该卡是登记效果的卡。新建的通常效果在登记前没有Handler。"
       ],
       "core_summary_en": [
         "Returns the card currently handling e."
@@ -23993,7 +24016,9 @@
       ],
       "returns": [
         {
-          "type": "Card"
+          "type": "Card|nil",
+          "description": "Current handler, or nil for an ordinary effect with no handler.",
+          "description_zh": "当前承载效果的卡；通常效果没有Handler时为nil。"
         }
       ]
     },
@@ -25285,10 +25310,10 @@
     },
     "Group.ForEach": {
       "summary_en": [
-        "Utility stub for calling f once for each card in g with any extra arguments."
+        "Editor declaration only in this Standard snapshot. For a runtime loop over a Group, use for tc in aux.Next(g) do ... end."
       ],
       "summary_zh": [
-        "工具存根：对g中的每张卡以任意额外参数调用一次f。"
+        "本标准版快照中只有编辑器声明。实际遍历Group时请使用for tc in aux.Next(g) do ... end。"
       ]
     },
     "Group.FromCards": {

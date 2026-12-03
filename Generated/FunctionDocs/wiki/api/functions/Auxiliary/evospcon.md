@@ -27,4 +27,4 @@ Special Summon condition helper for Evolsaur-style effects and set 0x304e monste
 
 ## Source
 
-- `Utilities/utility.lua:917`
+- [`Utilities/utility.lua:917`](https://github.com/ElderLich/MDPro4_Sacred_Book/blob/main/Utilities/utility.lua#L917)
