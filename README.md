@@ -12,6 +12,14 @@ Standard and Rush separate, with searchable names, archetypes, complete card
 text, Pendulum text, and card details. Source commits are recorded in
 `UPSTREAM_SOURCES.md`.
 
+For card authors, the [changelog](docs/changelog.md) follows changes to the
+engine, Lua helpers and card data. Maintainers can run the
+[paired update workflow](AGENTS.md) to refresh this site and DataEditorX.
+
+For card authors, the [changelog](docs/changelog.md) follows changes to the
+engine, Lua helpers and card data. Maintainers can run the
+[paired update workflow](AGENTS.md) to refresh this site and DataEditorX.
+
 ## Generate Everything
 
 ```powershell
