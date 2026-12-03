@@ -28,7 +28,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:440`
+`Rush/Utilities/RDCondition.lua:444`
 
 ```lua
 function RushDuel.ConditionFlipMainPhase(e)

@@ -31,7 +31,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:146`
+`Rush/Utilities/RDRitual.lua:147`
 
 ```lua
 function RushDuel.GetRitualMaterial(tp, rc, type, mat)

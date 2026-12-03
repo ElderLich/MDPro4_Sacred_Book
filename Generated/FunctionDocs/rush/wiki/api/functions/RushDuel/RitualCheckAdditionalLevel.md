@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:90`
+`Rush/Utilities/RDRitual.lua:91`
 
 ```lua
 function RushDuel.RitualCheckAdditionalLevel(c, rc)

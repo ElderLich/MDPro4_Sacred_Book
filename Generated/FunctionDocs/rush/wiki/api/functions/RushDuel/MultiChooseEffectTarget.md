@@ -22,7 +22,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:230`
+`Rush/Utilities/RDBase.lua:265`
 
 ```lua
 function RushDuel.MultiChooseEffectTarget(target)

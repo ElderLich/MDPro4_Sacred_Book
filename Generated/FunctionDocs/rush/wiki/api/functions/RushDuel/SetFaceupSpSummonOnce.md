@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:102`
+`Rush/Utilities/RDBase.lua:115`
 
 ```lua
 function RushDuel.SetFaceupSpSummonOnce(code, hint)

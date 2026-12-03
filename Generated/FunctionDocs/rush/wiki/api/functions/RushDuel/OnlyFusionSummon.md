@@ -28,7 +28,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:87`
+`Rush/Utilities/RDBase.lua:88`
 
 ```lua
 function RushDuel.OnlyFusionSummon(card)

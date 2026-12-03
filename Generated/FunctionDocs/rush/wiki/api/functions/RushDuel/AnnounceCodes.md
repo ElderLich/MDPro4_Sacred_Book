@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:200`
+`Rush/Utilities/RDFunction.lua:210`
 
 ```lua
 function RushDuel.AnnounceCodes(player, codes)

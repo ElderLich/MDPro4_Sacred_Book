@@ -28,7 +28,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:219`
+`Rush/Utilities/RDRitual.lua:220`
 
 ```lua
 function RushDuel.ConfirmCardFilter(c)

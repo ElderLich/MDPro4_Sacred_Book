@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted 
 
 ## Source
 
-`Rush/Utilities/RDFunction.lua:224`
+`Rush/Utilities/RDFunction.lua:234`
 
 ```lua
 function RushDuel.CheckFusionMaterialsStep(c, mg, sg, fc, sub, fun1, fun2, ...)

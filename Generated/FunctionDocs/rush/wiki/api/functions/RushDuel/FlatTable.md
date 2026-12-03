@@ -28,7 +28,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:278`
+`Rush/Utilities/RDBase.lua:313`
 
 ```lua
 function RushDuel.FlatTable(...)

@@ -54,6 +54,7 @@ class RushReferenceTests(unittest.TestCase):
         self.assertEqual(len(constants), self.constant_count)
         self.assertEqual(constants["TYPE_LEGEND"].value, "0x8")
         self.assertEqual(constants["TYPE_MAXIMUM"].value, "0x8000")
+        self.assertEqual(constants["CARD_CODE_ZeILuNoIBuTsu"].value, "120000012")
         for line in (self.output / "constant_english.generated.lua").read_text(encoding="utf-8").splitlines():
             self.assertTrue(line.startswith("--") or " = " in line)
 

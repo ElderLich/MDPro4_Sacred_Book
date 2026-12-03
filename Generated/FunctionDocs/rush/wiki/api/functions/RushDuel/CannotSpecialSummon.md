@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:73`
+`Rush/Utilities/RDBase.lua:74`
 
 ```lua
 function RushDuel.CannotSpecialSummon(card, range)

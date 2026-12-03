@@ -236,13 +236,19 @@ resolution. Put unconditional resolution restrictions and success-dependent
 follow-ups in the appropriate callback. Avoid saving a temporary material
 Group for a later event without following the engine's Group lifetime rules.
 
-::: warning Pinned direct Ritual-wrapper limitation
-`RD.RitualSummon` and `RD.CanRitualSummon` read `card.ritual_mat_filter`, but
-their parameter/local lists do not define `card`. They have no direct callsites
-in the imported card corpus and normally error at that access. Use the
-`RD.CreateRitualEffect` pattern above; do not introduce a global `card` variable
-as a workaround. The vendored upstream code is preserved unchanged.
-:::
+### Ritual Summons during resolution
+
+Use [`RD.RitualSummon`](/rush/api/functions/RushDuel/RitualSummon) when an
+operation must perform a Ritual Summon if possible. Use
+[`RD.CanRitualSummon`](/rush/api/functions/RushDuel/CanRitualSummon) when the
+player may decline. Both take the summon position immediately after `tp` and
+return the chosen Ritual Monster, or `nil`. For a target-stage legality check,
+use [`RD.IsCanRitualSummon`](/rush/api/functions/RushDuel/IsCanRitualSummon).
+
+If an earlier part of the effect already selected the materials, pass them to
+[`RD.CanRitualSummonWithMaterial`](/rush/api/functions/RushDuel/CanRitualSummonWithMaterial).
+The spell constructor above also accepts a summon position. Its optional
+`sum_pos` argument comes before `including_self` and defaults to `POS_FACEUP`.
 
 ## Verify The Choice Flow
 

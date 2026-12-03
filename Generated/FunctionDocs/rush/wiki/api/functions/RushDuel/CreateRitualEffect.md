@@ -5,7 +5,7 @@ Alias: `RD.CreateRitualEffect`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.CreateRitualEffect(Card card, int type, [function|nil matfilter], [function|nil spfilter], [function|nil exfilter], [int s_range], [int o_range], [function|nil mat_check], [function mat_move], [function|nil target_action], [function|nil operation_action], [function|nil limit_action], [bool including_self], [bool self_leave]) -> Effect
+RushDuel.CreateRitualEffect(Card card, int type, [function|nil matfilter], [function|nil spfilter], [function|nil exfilter], [int s_range], [int o_range], [function|nil mat_check], [function mat_move], [function|nil target_action], [function|nil operation_action], [function|nil limit_action], [int sum_pos], [bool including_self], [bool self_leave]) -> Effect
 ```
 
 ## Description
@@ -28,6 +28,7 @@ Use this factory for the pinned Ritual scripts. Resolution chooses an Extra Deck
 - `target_action` `function|nil` (optional): Additional target-stage action; not called for chk==0.
 - `operation_action` `function|nil` (optional): Additional resolution callback (e,tp,eg,ep,ev,re,r,rp,materials,summon_card) after the executor returns; not proof of a positive summon count.
 - `limit_action` `function|nil` (optional): Runs after resolution cleanup even when no candidate remains.
+- `sum_pos` `int` (optional): Allowed summon positions, used for both the legality check and the summon. Defaults to POS_FACEUP.
 - `including_self` `bool` (optional): Require the handler among selected materials; default false.
 - `self_leave` `bool` (optional): Exclude the handler from materials and account for its departure when checking zones; default false.
 
@@ -40,15 +41,16 @@ Use this factory for the pinned Ritual scripts. Resolution chooses an Extra Deck
 `Rush/Utilities/RDRitual.lua:46`
 
 ```lua
-function RushDuel.CreateRitualEffect(card, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, target_action, operation_action, limit_action, including_self, self_leave)
+function RushDuel.CreateRitualEffect(card, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, target_action, operation_action, limit_action, sum_pos, including_self, self_leave)
     local self_range = s_range or 0
     local opponent_range = o_range or 0
     local move = mat_move or RushDuel.RitualToGrave
     local include = including_self or false
     local leave = self_leave or false
+    local pos = sum_pos or POS_FACEUP
     local e = Effect.CreateEffect(card)
-    e:SetTarget(RushDuel.RitualTarget(card, type, matfilter, spfilter, exfilter, self_range, opponent_range, mat_check, include, leave, target_action))
-    e:SetOperation(RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, self_range, opponent_range, mat_check, move, include, leave, operation_action, limit_action))
+    e:SetTarget(RushDuel.RitualTarget(card, type, matfilter, spfilter, exfilter, self_range, opponent_range, mat_check, include, leave, pos, target_action))
+    e:SetOperation(RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, self_range, opponent_range, mat_check, move, include, leave, pos, operation_action, limit_action))
     return e
 end
 ```

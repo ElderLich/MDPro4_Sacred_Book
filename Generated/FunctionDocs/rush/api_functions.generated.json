@@ -33,7 +33,7 @@
         },
         "active": {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 219,
+          "line": 220,
           "origin": "rush-utility"
         }
       }
@@ -42,6 +42,66 @@
     "note": "Requires the matching Rush Duel bootstrap; these are Lua helpers, not native core bindings. Keep Rush constants separate from standard constants."
   },
   "functions": [
+    {
+      "name": "RushDuel.ActionOnNextSelfDrawPhaseEnd",
+      "namespace": "RushDuel",
+      "short_name": "ActionOnNextSelfDrawPhaseEnd",
+      "params": [
+        {
+          "name": "hint",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "e",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "player",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "operation",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [
+        "下次自己的抽卡阶段结束时追加处理"
+      ],
+      "description_en": [
+        "Rush Duel helper declared in `RDAction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDAction.lua",
+          "line": 627,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.ActionOnNextSelfDrawPhaseEnd"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
     {
       "name": "RushDuel.AddCodeFusionMaterial",
       "namespace": "RushDuel",
@@ -125,7 +185,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 244,
+          "line": 279,
           "origin": "rush-utility"
         }
       ],
@@ -179,6 +239,84 @@
       ],
       "aliases": [
         "RD.AddContinuousEffect"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.AddFieldToGraveSpecialSummonProcedure",
+      "namespace": "RushDuel",
+      "short_name": "AddFieldToGraveSpecialSummonProcedure",
+      "params": [
+        {
+          "name": "card",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "desc",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "filter",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "location",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "count",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "value",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "position",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [
+        "添加手卡特殊召唤手续: 把场上的卡送去墓地"
+      ],
+      "description_en": [
+        "Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDSummon.lua",
+          "line": 485,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.AddFieldToGraveSpecialSummonProcedure"
       ],
       "tags": [
         "rush-duel",
@@ -1226,7 +1364,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFunction.lua",
-          "line": 241,
+          "line": 251,
           "origin": "rush-utility"
         }
       ],
@@ -1685,7 +1823,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 68,
+          "line": 69,
           "origin": "rush-utility"
         }
       ],
@@ -1733,7 +1871,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFunction.lua",
-          "line": 200,
+          "line": 210,
           "origin": "rush-utility"
         }
       ],
@@ -1787,7 +1925,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFusion.lua",
-          "line": 653,
+          "line": 657,
           "origin": "rush-utility"
         }
       ],
@@ -4462,7 +4600,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 73,
+          "line": 74,
           "origin": "rush-utility"
         }
       ],
@@ -4608,6 +4746,12 @@
           "description": ""
         },
         {
+          "name": "pos",
+          "type": "int",
+          "optional": false,
+          "description": "Allowed summon positions."
+        },
+        {
           "name": "break_effect",
           "type": "any",
           "optional": false,
@@ -4628,27 +4772,116 @@
       ],
       "returns": [
         {
-          "type": "any",
-          "description": "No reliable completion contract in the stock environment because of the unresolved card reference."
+          "type": "Card|nil",
+          "description": "Chosen Ritual Monster, or nil if the player declines or there is no route."
         }
       ],
       "description_zh": [
         "可以进行仪式召唤"
       ],
       "description_en": [
-        "Known limitation in the pinned RDRitual.lua: this direct action wrapper reads card.ritual_mat_filter, but card is neither a parameter nor a local variable. Without an unrelated global card value it errors before selecting or summoning.",
-        "No imported card script directly calls this wrapper. Use CreateRitualEffect and its generated operation for ordinary Ritual effects; do not create a global card variable to work around the missing reference. The vendored source is preserved for provenance."
+        "Offers an optional Ritual Summon during resolution. If a legal route exists, the player receives the yes/no prompt identified by desc. Canceling monster selection returns to that prompt."
       ],
       "english_status": "reviewed_english",
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 416,
+          "line": 417,
           "origin": "rush-utility"
         }
       ],
       "aliases": [
         "RD.CanRitualSummon"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.CanRitualSummonWithMaterial",
+      "namespace": "RushDuel",
+      "short_name": "CanRitualSummonWithMaterial",
+      "params": [
+        {
+          "name": "desc",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "type",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "mat",
+          "type": "Card|Group",
+          "optional": false,
+          "description": "Previously selected materials."
+        },
+        {
+          "name": "spfilter",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "mat_move",
+          "type": "function",
+          "optional": false,
+          "description": "Called with tp, mat and e."
+        },
+        {
+          "name": "e",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "tp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "pos",
+          "type": "int",
+          "optional": false,
+          "description": "Allowed summon positions."
+        },
+        {
+          "name": "break_effect",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "Card|nil",
+          "description": "Chosen Ritual Monster, or nil when declined or unavailable."
+        }
+      ],
+      "description_zh": [
+        "可以进行仪式召唤, 使用指定的素材 (全部)"
+      ],
+      "description_en": [
+        "Offers an optional Ritual Summon using previously chosen materials. Pass the materials in mat, the movement callback in mat_move and the allowed positions in pos. The helper confirms hidden materials and passes the original mat to the movement callback."
+      ],
+      "english_status": "reviewed_english",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDRitual.lua",
+          "line": 442,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.CanRitualSummonWithMaterial"
       ],
       "tags": [
         "rush-duel",
@@ -6014,7 +6247,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFunction.lua",
-          "line": 217,
+          "line": 227,
           "origin": "rush-utility"
         }
       ],
@@ -6096,7 +6329,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFunction.lua",
-          "line": 224,
+          "line": 234,
           "origin": "rush-utility"
         }
       ],
@@ -6162,7 +6395,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 155,
+          "line": 156,
           "origin": "rush-utility"
         }
       ],
@@ -6360,7 +6593,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 440,
+          "line": 444,
           "origin": "rush-utility"
         }
       ],
@@ -6402,7 +6635,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 436,
+          "line": 440,
           "origin": "rush-utility"
         }
       ],
@@ -6444,7 +6677,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 432,
+          "line": 436,
           "origin": "rush-utility"
         }
       ],
@@ -6486,7 +6719,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 219,
+          "line": 220,
           "origin": "rush-utility"
         }
       ],
@@ -12181,7 +12414,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 136,
+          "line": 149,
           "origin": "rush-utility"
         }
       ],
@@ -12506,7 +12739,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 152,
+          "line": 165,
           "origin": "rush-utility"
         }
       ],
@@ -12674,7 +12907,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 182,
+          "line": 195,
           "origin": "rush-utility"
         }
       ],
@@ -12773,7 +13006,7 @@
         }
       ],
       "description_zh": [
-        "创建效果: 选择效果"
+        "创建效果: 选择效果 (3项)"
       ],
       "description_en": [
         "Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
@@ -12782,12 +13015,102 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 204,
+          "line": 217,
           "origin": "rush-utility"
         }
       ],
       "aliases": [
         "RD.CreateMultiChooseEffect3"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.CreateMultiChooseEffectSpell",
+      "namespace": "RushDuel",
+      "short_name": "CreateMultiChooseEffectSpell",
+      "params": [
+        {
+          "name": "card",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "condition",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "cost",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "hint1",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "target1",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "operation1",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "hint2",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "target2",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "operation2",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [
+        "创建效果: 选择效果 (魔法)"
+      ],
+      "description_en": [
+        "Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDBase.lua",
+          "line": 244,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.CreateMultiChooseEffectSpell"
       ],
       "tags": [
         "rush-duel",
@@ -13274,7 +13597,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 123,
+          "line": 136,
           "origin": "rush-utility"
         }
       ],
@@ -13444,6 +13767,12 @@
           "description": "Runs after resolution cleanup even when no candidate remains."
         },
         {
+          "name": "sum_pos",
+          "type": "int",
+          "optional": true,
+          "description": "Allowed summon positions, used for both the legality check and the summon. Defaults to POS_FACEUP."
+        },
+        {
           "name": "including_self",
           "type": "bool",
           "optional": true,
@@ -13552,7 +13881,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 163,
+          "line": 176,
           "origin": "rush-utility"
         }
       ],
@@ -14055,7 +14384,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDMaximum.lua",
-          "line": 123,
+          "line": 173,
           "origin": "rush-utility"
         }
       ],
@@ -14345,6 +14674,12 @@
           "description": "Selecting and summoning player."
         },
         {
+          "name": "pos",
+          "type": "int",
+          "optional": false,
+          "description": "Summon position mask used when preparing the route."
+        },
+        {
           "name": "type",
           "type": "int",
           "optional": false,
@@ -14403,12 +14738,204 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 262,
+          "line": 263,
           "origin": "rush-utility"
         }
       ],
       "aliases": [
         "RD.ExecuteRitualSummon"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.FieldToGraveSpecialSummonCondition",
+      "namespace": "RushDuel",
+      "short_name": "FieldToGraveSpecialSummonCondition",
+      "params": [
+        {
+          "name": "filter",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "count",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "location",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [],
+      "description_en": [
+        "Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDSummon.lua",
+          "line": 492,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.FieldToGraveSpecialSummonCondition"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.FieldToGraveSpecialSummonOperation",
+      "namespace": "RushDuel",
+      "short_name": "FieldToGraveSpecialSummonOperation",
+      "params": [
+        {
+          "name": "e",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "tp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "eg",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "ep",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "ev",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "re",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "r",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "rp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "c",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [],
+      "description_en": [
+        "Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDSummon.lua",
+          "line": 515,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.FieldToGraveSpecialSummonOperation"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.FieldToGraveSpecialSummonTarget",
+      "namespace": "RushDuel",
+      "short_name": "FieldToGraveSpecialSummonTarget",
+      "params": [
+        {
+          "name": "filter",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "count",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "location",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [],
+      "description_en": [
+        "Rush Duel helper declared in `RDSummon.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDSummon.lua",
+          "line": 502,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.FieldToGraveSpecialSummonTarget"
       ],
       "tags": [
         "rush-duel",
@@ -14745,7 +15272,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 293,
+          "line": 328,
           "origin": "rush-utility"
         }
       ],
@@ -14787,7 +15314,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 278,
+          "line": 313,
           "origin": "rush-utility"
         }
       ],
@@ -14847,6 +15374,48 @@
       ],
       "aliases": [
         "RD.FusionCheckLocation"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.FusionConfirmFilter",
+      "namespace": "RushDuel",
+      "short_name": "FusionConfirmFilter",
+      "params": [
+        {
+          "name": "c",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [
+        "需要给对方确认的素材"
+      ],
+      "description_en": [
+        "Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDFusion.lua",
+          "line": 620,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.FusionConfirmFilter"
       ],
       "tags": [
         "rush-duel",
@@ -15923,7 +16492,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFusion.lua",
-          "line": 624,
+          "line": 628,
           "origin": "rush-utility"
         }
       ],
@@ -15971,7 +16540,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFusion.lua",
-          "line": 632,
+          "line": 636,
           "origin": "rush-utility"
         }
       ],
@@ -16019,7 +16588,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFusion.lua",
-          "line": 620,
+          "line": 624,
           "origin": "rush-utility"
         }
       ],
@@ -16067,7 +16636,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFusion.lua",
-          "line": 641,
+          "line": 645,
           "origin": "rush-utility"
         }
       ],
@@ -16115,7 +16684,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 256,
+          "line": 291,
           "origin": "rush-utility"
         }
       ],
@@ -16214,6 +16783,48 @@
       "core_handler": ""
     },
     {
+      "name": "RushDuel.GetBaseDefenseOnDestroy",
+      "namespace": "RushDuel",
+      "short_name": "GetBaseDefenseOnDestroy",
+      "params": [
+        {
+          "name": "c",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [
+        "获取被破坏时的基础守备力"
+      ],
+      "description_en": [
+        "Rush Duel helper declared in `RDFunction.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDFunction.lua",
+          "line": 199,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.GetBaseDefenseOnDestroy"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
       "name": "RushDuel.GetDeckBottomGroup",
       "namespace": "RushDuel",
       "short_name": "GetDeckBottomGroup",
@@ -16295,7 +16906,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 268,
+          "line": 303,
           "origin": "rush-utility"
         }
       ],
@@ -16511,7 +17122,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 146,
+          "line": 147,
           "origin": "rush-utility"
         }
       ],
@@ -16553,7 +17164,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 82,
+          "line": 83,
           "origin": "rush-utility"
         }
       ],
@@ -16580,6 +17191,12 @@
         },
         {
           "name": "tp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "pos",
           "type": "any",
           "optional": false,
           "description": ""
@@ -16661,7 +17278,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 223,
+          "line": 224,
           "origin": "rush-utility"
         }
       ],
@@ -16709,7 +17326,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 70,
+          "line": 71,
           "origin": "rush-utility"
         }
       ],
@@ -16847,7 +17464,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDFunction.lua",
-          "line": 251,
+          "line": 261,
           "origin": "rush-utility"
         }
       ],
@@ -16907,7 +17524,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 427,
+          "line": 431,
           "origin": "rush-utility"
         }
       ],
@@ -17903,7 +18520,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 184,
+          "line": 188,
           "origin": "rush-utility"
         }
       ],
@@ -17951,7 +18568,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 273,
+          "line": 277,
           "origin": "rush-utility"
         }
       ],
@@ -17993,7 +18610,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 341,
+          "line": 345,
           "origin": "rush-utility"
         }
       ],
@@ -18041,7 +18658,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 306,
+          "line": 310,
           "origin": "rush-utility"
         }
       ],
@@ -18089,7 +18706,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 331,
+          "line": 335,
           "origin": "rush-utility"
         }
       ],
@@ -18137,7 +18754,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 321,
+          "line": 325,
           "origin": "rush-utility"
         }
       ],
@@ -18179,7 +18796,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 350,
+          "line": 354,
           "origin": "rush-utility"
         }
       ],
@@ -18221,7 +18838,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 239,
+          "line": 243,
           "origin": "rush-utility"
         }
       ],
@@ -18263,7 +18880,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 346,
+          "line": 350,
           "origin": "rush-utility"
         }
       ],
@@ -18311,7 +18928,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 277,
+          "line": 281,
           "origin": "rush-utility"
         }
       ],
@@ -18365,7 +18982,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 316,
+          "line": 320,
           "origin": "rush-utility"
         }
       ],
@@ -18413,7 +19030,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 247,
+          "line": 251,
           "origin": "rush-utility"
         }
       ],
@@ -18461,7 +19078,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 260,
+          "line": 264,
           "origin": "rush-utility"
         }
       ],
@@ -18515,7 +19132,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 299,
+          "line": 303,
           "origin": "rush-utility"
         }
       ],
@@ -18557,7 +19174,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 243,
+          "line": 247,
           "origin": "rush-utility"
         }
       ],
@@ -18605,7 +19222,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 288,
+          "line": 292,
           "origin": "rush-utility"
         }
       ],
@@ -18647,7 +19264,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 231,
+          "line": 235,
           "origin": "rush-utility"
         }
       ],
@@ -18743,7 +19360,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 111,
+          "line": 112,
           "origin": "rush-utility"
         }
       ],
@@ -18852,7 +19469,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 162,
+          "line": 166,
           "origin": "rush-utility"
         }
       ],
@@ -18906,7 +19523,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 173,
+          "line": 177,
           "origin": "rush-utility"
         }
       ],
@@ -18948,7 +19565,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 394,
+          "line": 398,
           "origin": "rush-utility"
         }
       ],
@@ -19146,7 +19763,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 355,
+          "line": 359,
           "origin": "rush-utility"
         }
       ],
@@ -19194,7 +19811,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 380,
+          "line": 384,
           "origin": "rush-utility"
         }
       ],
@@ -19335,6 +19952,12 @@
           "description": ""
         },
         {
+          "name": "pos",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
           "name": "type",
           "type": "any",
           "optional": false,
@@ -19412,7 +20035,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 339,
+          "line": 340,
           "origin": "rush-utility"
         }
       ],
@@ -19688,7 +20311,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 235,
+          "line": 239,
           "origin": "rush-utility"
         }
       ],
@@ -20137,7 +20760,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 422,
+          "line": 426,
           "origin": "rush-utility"
         }
       ],
@@ -20179,7 +20802,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 413,
+          "line": 417,
           "origin": "rush-utility"
         }
       ],
@@ -20221,7 +20844,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 417,
+          "line": 421,
           "origin": "rush-utility"
         }
       ],
@@ -20269,7 +20892,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 400,
+          "line": 404,
           "origin": "rush-utility"
         }
       ],
@@ -20449,7 +21072,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 222,
+          "line": 226,
           "origin": "rush-utility"
         }
       ],
@@ -20497,7 +21120,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 226,
+          "line": 230,
           "origin": "rush-utility"
         }
       ],
@@ -20545,7 +21168,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 202,
+          "line": 206,
           "origin": "rush-utility"
         }
       ],
@@ -20593,7 +21216,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 194,
+          "line": 198,
           "origin": "rush-utility"
         }
       ],
@@ -20641,7 +21264,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 190,
+          "line": 194,
           "origin": "rush-utility"
         }
       ],
@@ -20689,7 +21312,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 210,
+          "line": 214,
           "origin": "rush-utility"
         }
       ],
@@ -20737,7 +21360,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 214,
+          "line": 218,
           "origin": "rush-utility"
         }
       ],
@@ -20785,7 +21408,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 218,
+          "line": 222,
           "origin": "rush-utility"
         }
       ],
@@ -20875,7 +21498,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 206,
+          "line": 210,
           "origin": "rush-utility"
         }
       ],
@@ -20923,7 +21546,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDCondition.lua",
-          "line": 198,
+          "line": 202,
           "origin": "rush-utility"
         }
       ],
@@ -21325,7 +21948,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDMaximum.lua",
-          "line": 133,
+          "line": 183,
           "origin": "rush-utility"
         }
       ],
@@ -21432,6 +22055,254 @@
       "core_handler": ""
     },
     {
+      "name": "RushDuel.MaximumRedirectCheck",
+      "namespace": "RushDuel",
+      "short_name": "MaximumRedirectCheck",
+      "params": [
+        {
+          "name": "e",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "tp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "eg",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "ep",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "ev",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "re",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "r",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "rp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [
+        "极大怪兽重定向"
+      ],
+      "description_en": [
+        "Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDMaximum.lua",
+          "line": 139,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.MaximumRedirectCheck"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.MaximumRedirectCondition",
+      "namespace": "RushDuel",
+      "short_name": "MaximumRedirectCondition",
+      "params": [
+        {
+          "name": "e",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "tp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "eg",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "ep",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "ev",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "re",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "r",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "rp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [],
+      "description_en": [
+        "Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDMaximum.lua",
+          "line": 154,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.MaximumRedirectCondition"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.MaximumRedirectOperation",
+      "namespace": "RushDuel",
+      "short_name": "MaximumRedirectOperation",
+      "params": [
+        {
+          "name": "e",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "tp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "eg",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "ep",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "ev",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "re",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "r",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "rp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [],
+      "description_en": [
+        "Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDMaximum.lua",
+          "line": 157,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.MaximumRedirectOperation"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
       "name": "RushDuel.MaximumSummonCheck",
       "namespace": "RushDuel",
       "short_name": "MaximumSummonCheck",
@@ -21457,7 +22328,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDMaximum.lua",
-          "line": 72,
+          "line": 89,
           "origin": "rush-utility"
         }
       ],
@@ -21503,7 +22374,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDMaximum.lua",
-          "line": 75,
+          "line": 92,
           "origin": "rush-utility"
         }
       ],
@@ -21559,7 +22430,9 @@
           "description": "Return contract has not been reviewed; inspect the source below."
         }
       ],
-      "description_zh": [],
+      "description_zh": [
+        "极大召唤手续"
+      ],
       "description_en": [
         "Rush Duel helper declared in `RDMaximum.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
       ],
@@ -21567,7 +22440,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDMaximum.lua",
-          "line": 69,
+          "line": 86,
           "origin": "rush-utility"
         }
       ],
@@ -21613,7 +22486,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDMaximum.lua",
-          "line": 100,
+          "line": 117,
           "origin": "rush-utility"
         }
       ],
@@ -21659,7 +22532,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDMaximum.lua",
-          "line": 86,
+          "line": 103,
           "origin": "rush-utility"
         }
       ],
@@ -21705,7 +22578,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDMaximum.lua",
-          "line": 118,
+          "line": 135,
           "origin": "rush-utility"
         }
       ],
@@ -21745,7 +22618,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 230,
+          "line": 265,
           "origin": "rush-utility"
         }
       ],
@@ -21835,12 +22708,60 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 87,
+          "line": 88,
           "origin": "rush-utility"
         }
       ],
       "aliases": [
         "RD.OnlyFusionSummon"
+      ],
+      "tags": [
+        "rush-duel",
+        "lua-helper"
+      ],
+      "core_binding": false,
+      "core_handler": ""
+    },
+    {
+      "name": "RushDuel.OnlySpecialSummonByEffect",
+      "namespace": "RushDuel",
+      "short_name": "OnlySpecialSummonByEffect",
+      "params": [
+        {
+          "name": "card",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "filter",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        }
+      ],
+      "returns": [
+        {
+          "type": "any",
+          "description": "Return contract has not been reviewed; inspect the source below."
+        }
+      ],
+      "description_zh": [
+        "创建效果: 这张卡不用某个效果不能特殊召唤"
+      ],
+      "description_en": [
+        "Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from the pinned source; parameter and return types have not yet been reviewed."
+      ],
+      "english_status": "source_only",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDBase.lua",
+          "line": 103,
+          "origin": "rush-utility"
+        }
+      ],
+      "aliases": [
+        "RD.OnlySpecialSummonByEffect"
       ],
       "tags": [
         "rush-duel",
@@ -22488,7 +23409,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 175,
+          "line": 176,
           "origin": "rush-utility"
         }
       ],
@@ -22536,7 +23457,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 101,
+          "line": 102,
           "origin": "rush-utility"
         }
       ],
@@ -22584,7 +23505,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 90,
+          "line": 91,
           "origin": "rush-utility"
         }
       ],
@@ -22650,7 +23571,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 193,
+          "line": 194,
           "origin": "rush-utility"
         }
       ],
@@ -22704,7 +23625,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 320,
+          "line": 321,
           "origin": "rush-utility"
         }
       ],
@@ -22764,7 +23685,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 128,
+          "line": 129,
           "origin": "rush-utility"
         }
       ],
@@ -22850,6 +23771,12 @@
           "description": ""
         },
         {
+          "name": "pos",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
           "name": "action",
           "type": "any",
           "optional": false,
@@ -22878,7 +23805,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 368,
+          "line": 369,
           "origin": "rush-utility"
         }
       ],
@@ -22911,6 +23838,12 @@
         },
         {
           "name": "tp",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
+          "name": "pos",
           "type": "any",
           "optional": false,
           "description": ""
@@ -22968,7 +23901,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 132,
+          "line": 133,
           "origin": "rush-utility"
         }
       ],
@@ -23048,6 +23981,12 @@
           "description": ""
         },
         {
+          "name": "pos",
+          "type": "int",
+          "optional": false,
+          "description": "Allowed summon positions."
+        },
+        {
           "name": "break_effect",
           "type": "any",
           "optional": false,
@@ -23068,22 +24007,21 @@
       ],
       "returns": [
         {
-          "type": "any",
-          "description": "No reliable completion contract in the stock environment because of the unresolved card reference."
+          "type": "Card|nil",
+          "description": "Chosen Ritual Monster, or nil when no route exists."
         }
       ],
       "description_zh": [
         "强制进行仪式召唤"
       ],
       "description_en": [
-        "Known limitation in the pinned RDRitual.lua: this direct action wrapper reads card.ritual_mat_filter, but card is neither a parameter nor a local variable. Without an unrelated global card value it errors before selecting or summoning.",
-        "No imported card script directly calls this wrapper. Use CreateRitualEffect and its generated operation for ordinary Ritual effects; do not create a global card variable to work around the missing reference. The vendored source is preserved for provenance."
+        "Performs a Rush Ritual Summon during resolution when a legal material route exists. Pass the summon position after tp and supply the material movement callback."
       ],
       "english_status": "reviewed_english",
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 395,
+          "line": 396,
           "origin": "rush-utility"
         }
       ],
@@ -23163,6 +24101,12 @@
           "description": ""
         },
         {
+          "name": "pos",
+          "type": "any",
+          "optional": false,
+          "description": ""
+        },
+        {
           "name": "action",
           "type": "any",
           "optional": false,
@@ -23185,7 +24129,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 346,
+          "line": 347,
           "origin": "rush-utility"
         }
       ],
@@ -23233,7 +24177,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 445,
+          "line": 481,
           "origin": "rush-utility"
         }
       ],
@@ -23281,7 +24225,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 453,
+          "line": 489,
           "origin": "rush-utility"
         }
       ],
@@ -23329,7 +24273,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 441,
+          "line": 477,
           "origin": "rush-utility"
         }
       ],
@@ -23377,7 +24321,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 58,
+          "line": 59,
           "origin": "rush-utility"
         }
       ],
@@ -24257,7 +25201,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 165,
+          "line": 166,
           "origin": "rush-utility"
         }
       ],
@@ -25387,7 +26331,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 102,
+          "line": 115,
           "origin": "rush-utility"
         }
       ],

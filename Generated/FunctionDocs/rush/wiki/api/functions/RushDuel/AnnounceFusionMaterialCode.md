@@ -30,7 +30,7 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:653`
+`Rush/Utilities/RDFusion.lua:657`
 
 ```lua
 function RushDuel.AnnounceFusionMaterialCode(player, card, target)

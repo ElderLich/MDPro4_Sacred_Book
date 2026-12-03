@@ -29,11 +29,11 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:632`
+`Rush/Utilities/RDFusion.lua:636`
 
 ```lua
 function RushDuel.FusionToDeckBottom(tp, mat)
-    local g = mat:Filter(Card.IsFacedown, nil)
+    local g = mat:Filter(RushDuel.FusionConfirmFilter, nil)
     if #g > 0 then
         Duel.ConfirmCards(1 - tp, g)
     end

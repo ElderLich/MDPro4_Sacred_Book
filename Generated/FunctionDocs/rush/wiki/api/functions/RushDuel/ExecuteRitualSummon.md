@@ -5,7 +5,7 @@ Alias: `RD.ExecuteRitualSummon`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.ExecuteRitualSummon(Effect e, int tp, int type, table list, int chkf, Card|nil gc, function mat_move, [bool cancelable]) -> Card|nil,Group|nil
+RushDuel.ExecuteRitualSummon(Effect e, int tp, int pos, int type, table list, int chkf, Card|nil gc, function mat_move, [bool cancelable]) -> Card|nil,Group|nil
 ```
 
 ## Description
@@ -18,6 +18,7 @@ With cancelable=true, canceling monster selection returns nil. Canceling materia
 
 - `e` `Effect`: Source effect.
 - `tp` `int`: Selecting and summoning player.
+- `pos` `int`: Summon position mask used when preparing the route.
 - `type` `int`: RITUAL_* material comparison mode matching the prepared route list.
 - `list` `table`: Prepared material-route entries from the matching Get*SummonData helper.
 - `chkf` `int`: Check flags from the route builder.
@@ -32,10 +33,10 @@ With cancelable=true, canceling monster selection returns nil. Canceling materia
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:262`
+`Rush/Utilities/RDRitual.lua:263`
 
 ```lua
-function RushDuel.ExecuteRitualSummon(e, tp, type, list, chkf, gc, mat_move, cancelable)
+function RushDuel.ExecuteRitualSummon(e, tp, pos, type, list, chkf, gc, mat_move, cancelable)
     local sg = Group.CreateGroup()
     for _, data in ipairs(list) do
         sg:Merge(data[3])
@@ -88,7 +89,7 @@ function RushDuel.ExecuteRitualSummon(e, tp, type, list, chkf, gc, mat_move, can
         mat_move(tp, mat, e)
     end
     Duel.BreakEffect()
-    Duel.SpecialSummon(rc, SUMMON_TYPE_RITUAL, tp, tp, false, false, POS_FACEUP)
+    Duel.SpecialSummon(rc, SUMMON_TYPE_RITUAL, tp, tp, false, false, pos)
     rc:CompleteProcedure()
     return rc, mat
 end

@@ -33,7 +33,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:152`
+`Rush/Utilities/RDBase.lua:165`
 
 ```lua
 function RushDuel.CreateHintEffect(e, desc, player, s_range, o_range, reset)

@@ -207,6 +207,12 @@
           "optional": true
         },
         {
+          "name": "sum_pos",
+          "type": "int",
+          "description": "Allowed summon positions, used for both the legality check and the summon. Defaults to POS_FACEUP.",
+          "optional": true
+        },
+        {
           "name": "including_self",
           "type": "bool",
           "description": "Require the handler among selected materials; default false.",
@@ -470,6 +476,11 @@
           "description": "Selecting and summoning player."
         },
         {
+          "name": "pos",
+          "type": "int",
+          "description": "Summon position mask used when preparing the route."
+        },
+        {
           "name": "type",
           "type": "int",
           "description": "RITUAL_* material comparison mode matching the prepared route list."
@@ -504,27 +515,36 @@
     },
     "RitualSummon": {
       "summary_en": [
-        "Known limitation in the pinned RDRitual.lua: this direct action wrapper reads card.ritual_mat_filter, but card is neither a parameter nor a local variable. Without an unrelated global card value it errors before selecting or summoning.",
-        "No imported card script directly calls this wrapper. Use CreateRitualEffect and its generated operation for ordinary Ritual effects; do not create a global card variable to work around the missing reference. The vendored source is preserved for provenance."
+        "Performs a Rush Ritual Summon during resolution when a legal material route exists. Pass the summon position after tp and supply the material movement callback."
       ],
+      "params": [{"name": "pos", "type": "int", "description": "Allowed summon positions."}],
       "returns": [
         {
-          "type": "any",
-          "description": "No reliable completion contract in the stock environment because of the unresolved card reference."
+          "type": "Card|nil",
+          "description": "Chosen Ritual Monster, or nil when no route exists."
         }
       ]
     },
     "CanRitualSummon": {
       "summary_en": [
-        "Known limitation in the pinned RDRitual.lua: this direct action wrapper reads card.ritual_mat_filter, but card is neither a parameter nor a local variable. Without an unrelated global card value it errors before selecting or summoning.",
-        "No imported card script directly calls this wrapper. Use CreateRitualEffect and its generated operation for ordinary Ritual effects; do not create a global card variable to work around the missing reference. The vendored source is preserved for provenance."
+        "Offers an optional Ritual Summon during resolution. If a legal route exists, the player receives the yes/no prompt identified by desc. Canceling monster selection returns to that prompt."
       ],
+      "params": [{"name": "pos", "type": "int", "description": "Allowed summon positions."}],
       "returns": [
         {
-          "type": "any",
-          "description": "No reliable completion contract in the stock environment because of the unresolved card reference."
+          "type": "Card|nil",
+          "description": "Chosen Ritual Monster, or nil if the player declines or there is no route."
         }
       ]
+    },
+    "CanRitualSummonWithMaterial": {
+      "summary_en": ["Offers an optional Ritual Summon using previously chosen materials. Pass the materials in mat, the movement callback in mat_move and the allowed positions in pos. The helper confirms hidden materials and passes the original mat to the movement callback."],
+      "params": [
+        {"name": "mat", "type": "Card|Group", "description": "Previously selected materials."},
+        {"name": "mat_move", "type": "function", "description": "Called with tp, mat and e."},
+        {"name": "pos", "type": "int", "description": "Allowed summon positions."}
+      ],
+      "returns": [{"type": "Card|nil", "description": "Chosen Ritual Monster, or nil when declined or unavailable."}]
     },
     "IsCanBeSpecialSummoned": {
       "summary_en": [

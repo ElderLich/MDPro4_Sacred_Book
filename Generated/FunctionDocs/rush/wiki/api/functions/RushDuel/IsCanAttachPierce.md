@@ -28,7 +28,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:243`
+`Rush/Utilities/RDCondition.lua:247`
 
 ```lua
 function RushDuel.IsCanAttachPierce(card)

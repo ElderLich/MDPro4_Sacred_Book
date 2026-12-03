@@ -31,7 +31,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:427`
+`Rush/Utilities/RDCondition.lua:431`
 
 ```lua
 function RushDuel.GroupAllCount(group, filter, count, ...)

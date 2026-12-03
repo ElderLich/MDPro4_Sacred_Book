@@ -33,7 +33,7 @@
         },
         "active": {
           "path": "Rush/Utilities/RDRitual.lua",
-          "line": 219,
+          "line": 220,
           "origin": "rush-utility"
         }
       }
@@ -62,6 +62,44 @@
       ]
     },
     {
+      "name": "CARD_CODE_FuSiGiNaKoBiTo",
+      "value": "120000011",
+      "section": "Rush Duel",
+      "comment_zh": "不可思议的小人",
+      "comment_en": "Rush-specific constant; see the upstream source comment.",
+      "english_status": "source_only",
+      "dataeditorx_value": "",
+      "dataeditorx_comment": "",
+      "old_value": "",
+      "old_comment": "",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDBase.lua",
+          "line": 6,
+          "origin": "rush-utility"
+        }
+      ]
+    },
+    {
+      "name": "CARD_CODE_ZeILuNoIBuTsu",
+      "value": "120000012",
+      "section": "Rush Duel",
+      "comment_zh": "撒尔的遗物",
+      "comment_en": "Rush-specific constant; see the upstream source comment.",
+      "english_status": "source_only",
+      "dataeditorx_value": "",
+      "dataeditorx_comment": "",
+      "old_value": "",
+      "old_comment": "",
+      "source_files": [
+        {
+          "path": "Rush/Utilities/RDBase.lua",
+          "line": 7,
+          "origin": "rush-utility"
+        }
+      ]
+    },
+    {
       "name": "RACE_MAGICALKNIGHT",
       "value": "0x4000000",
       "section": "Rush Duel",
@@ -75,7 +113,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 9,
+          "line": 10,
           "origin": "rush-utility"
         }
       ]
@@ -94,7 +132,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 10,
+          "line": 11,
           "origin": "rush-utility"
         }
       ]
@@ -113,7 +151,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 11,
+          "line": 12,
           "origin": "rush-utility"
         }
       ]
@@ -132,7 +170,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 12,
+          "line": 13,
           "origin": "rush-utility"
         }
       ]
@@ -151,7 +189,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 13,
+          "line": 14,
           "origin": "rush-utility"
         }
       ]
@@ -170,7 +208,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 14,
+          "line": 15,
           "origin": "rush-utility"
         }
       ]
@@ -189,7 +227,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 16,
+          "line": 17,
           "origin": "rush-utility"
         }
       ]
@@ -208,7 +246,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 19,
+          "line": 20,
           "origin": "rush-utility"
         }
       ]
@@ -227,7 +265,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 20,
+          "line": 21,
           "origin": "rush-utility"
         }
       ]
@@ -246,7 +284,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 21,
+          "line": 22,
           "origin": "rush-utility"
         }
       ]
@@ -265,7 +303,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 22,
+          "line": 23,
           "origin": "rush-utility"
         }
       ]
@@ -284,7 +322,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 23,
+          "line": 24,
           "origin": "rush-utility"
         }
       ]
@@ -303,7 +341,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 24,
+          "line": 25,
           "origin": "rush-utility"
         }
       ]
@@ -322,7 +360,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 25,
+          "line": 26,
           "origin": "rush-utility"
         }
       ]
@@ -341,7 +379,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 26,
+          "line": 27,
           "origin": "rush-utility"
         }
       ]
@@ -360,7 +398,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 27,
+          "line": 28,
           "origin": "rush-utility"
         }
       ]
@@ -379,7 +417,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 28,
+          "line": 29,
           "origin": "rush-utility"
         }
       ]
@@ -398,7 +436,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 29,
+          "line": 30,
           "origin": "rush-utility"
         }
       ]
@@ -417,7 +455,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 30,
+          "line": 31,
           "origin": "rush-utility"
         }
       ]
@@ -436,7 +474,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 31,
+          "line": 32,
           "origin": "rush-utility"
         }
       ]
@@ -455,7 +493,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 32,
+          "line": 33,
           "origin": "rush-utility"
         }
       ]
@@ -474,7 +512,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 33,
+          "line": 34,
           "origin": "rush-utility"
         }
       ]
@@ -493,7 +531,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 34,
+          "line": 35,
           "origin": "rush-utility"
         }
       ]
@@ -512,7 +550,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 35,
+          "line": 36,
           "origin": "rush-utility"
         }
       ]
@@ -531,7 +569,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 36,
+          "line": 37,
           "origin": "rush-utility"
         }
       ]
@@ -550,7 +588,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 37,
+          "line": 38,
           "origin": "rush-utility"
         }
       ]
@@ -569,7 +607,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 40,
+          "line": 41,
           "origin": "rush-utility"
         }
       ]
@@ -588,7 +626,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 41,
+          "line": 42,
           "origin": "rush-utility"
         }
       ]
@@ -607,7 +645,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 42,
+          "line": 43,
           "origin": "rush-utility"
         }
       ]
@@ -626,7 +664,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 43,
+          "line": 44,
           "origin": "rush-utility"
         }
       ]
@@ -645,7 +683,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 44,
+          "line": 45,
           "origin": "rush-utility"
         }
       ]
@@ -664,7 +702,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 45,
+          "line": 46,
           "origin": "rush-utility"
         }
       ]
@@ -683,7 +721,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 46,
+          "line": 47,
           "origin": "rush-utility"
         }
       ]
@@ -702,7 +740,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 47,
+          "line": 48,
           "origin": "rush-utility"
         }
       ]
@@ -721,7 +759,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 48,
+          "line": 49,
           "origin": "rush-utility"
         }
       ]
@@ -740,7 +778,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 49,
+          "line": 50,
           "origin": "rush-utility"
         }
       ]
@@ -759,7 +797,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 50,
+          "line": 51,
           "origin": "rush-utility"
         }
       ]
@@ -778,7 +816,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 51,
+          "line": 52,
           "origin": "rush-utility"
         }
       ]
@@ -797,7 +835,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 54,
+          "line": 55,
           "origin": "rush-utility"
         }
       ]
@@ -816,7 +854,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 55,
+          "line": 56,
           "origin": "rush-utility"
         }
       ]
@@ -835,7 +873,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 56,
+          "line": 57,
           "origin": "rush-utility"
         }
       ]
@@ -854,7 +892,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 57,
+          "line": 58,
           "origin": "rush-utility"
         }
       ]
@@ -873,7 +911,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 58,
+          "line": 59,
           "origin": "rush-utility"
         }
       ]
@@ -892,7 +930,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 59,
+          "line": 60,
           "origin": "rush-utility"
         }
       ]
@@ -911,7 +949,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 60,
+          "line": 61,
           "origin": "rush-utility"
         }
       ]
@@ -930,7 +968,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 61,
+          "line": 62,
           "origin": "rush-utility"
         }
       ]
@@ -949,7 +987,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 62,
+          "line": 63,
           "origin": "rush-utility"
         }
       ]
@@ -968,7 +1006,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 64,
+          "line": 65,
           "origin": "rush-utility"
         }
       ]
@@ -987,7 +1025,7 @@
       "source_files": [
         {
           "path": "Rush/Utilities/RDBase.lua",
-          "line": 65,
+          "line": 66,
           "origin": "rush-utility"
         }
       ]

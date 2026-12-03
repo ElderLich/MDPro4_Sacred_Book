@@ -5,7 +5,7 @@ Alias: `RD.RitualOperation`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualOperation(any card, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any mat_move, any including_self, any self_leave, any action, any limit) -> any
+RushDuel.RitualOperation(any card, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any mat_move, any including_self, any self_leave, any pos, any action, any limit) -> any
 ```
 
 ## Description
@@ -31,6 +31,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 - `mat_move` `any`: Type and behavior are not yet reviewed; see the source.
 - `including_self` `any`: Type and behavior are not yet reviewed; see the source.
 - `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
+- `pos` `any`: Type and behavior are not yet reviewed; see the source.
 - `action` `any`: Type and behavior are not yet reviewed; see the source.
 - `limit` `any`: Type and behavior are not yet reviewed; see the source.
 
@@ -40,10 +41,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:368`
+`Rush/Utilities/RDRitual.lua:369`
 
 ```lua
-function RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, including_self, self_leave, action, limit)
+function RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, including_self, self_leave, pos, action, limit)
     return function(e, tp, eg, ep, ev, re, r, rp)
         if e:IsHasProperty(EFFECT_FLAG_SPSUM_PARAM) then
             local min, max = e:GetLabel()
@@ -52,9 +53,9 @@ function RushDuel.RitualOperation(card, type, matfilter, spfilter, exfilter, s_r
         end
         RushDuel.RitualExtraMaterialFilter = card.ritual_mat_filter
         RushDuel.RitualExtraChecker = RushDuel.RitualCheckLocation(e, self_leave, mat_check)
-        local ritualable, list, chkf, gc = RushDuel.GetRitualSummonData(e, tp, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, nil, e)
+        local ritualable, list, chkf, gc = RushDuel.GetRitualSummonData(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, nil, e)
         if ritualable then
-            local fc, mat = RushDuel.ExecuteRitualSummon(e, tp, type, list, chkf, gc, mat_move)
+            local fc, mat = RushDuel.ExecuteRitualSummon(e, tp, pos, type, list, chkf, gc, mat_move)
             if action ~= nil then
                 action(e, tp, eg, ep, ev, re, r, rp, mat, fc)
             end

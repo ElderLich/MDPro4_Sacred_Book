@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:293`
+`Rush/Utilities/RDBase.lua:328`
 
 ```lua
 function RushDuel.FlatCheck(check, ...)

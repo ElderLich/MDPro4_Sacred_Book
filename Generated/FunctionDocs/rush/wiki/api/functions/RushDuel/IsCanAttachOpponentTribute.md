@@ -30,7 +30,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:299`
+`Rush/Utilities/RDCondition.lua:303`
 
 ```lua
 function RushDuel.IsCanAttachOpponentTribute(card, player, flag)

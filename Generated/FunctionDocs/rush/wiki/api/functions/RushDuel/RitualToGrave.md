@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:441`
+`Rush/Utilities/RDRitual.lua:477`
 
 ```lua
 function RushDuel.RitualToGrave(tp, mat)

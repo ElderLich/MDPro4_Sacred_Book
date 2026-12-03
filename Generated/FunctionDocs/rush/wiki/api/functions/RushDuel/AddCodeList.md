@@ -23,7 +23,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:244`
+`Rush/Utilities/RDBase.lua:279`
 
 ```lua
 function RushDuel.AddCodeList(card, ...)

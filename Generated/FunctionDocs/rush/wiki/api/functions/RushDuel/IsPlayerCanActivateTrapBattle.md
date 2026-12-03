@@ -28,7 +28,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:417`
+`Rush/Utilities/RDCondition.lua:421`
 
 ```lua
 function RushDuel.IsPlayerCanActivateTrapBattle(player)

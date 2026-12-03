@@ -86,8 +86,6 @@ def generate_rush_docs(workspace: Path, out: Path, api) -> tuple[int, int]:
             docs.append(doc)
             snippets[name] = body
         for name, doc in api.parse_constant_docs(path, workspace, "rush-utility").items():
-            if name != name.upper():
-                continue
             doc.section = "Rush Duel"
             if name in overrides["constants"]:
                 doc.comment_en = overrides["constants"][name]

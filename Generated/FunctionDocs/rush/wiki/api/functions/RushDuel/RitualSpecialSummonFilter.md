@@ -5,7 +5,7 @@ Alias: `RD.RitualSpecialSummonFilter`. Requires the matching Rush Duel Lua boots
 ## Signature
 
 ```lua
-RushDuel.RitualSpecialSummonFilter(any c, any e, any tp, any type, any mat, any f, any gc, any chkf, any filter) -> any
+RushDuel.RitualSpecialSummonFilter(any c, any e, any tp, any pos, any type, any mat, any f, any gc, any chkf, any filter) -> any
 ```
 
 ## Description
@@ -23,6 +23,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 - `c` `any`: Type and behavior are not yet reviewed; see the source.
 - `e` `any`: Type and behavior are not yet reviewed; see the source.
 - `tp` `any`: Type and behavior are not yet reviewed; see the source.
+- `pos` `any`: Type and behavior are not yet reviewed; see the source.
 - `type` `any`: Type and behavior are not yet reviewed; see the source.
 - `mat` `any`: Type and behavior are not yet reviewed; see the source.
 - `f` `any`: Type and behavior are not yet reviewed; see the source.
@@ -36,10 +37,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:132`
+`Rush/Utilities/RDRitual.lua:133`
 
 ```lua
-function RushDuel.RitualSpecialSummonFilter(c, e, tp, type, mat, f, gc, chkf, filter)
+function RushDuel.RitualSpecialSummonFilter(c, e, tp, pos, type, mat, f, gc, chkf, filter)
     RushDuel.CurrentRitualEffect = e
     local mg = mat
     if RushDuel.RitualExtraMaterialFilter then
@@ -47,7 +48,7 @@ function RushDuel.RitualSpecialSummonFilter(c, e, tp, type, mat, f, gc, chkf, fi
     end
     local res = c:GetType() & 0x81 == 0x81 and (not filter or filter(c, e, tp, mg, f, chkf)) and (not f or f(c))
         and RushDuel.GetRitualTypeValue(c, type) > 0
-        and c:IsCanBeSpecialSummoned(e, SUMMON_TYPE_RITUAL, tp, false, false)
+        and c:IsCanBeSpecialSummoned(e, SUMMON_TYPE_RITUAL, tp, false, false, pos)
         and RushDuel.CheckRitualMaterial(tp, c, type, mg, gc)
     RushDuel.CurrentRitualEffect = nil
     return res

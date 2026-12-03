@@ -5,7 +5,7 @@ Alias: `RD.RitualTarget`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualTarget(any card, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any including_self, any self_leave, any action) -> any
+RushDuel.RitualTarget(any card, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any including_self, any self_leave, any pos, any action) -> any
 ```
 
 ## Description
@@ -30,6 +30,7 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 - `mat_check` `any`: Type and behavior are not yet reviewed; see the source.
 - `including_self` `any`: Type and behavior are not yet reviewed; see the source.
 - `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
+- `pos` `any`: Type and behavior are not yet reviewed; see the source.
 - `action` `any`: Type and behavior are not yet reviewed; see the source.
 
 ## Returns
@@ -38,10 +39,10 @@ Rush Duel helper declared in `RDRitual.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:346`
+`Rush/Utilities/RDRitual.lua:347`
 
 ```lua
-function RushDuel.RitualTarget(card, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, including_self, self_leave, action)
+function RushDuel.RitualTarget(card, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, including_self, self_leave, pos, action)
     return function(e, tp, eg, ep, ev, re, r, rp, chk)
         if chk == 0 then
             if e:IsHasProperty(EFFECT_FLAG_SPSUM_PARAM) then
@@ -50,7 +51,7 @@ function RushDuel.RitualTarget(card, type, matfilter, spfilter, exfilter, s_rang
                 RushDuel.MaxRitualMaterialCount = max
             end
             RushDuel.RitualExtraMaterialFilter = card.ritual_mat_filter
-            local res = RushDuel.IsCanRitualSummon(e, tp, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, including_self, self_leave, nil)
+            local res = RushDuel.IsCanRitualSummon(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, including_self, self_leave, nil)
             RushDuel.RitualExtraMaterialFilter = nil
             RushDuel.MinRitualMaterialCount = nil
             RushDuel.MaxRitualMaterialCount = nil

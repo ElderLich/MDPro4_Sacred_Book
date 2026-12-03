@@ -5,13 +5,12 @@ Alias: `RD.RitualSummon`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.RitualSummon(any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any mat_move, any e, any tp, any break_effect, any including_self, any self_leave) -> any
+RushDuel.RitualSummon(any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any mat_move, any e, any tp, int pos, any break_effect, any including_self, any self_leave) -> Card|nil
 ```
 
 ## Description
 
-Known limitation in the pinned RDRitual.lua: this direct action wrapper reads card.ritual_mat_filter, but card is neither a parameter nor a local variable. Without an unrelated global card value it errors before selecting or summoning.
-No imported card script directly calls this wrapper. Use CreateRitualEffect and its generated operation for ordinary Ritual effects; do not create a global card variable to work around the missing reference. The vendored source is preserved for provenance.
+Performs a Rush Ritual Summon during resolution when a legal material route exists. Pass the summon position after tp and supply the material movement callback.
 
 ## Parameters
 
@@ -25,31 +24,32 @@ No imported card script directly calls this wrapper. Use CreateRitualEffect and 
 - `mat_move` `any`: Type and behavior are not yet reviewed; see the source.
 - `e` `any`: Type and behavior are not yet reviewed; see the source.
 - `tp` `any`: Type and behavior are not yet reviewed; see the source.
+- `pos` `int`: Allowed summon positions.
 - `break_effect` `any`: Type and behavior are not yet reviewed; see the source.
 - `including_self` `any`: Type and behavior are not yet reviewed; see the source.
 - `self_leave` `any`: Type and behavior are not yet reviewed; see the source.
 
 ## Returns
 
-- `any`: No reliable completion contract in the stock environment because of the unresolved card reference.
+- `Card|nil`: Chosen Ritual Monster, or nil when no route exists.
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:395`
+`Rush/Utilities/RDRitual.lua:396`
 
 ```lua
-function RushDuel.RitualSummon(type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, e, tp, break_effect, including_self, self_leave)
+function RushDuel.RitualSummon(type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, mat_move, e, tp, pos, break_effect, including_self, self_leave)
     local include = including_self or false
     local leave = self_leave or false
-    RushDuel.RitualExtraMaterialFilter = card.ritual_mat_filter
+    RushDuel.RitualExtraMaterialFilter = nil
     RushDuel.RitualExtraChecker = RushDuel.RitualCheckLocation(e, self_leave, mat_check)
-    local ritualable, list, chkf, gc = RushDuel.GetRitualSummonData(e, tp, type, matfilter, spfilter, exfilter, s_range, o_range, include, leave, nil, e)
+    local ritualable, list, chkf, gc = RushDuel.GetRitualSummonData(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, include, leave, nil, e)
     local rc = nil
     if ritualable then
         if break_effect then
             Duel.BreakEffect()
         end
-        rc = RushDuel.ExecuteRitualSummon(e, tp, type, list, chkf, gc, mat_move)
+        rc = RushDuel.ExecuteRitualSummon(e, tp, pos, type, list, chkf, gc, mat_move)
     end
     RushDuel.RitualExtraMaterialFilter = nil
     RushDuel.RitualExtraChecker = nil

@@ -5,7 +5,7 @@ Alias: `RD.IsCanRitualSummon`. Requires the matching Rush Duel Lua bootstrap.
 ## Signature
 
 ```lua
-RushDuel.IsCanRitualSummon(any e, any tp, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any including_self, any self_leave, any except) -> bool
+RushDuel.IsCanRitualSummon(any e, any tp, any pos, any type, any matfilter, any spfilter, any exfilter, any s_range, any o_range, any mat_check, any including_self, any self_leave, any except) -> bool
 ```
 
 ## Description
@@ -17,6 +17,7 @@ Advanced helper used by CreateRitualEffect: pass explicit location masks and the
 
 - `e` `any`: Type and behavior are not yet reviewed; see the source.
 - `tp` `any`: Type and behavior are not yet reviewed; see the source.
+- `pos` `any`: Type and behavior are not yet reviewed; see the source.
 - `type` `any`: Type and behavior are not yet reviewed; see the source.
 - `matfilter` `any`: Type and behavior are not yet reviewed; see the source.
 - `spfilter` `any`: Type and behavior are not yet reviewed; see the source.
@@ -34,12 +35,12 @@ Advanced helper used by CreateRitualEffect: pass explicit location masks and the
 
 ## Source
 
-`Rush/Utilities/RDRitual.lua:339`
+`Rush/Utilities/RDRitual.lua:340`
 
 ```lua
-function RushDuel.IsCanRitualSummon(e, tp, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, including_self, self_leave, except)
+function RushDuel.IsCanRitualSummon(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, mat_check, including_self, self_leave, except)
     RushDuel.RitualExtraChecker = RushDuel.RitualCheckLocation(e, self_leave, mat_check)
-    local ritualable = RushDuel.GetRitualSummonData(e, tp, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, except)
+    local ritualable = RushDuel.GetRitualSummonData(e, tp, pos, type, matfilter, spfilter, exfilter, s_range, o_range, including_self, self_leave, except)
     RushDuel.RitualExtraChecker = nil
     return ritualable
 end

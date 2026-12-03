@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:400`
+`Rush/Utilities/RDCondition.lua:404`
 
 ```lua
 function RushDuel.IsPlayerCanUseRaceAttack(player, race)

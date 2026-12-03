@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDFusion.lua`. Its argument names are extracted fr
 
 ## Source
 
-`Rush/Utilities/RDFusion.lua:620`
+`Rush/Utilities/RDFusion.lua:624`
 
 ```lua
 function RushDuel.FusionToGrave(tp, mat)

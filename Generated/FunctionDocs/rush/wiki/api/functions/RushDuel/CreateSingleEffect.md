@@ -34,7 +34,7 @@ Rush Duel helper declared in `RDBase.lua`. Its argument names are extracted from
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:163`
+`Rush/Utilities/RDBase.lua:176`
 
 ```lua
 function RushDuel.CreateSingleEffect(e, desc, card, code, value, reset, forced)

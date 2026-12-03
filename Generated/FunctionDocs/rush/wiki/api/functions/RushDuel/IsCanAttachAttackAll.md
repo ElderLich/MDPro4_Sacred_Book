@@ -29,7 +29,7 @@ Rush Duel helper declared in `RDCondition.lua`. Its argument names are extracted
 
 ## Source
 
-`Rush/Utilities/RDCondition.lua:273`
+`Rush/Utilities/RDCondition.lua:277`
 
 ```lua
 function RushDuel.IsCanAttachAttackAll(card, value)

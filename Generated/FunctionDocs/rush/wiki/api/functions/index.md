@@ -4,6 +4,7 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 
 ## RDAction.lua
 
+- [RushDuel.ActionOnNextSelfDrawPhaseEnd](RushDuel/ActionOnNextSelfDrawPhaseEnd)
 - [RushDuel.CanDamage](RushDuel/CanDamage)
 - [RushDuel.CanDiscardDeck](RushDuel/CanDiscardDeck)
 - [RushDuel.CanDraw](RushDuel/CanDraw)
@@ -96,6 +97,7 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 - [RushDuel.CreateHintEffect](RushDuel/CreateHintEffect)
 - [RushDuel.CreateMultiChooseEffect](RushDuel/CreateMultiChooseEffect)
 - [RushDuel.CreateMultiChooseEffect3](RushDuel/CreateMultiChooseEffect3)
+- [RushDuel.CreateMultiChooseEffectSpell](RushDuel/CreateMultiChooseEffectSpell)
 - [RushDuel.CreatePlayerTargetGlobalEffect](RushDuel/CreatePlayerTargetGlobalEffect)
 - [RushDuel.CreateSingleEffect](RushDuel/CreateSingleEffect)
 - [RushDuel.FlatCheck](RushDuel/FlatCheck)
@@ -104,6 +106,7 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 - [RushDuel.GetEffectValues](RushDuel/GetEffectValues)
 - [RushDuel.MultiChooseEffectTarget](RushDuel/MultiChooseEffectTarget)
 - [RushDuel.OnlyFusionSummon](RushDuel/OnlyFusionSummon)
+- [RushDuel.OnlySpecialSummonByEffect](RushDuel/OnlySpecialSummonByEffect)
 - [RushDuel.SetFaceupSpSummonOnce](RushDuel/SetFaceupSpSummonOnce)
 
 ## RDCondition.lua
@@ -268,6 +271,7 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 - [RushDuel.Filter](RushDuel/Filter)
 - [RushDuel.GetBaseAttackOnDestroy](RushDuel/GetBaseAttackOnDestroy)
 - [RushDuel.GetBaseAttackOnTribute](RushDuel/GetBaseAttackOnTribute)
+- [RushDuel.GetBaseDefenseOnDestroy](RushDuel/GetBaseDefenseOnDestroy)
 - [RushDuel.GetDeckBottomGroup](RushDuel/GetDeckBottomGroup)
 - [RushDuel.GetMZoneCount](RushDuel/GetMZoneCount)
 - [RushDuel.GetSZoneCount](RushDuel/GetSZoneCount)
@@ -303,6 +307,7 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 - [RushDuel.EnableUnionFusion](RushDuel/EnableUnionFusion)
 - [RushDuel.ExecuteFusionSummon](RushDuel/ExecuteFusionSummon)
 - [RushDuel.FusionCheckLocation](RushDuel/FusionCheckLocation)
+- [RushDuel.FusionConfirmFilter](RushDuel/FusionConfirmFilter)
 - [RushDuel.FusionMaterialFilter](RushDuel/FusionMaterialFilter)
 - [RushDuel.FusionOperation](RushDuel/FusionOperation)
 - [RushDuel.FusionProcedureCheckStep](RushDuel/FusionProcedureCheckStep)
@@ -374,6 +379,9 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 - [RushDuel.MaximumMode](RushDuel/MaximumMode)
 - [RushDuel.MaximumMonster](RushDuel/MaximumMonster)
 - [RushDuel.MaximumMonsterAtk](RushDuel/MaximumMonsterAtk)
+- [RushDuel.MaximumRedirectCheck](RushDuel/MaximumRedirectCheck)
+- [RushDuel.MaximumRedirectCondition](RushDuel/MaximumRedirectCondition)
+- [RushDuel.MaximumRedirectOperation](RushDuel/MaximumRedirectOperation)
 - [RushDuel.MaximumSummonCheck](RushDuel/MaximumSummonCheck)
 - [RushDuel.MaximumSummonCondition](RushDuel/MaximumSummonCondition)
 - [RushDuel.MaximumSummonFilter](RushDuel/MaximumSummonFilter)
@@ -385,6 +393,7 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 
 - [RushDuel.AddRitualProcedure](RushDuel/AddRitualProcedure)
 - [RushDuel.CanRitualSummon](RushDuel/CanRitualSummon)
+- [RushDuel.CanRitualSummonWithMaterial](RushDuel/CanRitualSummonWithMaterial)
 - [RushDuel.CheckRitualMaterial](RushDuel/CheckRitualMaterial)
 - [RushDuel.ConfirmCardFilter](RushDuel/ConfirmCardFilter)
 - [RushDuel.CreateRitualEffect](RushDuel/CreateRitualEffect)
@@ -420,6 +429,7 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 
 ## RDSummon.lua
 
+- [RushDuel.AddFieldToGraveSpecialSummonProcedure](RushDuel/AddFieldToGraveSpecialSummonProcedure)
 - [RushDuel.AddHandConfirmSpecialSummonProcedure](RushDuel/AddHandConfirmSpecialSummonProcedure)
 - [RushDuel.AddHandSpecialSummonProcedure](RushDuel/AddHandSpecialSummonProcedure)
 - [RushDuel.AddHandToGraveSpecialSummonProcedure](RushDuel/AddHandToGraveSpecialSummonProcedure)
@@ -441,6 +451,9 @@ Public helpers from the pinned Rush Lua library. Internal underscore helpers are
 - [RushDuel.CreateTripleTribute](RushDuel/CreateTripleTribute)
 - [RushDuel.DecreaseSummonTribute](RushDuel/DecreaseSummonTribute)
 - [RushDuel.DecreaseSummonValue](RushDuel/DecreaseSummonValue)
+- [RushDuel.FieldToGraveSpecialSummonCondition](RushDuel/FieldToGraveSpecialSummonCondition)
+- [RushDuel.FieldToGraveSpecialSummonOperation](RushDuel/FieldToGraveSpecialSummonOperation)
+- [RushDuel.FieldToGraveSpecialSummonTarget](RushDuel/FieldToGraveSpecialSummonTarget)
 - [RushDuel.FusionSummonFlagCondition](RushDuel/FusionSummonFlagCondition)
 - [RushDuel.FusionSummonFlagOperation](RushDuel/FusionSummonFlagOperation)
 - [RushDuel.GetTributeCount](RushDuel/GetTributeCount)

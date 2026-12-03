@@ -22,7 +22,7 @@ No return values.
 
 ## Source
 
-`Rush/Utilities/RDBase.lua:68`
+`Rush/Utilities/RDBase.lua:69`
 
 ```lua
 function RushDuel.AlternateCard(code)

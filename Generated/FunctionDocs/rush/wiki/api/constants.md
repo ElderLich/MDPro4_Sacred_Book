@@ -14,6 +14,30 @@ Upstream comment:
 外宇宙
 ```
 
+## CARD_CODE_FuSiGiNaKoBiTo
+
+`CARD_CODE_FuSiGiNaKoBiTo = 120000011`
+
+Rush-specific constant; see the upstream source comment.
+
+Upstream comment:
+
+```text
+不可思议的小人
+```
+
+## CARD_CODE_ZeILuNoIBuTsu
+
+`CARD_CODE_ZeILuNoIBuTsu = 120000012`
+
+Rush-specific constant; see the upstream source comment.
+
+Upstream comment:
+
+```text
+撒尔的遗物
+```
+
 ## RACE_MAGICALKNIGHT
 
 `RACE_MAGICALKNIGHT = 0x4000000`
