@@ -6,7 +6,68 @@ at site-build time. Refreshes should preserve the upstream files byte-for-byte;
 Sacred Book-specific explanations belong in `Tools/FunctionDocs/` or the site
 generator rather than in the vendored files.
 
-## Card Explorer locale import (2026-10-14)
+## Current snapshot (2026-12-03)
+
+The following revisions identify the supplied local checkouts used for this refresh.
+The comparison starts at the preceding Sacred Book import for each source.
+
+| Source | Previous revision | Imported revision | Inputs |
+| --- | --- | --- | --- |
+| [Fluorohydride/ygopro-scripts](https://github.com/Fluorohydride/ygopro-scripts) | `14745a5a` | `032545d1b1911be036e1017202eba4fdca112fe7` | Standard card scripts and the three files in `Utilities/` |
+| [mercury233/ygopro-scripts-define](https://github.com/mercury233/ygopro-scripts-define) | `4c37fb75` | `0dbf45933593d716ed5c4093977d90ae6047d391` | `Define/def.lua` and `Define/cards.lua` |
+| [Fluorohydride/ygopro-core](https://github.com/Fluorohydride/ygopro-core) | `c4ccbab4` | `5b97f8c4fb567c4e71716f5e11ba0e2a172b1981` | External native Card, Duel, Effect, Group and Debug bindings for the function reference |
+| [mycard/ygopro-rush-duel](https://git.moenext.com/mycard/ygopro-rush-duel) | `6916047c` | `0cdb203c5a7af0cf964d57ad15ed9ce6e15a2d9e` | Rush card scripts, all 20 Lua helpers/bootstrap files and the upstream license |
+| [ElderLich/MDPro4_Data](https://github.com/ElderLich/MDPro4_Data) | `28d00026` | `0b61725326bd33fcee09e198449fdd1aba0ef8d4` | Both English root CDBs and the databases and archetype names for 11 Card Explorer locales |
+
+### Card scripts and helpers
+
+The October Standard import `a8c80cca` ended at `14745a5a`, and the Rush
+import `15a2a6fc` ended at `6916047c`. Counts below compare those snapshots
+with the imported trees. The Standard range spans 54 commits and the Rush range
+spans 39. The core advanced by seven commits and the definitions by one.
+
+| Corpus | Added scripts | Modified scripts | Total scripts | Sorted Git-blob manifest SHA-256 |
+| --- | ---: | ---: | ---: | --- |
+| Standard | 144 | 268 | 13,716 | `356e424f0c96c375961fac9bce49c18ecf279f8e07f5b5a1855ed38cd5e25e03` |
+| Rush | 123 | 42 | 3,194 | `9c82ee078dee5c7ba963762939a9b2d0186157e822120f89838987a84bedb50c` |
+
+The Standard import updates `constant.lua` and `procedure.lua`. The updated
+definition file supplies signatures for `Card.GetCardType`, `Card.IsCardType`
+and `Card.IsAllCardTypes`. Eight Rush helper modules changed, covering actions,
+base functions, conditions, general helpers, Fusion, Maximum, Ritual and summons.
+The refresh checker prints individual helper SHA-256 values and compares each
+vendored file to the exact Git blob.
+
+### Databases and locale catalogs
+
+Both root files come directly from `MDPro4_Data/Data/locales/en-US/`. The
+last-change revision identifies the commit that supplied those exact bytes.
+
+| File | Last-change revision in MDPro4_Data | Card records | SHA-256 |
+| --- | --- | ---: | --- |
+| `cards.cdb` | `d5a8db059ca034b8a630545e169eadb4a8c4e0b9` | 15,250 | `7aaff9e9bcd71cee6f0b7804daf3babfd96b45d65d1745895e20ea7d1013d9f6` |
+| `rush_cards.cdb` | `73127ec01c0b1eeb501827c9fef03f0058f3c16c` | 4,264 | `c03d20942824ea6c65904a1640fa49a6a3e26e0053e5919b5c723981ddab872f` |
+
+Sacred Book commit `fbfa338a` originally imported the Standard database blob
+from `4c5f39ec` and the Rush blob from `33ea2c6a` in MDPro4_Data. The
+October locale import then adopted the Standard blob from `32f4ed47`.
+
+All 22 source databases passed SQLite `integrity_check`, have matching IDs in
+`datas` and `texts`, and match their upstream Git blobs. Ten locales contain
+15,250 Standard cards, and Traditional Chinese contains 15,019. All eleven
+contain 4,264 Rush cards. [Card Explorer’s manifest](docs/public/data/cards/manifest.json)
+records the source hash and row count for each language and format.
+
+### DataEditorX references
+
+The editor's bundled English `strings.conf` comes from the same en-US locale.
+Its last-change commit is `02019d6b686b348dff1a25d9cec375af8c08ed58`.
+The shared reference generator produced 1,014 Standard functions, 454 Rush
+helpers and 67 Rush constants. The six editor exports match the Sacred Book
+outputs byte-for-byte. The [paired update workflow](AGENTS.md) lists the
+commands, and the [changelog](docs/changelog.md) shows the changes in card scripts.
+
+## Historical locale import (2026-10-14)
 
 Card Explorer imports both `cards.cdb` and `rush_cards.cdb` from every supplied
 `MDPro4_Data/Data/locales/<locale>` directory: German, English, Spanish, French,
@@ -34,7 +95,7 @@ missing translations: the supplied Simplified Chinese Standard database has
 Standard databases. Every Rush database has 4,076 cards. Some source text is
 untranslated, including the supplied Thai Rush database's English text.
 
-## Current snapshot (2026-10-11)
+## Historical snapshot (2026-10-11)
 
 These are the newest commits in the supplied local repositories; this refresh
 did not fetch remote branches.
@@ -100,7 +161,8 @@ Snapshot verification on 2026-07-26:
 
 ## Refresh method
 
-Prefer the reproducible full-snapshot tool, which avoids Windows checkout and archive newline filters:
+Follow the [paired update workflow](AGENTS.md) for a current refresh. The
+full-snapshot importer reads Git blobs directly:
 
 ```powershell
 python Tools/FunctionDocs/refresh_sources.py
@@ -108,7 +170,10 @@ python Tools/FunctionDocs/refresh_sources.py --check
 python -m unittest Tools.FunctionDocs.test_rush_function_docs
 ```
 
-It reads local HEADs with `git cat-file --batch`, verifies exact blob contents and filename sets, and prints hashes. Unexpected local scripts cause an error instead of being removed. A fresh Windows checkout may convert line endings; run the refresh before the strict `--check` in that case. Update the pins above from its output.
+It reads local HEADs with `git cat-file --batch`, verifies exact blob contents
+and filename sets, and prints hashes. Unexpected local scripts require review.
+The checkout attributes preserve upstream Lua line endings, including the CRLF
+in `RDLegend.lua` and `RDRule.lua`.
 
 The reference generator retains native bindings from the committed API JSON when external core sources are unavailable, so CI does not lose new APIs absent from the unchanged stubs. Rush outputs remain separate under `Generated/FunctionDocs/rush/`.
 
