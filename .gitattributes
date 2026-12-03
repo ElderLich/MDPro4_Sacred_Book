@@ -1,2 +1,18 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# These files are exact upstream Git blobs. Two Rush modules use CRLF.
+/Scripts/*.lua -text
+/Utilities/*.lua -text
+/Define/*.lua -text
+/Rush/Scripts/*.lua -text
+/Rush/Utilities/*.lua -text
+/Rush/LICENSE -text
+
+# DataEditorX checks these exports byte-for-byte, including after checkout.
+/Generated/FunctionDocs/_functions.generated.txt text eol=lf
+/Generated/FunctionDocs/_function_english.generated.txt text eol=lf
+/Generated/FunctionDocs/constant_english.generated.lua text eol=lf
+/Generated/FunctionDocs/rush/_functions.generated.txt text eol=lf
+/Generated/FunctionDocs/rush/_function_english.generated.txt text eol=lf
+/Generated/FunctionDocs/rush/constant_english.generated.lua text eol=lf
